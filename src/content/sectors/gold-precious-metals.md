@@ -2,9 +2,9 @@
 title: "Canadian gold stocks: the October pullback, Barrick’s IPO, valuation and targets"
 description: "Agnico Eagle, Barrick, Wheaton, Franco-Nevada, Kinross, Pan American, Lundin Gold, Alamos and Eldorado on the November 20, 2026 close: returns, multiples and which targets are CAD."
 sector: "Gold & precious metals"
-thesis: "Gold stocks fell hard again: the median peer price dropped about 16% between the November 13 and November 20 closes as December gold slid to about US$3,515, a 14-month low, on a firm US dollar and Fed-hike bets. That leaves the one-year median near −15% against about +11% for the TSX, only the streamers Franco-Nevada and Wheaton are still up over the year, and several widely quoted targets are US-listing numbers that do not belong in a Canadian-dollar average."
-updatedDate: 2026-11-23
-screenerDate: 2026-11-23
+thesis: "Gold miners led the TSX rebound — the peer median rose about 13.3% between the November 20 and November 30 closes, against about +5.3% for the Composite — which turns the one-month median positive at about +3.6% while the one-year median is still about −11% against +11.4% for the index; implied upside to the December 1 consensus runs from about 1% (Franco-Nevada) to 91% (Alamos), and the December 9 rate decision is the next macro test after gold’s bounce off a 14-month low."
+updatedDate: 2026-12-01
+screenerDate: 2026-12-01
 image: "/images/sectors/gold-precious-metals.jpg"
 imageAlt: "The Cortez Hills open-pit gold mine in Nevada, with terraced pit walls and a haul road in the foreground"
 imageCredit: "Cortez Hills pit, Nevada, 2013. Photo by jhm_, CC BY 2.0, via Wikimedia Commons. Cropped and resized."
@@ -18,20 +18,22 @@ Nine liquid names — Agnico Eagle, Barrick, Wheaton Precious Metals, Franco-Nev
 
 | Metric | Peer set (9) | vs TSX (approx.) |
 |:--|--:|--:|
-| Combined market cap | ~CA$408.8B | — |
-| Median trailing P/E | 10.2x | — |
-| Median forward P/E | 9.2x | — |
-| Median indicated yield | 0.85% | — |
-| Median 1M price return | −21.0% | TSX −8.1% |
-| Median 1Y price return | −14.6% | TSX +11.0% |
+| Combined market cap | ~CA$465.8B | — |
+| Median trailing P/E | 11.5x | — |
+| Median forward P/E | 10.8x | — |
+| Median indicated yield | 0.70% | — |
+| Median 1M price return | +3.6% | TSX −1.9% |
+| Median 1Y price return | −11.2% | TSX +11.4% |
 
-*Screener as of the November 20, 2026 close (CAD; merge `tsx-2026-11-23.csv`, 2,448 rows, exported November 23, 2026). Peer set: AEM, ABX, WPM, FNV, K, PAAS, LUG, AGI, ELD. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the November 20 close (one month from October 20, 2026; one year from November 20, 2025), from daily index closes.*
+*Screener as of the November 30, 2026 close (CAD; merge `tsx-2026-12-01.csv`, 2,605 rows, exported December 1, 2026). Peer set: AEM, ABX, WPM, FNV, K, PAAS, LUG, AGI, ELD. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the November 30 close (one month from October 30, 2026; one year from November 28, 2025), from daily index closes.*
 
-**November 23, 2026 refresh.** Between the November 14 and November 23 screener files (November 13 and November 20 closes) the median peer price moved **−15.7%**, against **−8.1%** for the S&P/TSX Composite. Held up best: Franco-Nevada (−9.1%) and Lundin Gold (−9.8%). Weakest: Eldorado (−21.3%) and Pan American (−18.2%). The snapshot and every peer table below are on the November 23 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
+**December 1, 2026 refresh.** Between the November 23 and December 1 screener files (November 20 and November 30 closes) the median peer price moved **+13.3%**, against **+5.3%** for the S&P/TSX Composite. Best: Eldorado (+20.3%) and Wheaton (+17.5%). Weakest: Kinross (+12.3%) and Agnico Eagle (+12.4%). The snapshot and every peer table below are on the December 1 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
 
 Barrick’s **2.17%** is the high yield among the large names, and Lundin Gold’s **1.96%** is next. Five of the nine yield under **0.7%**. The coupon is not why these stocks are owned. The valuation split is the real one: Kinross at **8.6x** trailing earnings and Barrick at **9.9x**, against Wheaton at **27.1x** and Franco-Nevada at **30.3x**.
 
 ## What is driving Canadian gold stocks: the October pullback, Barrick’s IPO and a results pile-up
+
+**December 1, 2026 update.** Gold miners did most of the heavy lifting in the TSX’s best week since October 2023. On November 23 the gold group rose 7.3% as the December contract jumped US$136.00 to US$3,651.40 an ounce, off a one-year low; Barrick rose 7.8% and Agnico Eagle 6.1%, and the Composite gained 2.69%. The bounce did not go straight up: the contract fell US$89.50 to US$3,561.90 on November 24 and the gold subgroup lost 2.1%. On November 25 bullion touched a more-than-one-year low, then recovered about 0.4%, and Canadian gold and copper miners swung from large losses to large gains, with the global gold index up 2.73%. The gold subgroup added 1.5% on November 26. On November 27 Reuters said gold rose 2.4%, extending its recovery from a 14-month low earlier in the week, the February contract gained US$103.90 to US$3,668.50, materials rose 4.6%, and the TSX closed at 34,839.87, up 4.97% on the week. On November 30 gold miners gave some of that back as the February contract slipped US$2.70 to US$3,665.80: Barrick fell about 1.8% and Agnico Eagle about 1.0%, while the index still rose 0.32% to 34,950.81 and finished November down 1.9%. Between the November 23 and December 1 screener files the peer median price moved **+13.3%**, and every name in the set was up (Eldorado +20.3%, Wheaton +17.5%, Franco-Nevada +15.8%; Kinross +12.3% was the softest).
 
 **November 23, 2026 update.** Gold kept falling. The December contract settled at US$3,853.00 an ounce on November 16, a more than one-year low, steadied at US$3,864.20 on November 17, then dropped US$122.30 to US$3,741.90 on November 18 after hawkish comments from Federal Reserve Governor Christopher Waller lifted the US dollar. Spot gold fell to about US$3,628 on November 19, and the December contract lost another US$170.10 to US$3,515.40 on November 20, a 14-month low and, per Investcom, its worst week in eight months. Agnico Eagle was the index’s largest point detractor on November 16 and fell about 6.3% on November 18. The gold subgroup lost about 5.4% on November 18, 3.1% on November 19 and 5% on November 20, when Eldorado fell 7.9% to C$35.56. Between the November 14 and November 23 screener files the peer median price moved **−15.7%**, with every name lower (Eldorado −21.3%, Pan American −18.2%; Franco-Nevada −9.1% and Lundin Gold −9.8% fell least). On the November 23 MarketBeat re-pull Franco-Nevada’s CAD consensus rose to C$375.50 from C$358.78, while Kinross (C$48.17) and Eldorado (C$58.75) edged lower.
 
@@ -61,6 +63,8 @@ Barrick’s **2.17%** is the high yield among the large names, and Lundin Gold�
 
 ## Which Canadian gold stocks are leading and lagging
 
+**On the December 1 file (November 30 close):** over one month the leaders are **Franco-Nevada (+16.2%)** and **Lundin Gold (+13.2%)** and the laggards are **Pan American (−8.2%)** and **Kinross (−3.0%)**; over one year the leaders are **Franco-Nevada (+27.5%)** and **Wheaton (+22.1%)** and the laggards are **Kinross (−28.6%)** and **Alamos Gold (−22.8%)**. The S&P/TSX Composite was about −1.9% over the month and +11.4% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
+
 **On the November 23 file (November 20 close):** over one month the leaders are **Franco-Nevada (−6.1%)** and **Lundin Gold (−9.0%)** and the laggards are **Pan American (−30.2%)** and **Eldorado (−28.9%)**; over one year the leaders are **Franco-Nevada (+15.5%)** and **Wheaton (+7.8%)** and the laggards are **Kinross (−31.5%)** and **Lundin Gold (−27.3%)**. The S&P/TSX Composite was about −8.1% over the month and +11.0% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
 
 **One month:** nobody is green. **Lundin Gold (−7.8%)** fell the least, then **Barrick (−10.8%)** and **Agnico Eagle (−11.7%)**. **Eldorado (−26.7%)** is the laggard, then **Kinross (−19.6%)** and **Wheaton (−17.5%)**. The streamers did not hide from the gold pullback. Wheaton’s one-month drop is worse than Barrick’s.
@@ -75,16 +79,16 @@ Peer set: **Agnico Eagle (AEM), Barrick (ABX), Wheaton Precious Metals (WPM), Fr
 
 | Company (Ticker) | Price | Market cap | Revenue (LTM) | Net income (LTM) |
 |:--|--:|--:|--:|--:|
-| Agnico Eagle (AEM) | $216.67 | $110.4B | $20.9B | $8.6B |
-| Barrick (ABX) | $45.24 | $73.7B | $29.9B | $9.1B |
-| Wheaton (WPM) | $157.49 | $71.5B | $4.8B | $2.9B |
-| Franco-Nevada (FNV) | $319.91 | $61.7B | $3.3B | $2.2B |
-| Kinross (K) | $24.81 | $29.2B | $11.7B | $4.4B |
-| Pan American (PAAS) | $43.78 | $18.1B | $6.2B | $2.2B |
-| Lundin Gold (LUG) | $82.78 | $20.0B | $3.1B | $1.4B |
-| Alamos Gold (AGI) | $35.65 | $14.9B | $3.2B | $1.5B |
-| Eldorado (ELD) | $35.50 | $9.3B | $2.9B | $927M |
-| *Average* | — | $45.4B | $9.6B | $3.7B |
+| Agnico Eagle (AEM) | $243.49 | $123.1B | $20.9B | $8.6B |
+| Barrick (ABX) | $51.05 | $83.1B | $29.9B | $9.1B |
+| Wheaton (WPM) | $185.02 | $84.0B | $4.8B | $2.9B |
+| Franco-Nevada (FNV) | $370.31 | $71.4B | $3.3B | $2.2B |
+| Kinross (K) | $27.85 | $32.8B | $11.7B | $4.4B |
+| Pan American (PAAS) | $50.02 | $20.6B | $6.2B | $2.2B |
+| Lundin Gold (LUG) | $93.79 | $22.7B | $3.1B | $1.4B |
+| Alamos Gold (AGI) | $40.19 | $16.8B | $3.2B | $1.5B |
+| Eldorado (ELD) | $42.70 | $11.2B | $2.9B | $927M |
+| *Average* | — | $51.8B | $9.6B | $3.7B |
 
 *Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row.*
 
@@ -94,16 +98,16 @@ Barrick is the biggest business and the second-biggest market cap. Agnico earns 
 
 | Company (Ticker) | 1M | 3M | 6M | YTD | 1Y | 5Y | 10Y |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| Agnico Eagle (AEM) | −17.7% | −27.1% | −11.3% | −7.6% | −8.4% | +210% | +280% |
-| Barrick (ABX) | −21.2% | −30.5% | −20.4% | −25.3% | −14.6% | +76% | +121% |
-| Wheaton (WPM) | −15.0% | −26.0% | −10.9% | −4.0% | +7.8% | +184% | +514% |
-| **Franco-Nevada (FNV)** | **−6.1%** | −11.8% | +2.3% | +11.5% | **+15.5%** | +75% | +312% |
-| Kinross (K) | −25.9% | −43.9% | −37.2% | −36.8% | −31.5% | +189% | +434% |
-| Pan American (PAAS) | −30.2% | −40.0% | −42.0% | −39.6% | −20.4% | +27% | +102% |
-| Lundin Gold (LUG) | −9.0% | −18.0% | −4.9% | −28.6% | −27.3% | +611% | +1405% |
-| Alamos Gold (AGI) | −21.0% | −31.7% | −33.8% | −33.9% | −25.4% | +238% | +316% |
-| Eldorado (ELD) | −28.9% | −41.4% | −18.9% | −29.2% | −10.9% | +187% | +93% |
-| *Average* | −19.4% | −30.0% | −19.7% | −21.5% | −12.8% | +200% | +398% |
+| Agnico Eagle (AEM) | +3.6% | −10.5% | +0.3% | +3.8% | −0.8% | +279% | +339% |
+| Barrick (ABX) | −2.0% | −15.4% | −13.3% | −15.7% | −11.2% | +107% | +150% |
+| Wheaton (WPM) | +12.1% | −8.3% | +4.2% | +12.8% | +22.1% | +240% | +646% |
+| **Franco-Nevada (FNV)** | **+16.2%** | +4.0% | +15.2% | +29.1% | **+27.5%** | +104% | +369% |
+| Kinross (K) | −3.0% | −32.2% | −29.5% | −29.0% | −28.6% | +259% | +526% |
+| Pan American (PAAS) | −8.2% | −27.7% | −33.3% | −31.0% | −18.3% | +52% | +120% |
+| Lundin Gold (LUG) | +13.2% | −1.6% | +6.2% | −19.2% | −21.2% | +825% | +1714% |
+| Alamos Gold (AGI) | +4.1% | −17.9% | −25.6% | −25.5% | −22.8% | +305% | +356% |
+| Eldorado (ELD) | −1.2% | −28.5% | −4.8% | −14.9% | −2.7% | +268% | +137% |
+| *Average* | +3.9% | −15.3% | −9.0% | −9.9% | −6.2% | +271% | +484% |
 
 *Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
@@ -113,16 +117,16 @@ Year-to-date is red for six of the nine. Franco-Nevada **+12.4%** is the year-to
 
 | Company (Ticker) | P/E | Fwd P/E | PEG | P/S | P/B | P/FCF |
 |:--|--:|--:|--:|--:|--:|--:|
-| Agnico Eagle (AEM) | 12.7 | 13.3 | 0.17 | 5.52 | 2.61 | 19.1 |
-| Barrick (ABX) | 8.3 | 8.2 | 0.10 | 2.63 | 1.88 | 10.0 |
-| Wheaton (WPM) | 24.7 | 22.3 | 0.24 | 15.78 | 5.02 | — |
-| Franco-Nevada (FNV) | 28.1 | 26.6 | 0.41 | 19.42 | 4.94 | 38.4 |
-| Kinross (K) | 6.8 | 6.9 | 0.09 | 2.66 | 2.06 | 7.8 |
-| Pan American (PAAS) | 8.4 | 8.6 | 0.08 | 3.12 | 1.72 | 8.3 |
-| Lundin Gold (LUG) | 14.2 | 13.4 | 0.32 | 6.94 | 24.51 | 12.4 |
-| Alamos Gold (AGI) | 10.2 | 9.2 | 0.11 | 4.96 | 2.12 | 61.4 |
-| Eldorado (ELD) | 8.5 | 5.7 | 0.14 | 3.47 | 0.94 | — |
-| *Average* | 13.5 | 12.7 | 0.18 | 7.17 | 5.09 | 22.5 |
+| Agnico Eagle (AEM) | 14.3 | 14.9 | 0.19 | 5.97 | 2.93 | 21.5 |
+| Barrick (ABX) | 9.4 | 9.2 | 0.11 | 2.85 | 2.12 | 11.3 |
+| Wheaton (WPM) | 29.0 | 26.2 | 0.27 | 17.57 | 5.90 | — |
+| Franco-Nevada (FNV) | 32.5 | 30.8 | 0.46 | 21.71 | 5.72 | 44.4 |
+| Kinross (K) | 7.6 | 7.6 | 0.09 | 2.88 | 2.32 | 8.8 |
+| Pan American (PAAS) | 9.7 | 9.8 | 0.08 | 3.34 | 1.96 | 9.5 |
+| Lundin Gold (LUG) | 16.1 | 15.2 | 0.34 | 7.43 | 27.77 | 14.1 |
+| Alamos Gold (AGI) | 11.5 | 10.8 | 0.12 | 5.29 | 2.39 | 69.2 |
+| Eldorado (ELD) | 10.2 | 6.8 | 0.16 | 3.89 | 1.13 | — |
+| *Average* | 15.6 | 14.6 | 0.20 | 7.88 | 5.80 | 25.5 |
 
 *Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
@@ -132,16 +136,16 @@ Year-to-date is red for six of the nine. Franco-Nevada **+12.4%** is the year-to
 
 | Company (Ticker) | Dividend / share | Yield (ind.) | Payout ratio |
 |:--|--:|--:|--:|
-| Agnico Eagle (AEM) | $2.24 | 1.03% | 14.2% |
-| Barrick (ABX) | $1.16 | 2.56% | 24.0% |
-| Wheaton (WPM) | $0.93 | 0.69% | 16.3% |
-| Franco-Nevada (FNV) | $2.12 | 0.68% | 20.6% |
-| Kinross (K) | $0.19 | 0.66% | 6.0% |
-| Pan American (PAAS) | $0.65 | 1.32% | 18.3% |
-| Lundin Gold (LUG) | $1.65 | 2.00% | 0.0% |
-| Alamos Gold (AGI) | $0.14 | 0.38% | 5.7% |
-| Eldorado (ELD) | $0.00 | 0.85% | 0.0% |
-| *Average* | $1.01 | 1.13% | 11.7% |
+| Agnico Eagle (AEM) | $2.24 | 0.92% | 14.2% |
+| Barrick (ABX) | $1.16 | 2.27% | 24.0% |
+| Wheaton (WPM) | $0.93 | 0.58% | 16.3% |
+| Franco-Nevada (FNV) | $2.12 | 0.58% | 20.6% |
+| Kinross (K) | $0.19 | 0.59% | 6.0% |
+| Pan American (PAAS) | $0.65 | 1.15% | 18.3% |
+| Lundin Gold (LUG) | $1.65 | 1.76% | 28.2% |
+| Alamos Gold (AGI) | $0.14 | 0.34% | 5.7% |
+| Eldorado (ELD) | $0.00 | 0.70% | 0.0% |
+| *Average* | $1.01 | 0.99% | 14.8% |
 
 *Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
@@ -151,18 +155,20 @@ Barrick’s **2.17%** and Lundin Gold’s **1.96%** are the yields an income inv
 
 | Company (Ticker) | Rating | Price | Target 1Y | Upside | Analysts |
 |:--|:--|--:|--:|--:|--:|
-| Agnico Eagle (AEM) | Buy | $216.67 | CA$292.00 | +34.8% | 11 |
-| Barrick (ABX) | Buy | $45.24 | CA$66.27 | +46.5% | 14 |
-| Wheaton (WPM) | Strong buy | $157.49 | CA$203.86 | +29.4% | 6 |
-| Franco-Nevada (FNV) | Strong buy | $319.91 | CA$375.50 | +17.4% | 6 |
-| Kinross (K) | Buy | $24.81 | CA$48.17 | +94.2% | 7 |
-| Pan American (PAAS) | Buy | $43.78 | CA$84.40 | +92.8% | 2 |
-| Lundin Gold (LUG) | Neutral | $82.78 | CA$108.44 | +31.0% | 2 |
-| Alamos Gold (AGI) | Strong buy | $35.65 | CA$76.67 | +115.1% | 3 |
-| Eldorado (ELD) | Buy | $35.50 | CA$58.75 | +65.5% | 11 |
-| *Average* | — | — | CA$146.01 | +58.5% | — |
+| Agnico Eagle (AEM) | Buy | $243.49 | CA$292.00 | +19.9% | 11 |
+| Barrick (ABX) | Buy | $51.05 | CA$65.29 | +27.9% | 14 |
+| Wheaton (WPM) | Strong buy | $185.02 | CA$203.86 | +10.2% | 6 |
+| Franco-Nevada (FNV) | Strong buy | $370.31 | CA$375.50 | +1.4% | 6 |
+| Kinross (K) | Buy | $27.85 | CA$48.17 | +73.0% | 7 |
+| Pan American (PAAS) | Buy | $50.02 | CA$84.40 | +68.7% | 2 |
+| Lundin Gold (LUG) | Neutral | $93.79 | CA$108.44 | +15.6% | 2 |
+| Alamos Gold (AGI) | Strong buy | $40.19 | CA$76.67 | +90.8% | 3 |
+| Eldorado (ELD) | Buy | $42.70 | CA$58.75 | +37.6% | 11 |
+| *Average* | — | — | CA$145.90 | +38.3% | — |
 
-*Rating = screener analyst rating on the November 23, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled November 23, 2026; MarketBeat priced those pages at the November 20 close. Upside is that target versus the November 20 screener price. The dollar average mixes very different share prices; read the upside column.*
+*Rating = screener analyst rating on the December 1, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 1, 2026; MarketBeat priced those pages at the November 30 close. Upside is that target versus the November 30 screener price. The dollar average mixes very different share prices; read the upside column.*
+
+**December 1 target read.** Against the November 30 close, the widest implied upside to the MarketBeat consensus is **Alamos Gold (+90.8%)** and **Kinross (+73.0%)**; the narrowest is **Franco-Nevada (+1.4%)** and **Wheaton (+10.2%)**. Every name with a CAD target trades below it. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
 **November 23 target read.** Against the November 20 close, the widest implied upside to the MarketBeat consensus is **Alamos Gold (+115.1%)** and **Kinross (+94.2%)**; the narrowest is **Franco-Nevada (+17.4%)** and **Wheaton (+29.4%)**. Every name with a CAD target trades below it. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
@@ -188,6 +194,8 @@ Barrick’s **2.17%** and Lundin Gold’s **1.96%** are the yields an income inv
 
 ## Bull case for Canadian gold and precious-metals stocks
 
+**December 1 check.** A 13.3% median in ten trading days, with every name up at least 12%, is the other side of last month’s flush. The one-month median is back above zero at about +3.6%, against about −1.9% for the TSX, and Franco-Nevada’s re-pulled consensus is only about 1% above the November 30 close, so the quality names are no longer priced as if the selloff were still in force.
+
 **November 23 check.** Franco-Nevada and Wheaton are the only names still up over one year, which is the streamer model doing its job in a falling metal price. The median name now trades near 9.2x forward earnings, and the Canadian-dollar consensus implies about 17% to 115% upside.
 
 1. **The miners are not priced like the streamers.** Kinross at **9.0x** forward and Barrick at **10.8x** forward sit next to Wheaton at **26.6x** and Franco-Nevada at **28.6x**. A buyer who wants gold exposure without a royalty multiple has a number.
@@ -198,6 +206,8 @@ Barrick’s **2.17%** and Lundin Gold’s **1.96%** are the yields an income inv
 
 ## Bear case and risks for Canadian gold and precious-metals stocks
 
+**December 1 check.** The one-year median is still about −11% against +11.4% for the Composite, and November 24 and November 30 showed how quickly the group gives back a gold bounce when the metal stalls. Implied upside of about 69% to 91% on Pan American, Kinross and Alamos sits on thin or mid-range analyst counts, not on a settled bullion price. A December 9 hike that firms the dollar can unwind part of this week’s gain.
+
 **November 23 check.** That upside is also the warning: most targets were set with gold far above US$3,515, and the drivers of this slide — a US dollar near 19-month highs and a market pricing a December Fed hike — had not reversed by November 20.
 
 1. **The one-month tape is the gold price, and it is down.** Nine of nine names are red. The median is about **−14%** against a TSX that was flat on this window. COMEX gold near **US$4,008** is under CIBC’s **US$4,500** fourth-quarter figure and under the October 16 print. A further leg down in the metal hits every row, including the streamers.
@@ -207,6 +217,8 @@ Barrick’s **2.17%** and Lundin Gold’s **1.96%** are the yields an income inv
 3. **US targets and thin CAD pages will mislead anyone who averages them.** Alamos, Pan American and Lundin Gold do not have a five-analyst Canadian price target. Barrick’s NYSE average is **US$52.59**, and CIBC’s **US$49** is one cut inside it. Agnico’s US$224 and C$293 are different panels. Lundin Gold’s two-analyst **CA$108** is not the 14-analyst figure in the October 12 brief. The PEG column, mostly under **0.20**, is a gold-price growth rate, not a quality score. Lundin Gold’s five- and ten-year returns dominate those averages.
 
 ## What to watch next for Canadian gold stocks: October 28, then Barrick’s quarter
+
+**December 1 update to the watch list.** The gold price after the bounce from a 14-month low (the February contract was US$3,665.80 on November 30). December 4 jobs and the December 9 Bank of Canada decision, with markets assigning about an 85% chance of a quarter-point hike. Whether the December 1 consensus targets, especially the wide Alamos, Kinross and Pan American gaps, move or only the prices do.
 
 **November 23 update to the watch list.** Whether gold finds a floor near US$3,500, Fed commentary before the December meeting, and whether Street targets come down to meet the metal price. Barrick’s planned New York IPO of its North American business, filed November 11, is still the company-specific item.
 
@@ -229,12 +241,16 @@ Agnico Eagle, Wheaton, Franco-Nevada, Kinross, Pan American, Alamos and Eldorado
 
 ## Data notes: screener date, peer set and where the targets come from
 
-**November 23, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-11-23.csv` (2,448 rows; exported November 23, 2026, November 20 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on November 23, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the November 20 price. Rows for tickers missing from the November 23 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s November 20 close. The November 23 update paragraph uses the StockSummarizer TSX Market Wraps for November 16–20 and the briefs and releases listed under Sources, checked November 23, 2026. The TSX comparison column is the S&P/TSX Composite price return to the November 20 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
+**December 1, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-01.csv` (2,605 rows; exported December 1, 2026, November 30 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 1, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the November 30 price. Rows for tickers missing from the December 1 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s November 30 close. The December 1 update paragraph uses the StockSummarizer TSX Market Wraps for November 23–30 and the briefs and releases listed under Sources, checked December 1, 2026. The TSX comparison column is the S&P/TSX Composite price return to the November 30 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
 
 Prices are the October 23, 2026 TSX closes from Yahoo Finance chart history. Royal Bank’s close that day is **$281.77**, which matches the price printed from merge `tsx-2026-10-25.csv` on the banks page. The file itself is not in this checkout. Market cap, trailing P/E, P/S, P/B, P/FCF and PEG are TradingView Canada fields scaled by the October 23 close divided by the live close (the live close in this pull was the October 26 session). Revenue, net income, the annual DPS field and payout are the unscaled trailing fields. Yield is the live indicated-yield field scaled by the live close divided by the October 23 close, the adjustment that matched Royal Bank’s **2.50%**. P/S can sit about 0.02 away from the file on names the file has published. Forward P/E is October 23 price ÷ TradingView’s next-fiscal-year EPS consensus, pulled October 27, 2026. It is **not** the file’s forward-P/E cell. Performance is the exchange-close price return on the windows under the performance table, not the file’s Perf column. Peer rule: the named liquid gold, silver and streaming set — AEM, ABX, WPM, FNV, K, AGI, ELD, PAAS — plus LUG. Excluded: EQX, EDV, IMG, BTO, OR, TFPM, CDE, CG, and CCO. Average rows include all nine names and skip blank cells. The five- and ten-year averages are dominated by Lundin Gold. The price-to-book average is pulled up by Lundin Gold at 26.49x. Target 1Y is MarketBeat’s Canadian-listing consensus in **CAD**, pulled October 27, 2026. The average uses only targets with at least five analysts (AEM, ABX, WPM, FNV, K, ELD) and averages the one-decimal upsides in the table. Pan American (CA$84.40, 2 analysts), Lundin Gold (CA$108.40, 2) and Alamos (CA$76.67, 3) are excluded. US-listing MarketBeat consensuses pulled the same day and **not** converted or averaged: Barrick NYSE:B US$52.59 (22 analysts; NYSE:GOLD is Gold.com, not Barrick), Agnico US$224.33 (19, NYSE), Alamos US$47.50 (9, NYSE), Pan American US$67.71 (10, NYSE). USD upside in the text uses the October 23 NYSE close. Ratings are the TradingView recommendation mark, not MarketBeat’s label. Several companies report in US dollars; revenue and earnings are the CAD field. Barrick’s October operating figures and Lundin Gold’s October production figures are from the StockSummarizer briefs and are not in the October 23 price by themselves. COMEX gold is the GC=F settlement. TSX Composite returns are Yahoo Finance chart history for ^GSPTSE on the same windows.
 
 ## Sources for the pullback, Barrick’s IPO, targets and the screener
 
+- StockSummarizer TSX Market Wraps for November 23–30, 2026 (/market-wrap/2026-11-23-tsx/ to /market-wrap/2026-11-30-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Investcom, Statistics Canada and bank media advisories: index closes and the 4.97% week to November 27 plus the November 30 close at 34,950.81, crude and gold settles, copper, sector and named-stock moves, Governor Macklem’s November 24 speech, December-hike odds, the 2.2% third-quarter GDP beat, bond yields and the Nvidia CEO and AI-hardware headlines
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 1, 2026; MarketBeat priced the pages at the November 30, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): November 30, 2026 close 34,950.81 against October 30, 2026 (35,620.00) and November 28, 2025 (31,382.80, the last session before November 30, 2025), for the snapshot’s TSX column; the move versus the November 20, 2026 close of 33,189.85 is the comparison between screener files
+- TSX screener merge `tsx-2026-12-01.csv` (StockSummarizer data pipeline; TradingView screener export of December 1, 2026, carrying the November 30, 2026 close)
 - StockSummarizer TSX Market Wraps for November 16–20, 2026 (/market-wrap/2026-11-16-tsx/ to /market-wrap/2026-11-20-tsx/), compiled from Reuters via MarketScreener, The Canadian Press via BNN Bloomberg, Baystreet.ca, Investing.com, RTTNews, Investcom, the TSX daily trading report and Statistics Canada releases: index closes and the 8.1% weekly drop, crude and gold settles, copper, sector and named-stock moves, October CPI, December-hike odds, bond yields and the Nvidia, Anthropic and SEC headlines
 - MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled November 23, 2026; MarketBeat priced the pages at the November 20, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
 - S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): November 20, 2026 close 33,189.85 against October 20, 2026 and November 20, 2025, for the snapshot’s TSX column

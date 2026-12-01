@@ -2,9 +2,9 @@
 title: "Canadian utility stocks: Emera’s deal, rate-base growth, yields and analyst targets"
 description: "How Canadian utility stocks look on the November 20, 2026 close: Fortis, Hydro One, Emera, Canadian Utilities, ATCO, Algonquin, Brookfield Renewable and Capital Power."
 sector: "Utilities"
-thesis: "Canadian utilities were a shelter in the TSX’s worst week in more than four years: the median was about flat between the November 13 and November 20 closes and is up about 8% over the month as bond yields fell. But the median indicated yield is about 3.65%, the one-year tape still trails the index, several names trade above their re-pulled targets, and the Emera–Canadian Utilities–ATCO deal means three of these names are a merger spread, not a simple rate-base trade."
-updatedDate: 2026-11-23
-screenerDate: 2026-11-23
+thesis: "Canadian utilities lagged the TSX rebound as December rate-hike odds rose — the median of the names in both screener files fell about 1.2% between the November 20 and November 30 closes, against about +5.3% for the Composite — though the one-month median is still about +5.5% and the one-year median about +11%, in line with the index; Fortis, ATCO and Algonquin trade above their December 1 consensus, Capital Power shows about 22% implied upside, and Brookfield Renewable is back in the newest export."
+updatedDate: 2026-12-01
+screenerDate: 2026-12-01
 image: "/images/sectors/utilities.jpg"
 imageAlt: "Sir Adam Beck hydroelectric generating station beside the Niagara River, with green water in the foreground and the powerhouse along the far bank"
 imageCredit: "Sir Adam Beck Hydroelectric Generating Station beside the Niagara River. Photo by Changku88, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -12,26 +12,28 @@ draft: false
 author: "Andrew"
 ---
 
-Eight liquid Canadian names — Fortis, Hydro One, Emera, Canadian Utilities, Brookfield Renewable, Capital Power, ATCO and Algonquin — add up to about **CA$154 billion** of market value on the November 20, 2026 close (Brookfield Renewable’s row is carried from the November 13 close because it is missing from the newest export). The sum double-counts Canadian Utilities, because ATCO still controls it. Over the past month the peer median is up about **8.4%**, while the S&P/TSX Composite fell about **8.1%**. Over one year the median is about **+8.3%**, behind the Composite’s **+11%**. Setup for this living note: a yield sector that did not get the bank or pipeline re-rating, with a late-2027 merger sitting on top of three of the rows.
+Eight liquid Canadian names — Fortis, Hydro One, Emera, Canadian Utilities, Brookfield Renewable, Capital Power, ATCO and Algonquin — add up to about **CA$153.9 billion** of market value on the November 30, 2026 close. The sum double-counts Canadian Utilities, because ATCO still controls it. Over the past month the peer median is up about **5.5%**, while the S&P/TSX Composite fell about **1.9%**. Over one year the median is about **+11.3%**, in line with the Composite’s **+11.4%**. Setup for this living note: a yield sector that lagged the late-November rebound as December hike odds rose, with Brookfield Renewable now back in the newest export and a late-2027 merger still sitting on three of the rows.
 
 ## Canadian utility snapshot: market cap, P/E, yield and returns vs the TSX
 
 | Metric | Peer set (8) | vs TSX (approx.) |
 |:--|--:|--:|
-| Combined market cap | ~CA$153.8B | — |
-| Median trailing P/E | 26.4x | — |
-| Median forward P/E | 20.0x | — |
-| Median indicated yield | 3.65% | — |
-| Median 1M price return | +8.4% | TSX −8.1% |
-| Median 1Y price return | +8.3% | TSX +11.0% |
+| Combined market cap | ~CA$153.9B | — |
+| Median trailing P/E | 26.5x | — |
+| Median forward P/E | 20.1x | — |
+| Median indicated yield | 3.74% | — |
+| Median 1M price return | +5.5% | TSX −1.9% |
+| Median 1Y price return | +11.3% | TSX +11.4% |
 
-*Screener as of the November 20, 2026 close (CAD; merge `tsx-2026-11-23.csv`, 2,448 rows, exported November 23, 2026). Peer set: FTS, H, EMA, CU, BEP.UN, CPX, ACO.X, AQN. Medians skip blank cells; P/E medians skip non-positive multiples. Not in the November 23 export, so their rows still carry the last screener values the page had for them: BEP.UN. The TSX column is the S&P/TSX Composite price return to the November 20 close (one month from October 20, 2026; one year from November 20, 2025), from daily index closes.*
+*Screener as of the November 30, 2026 close (CAD; merge `tsx-2026-12-01.csv`, 2,605 rows, exported December 1, 2026). Peer set: FTS, H, EMA, CU, BEP.UN, CPX, ACO.X, AQN. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the November 30 close (one month from October 30, 2026; one year from November 28, 2025), from daily index closes.*
 
-**November 23, 2026 refresh.** Between the November 14 and November 23 screener files (November 13 and November 20 closes) the median peer price moved **+0.1%**, against **−8.1%** for the S&P/TSX Composite. Best: Canadian Utilities (+2.8%) and Emera (+2.2%). Weakest: Capital Power (−4.7%) and Fortis (−0.3%). The snapshot and every peer table below are on the November 23 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
+**December 1, 2026 refresh.** Between the November 23 and December 1 screener files (November 20 and November 30 closes) the median peer price moved **−1.2%**, against **+5.3%** for the S&P/TSX Composite. Best: Capital Power (+6.8%) and Algonquin (+2.4%). Weakest: Canadian Utilities (−2.6%) and Emera (−2.2%). The snapshot and every peer table below are on the December 1 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
 
 The income case is intact: indicated yields run from Hydro One at **2.52%** to Brookfield Renewable at **5.39%**, with the median at **4%**. The valuation case depends on which earnings you use. Trailing P/E is not a clean sector multiple while Canadian Utilities prints **292.9x** and Capital Power **114.8x**.
 
 ## What is driving Canadian utility stocks: the Emera deal, November plans and the Bank of Canada
+
+**December 1, 2026 update.** Utilities were where rate-hike odds showed up. The group slipped 0.6% on November 25 and was fractionally lower on November 26, one of the three rate-sensitive laggards that day (with telecom and real estate), as investors put a higher chance on a December 9 hike after Governor Macklem’s November 24 speech. The TSX nonetheless closed November 27 at 34,839.87, up 4.97% on the week, and November 30 at 34,950.81. That last session was kinder to the group: utilities and clean technology were among the leaders, helped by Brookfield Renewable, up about 5.4% to $46.93. Markets assigned roughly an 85% chance of a quarter-point hike to 2.75% on December 9 after the 2.2% GDP beat. Between the November 23 and December 1 screener files the median price of the seven names in both exports moved **−1.2%** (Capital Power +6.8% and Algonquin +2.4% were the gains; Canadian Utilities −2.6%, Emera −2.2% and Hydro One −1.8% were the softest). Brookfield Renewable is in the December 1 export, so its row is no longer carried from an earlier file; it was not in the November 23 export, so it is left out of that weekly median. On the December 1 MarketBeat re-pull, Algonquin, ATCO and Fortis trade above their average CAD targets; Capital Power’s implied upside is about 22%.
 
 **November 23, 2026 update.** Utilities were where investors hid. Bonds rallied as stocks fell: Canada’s 10-year yield dropped to about 3.70% on November 20, its lowest since November 12, and TD Economics said Canadian two- and 10-year yields fell about 12 basis points over the week. Utilities rose about 0.4% on November 20 as the TSX fell 2.47%. October inflation of 3.1% on November 16 cut December-hike odds to about 40%; by November 20 markets saw roughly even odds again. Between the November 14 and November 23 screener files the peer median price moved **+0.1%** (Canadian Utilities +2.8%, Emera +2.2%; Capital Power −4.7% and Fortis −0.3% were weakest). Brookfield Renewable is missing from the export; MarketBeat priced it at C$41.79 at the November 20 close, against a one-analyst CAD consensus of C$49.00.
 
@@ -61,6 +63,8 @@ The income case is intact: indicated yields run from Hydro One at **2.52%** to B
 
 ## Which Canadian utility stocks are leading and lagging
 
+**On the December 1 file (November 30 close):** over one month the leaders are **Brookfield Renewable (+16.1%)** and **Algonquin (+8.6%)** and the laggards are **Hydro One (+2.1%)** and **Fortis (+2.4%)**; over one year the leaders are **ATCO (+60.4%)** and **Canadian Utilities (+27.4%)** and the laggards are **Algonquin (−4.2%)** and **Hydro One (+2.7%)**. The S&P/TSX Composite was about −1.9% over the month and +11.4% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
+
 **On the November 23 file (November 20 close):** over one month the leaders are **Canadian Utilities (+13.2%)** and **Emera (+12.3%)** and the laggards are **Capital Power (−2.6%)** and **Fortis (+8.1%)**; over one year the leaders are **ATCO (+59.5%)** and **Canadian Utilities (+30.9%)** and the laggards are **Algonquin (−4.5%)** and **Capital Power (−2.2%)**. The S&P/TSX Composite was about −8.1% over the month and +11.0% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. BEP.UN is left out of this line because it is not in the November 23 export.
 
 **One month:** **ATCO (+10.8%)** leads, then **Fortis (+7.9%)** and **Hydro One (+6.5%)**. Softest: **Brookfield Renewable (−2.8%)**, **Capital Power (−2.6%)** and **Canadian Utilities (−2.3%)**. The month belongs to the deal parent and the two large regulated holds, not to the power producers.
@@ -75,17 +79,17 @@ Peer set: **Fortis (FTS), Hydro One (H), Emera (EMA), Canadian Utilities (CU), B
 
 | Company (Ticker) | Price | Market cap | Revenue (LTM) | Net income (LTM) |
 |:--|--:|--:|--:|--:|
-| Fortis (FTS) | $84.87 | $43.8B | $12.5B | $1.9B |
-| Hydro One (H) | $57.38 | $34.4B | $9.7B | $1.4B |
-| Emera (EMA) | $74.61 | $23.0B | $8.9B | $996M |
-| Canadian Utilities (CU) | $54.98 | $15.0B | $3.9B | $118M |
-| Brookfield Renewable (BEP.UN) | $42.73 | $12.9B | $9.3B | −$276M |
-| Capital Power (CPX) | $61.49 | $9.7B | $3.8B | $25.0M |
-| ATCO (ACO.X) | $88.17 | $8.9B | $5.5B | $180M |
-| Algonquin (AQN) | $8.01 | $6.2B | $3.6B | $236M |
+| Fortis (FTS) | $83.86 | $43.3B | $12.5B | $1.9B |
+| Hydro One (H) | $56.32 | $33.8B | $9.7B | $1.4B |
+| Emera (EMA) | $72.94 | $22.5B | $8.9B | $996M |
+| Canadian Utilities (CU) | $53.54 | $14.6B | $3.9B | $118M |
+| Brookfield Renewable (BEP.UN) | $46.93 | $14.2B | $9.3B | −$276M |
+| Capital Power (CPX) | $65.66 | $10.3B | $3.8B | $25.0M |
+| ATCO (ACO.X) | $88.20 | $8.9B | $5.5B | $180M |
+| Algonquin (AQN) | $8.20 | $6.3B | $3.6B | $236M |
 | *Average* | — | $19.2B | $7.1B | $571M |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row. Not in the November 23 export, so their rows still carry the last screener values the page had for them: BEP.UN.*
+*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row.*
 
 Fortis and Hydro One are the scale poles, together about **CA$74 billion**. Emera is the deal issuer at **CA$21 billion**. Canadian Utilities’ **CA$124 million** of trailing earnings is why its trailing multiple is not usable; the October 3 brief already flagged one-off items. Brookfield Renewable is a partnership with a trailing loss, not a provincial rate-base utility. ATCO is smaller than the subsidiary it controls because the market is capitalizing the parent, not a second full copy of Canadian Utilities — which is also why adding the two market caps overstates the group.
 
@@ -93,15 +97,15 @@ Fortis and Hydro One are the scale poles, together about **CA$74 billion**. Emer
 
 | Company (Ticker) | 1M | 3M | 6M | YTD | 1Y | 5Y | 10Y |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| Fortis (FTS) | +8.1% | +9.4% | +9.5% | +18.5% | +17.5% | +53% | +110% |
-| Hydro One (H) | +8.5% | +4.1% | −2.4% | +5.1% | +6.8% | +88% | +146% |
-| Emera (EMA) | +12.3% | +4.6% | +2.2% | +10.4% | +9.8% | +27% | +66% |
-| **Canadian Utilities (CU)** | **+13.2%** | +2.4% | +11.0% | +28.8% | +30.9% | +54% | +50% |
-| Brookfield Renewable (BEP.UN) | +4.3% | −13.1% | −7.3% | +14.1% | +4.3% | −12% | +110% |
-| Capital Power (CPX) | −2.6% | −8.5% | −5.7% | +5.1% | −2.2% | +52% | +196% |
-| **ATCO (ACO.X)** | +11.0% | +14.1% | +24.1% | +56.2% | **+59.5%** | +106% | +103% |
-| Algonquin (AQN) | +8.2% | −0.6% | −1.8% | −5.2% | −4.5% | −55% | −25% |
-| *Average* | +7.9% | +1.5% | +3.7% | +16.6% | +15.3% | +39% | +95% |
+| Fortis (FTS) | +2.4% | +9.4% | +10.6% | +17.1% | +14.2% | +50% | +105% |
+| Hydro One (H) | +2.1% | +5.4% | +0.7% | +3.2% | +2.7% | +81% | +143% |
+| Emera (EMA) | +6.1% | +5.3% | +2.8% | +7.9% | +7.2% | +23% | +62% |
+| Canadian Utilities (CU) | +4.9% | +3.2% | +8.2% | +25.4% | +27.4% | +53% | +50% |
+| **Brookfield Renewable (BEP.UN)** | **+16.1%** | +7.5% | −7.6% | +25.3% | +16.9% | +1% | +127% |
+| Capital Power (CPX) | +4.8% | +3.7% | −8.6% | +12.2% | +8.3% | +67% | +182% |
+| **ATCO (ACO.X)** | +6.9% | +18.6% | +26.9% | +56.2% | **+60.4%** | +108% | +104% |
+| Algonquin (AQN) | +8.6% | +3.9% | +0.2% | −3.0% | −4.2% | −53% | −26% |
+| *Average* | +6.5% | +7.1% | +4.2% | +18.0% | +16.6% | +41% | +93% |
 
 *Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
@@ -111,15 +115,15 @@ The one-year average of **+8.4%** is ATCO and Canadian Utilities doing the work.
 
 | Company (Ticker) | P/E | Fwd P/E | PEG | P/S | P/B | P/FCF |
 |:--|--:|--:|--:|--:|--:|--:|
-| Fortis (FTS) | 24.1 | 22.6 | 5.29 | 3.47 | 1.80 | — |
-| Hydro One (H) | 24.5 | 24.0 | 3.15 | 3.52 | 2.61 | — |
-| Emera (EMA) | 24.8 | 20.6 | — | 2.55 | 1.78 | — |
-| Canadian Utilities (CU) | 376.3 | 20.0 | — | 3.85 | 3.02 | 203.0 |
-| Brookfield Renewable (BEP.UN) | — | — | — | 1.36 | 2.31 | — |
-| Capital Power (CPX) | — | 18.8 | — | 2.67 | 2.04 | 65.5 |
+| Fortis (FTS) | 23.8 | 22.3 | 5.24 | 3.44 | 1.78 | — |
+| Hydro One (H) | 24.0 | 23.5 | 3.16 | 3.54 | 2.56 | — |
+| Emera (EMA) | 24.3 | 20.1 | — | 2.51 | 1.74 | — |
+| Canadian Utilities (CU) | 366.5 | 19.5 | — | 3.80 | 2.94 | 197.7 |
+| Brookfield Renewable (BEP.UN) | — | — | — | 1.44 | 2.53 | — |
+| Capital Power (CPX) | — | 20.1 | — | 2.71 | 2.18 | 69.9 |
 | ATCO (ACO.X) | 56.0 | 17.3 | — | 1.83 | 2.09 | 40.6 |
-| Algonquin (AQN) | 28.0 | 14.8 | — | 1.73 | 0.97 | — |
-| *Average* | 89.0 | 19.7 | 4.22 | 2.62 | 2.08 | 103.0 |
+| Algonquin (AQN) | 28.6 | 15.1 | — | 1.78 | 1.00 | — |
+| *Average* | 87.2 | 19.7 | 4.20 | 2.63 | 2.10 | 102.7 |
 
 *Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
@@ -137,15 +141,15 @@ The one-year average of **+8.4%** is ATCO and Canadian Utilities doing the work.
 
 | Company (Ticker) | Dividend / share | Yield (ind.) | Payout ratio |
 |:--|--:|--:|--:|
-| Fortis (FTS) | $2.48 | 3.13% | 72.8% |
-| Hydro One (H) | $1.31 | 2.39% | 58.6% |
-| Emera (EMA) | $2.91 | 3.97% | 97.5% |
-| Canadian Utilities (CU) | $1.83 | 3.33% | 1230.6% |
-| Brookfield Renewable (BEP.UN) | $2.08 | 5.03% | — |
-| Capital Power (CPX) | $2.69 | 4.58% | — |
+| Fortis (FTS) | $2.48 | 3.17% | 72.8% |
+| Hydro One (H) | $1.31 | 2.44% | 58.6% |
+| Emera (EMA) | $2.91 | 4.06% | 97.5% |
+| Canadian Utilities (CU) | $1.83 | 3.42% | 1230.6% |
+| Brookfield Renewable (BEP.UN) | $2.08 | 4.58% | — |
+| Capital Power (CPX) | $2.69 | 4.29% | — |
 | ATCO (ACO.X) | $2.02 | 2.36% | 129.0% |
-| Algonquin (AQN) | $0.36 | 4.54% | 127.2% |
-| *Average* | $1.96 | 3.67% | 285.9% |
+| Algonquin (AQN) | $0.36 | 4.44% | 127.2% |
+| *Average* | $1.96 | 3.59% | 285.9% |
 
 *Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
@@ -155,17 +159,19 @@ Hydro One and ATCO yield about **2.5%**. They are total-return wires, not the in
 
 | Company (Ticker) | Rating | Price | Target 1Y | Upside | Analysts |
 |:--|:--|--:|--:|--:|--:|
-| Fortis (FTS) | Neutral | $84.87 | CA$80.45 | −5.2% | 10 |
-| Hydro One (H) | Neutral | $57.38 | CA$57.92 | +0.9% | 10 |
-| Emera (EMA) | Neutral | $74.61 | CA$76.33 | +2.3% | 9 |
-| Canadian Utilities (CU) | Buy | $54.98 | CA$54.86 | −0.2% | 7 |
-| Brookfield Renewable (BEP.UN) | Strong buy | $41.79 | CA$49.00 | +17.3% | 1 |
-| Capital Power (CPX) | Buy | $61.49 | CA$80.11 | +30.3% | 8 |
-| ATCO (ACO.X) | Buy | $88.17 | CA$82.71 | −6.2% | 6 |
-| Algonquin (AQN) | Buy | $8.01 | CA$7.33 | −8.5% | 6 |
-| *Average* | — | — | CA$61.09 | +3.8% | — |
+| Fortis (FTS) | Neutral | $83.86 | CA$80.45 | −4.1% | 10 |
+| Hydro One (H) | Neutral | $56.32 | CA$57.92 | +2.8% | 10 |
+| Emera (EMA) | Neutral | $72.94 | CA$76.33 | +4.6% | 9 |
+| Canadian Utilities (CU) | Buy | $53.54 | CA$54.86 | +2.5% | 7 |
+| Brookfield Renewable (BEP.UN) | Strong buy | $46.93 | CA$49.00 | +4.4% | 1 |
+| Capital Power (CPX) | Buy | $65.66 | CA$80.11 | +22.0% | 8 |
+| ATCO (ACO.X) | Buy | $88.20 | CA$82.71 | −6.2% | 6 |
+| Algonquin (AQN) | Buy | $8.20 | CA$7.33 | −10.6% | 6 |
+| *Average* | — | — | CA$61.09 | +1.9% | — |
 
-*Rating = screener analyst rating on the November 23, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled November 23, 2026; MarketBeat priced those pages at the November 20 close. Upside is that target versus the November 20 screener price. BEP.UN is not in the November 23 export, so Price and Upside on that row use MarketBeat’s November 20 close and the Rating is from the last file that carried it. The dollar average mixes very different share prices; read the upside column.*
+*Rating = screener analyst rating on the December 1, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 1, 2026; MarketBeat priced those pages at the November 30 close. Upside is that target versus the November 30 screener price. The dollar average mixes very different share prices; read the upside column.*
+
+**December 1 target read.** Against the November 30 close, the widest implied upside to the MarketBeat consensus is **Capital Power (+22.0%)** and **Emera (+4.6%)**; the narrowest is **Algonquin (−10.6%)** and **ATCO (−6.2%)**. Algonquin, ATCO and Fortis trade above their average targets. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
 **November 23 target read.** Against the November 20 close, the widest implied upside to the MarketBeat consensus is **Capital Power (+30.3%)** and **Brookfield Renewable (+17.3%)**; the narrowest is **Algonquin (−8.5%)** and **ATCO (−6.2%)**. Algonquin, ATCO, Fortis and Canadian Utilities trade above their average target. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
@@ -183,6 +189,8 @@ The merger is not a fourth business model. It is a clock. Nothing in the **C$32 
 
 ## Bull case for Canadian utility stocks
 
+**December 1 check.** Capital Power’s 6.8% bounce and about 22% implied upside are the cleanest gap in the table, and Brookfield Renewable is back on the current file, up about 16% over the month and 5.4% on November 30. The one-month median is still about +5.5% against about −1.9% for the TSX, the leftover from last month’s defensive bid.
+
 **November 23 check.** Falling yields and a move into defensives gave the group a flat week in a falling market, and Capital Power, the one name that fell meaningfully, now shows about 30% implied upside to the re-pulled consensus.
 
 1. **The coupon is still near 4% while the one-year tape lagged the TSX.** A median indicated yield of **4.00%** against a median one-year price return of about **+1.5%** is the set-up income investors wanted from banks and did not get. Fortis at **3.16%** and Emera at **4.31%** are the core versions.
@@ -193,6 +201,8 @@ The merger is not a fourth business model. It is a clock. Nothing in the **C$32 
 
 ## Bear case and risks for Canadian utility stocks
 
+**December 1 check.** A −1.2% median against a +5.3% index bounce is the rate trade reversing: hike odds went from a coin flip in mid-November to about 85% for a move to 2.75% on December 9. Fortis, ATCO and Algonquin already trade above their re-pulled CAD targets, so there is less cushion if yields rise again.
+
 **November 23 check.** Fortis, ATCO and Algonquin trade above their re-pulled CAD targets and Canadian Utilities is right at its target, so the rally has run ahead of the Street. If December-hike odds rise again, the yield trade can reverse.
 
 1. **The sector already lost a year to the index.** Median **+9.1%** on the November 9 file versus about **+18%** for the TSX is the cost of a bond-proxy tape. The Bank of Canada’s October 28 hike to 2.50% raised the discount rate on those rate bases, and the November plans have to answer it.
@@ -202,6 +212,8 @@ The merger is not a fourth business model. It is a clock. Nothing in the **C$32 
 3. **Thin trailing earnings and stretched payouts.** Canadian Utilities at **292.9x**, Capital Power at **114.8x** trailing and **42.8x** forward, ATCO and Algonquin with payouts above **100%**, and Brookfield Renewable’s loss all say “yield” and “earnings coverage” are not the same sentence. A soft regulatory decision hits the dividend debate faster here than it does at Hydro One.
 
 ## What to watch next for Canadian utilities: three capital plans, the Bank of Canada and the deal
+
+**December 1 update to the watch list.** December 4: the Labour Force Survey. December 9: the Bank of Canada decision, with roughly an 85% chance of a quarter-point hike to 2.75% as of November 30. The next steps on the Emera–Canadian Utilities–ATCO deal. Whether Capital Power’s wide gap narrows on price or on a target change.
 
 **November 23 update to the watch list.** The December 9 Bank of Canada decision, the 10-year yield near 3.7%, the next steps on the Emera–Canadian Utilities–ATCO deal, and Brookfield Renewable’s row once a screener export carries it again.
 
@@ -225,12 +237,16 @@ Hydro One, Algonquin, Brookfield Renewable, Capital Power and ATCO are not in th
 
 ## Data notes: screener date, peer set and where the targets come from
 
-**November 23, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-11-23.csv` (2,448 rows; exported November 23, 2026, November 20 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on November 23, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the November 20 price. Rows for tickers missing from the November 23 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s November 20 close. The November 23 update paragraph uses the StockSummarizer TSX Market Wraps for November 16–20 and the briefs and releases listed under Sources, checked November 23, 2026. The TSX comparison column is the S&P/TSX Composite price return to the November 20 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
+**December 1, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-01.csv` (2,605 rows; exported December 1, 2026, November 30 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 1, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the November 30 price. Rows for tickers missing from the December 1 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s November 30 close. The December 1 update paragraph uses the StockSummarizer TSX Market Wraps for November 23–30 and the briefs and releases listed under Sources, checked December 1, 2026. The TSX comparison column is the S&P/TSX Composite price return to the November 30 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
 
 Prices are the October 23, 2026 TSX closes (the close inside merge `tsx-2026-10-25.csv`; the file itself is not in this checkout). Market cap, revenue, net income, trailing P/E, P/S, P/B, P/FCF, annual DPS, indicated yield and payout are reconstructed from TradingView Canada fields that reproduce that file on the published Royal Bank, Enbridge and October 26 Constellation rows, with market cap and the live yield scaled back to the October 23 close. P/S can sit about 0.02 away from the file. PEG is the TradingView trailing PEG scaled the same way, blank above 30 or when missing. Forward P/E is October 23 price ÷ TradingView’s next-fiscal-year EPS consensus, pulled October 27, 2026. It is **not** the file’s forward-P/E cell (Royal Bank: file 16.2, this method 17.2). Performance is the exchange-close price return on the windows under the performance table, not the file’s Perf column (Royal Bank year-to-date matches; the one-month does not). Peer rule: liquid Canadian utilities — FTS, H, EMA, CU, ACO.X, AQN, plus BEP.UN and CPX as the renewable partnership and the contracted generator. Excluded: ALA (on the midstream page), ENB, TRP, Brookfield Infrastructure, Northland Power, TransAlta, and preferreds. Average rows include all eight names and skip blank cells. The market-cap sum double-counts Canadian Utilities inside ATCO. Target 1Y is MarketBeat TSE consensus in **CAD**, pulled October 27, 2026. The average uses the seven targets with at least five analysts. Brookfield Renewable’s TSE consensus is CA$41.50 from 2 analysts and is excluded from the average; the NYSE consensus the same day is US$37.14 from 16 analysts and is not converted. Screener ratings are in the analyst table. Algonquin and Brookfield Renewable report in US dollars; revenue and earnings are the CAD figures in the TradingView field, the same treatment that matched Constellation’s CAD revenue in the October 26 brief. TSX Composite 1M/1Y are approximate public index price returns near October 26, 2026. Snapshot medians use the eight-name set; trailing P/E uses the seven names with a positive multiple.
 
 ## Sources for the Emera deal, the November plans, targets and the screener
 
+- StockSummarizer TSX Market Wraps for November 23–30, 2026 (/market-wrap/2026-11-23-tsx/ to /market-wrap/2026-11-30-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Investcom, Statistics Canada and bank media advisories: index closes and the 4.97% week to November 27 plus the November 30 close at 34,950.81, crude and gold settles, copper, sector and named-stock moves, Governor Macklem’s November 24 speech, December-hike odds, the 2.2% third-quarter GDP beat, bond yields and the Nvidia CEO and AI-hardware headlines
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 1, 2026; MarketBeat priced the pages at the November 30, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): November 30, 2026 close 34,950.81 against October 30, 2026 (35,620.00) and November 28, 2025 (31,382.80, the last session before November 30, 2025), for the snapshot’s TSX column; the move versus the November 20, 2026 close of 33,189.85 is the comparison between screener files
+- TSX screener merge `tsx-2026-12-01.csv` (StockSummarizer data pipeline; TradingView screener export of December 1, 2026, carrying the November 30, 2026 close)
 - StockSummarizer TSX Market Wraps for November 16–20, 2026 (/market-wrap/2026-11-16-tsx/ to /market-wrap/2026-11-20-tsx/), compiled from Reuters via MarketScreener, The Canadian Press via BNN Bloomberg, Baystreet.ca, Investing.com, RTTNews, Investcom, the TSX daily trading report and Statistics Canada releases: index closes and the 8.1% weekly drop, crude and gold settles, copper, sector and named-stock moves, October CPI, December-hike odds, bond yields and the Nvidia, Anthropic and SEC headlines
 - MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled November 23, 2026; MarketBeat priced the pages at the November 20, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
 - S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): November 20, 2026 close 33,189.85 against October 20, 2026 and November 20, 2025, for the snapshot’s TSX column
