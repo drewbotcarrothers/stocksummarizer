@@ -2,9 +2,9 @@
 title: "Canadian insurance stocks: life vs P&C valuation, dividends, catastrophe losses and analyst targets"
 description: "How Canadian insurance stocks look on the November 20, 2026 close: Manulife, Great-West, Sun Life, Intact, Fairfax and peers on performance, valuation, dividends and analyst targets, plus the November earnings window."
 sector: "Insurers"
-thesis: "Canadian insurers held up better than the market in the TSX’s worst week in more than four years — the median fell about 4.4% between the November 13 and November 20 closes against −8.1% for the index, with Intact nearly flat and Manulife weakest — so the one-year median of about +21% is still well ahead of the TSX, while Sun Life’s reset and P&C-heavy Street upside remain the split inside the group."
-updatedDate: 2026-11-23
-screenerDate: 2026-11-23
+thesis: "Canadian insurers rose with the market but did not lead it — the peer median gained about 4.0% between the November 20 and November 30 closes, against about +5.3% for the TSX — leaving the one-year median near +24% versus about +11% for the index; Great-West and Power trade slightly above their December 1 consensus, implied upside elsewhere runs up to about 18% (Intact), and the December 9 rate decision is the next macro test."
+updatedDate: 2026-12-01
+screenerDate: 2026-12-01
 image: "/images/sectors/insurers.jpg"
 imageAlt: "Sun Life Centre in Toronto, a pair of light-coloured office towers at King Street West and University Avenue"
 imageCredit: "Sun Life Centre, Toronto, at King Street West and University Avenue. The photographer’s description identifies the complex as Sun Life’s Toronto headquarters. Photo by Ken Lund, CC BY-SA 2.0, via Wikimedia Commons. Cropped and resized."
@@ -20,20 +20,22 @@ Power Corp’s market value sits on top of its stake in Great-West, so that CA$4
 
 | Metric | Peer set (8) | vs TSX (approx.) |
 |:--|--:|--:|
-| Combined market cap | ~CA$423.8B | — |
-| Median trailing P/E | 18.6x | — |
-| Median forward P/E | 13.1x | — |
-| Median indicated yield | 2.62% | — |
-| Median 1M price return | −1.7% | TSX −8.1% |
-| Median 1Y price return | +21.0% | TSX +11.0% |
+| Combined market cap | ~CA$437.4B | — |
+| Median trailing P/E | 19.2x | — |
+| Median forward P/E | 13.8x | — |
+| Median indicated yield | 2.50% | — |
+| Median 1M price return | −0.7% | TSX −1.9% |
+| Median 1Y price return | +23.8% | TSX +11.4% |
 
-*Screener as of the November 20, 2026 close (CAD; merge `tsx-2026-11-23.csv`, 2,448 rows, exported November 23, 2026). Peer set: MFC, GWO, SLF, POW, FFH, IFC, IAG, DFY. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the November 20 close (one month from October 20, 2026; one year from November 20, 2025), from daily index closes.*
+*Screener as of the November 30, 2026 close (CAD; merge `tsx-2026-12-01.csv`, 2,605 rows, exported December 1, 2026). Peer set: MFC, GWO, SLF, POW, FFH, IFC, IAG, DFY. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the November 30 close (one month from October 30, 2026; one year from November 28, 2025), from daily index closes.*
 
-**November 23, 2026 refresh.** Between the November 14 and November 23 screener files (November 13 and November 20 closes) the median peer price moved **−4.4%**, against **−8.1%** for the S&P/TSX Composite. Held up best: Intact (−0.7%) and Great-West (−3.5%). Weakest: Manulife (−6.7%) and Definity (−5.1%). The snapshot and every peer table below are on the November 23 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
+**December 1, 2026 refresh.** Between the November 23 and December 1 screener files (November 20 and November 30 closes) the median peer price moved **+4.0%**, against **+5.3%** for the S&P/TSX Composite. Best: iA Financial (+5.0%) and Power Corp (+4.7%). Weakest: Intact (+0.1%) and Sun Life (+2.3%). The snapshot and every peer table below are on the December 1 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
 
 Valuation is a split screen. Fairfax is the cheap outlier on trailing earnings (**8.7x**) and book (**1.33x**). The lifecos cluster in the high teens on trailing P/E and the low-to-mid teens on forward P/E. Intact and Definity, the two P&C operators, are the names where the forward multiple does not compress. Yields are real but not the reason to own the group: the median indicated yield is about **2.6%**, with Sun Life highest at **3.47%** and Fairfax under **1%**.
 
 ## What is driving Canadian insurance stocks: catastrophe losses, Boots and November earnings
+
+**December 1, 2026 update.** Insurers were a quieter part of the rebound. The TSX jumped 2.69% on November 23, then climbed to 34,839.87 on November 27 for a 4.97% week, and closed November 30 at 34,950.81. Rate-hike odds rose along the way: about 80% after Governor Macklem’s November 24 speech, and about 85% on November 30 after a 2.2% annualized third-quarter GDP beat, for a quarter-point move to 2.75% on December 9. Between the November 23 and December 1 screener files the peer median price moved **+4.0%** (iA Financial +5.0%, Power +4.7%, Fairfax +4.4%; Intact +0.1% and Sun Life +2.3% were the softest). On the December 1 MarketBeat re-pull, Power and Great-West sit slightly above their average CAD targets (about −1.5% and −1.1% implied upside); Intact’s gap is the widest at about 18%.
 
 **November 23, 2026 update.** Insurers fell less than the banks. Financials lost about 1.4% on November 17 and about 2.2% on November 18, when Fairfax fell about 1.2% after selling nearly all of its stake in India’s IIFL Finance in a block deal worth about US$370 million to US$375 million. Money moved into bonds late in the week, and Canada’s 10-year yield fell to about 3.70% on November 20, its lowest since November 12. Between the November 14 and November 23 screener files the peer median price moved **−4.4%** (Manulife −6.7%, Definity −5.1%; Intact −0.7% and Great-West Lifeco −3.5% held up best). The November 23 MarketBeat re-pull raised the CAD consensus for Fairfax (C$2,905.89 from C$2,666.13) and Power Corporation (C$91.20 from C$86.60).
 
@@ -61,6 +63,8 @@ Valuation is a split screen. Fairfax is the cheap outlier on trailing earnings (
 
 ## Which Canadian insurers are leading and lagging
 
+**On the December 1 file (November 30 close):** over one month the leaders are **Fairfax (+9.8%)** and **Intact (+4.3%)** and the laggards are **Sun Life (−11.3%)** and **Manulife (−4.3%)**; over one year the leaders are **Great-West (+44.9%)** and **Power Corp (+31.7%)** and the laggards are **Intact (−3.0%)** and **Definity (+1.4%)**. The S&P/TSX Composite was about −1.9% over the month and +11.4% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
+
 **On the November 23 file (November 20 close):** over one month the leaders are **Fairfax (+8.6%)** and **Intact (+6.1%)** and the laggards are **Sun Life (−11.4%)** and **Manulife (−6.5%)**; over one year the leaders are **Great-West (+43.7%)** and **Power Corp (+32.1%)** and the laggards are **Intact (−2.4%)** and **Definity (−1.3%)**. The S&P/TSX Composite was about −8.1% over the month and +11.0% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
 
 **One month (screener):** **Fairfax (+9.5%)** leads by a wide margin, then **Intact (+4.1%)**. Definity (**+0.7%**) and Manulife (**+0.2%**) are roughly flat. The lifeco complex is the soft patch: **Great-West (−2.8%)**, **iA (−2.5%)**, **Sun Life (−2.0%)** and **Power Corp (−1.1%)**.
@@ -75,15 +79,15 @@ Peer set: **Manulife (MFC), Great-West Lifeco (GWO), Sun Life (SLF), Power Corpo
 
 | Company (Ticker) | Price | Market cap | Revenue (LTM) | Net income (LTM) |
 |:--|--:|--:|--:|--:|
-| Manulife (MFC) | $58.69 | $97.0B | $60.1B | $6.2B |
-| Great-West (GWO) | $90.72 | $80.9B | $40.7B | $4.6B |
-| Sun Life (SLF) | $99.18 | $55.0B | $40.8B | $3.1B |
-| Power Corp (POW) | $90.48 | $57.1B | $52.6B | $3.0B |
-| Fairfax (FFH) | $2,628.81 | $58.8B | $61.7B | $5.9B |
-| Intact (IFC) | $276.07 | $48.5B | $30.2B | $3.0B |
-| iA Financial (IAG) | $206.94 | $18.0B | $13.4B | $1.0B |
-| Definity (DFY) | $70.00 | $8.5B | $7.1B | $242M |
-| *Average* | — | $53.0B | $38.3B | $3.4B |
+| Manulife (MFC) | $60.69 | $100.3B | $60.1B | $6.2B |
+| Great-West (GWO) | $94.24 | $84.1B | $40.7B | $4.6B |
+| Sun Life (SLF) | $101.47 | $56.3B | $40.8B | $3.1B |
+| Power Corp (POW) | $94.76 | $59.0B | $52.6B | $3.0B |
+| Fairfax (FFH) | $2,745.09 | $61.4B | $61.7B | $5.9B |
+| Intact (IFC) | $276.34 | $48.5B | $30.2B | $3.0B |
+| iA Financial (IAG) | $217.26 | $18.9B | $13.4B | $1.0B |
+| Definity (DFY) | $72.91 | $8.9B | $7.1B | $242M |
+| *Average* | — | $54.7B | $38.3B | $3.4B |
 
 *Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row.*
 
@@ -93,15 +97,15 @@ Manulife is the scale pole at about **CA$103 billion**. Great-West, Sun Life, Po
 
 | Company (Ticker) | 1M | 3M | 6M | YTD | 1Y | 5Y | 10Y |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| Manulife (MFC) | −6.5% | +0.4% | +8.1% | +17.3% | +22.4% | +136% | +158% |
-| **Great-West (GWO)** | +0.2% | +2.7% | +14.1% | +34.0% | **+43.7%** | +138% | +163% |
-| Sun Life (SLF) | −11.4% | −7.6% | −2.0% | +15.7% | +19.6% | +42% | +93% |
-| Power Corp (POW) | −3.6% | −1.0% | +9.7% | +24.4% | +32.1% | +111% | +209% |
-| **Fairfax (FFH)** | **+8.6%** | +16.0% | +15.4% | +0.4% | +10.1% | +354% | +343% |
-| Intact (IFC) | +6.1% | +4.8% | −1.2% | −3.4% | −2.4% | +66% | +197% |
-| iA Financial (IAG) | −1.6% | +5.1% | +17.7% | +16.3% | +25.1% | +182% | +271% |
-| Definity (DFY) | −1.9% | −4.7% | +1.8% | −7.6% | −1.3% | +158% | +150% |
-| *Average* | −1.2% | +2.0% | +7.9% | +12.1% | +18.7% | +148% | +198% |
+| Manulife (MFC) | −4.3% | +3.3% | +14.6% | +21.3% | +24.0% | +160% | +161% |
+| **Great-West (GWO)** | +1.1% | +6.3% | +18.5% | +39.2% | **+44.9%** | +153% | +166% |
+| Sun Life (SLF) | −11.3% | −6.8% | +1.1% | +18.4% | +23.6% | +49% | +97% |
+| Power Corp (POW) | −2.9% | +3.5% | +13.3% | +30.3% | +31.7% | +128% | +216% |
+| **Fairfax (FFH)** | **+9.8%** | +21.1% | +27.2% | +4.9% | +12.5% | +390% | +333% |
+| Intact (IFC) | +4.3% | +2.7% | +2.3% | −3.3% | −3.0% | +72% | +197% |
+| iA Financial (IAG) | −0.1% | +9.9% | +26.4% | +22.1% | +31.7% | +213% | +285% |
+| Definity (DFY) | −1.4% | −0.8% | +9.6% | −3.8% | +1.4% | +159% | +160% |
+| *Average* | −0.6% | +4.9% | +14.1% | +16.1% | +20.8% | +166% | +202% |
 
 *Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
@@ -111,15 +115,15 @@ One-year is the lifeco story. One-month is Fairfax and, to a lesser extent, Inta
 
 | Company (Ticker) | P/E | Fwd P/E | PEG | P/S | P/B | P/FCF |
 |:--|--:|--:|--:|--:|--:|--:|
-| Manulife (MFC) | 16.8 | 11.9 | 1.48 | 1.67 | 2.09 | 3.1 |
-| Great-West (GWO) | 18.6 | 14.8 | 1.51 | 2.06 | 3.02 | 47.4 |
-| Sun Life (SLF) | 18.6 | 11.9 | 14.38 | 1.39 | 2.32 | 3.0 |
-| Power Corp (POW) | 19.7 | 13.2 | — | 1.12 | 2.36 | 23.7 |
-| Fairfax (FFH) | 9.7 | 8.4 | — | 0.93 | 1.37 | 22.9 |
-| Intact (IFC) | 16.9 | 15.4 | — | 1.63 | 2.48 | 14.5 |
-| iA Financial (IAG) | 19.5 | 13.1 | — | 1.39 | 2.53 | 5.7 |
-| Definity (DFY) | 35.3 | 15.6 | — | 1.18 | 2.03 | 21.1 |
-| *Average* | 19.4 | 13.0 | 5.79 | 1.42 | 2.28 | 17.7 |
+| Manulife (MFC) | 17.3 | 12.3 | 1.48 | 1.67 | 2.16 | 3.2 |
+| Great-West (GWO) | 19.4 | 15.4 | 1.52 | 2.08 | 3.13 | 49.2 |
+| Sun Life (SLF) | 19.1 | 12.2 | 14.41 | 1.39 | 2.37 | 3.1 |
+| Power Corp (POW) | 20.7 | 13.8 | — | 1.12 | 2.48 | 24.9 |
+| Fairfax (FFH) | 10.1 | 8.8 | — | 0.94 | 1.43 | 23.9 |
+| Intact (IFC) | 17.0 | 15.5 | — | 1.62 | 2.49 | 14.5 |
+| iA Financial (IAG) | 20.5 | 13.7 | — | 1.43 | 2.66 | 6.0 |
+| Definity (DFY) | 36.7 | 16.2 | — | 1.23 | 2.11 | 21.9 |
+| *Average* | 20.1 | 13.5 | 5.80 | 1.44 | 2.35 | 18.3 |
 
 *Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
@@ -129,15 +133,15 @@ One-year is the lifeco story. One-month is Fairfax and, to a lesser extent, Inta
 
 | Company (Ticker) | Dividend / share | Yield (ind.) | Payout ratio |
 |:--|--:|--:|--:|
-| Manulife (MFC) | $1.76 | 3.31% | 54.1% |
-| Great-West (GWO) | $2.44 | 2.95% | 53.4% |
-| Sun Life (SLF) | $3.52 | 4.03% | 70.0% |
-| Power Corp (POW) | $2.45 | 2.95% | 56.4% |
-| Fairfax (FFH) | $20.84 | 0.82% | 0.0% |
+| Manulife (MFC) | $1.76 | 3.20% | 54.1% |
+| Great-West (GWO) | $2.44 | 2.84% | 53.4% |
+| Sun Life (SLF) | $3.52 | 3.94% | 70.0% |
+| Power Corp (POW) | $2.45 | 2.82% | 56.4% |
+| Fairfax (FFH) | $20.84 | 0.79% | 0.0% |
 | Intact (IFC) | $5.32 | 2.13% | 35.2% |
-| iA Financial (IAG) | $3.78 | 2.28% | 39.1% |
-| Definity (DFY) | $0.78 | 1.23% | 0.0% |
-| *Average* | $5.11 | 2.46% | 38.5% |
+| iA Financial (IAG) | $3.78 | 2.17% | 39.1% |
+| Definity (DFY) | $0.78 | 1.18% | 0.0% |
+| *Average* | $5.11 | 2.38% | 38.5% |
 
 *Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
@@ -147,17 +151,19 @@ This is a total-return sector with a coupon, not an income sleeve. Sun Life’s 
 
 | Company (Ticker) | Rating | Price | Target 1Y | Upside | Analysts |
 |:--|:--|--:|--:|--:|--:|
-| Manulife (MFC) | Buy | $58.69 | CA$67.00 | +14.2% | 11 |
-| Great-West (GWO) | Buy | $90.72 | CA$93.18 | +2.7% | 10 |
-| Sun Life (SLF) | Neutral | $99.18 | CA$116.50 | +17.5% | 11 |
-| Power Corp (POW) | Buy | $90.48 | CA$91.20 | +0.8% | 10 |
-| Fairfax (FFH) | Buy | $2,628.81 | CA$2,905.89 | +10.5% | 8 |
-| Intact (IFC) | Buy | $276.07 | CA$325.00 | +17.7% | 11 |
-| iA Financial (IAG) | Neutral | $206.94 | CA$218.84 | +5.8% | 9 |
-| Definity (DFY) | Buy | $70.00 | CA$85.10 | +21.6% | 8 |
-| *Average* | — | — | CA$487.84 | +11.3% | — |
+| Manulife (MFC) | Buy | $60.69 | CA$67.00 | +10.4% | 11 |
+| Great-West (GWO) | Buy | $94.24 | CA$93.18 | −1.1% | 10 |
+| Sun Life (SLF) | Neutral | $101.47 | CA$116.50 | +14.8% | 11 |
+| Power Corp (POW) | Buy | $94.76 | CA$93.36 | −1.5% | 11 |
+| Fairfax (FFH) | Buy | $2,745.09 | CA$3,018.89 | +10.0% | 8 |
+| Intact (IFC) | Buy | $276.34 | CA$325.00 | +17.6% | 11 |
+| iA Financial (IAG) | Neutral | $217.26 | CA$218.84 | +0.7% | 9 |
+| Definity (DFY) | Buy | $72.91 | CA$85.10 | +16.7% | 8 |
+| *Average* | — | — | CA$502.23 | +8.5% | — |
 
-*Rating = screener analyst rating on the November 23, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled November 23, 2026; MarketBeat priced those pages at the November 20 close. Upside is that target versus the November 20 screener price. The dollar average mixes very different share prices; read the upside column.*
+*Rating = screener analyst rating on the December 1, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 1, 2026; MarketBeat priced those pages at the November 30 close. Upside is that target versus the November 30 screener price. The dollar average mixes very different share prices; read the upside column.*
+
+**December 1 target read.** Against the November 30 close, the widest implied upside to the MarketBeat consensus is **Intact (+17.6%)** and **Definity (+16.7%)**; the narrowest is **Power Corp (−1.5%)** and **Great-West (−1.1%)**. Power Corp and Great-West trade above their average targets. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
 **November 23 target read.** Against the November 20 close, the widest implied upside to the MarketBeat consensus is **Definity (+21.6%)** and **Intact (+17.7%)**; the narrowest is **Power Corp (+0.8%)** and **Great-West (+2.7%)**. Every name with a CAD target trades below it. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
@@ -173,6 +179,8 @@ The Street has the most room on the P&C laggards: **Intact +22.1%** and **Defini
 
 ## Bull case for Canadian insurance stocks
 
+**December 1 check.** A 4.0% median with every name at least flat is a clean participation in the rebound, and the one-year median is still about +24% against +11.4% for the TSX. Fairfax’s one-month gain of about 9.8% is the strongest in the set, and the names that lag the rebound, Intact and Sun Life, still show 15% to 18% implied upside to the re-pulled consensus.
+
 **November 23 check.** In a week when the TSX fell 8.1%, the group’s median fell about 4.4% and Intact barely moved. That is the defensive case, and the re-pulled consensus still gives the P&C names, Definity and Intact, the widest room (about 22% and 18%).
 
 1. **The lifeco re-rating has an earnings base under it.** Forward multiples in the low-to-mid teens, payout ratios mostly in the **30–62%** range, and a year of outperformance versus the TSX leave the group looking like a completed re-rating only if November disappoints. If core earnings hold, the multiples are ordinary.
@@ -183,6 +191,8 @@ The Street has the most room on the P&C laggards: **Intact +22.1%** and **Defini
 
 ## Bear case and risks for Canadian insurance stocks
 
+**December 1 check.** Power and Great-West already trade above their December 1 average targets, so there is less cushion if a December hike firms yields. The group did not lead the tape, and there are no new company results in this window to change the fundamental case — the move is market beta into a rate decision.
+
 **November 23 check.** Lower bond yields help bond portfolios today but cut what new money earns, and Manulife’s 6.7% weekly drop shows the big lifecos still trade with the market. Power Corporation and Great-West Lifeco are within about 3% of their consensus targets.
 
 1. **The leaders are close to the targets.** Great-West, Manulife, Sun Life and iA have mid-single-digit implied upside or less. Power Corp is already about **6%** above its average target. A soft quarter or a higher discount rate does not have a large cushion in those prices.
@@ -192,6 +202,8 @@ The Street has the most room on the P&C laggards: **Intact +22.1%** and **Defini
 3. **Holding-company cheques cut both ways.** Fairfax’s Boots commitment is up to about **US$2.3 billion** of equity, with closing expected in early 2027. If investors decide that capital belongs in buybacks, the cheap multiple can stay cheap. Power Corp’s premium to its own target is the other version of the same argument: the wrapper can overshoot the operating company.
 
 ## What to watch next for Canadian insurers: catastrophe results, lifeco earnings and targets
+
+**December 1 update to the watch list.** December 4: the Labour Force Survey. December 9: the Bank of Canada decision, with roughly an 85% chance of a hike to 2.75% as of November 30. Whether Power and Great-West stay above target, and whether Intact’s wider gap narrows on price or on a target change.
 
 **November 23 update to the watch list.** The December 9 Bank of Canada decision and the path of long yields, any further Fairfax portfolio sales after the IIFL block, and whether targets on Manulife and Sun Life move after the selloff.
 
@@ -213,12 +225,16 @@ No other insurer in this peer set is in the coverage log yet. This page will lin
 
 ## Data notes: screener date, peer set and where the targets come from
 
-**November 23, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-11-23.csv` (2,448 rows; exported November 23, 2026, November 20 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on November 23, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the November 20 price. Rows for tickers missing from the November 23 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s November 20 close. The November 23 update paragraph uses the StockSummarizer TSX Market Wraps for November 16–20 and the briefs and releases listed under Sources, checked November 23, 2026. The TSX comparison column is the S&P/TSX Composite price return to the November 20 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
+**December 1, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-01.csv` (2,605 rows; exported December 1, 2026, November 30 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 1, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the November 30 price. Rows for tickers missing from the December 1 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s November 30 close. The December 1 update paragraph uses the StockSummarizer TSX Market Wraps for November 23–30 and the briefs and releases listed under Sources, checked December 1, 2026. The TSX comparison column is the S&P/TSX Composite price return to the November 30 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
 
 Table figures are TSX screener values from merge `tsx-2026-10-25.csv` (2,532 rows; October 25, 2026 close; CAD) unless labelled otherwise. Peer rule: liquid Canadian insurers and insurance holding companies in the screener’s Finance sector — MFC, GWO, SLF, IFC, FFH, IAG, DFY, plus POW because it controls Great-West. Excluded: banks, REITs, asset managers (including IGM), TMX, E-L Financial and Trisura (scale and liquidity), and Brookfield Wealth Solutions (thin volume). Average rows include all eight names and skip blank cells. Fairfax’s 0% payout is blank. Definity’s identical 5-year and 10-year return is flagged under the performance table. Target 1Y is MarketBeat TSE consensus in **CAD**, pulled October 27, 2026 (analyst counts 7–11; all at least 7). Screener ratings are in the analyst table. MarketBeat’s own labels on those pages are Moderate Buy for most of the set and Hold for iA. Intact’s catastrophe figures are from the company’s October 6, 2026 release. Earnings dates are from company advisories in October 2026. The Boots terms are from Fairfax’s October 7, 2026 release, as used in the October 8 brief. TSX Composite 1M/1Y are approximate public index price returns near October 26, 2026. Snapshot medians use the eight-name set.
 
 ## Sources for earnings dates, Intact’s catastrophe estimate, Boots and the targets
 
+- StockSummarizer TSX Market Wraps for November 23–30, 2026 (/market-wrap/2026-11-23-tsx/ to /market-wrap/2026-11-30-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Investcom, Statistics Canada and bank media advisories: index closes and the 4.97% week to November 27 plus the November 30 close at 34,950.81, crude and gold settles, copper, sector and named-stock moves, Governor Macklem’s November 24 speech, December-hike odds, the 2.2% third-quarter GDP beat, bond yields and the Nvidia CEO and AI-hardware headlines
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 1, 2026; MarketBeat priced the pages at the November 30, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): November 30, 2026 close 34,950.81 against October 30, 2026 (35,620.00) and November 28, 2025 (31,382.80, the last session before November 30, 2025), for the snapshot’s TSX column; the move versus the November 20, 2026 close of 33,189.85 is the comparison between screener files
+- TSX screener merge `tsx-2026-12-01.csv` (StockSummarizer data pipeline; TradingView screener export of December 1, 2026, carrying the November 30, 2026 close)
 - StockSummarizer TSX Market Wraps for November 16–20, 2026 (/market-wrap/2026-11-16-tsx/ to /market-wrap/2026-11-20-tsx/), compiled from Reuters via MarketScreener, The Canadian Press via BNN Bloomberg, Baystreet.ca, Investing.com, RTTNews, Investcom, the TSX daily trading report and Statistics Canada releases: index closes and the 8.1% weekly drop, crude and gold settles, copper, sector and named-stock moves, October CPI, December-hike odds, bond yields and the Nvidia, Anthropic and SEC headlines
 - MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled November 23, 2026; MarketBeat priced the pages at the November 20, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
 - S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): November 20, 2026 close 33,189.85 against October 20, 2026 and November 20, 2025, for the snapshot’s TSX column
