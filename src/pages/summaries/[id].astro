@@ -4,7 +4,7 @@ import Byline from '../../components/Byline.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
 import RelatedReading from '../../components/RelatedReading.astro';
 import JsonLd from '../../components/JsonLd.astro';
-import { resolveDates, articleLd, breadcrumbLd, faqLd } from '../../lib/seo';
+import { resolveDates, articleLd, breadcrumbLd, faqLd, videoLd } from '../../lib/seo';
 import { relatedForBrief } from '../../lib/related';
 import Layout from '../../layouts/Layout.astro';
 import AdSlot from '../../components/AdSlot.astro';
@@ -44,7 +44,7 @@ const url = `/summaries/${brief.id}/`;
   imageWidth={brief.data.image ? FEATURED_W : undefined}
   imageHeight={brief.data.image ? FEATURED_H : undefined}
 >
-  <JsonLd slot="head" data={[articleLd({ url, headline: brief.data.title, description: brief.data.description, image: brief.data.image, ...dates, section: 'Stock Summaries' }), breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Stock Summaries', url: '/summaries/' }, { name: brief.data.title, url }]), faqLd(brief.body)]} />
+  <JsonLd slot="head" data={[articleLd({ url, headline: brief.data.title, description: brief.data.description, image: brief.data.image, ...dates, section: 'Stock Summaries' }), breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Stock Summaries', url: '/summaries/' }, { name: brief.data.title, url }]), faqLd(brief.body), videoLd(brief.body)]} />
   <article class="mx-auto max-w-3xl px-4 py-12 sm:px-6">
     <nav class="text-sm text-ink-muted">
       <a href="/summaries/" class="no-underline hover:text-accent-dark">Stock Summaries</a>

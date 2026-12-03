@@ -1,5 +1,6 @@
 /** Sitewide SEO helpers: dates, JSON-LD, related-reading matching (2026-11-01). */
 import { execFileSync } from 'node:child_process';
+import youtubeVideos from '../data/youtube-videos.json';
 
 export const SITE = 'https://stocksummarizer.com';
 export const AUTHOR_NAME = 'Andrew';
@@ -220,4 +221,37 @@ export function uniqLinks(items: LinkItem[], exclude: string, max = 10): LinkIte
     if (out.length >= max) break;
   }
   return out;
+}
+
+interface YoutubeVideoMeta {
+  title: string;
+  description: string;
+  uploadDate: string;
+  durationSeconds: number;
+}
+const YT_META = youtubeVideos as Record<string, YoutubeVideoMeta>;
+const YT_ID_RE = /\[Watch on YouTube\]\(https?:\/\/(?:youtu\.be\/|(?:www\.)?youtube\.com\/watch\?v=)([A-Za-z0-9_-]{11})/i;
+
+/**
+ * VideoObject for the landscape video embedded in a post (the "Watch on YouTube" link the rehype plugin turns
+ * into an iframe). Only emitted when that video ID has real metadata in src/data/youtube-videos.json
+ * (collected from the public YouTube watch pages / TubeAlfred); never guessed.
+ */
+export function videoLd(body?: string) {
+  const id = body?.match(YT_ID_RE)?.[1];
+  const meta = id ? YT_META[id] : undefined;
+  if (!id || !meta) return undefined;
+  const m = meta.durationSeconds;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: meta.title,
+    description: meta.description,
+    thumbnailUrl: [`https://i.ytimg.com/vi/${id}/maxresdefault.jpg`],
+    uploadDate: meta.uploadDate,
+    duration: `PT${Math.floor(m / 60)}M${m % 60}S`,
+    embedUrl: `https://www.youtube.com/embed/${id}`,
+    contentUrl: `https://www.youtube.com/watch?v=${id}`,
+    publisher: { '@type': 'Organization', name: 'StockSummarizer', url: SITE, logo: { '@type': 'ImageObject', url: LOGO_URL } },
+  };
 }
