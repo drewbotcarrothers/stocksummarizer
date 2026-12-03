@@ -3,22 +3,98 @@ import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import MarketWrapCard from '../../components/MarketWrapCard.astro';
+import FeaturedImage from '../../components/FeaturedImage.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import { breadcrumbLd, SITE } from '../../lib/seo';
 
 const wraps = (await getCollection('marketWrap', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
+const latest = wraps[0];
+const archive = wraps.slice(1, 25); // cards for the most recent sessions
+const older = wraps.slice(25); // compact crawlable list for everything older
+const isUp = (c: string) => c.startsWith('+') || c.startsWith('(+');
+const fmtShort = (d: Date) =>
+  d.toLocaleDateString('en-CA', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+const monthOf = (d: Date) => d.toLocaleDateString('en-CA', { year: 'numeric', month: 'long', timeZone: 'UTC' });
+const olderByMonth = older.reduce<Record<string, typeof older>>((acc, w) => {
+  (acc[monthOf(w.data.pubDate)] ??= []).push(w);
+  return acc;
+}, {});
+
+const title = 'TSX Today: Daily S&P/TSX Close & Market Wrap';
+const description = latest
+  ? `TSX close today in plain English. Latest: ${latest.data.sessionLabel}, S&P/TSX ${latest.data.tsxClose} (${latest.data.tsxChange}). Daily sector movers, big stocks and what to watch next.`
+  : 'TSX close today in plain English: daily S&P/TSX recap with sector movers, big stocks and what to watch next.';
+
+const collectionLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'TSX Today: Daily S&P/TSX Close & Market Wrap',
+  description,
+  url: `${SITE}/market-wrap/`,
+  isPartOf: { '@type': 'WebSite', name: 'StockSummarizer', url: SITE },
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListOrder: 'https://schema.org/ItemListOrderDescending',
+    itemListElement: wraps.slice(0, 10).map((w, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: `${SITE}/market-wrap/${w.id}/`,
+      name: w.data.title,
+    })),
+  },
+};
 ---
 
-<Layout
-  title="Market Wrap"
-  description="The broader tape in plain English — rates, risk-on/off, and big movers."
->
+<Layout title={title} description={description} canonicalPath="/market-wrap/">
+  <JsonLd slot="head" data={[collectionLd, breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Market Wrap', url: '/market-wrap/' }])]} />
   <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-    <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Content pillar</p>
-    <h1 class="mt-2 font-display text-4xl font-bold">Market Wrap</h1>
+    <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Daily TSX close</p>
+    <h1 class="mt-2 font-display text-4xl font-bold">TSX today: the S&amp;P/TSX close and market wrap</h1>
     <p class="mt-3 max-w-3xl text-lg text-ink-muted">
-      The broader tape in plain English — rates, risk-on/off, and big movers.
+      Where the S&amp;P/TSX Composite finished each trading day and why, in plain English: the index close, the day's
+      change, sector leaders and laggards, big movers, and what to watch next. Every wrap is kept in the archive below.
     </p>
+
+    {
+      latest && (
+        <section class="mt-8" aria-labelledby="latest-close-heading">
+          <h2 id="latest-close-heading" class="text-sm font-semibold uppercase tracking-wider text-ink-muted">
+            Latest close · {latest.data.sessionLabel}
+          </h2>
+          <a
+            href={`/market-wrap/${latest.id}/`}
+            class="mt-3 grid overflow-hidden rounded-2xl border border-border bg-surface no-underline shadow-sm transition hover:border-accent-dark/40 hover:shadow-md md:grid-cols-2"
+          >
+            {latest.data.image && (
+              <span class="block md:order-2">
+                <FeaturedImage
+                  image={latest.data.image}
+                  alt={latest.data.imageAlt}
+                  sizes="(min-width: 768px) 560px, 100vw"
+                  hero
+                  class="md:h-full"
+                />
+              </span>
+            )}
+            <span class="flex flex-col justify-center p-6 md:order-1 md:p-8">
+              <span class="text-sm font-medium uppercase tracking-wide text-ink-muted">S&amp;P/TSX Composite</span>
+              <span class="mt-1 flex flex-wrap items-baseline gap-x-3">
+                <span class="font-display text-4xl font-bold text-ink sm:text-5xl">{latest.data.tsxClose}</span>
+                <span class:list={['text-2xl font-semibold', isUp(latest.data.tsxChange) ? 'text-accent-dark' : 'text-danger']}>
+                  {latest.data.tsxChange}
+                </span>
+              </span>
+              <span class="mt-4 font-display text-xl font-semibold leading-snug text-ink">{latest.data.title}</span>
+              <span class="mt-2 text-sm leading-relaxed text-ink-muted">{latest.data.description}</span>
+              <span class="mt-4 text-sm font-semibold text-accent-dark">Read the full TSX close recap →</span>
+            </span>
+          </a>
+        </section>
+      )
+    }
+
     <AdSlot size="leaderboard" />
 
     {
@@ -31,13 +107,37 @@ const wraps = (await getCollection('marketWrap', ({ data }) => !data.draft)).sor
           </a>
         </div>
       ) : (
-        <ul class="mt-2 grid gap-6 md:grid-cols-2">
-          {wraps.map((wrap) => (
-            <li>
-              <MarketWrapCard wrap={wrap} />
-            </li>
+        <section aria-labelledby="archive-heading">
+          <h2 id="archive-heading" class="font-display text-2xl font-semibold">Recent TSX closes</h2>
+          <ul class="mt-4 grid gap-6 md:grid-cols-2">
+            {archive.map((wrap) => (
+              <li>
+                <MarketWrapCard wrap={wrap} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    {
+      older.length > 0 && (
+        <section class="mt-12" aria-labelledby="older-heading">
+          <h2 id="older-heading" class="font-display text-2xl font-semibold">Older market wraps</h2>
+          {Object.entries(olderByMonth).map(([month, items]) => (
+            <div class="mt-6">
+              <h3 class="text-sm font-semibold uppercase tracking-wider text-ink-muted">{month}</h3>
+              <ul class="mt-2 space-y-1">
+                {items.map((w) => (
+                  <li>
+                    <a href={`/market-wrap/${w.id}/`} class="text-sm font-semibold text-accent-dark">{w.data.title}</a>
+                    <span class="text-xs text-ink-muted"> · TSX {w.data.tsxClose} {w.data.tsxChange} · {fmtShort(w.data.pubDate)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
-        </ul>
+        </section>
       )
     }
   </div>

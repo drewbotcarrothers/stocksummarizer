@@ -38,6 +38,38 @@ const slugDate = (id: string) => {
   return m ? new Date(`${m[1]}T12:00:00Z`) : undefined;
 };
 
+/** UTC offset (minutes, e.g. -300 for EST) of America/Toronto at a given instant. */
+function torontoOffsetMinutes(at: Date): number {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Toronto',
+    hourCycle: 'h23',
+    year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit',
+  }).formatToParts(at);
+  const g = (t: string) => Number(parts.find((x) => x.type === t)!.value);
+  const asUtc = Date.UTC(g('year'), g('month') - 1, g('day'), g('hour'), g('minute'), g('second'));
+  return Math.round((asUtc - at.getTime()) / 60000);
+}
+
+/** The instant of a given Toronto wall-clock time on a calendar date (YYYY-MM-DD). DST-safe. */
+export function torontoInstant(ymd: string, hour = 17, minute = 0): Date {
+  const [y, m, d] = ymd.split('-').map(Number);
+  const guess = Date.UTC(y, m - 1, d, hour, minute);
+  let off = torontoOffsetMinutes(new Date(guess));
+  let t = guess - off * 60000;
+  off = torontoOffsetMinutes(new Date(t));
+  t = guess - off * 60000;
+  return new Date(t);
+}
+
+/**
+ * datePublished for a Market Wrap: the actual ET publish time when the post sets `publishedAt`,
+ * otherwise 5:00 PM America/Toronto on the session date (never midnight UTC).
+ */
+export function wrapPublishedAt(sessionDate: Date, publishedAt?: Date): Date {
+  if (publishedAt) return publishedAt;
+  return torontoInstant(sessionDate.toISOString().slice(0, 10), 17, 0);
+}
+
 /** Resolve published + updated dates: frontmatter first, then git, then slug date. */
 export function resolveDates(opts: { id: string; filePath?: string; pub?: Date; updated?: Date }) {
   const g = gitDates(opts.filePath);
@@ -55,10 +87,12 @@ export function articleLd(o: {
   published: Date;
   updated: Date;
   section?: string;
+  /** schema.org type; Market Wraps use NewsArticle. */
+  type?: 'BlogPosting' | 'NewsArticle';
 }) {
   return {
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
+    '@type': o.type ?? 'BlogPosting',
     headline: o.headline.slice(0, 110),
     description: o.description,
     image: [new URL(o.image ?? '/logo.png', SITE).toString()],
@@ -73,6 +107,7 @@ export function articleLd(o: {
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': new URL(o.url, SITE).toString() },
     ...(o.section ? { articleSection: o.section } : {}),
+    ...(o.type === 'NewsArticle' ? { inLanguage: 'en-CA', isAccessibleForFree: true } : {}),
   };
 }
 

@@ -37,7 +37,7 @@ const changeUp = wrap.data.tsxChange.startsWith('+') || wrap.data.tsxChange.star
     </span>
     <time
       class="text-xs font-medium uppercase tracking-wide text-ink-muted"
-      datetime={wrap.data.pubDate.toISOString()}
+      datetime={wrap.data.pubDate.toISOString().slice(0, 10)}
     >
       {date}
     </time>

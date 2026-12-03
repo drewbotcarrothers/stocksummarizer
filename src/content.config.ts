@@ -53,6 +53,9 @@ const marketWrap = defineCollection({
     title: z.string(),
     description: z.string(),
     pubDate: z.coerce.date(),
+    // Actual publish moment in ET with offset, e.g. 2026-12-03T16:25:00-05:00. Optional: when absent,
+    // schema datePublished falls back to 5:00 PM America/Toronto on the session date.
+    publishedAt: z.coerce.date().optional(),
     sessionLabel: z.string(),
     tsxClose: z.string(),
     tsxChange: z.string(),

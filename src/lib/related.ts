@@ -17,6 +17,16 @@ const bLink = (b: All['briefs'][number]): LinkItem => ({ href: `/summaries/${b.i
 const sLink = (s: All['sectors'][number]): LinkItem => ({ href: `/sectors/${s.id}/`, title: s.data.title, kind: 'Sector deep dive' });
 const iLink = (p: All['investing'][number]): LinkItem => ({ href: `/investing/${p.id}/`, title: p.data.title, kind: 'Investing guide' });
 const iById = (all: All, ids: string[]) => ids.map((id) => all.investing.find((p) => p.id === id)).filter(Boolean).map((p) => iLink(p!));
+/** Newest Market Wrap as a link, placed near the top of related-reading blocks (internal-link equity to the daily wrap). */
+const latestWrapLink = (all: All): LinkItem[] =>
+  all.wraps.length
+    ? [{ href: `/market-wrap/${all.wraps[0].id}/`, title: all.wraps[0].data.title, kind: 'Latest TSX close' }]
+    : [];
+/** Insert the latest-wrap link after the first `at` items so it survives the max-length cut. */
+const withLatestWrap = (all: All, items: LinkItem[], at = 2): LinkItem[] => {
+  const w = latestWrapLink(all);
+  return [...items.slice(0, at), ...w, ...items.slice(at)];
+};
 const briefsInSector = (all: All, slug: string) => all.briefs.filter((b) => sectorsForBrief(b, all.sectors).includes(slug));
 
 export async function relatedForBrief(id: string): Promise<LinkItem[]> {
@@ -28,7 +38,7 @@ export async function relatedForBrief(id: string): Promise<LinkItem[]> {
   sec.forEach((s) => items.push(...iById(all, SECTOR_EVERGREEN[s] ?? [])));
   sec.forEach((s) => items.push(...briefsInSector(all, s).slice(0, 2).map(bLink)));
   items.push(...iById(all, GENERIC_EVERGREEN));
-  return uniqLinks(items, `/summaries/${id}/`, 9);
+  return uniqLinks(withLatestWrap(all, items), `/summaries/${id}/`, 9);
 }
 
 export async function relatedForSector(id: string): Promise<LinkItem[]> {
@@ -36,7 +46,7 @@ export async function relatedForSector(id: string): Promise<LinkItem[]> {
   const items: LinkItem[] = [...briefsInSector(all, id).slice(0, 5).map(bLink), ...iById(all, SECTOR_EVERGREEN[id] ?? [])];
   items.push(...all.sectors.filter((s) => s.id !== id).slice(0, 3).map(sLink));
   items.push(...iById(all, GENERIC_EVERGREEN));
-  return uniqLinks(items, `/sectors/${id}/`, 10);
+  return uniqLinks(withLatestWrap(all, items, 1), `/sectors/${id}/`, 10);
 }
 
 export async function relatedForInvesting(id: string): Promise<LinkItem[]> {
@@ -55,7 +65,7 @@ export async function relatedForInvesting(id: string): Promise<LinkItem[]> {
   if (all.briefs.length) items.push(bLink(all.briefs[h % all.briefs.length]), bLink(all.briefs[(h + 7) % all.briefs.length]));
   if (all.sectors.length) items.push(sLink(all.sectors[h % all.sectors.length]));
   items.push(...iById(all, GENERIC_EVERGREEN));
-  return uniqLinks(items, `/investing/${id}/`, 9);
+  return uniqLinks(withLatestWrap(all, items), `/investing/${id}/`, 9);
 }
 
 export async function relatedForWrap(id: string, body?: string): Promise<LinkItem[]> {
