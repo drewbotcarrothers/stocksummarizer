@@ -80,6 +80,8 @@ const fullTitle = title.includes('StockSummarizer') ? title : `${title} · Stock
     {ogImage && imageAlt && <meta name="twitter:image:alt" content={imageAlt} />}
 
     <slot name="head" />
+    <!-- Google "Add to favorites" button library (standard JavaScript implementation) -->
+    <script is:inline async src="https://news.google.com/swg/js/v1/publisher.js"></script>
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
