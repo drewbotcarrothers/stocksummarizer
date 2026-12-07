@@ -2,11 +2,12 @@
 const pathname = Astro.url.pathname;
 
 const links = [
-  { href: '/summaries/', label: 'Stock Summaries' },
+  { href: '/summaries/', label: 'Summaries' },
   { href: '/sectors/', label: 'Sectors' },
+  { href: '/peer-tables/', label: 'Peer Tables' },
   { href: '/market-wrap/', label: 'Market Wrap' },
-  { href: '/investing/', label: 'Investing Literacy' },
-  { href: '/ebooks/', label: 'Ebooks & Guides' },
+  { href: '/investing/', label: 'Investing' },
+  { href: '/data/', label: 'Data' },
   { href: '/about/', label: 'About' },
 ];
 
@@ -17,8 +18,8 @@ function isActive(href: string) {
 ---
 
 <header class="sticky top-0 z-40 border-b border-border bg-surface/95 backdrop-blur">
-  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-    <a href="/" class="group flex items-center gap-2 no-underline">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+    <a href="/" class="group flex shrink-0 items-center gap-2 no-underline">
       <img
         src="/logo.png"
         alt=""
@@ -30,12 +31,12 @@ function isActive(href: string) {
       <span class="font-display text-lg font-semibold tracking-tight text-ink group-hover:text-accent-dark">StockSummarizer</span>
     </a>
 
-    <nav class="hidden items-center gap-1 lg:flex" aria-label="Primary">
+    <nav class="hidden items-center gap-0.5 lg:flex" aria-label="Primary">
       {links.map((link) => (
         <a
           href={link.href}
           class:list={[
-            'rounded-md px-3 py-2 text-sm font-medium no-underline transition-colors',
+            'rounded-md px-2.5 py-2 text-sm font-medium whitespace-nowrap no-underline transition-colors',
             isActive(link.href)
               ? 'bg-accent-soft text-accent-dark'
               : 'text-ink-muted hover:bg-surface-soft hover:text-ink',
@@ -46,24 +47,40 @@ function isActive(href: string) {
       ))}
     </nav>
 
-    <details class="relative lg:hidden">
-      <summary class="cursor-pointer list-none rounded-md border border-border px-3 py-2 text-sm font-medium text-ink">
-        Menu
-      </summary>
-      <div class="absolute right-0 mt-2 w-56 rounded-lg border border-border bg-surface p-2 shadow-lg">
-        {links.map((link) => (
-          <a
-            href={link.href}
-            class:list={[
-              'block rounded-md px-3 py-2 text-sm no-underline',
-              isActive(link.href) ? 'bg-accent-soft text-accent-dark' : 'text-ink-muted hover:bg-surface-soft',
-            ]}
-          >
-            {link.label}
-          </a>
-        ))}
-        <a href="/disclosures/" class="mt-1 block rounded-md px-3 py-2 text-sm text-ink-muted no-underline hover:bg-surface-soft">Disclosures</a>
-      </div>
-    </details>
+    <div class="flex items-center gap-2">
+      <button
+        type="button"
+        data-ss-open-search
+        aria-label="Search tickers, peer tables, and guides"
+        class="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-border bg-surface-soft px-3 py-1.5 text-sm text-ink-muted transition hover:border-accent/50 hover:text-ink"
+      >
+        <svg class="h-4 w-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11ZM2 9a7 7 0 1 1 12.452 4.391l3.328 3.329a.75.75 0 1 1-1.06 1.06l-3.329-3.328A7 7 0 0 1 2 9Z" clip-rule="evenodd" />
+        </svg>
+        <span class="hidden sm:inline">Search</span>
+        <kbd class="hidden rounded border border-border bg-surface px-1.5 py-0.5 font-mono text-[10px] font-medium text-ink-muted md:inline">⌘K</kbd>
+      </button>
+
+      <details class="relative lg:hidden">
+        <summary class="cursor-pointer list-none rounded-md border border-border px-3 py-1.5 text-sm font-medium text-ink">
+          Menu
+        </summary>
+        <div class="absolute right-0 mt-2 w-56 rounded-lg border border-border bg-surface p-2 shadow-lg">
+          {links.map((link) => (
+            <a
+              href={link.href}
+              class:list={[
+                'block rounded-md px-3 py-2 text-sm no-underline',
+                isActive(link.href) ? 'bg-accent-soft text-accent-dark' : 'text-ink-muted hover:bg-surface-soft',
+              ]}
+            >
+              {link.label}
+            </a>
+          ))}
+          <a href="/ebooks/" class="mt-1 block rounded-md px-3 py-2 text-sm text-ink-muted no-underline hover:bg-surface-soft">Ebooks &amp; Guides</a>
+          <a href="/disclosures/" class="block rounded-md px-3 py-2 text-sm text-ink-muted no-underline hover:bg-surface-soft">Disclosures</a>
+        </div>
+      </details>
+    </div>
   </div>
 </header>

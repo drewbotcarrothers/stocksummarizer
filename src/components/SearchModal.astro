@@ -1,0 +1,339 @@
+---
+/**
+ * Global Cmd+K / Ctrl+K instant ticker & content search modal.
+ * Fetches /search-index.json lazily on first open and caches it in memory.
+ */
+---
+
+<div
+  id="ss-search-modal"
+  class="fixed inset-0 z-50 hidden items-start justify-center bg-ink/50 px-4 pt-16 backdrop-blur-xs sm:pt-24"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="ss-search-label"
+>
+  <div class="w-full max-w-2xl overflow-hidden rounded-2xl border border-border bg-surface shadow-2xl">
+    <div class="flex items-center gap-3 border-b border-border px-4 py-3">
+      <svg class="h-5 w-5 shrink-0 text-ink-muted" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+        <path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11ZM2 9a7 7 0 1 1 12.452 4.391l3.328 3.329a.75.75 0 1 1-1.06 1.06l-3.329-3.328A7 7 0 0 1 2 9Z" clip-rule="evenodd" />
+      </svg>
+      <label id="ss-search-label" for="ss-search-input" class="sr-only">Search TSX tickers, peer tables, sectors, and guides</label>
+      <input
+        id="ss-search-input"
+        type="search"
+        placeholder="Search TSX ticker (NA, BMO, CM, TD), sector, peer table, or guide…"
+        autocomplete="off"
+        spellcheck="false"
+        class="w-full bg-transparent text-base text-ink placeholder:text-ink-muted focus:outline-none"
+      />
+      <button
+        id="ss-search-close"
+        type="button"
+        class="shrink-0 rounded-md border border-border px-2 py-1 text-xs font-medium text-ink-muted hover:bg-surface-soft hover:text-ink"
+      >
+        Esc
+      </button>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-1.5 border-b border-border bg-surface-soft px-4 py-2 text-xs" role="tablist" aria-label="Filter search results">
+      {[
+        { key: 'all', label: 'All' },
+        { key: 'stock', label: 'Stocks' },
+        { key: 'peer-table', label: 'Peer Tables' },
+        { key: 'sector', label: 'Sectors' },
+        { key: 'market-wrap', label: 'Market Wraps' },
+        { key: 'guide', label: 'Guides' },
+      ].map((tab) => (
+        <button
+          type="button"
+          data-ss-filter={tab.key}
+          class:list={[
+            'ss-filter-btn rounded-full px-2.5 py-1 font-medium transition',
+            tab.key === 'all'
+              ? 'bg-accent text-white'
+              : 'bg-surface text-ink-muted hover:bg-border/60 hover:text-ink',
+          ]}
+        >
+          {tab.label}
+        </button>
+      ))}
+    </div>
+
+    <div id="ss-search-body" class="max-h-[60vh] overflow-y-auto p-2">
+      <div id="ss-search-empty" class="px-3 py-4 text-sm text-ink-muted">
+        <p class="font-medium text-ink">Quick jumps</p>
+        <div class="mt-2.5 flex flex-wrap gap-2">
+          {[
+            { label: 'NA — National Bank', href: '/summaries/2026-12-05-na-national-bank-2029-targets/' },
+            { label: 'CM — CIBC', href: '/summaries/2026-12-04-cm-cibc-q4-dividend-hike/' },
+            { label: 'BMO — Bank of Montreal', href: '/summaries/2026-12-03-bmo-bank-of-montreal-q4-rally/' },
+            { label: 'Banks Peer Tables', href: '/peer-tables/banks/' },
+            { label: 'Q3 2026 Earnings CSV', href: '/data/q3-2026-earnings/' },
+            { label: 'Latest TSX Wrap', href: '/market-wrap/' },
+          ].map((q) => (
+            <a
+              href={q.href}
+              class="rounded-lg border border-border bg-surface-soft px-3 py-1.5 text-xs font-medium text-ink no-underline hover:border-accent/50 hover:text-accent-dark"
+            >
+              {q.label}
+            </a>
+          ))}
+        </div>
+      </div>
+      <ul id="ss-search-results" class="hidden divide-y divide-border/70"></ul>
+    </div>
+
+    <div class="flex items-center justify-between border-t border-border bg-surface-soft px-4 py-2 text-[11px] text-ink-muted">
+      <span>Use <kbd class="rounded border border-border bg-surface px-1 py-0.5 font-mono">↑</kbd> <kbd class="rounded border border-border bg-surface px-1 py-0.5 font-mono">↓</kbd> to navigate · <kbd class="rounded border border-border bg-surface px-1 py-0.5 font-mono">Enter</kbd> to open</span>
+      <span id="ss-search-count"></span>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  (function () {
+    var modal = document.getElementById('ss-search-modal');
+    var input = document.getElementById('ss-search-input');
+    var closeBtn = document.getElementById('ss-search-close');
+    var resultsEl = document.getElementById('ss-search-results');
+    var emptyEl = document.getElementById('ss-search-empty');
+    var countEl = document.getElementById('ss-search-count');
+    var filterBtns = document.querySelectorAll('.ss-filter-btn');
+    if (!modal || !input || !resultsEl) return;
+
+    var indexData = null;
+    var loading = false;
+    var activeFilter = 'all';
+    var activeIdx = -1;
+    var lastMatches = [];
+
+    var TYPE_LABELS = {
+      stock: 'Stock Brief',
+      'peer-table': 'Peer Table',
+      sector: 'Sector',
+      'market-wrap': 'Market Wrap',
+      guide: 'Guide',
+      data: 'Dataset',
+    };
+
+    function loadIndex() {
+      if (indexData || loading) return Promise.resolve(indexData);
+      loading = true;
+      return fetch('/search-index.json')
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          indexData = data;
+          loading = false;
+          render();
+          return data;
+        })
+        .catch(function () {
+          loading = false;
+          return [];
+        });
+    }
+
+    function openModal() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      loadIndex();
+      setTimeout(function () { input.focus(); input.select(); }, 10);
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function scoreItem(item, q, tokens) {
+      var ticker = (item.k || '').toLowerCase();
+      var title = (item.h || '').toLowerCase();
+      var ctx = (item.c || '').toLowerCase();
+      var desc = (item.d || '').toLowerCase();
+      var score = 0;
+
+      if (ticker && ticker === q) score += 200;
+      else if (ticker && ticker.startsWith(q)) score += 120;
+      if (title.includes(q)) score += 60;
+      if (ctx.includes(q)) score += 45;
+      if (desc.includes(q)) score += 20;
+
+      var allHit = true;
+      for (var i = 0; i < tokens.length; i++) {
+        var tk = tokens[i];
+        var hit = false;
+        if (ticker === tk) { score += 90; hit = true; }
+        else if (ticker && ticker.startsWith(tk)) { score += 50; hit = true; }
+        if (title.includes(tk)) { score += 25; hit = true; }
+        if (ctx.includes(tk)) { score += 20; hit = true; }
+        if (desc.includes(tk)) { score += 8; hit = true; }
+        if (!hit) { allHit = false; break; }
+      }
+      if (!allHit) return 0;
+
+      // Slight priority boost for core high-intent assets
+      if (item.t === 'stock') score += 8;
+      if (item.t === 'peer-table' || item.t === 'data') score += 6;
+      if (item.t === 'sector') score += 4;
+      return score;
+    }
+
+    function updateHighlight() {
+      var links = resultsEl.querySelectorAll('a[data-ss-idx]');
+      links.forEach(function (a, i) {
+        if (i === activeIdx) {
+          a.classList.add('bg-accent-soft/70');
+          a.scrollIntoView({ block: 'nearest' });
+        } else {
+          a.classList.remove('bg-accent-soft/70');
+        }
+      });
+    }
+
+    function render() {
+      var raw = input.value.trim();
+      var q = raw.toLowerCase();
+      if (!q) {
+        resultsEl.classList.add('hidden');
+        resultsEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        if (countEl) countEl.textContent = indexData ? indexData.length + ' indexed pages' : '';
+        activeIdx = -1;
+        lastMatches = [];
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      resultsEl.classList.remove('hidden');
+
+      if (!indexData) {
+        resultsEl.innerHTML = '<li class="px-4 py-6 text-center text-sm text-ink-muted">Loading search index…</li>';
+        return;
+      }
+
+      var tokens = q.split(/\s+/).filter(Boolean);
+      var scored = [];
+      for (var i = 0; i < indexData.length; i++) {
+        var item = indexData[i];
+        if (activeFilter !== 'all' && item.t !== activeFilter) continue;
+        var s = scoreItem(item, q, tokens);
+        if (s > 0) scored.push({ item: item, s: s });
+      }
+      scored.sort(function (a, b) {
+        if (b.s !== a.s) return b.s - a.s;
+        return (b.item.dt || '').localeCompare(a.item.dt || '');
+      });
+
+      var total = scored.length;
+      lastMatches = scored.slice(0, 14).map(function (x) { return x.item; });
+      activeIdx = lastMatches.length ? 0 : -1;
+      if (countEl) countEl.textContent = total + ' result' + (total === 1 ? '' : 's');
+
+      resultsEl.innerHTML = '';
+      if (!lastMatches.length) {
+        var none = document.createElement('li');
+        none.className = 'px-4 py-8 text-center text-sm text-ink-muted';
+        none.textContent = 'No matches for "' + raw + '". Try a TSX ticker (RY, TD, BNS, NA, ENB) or sector name.';
+        resultsEl.appendChild(none);
+        return;
+      }
+
+      lastMatches.forEach(function (item, idx) {
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = item.u;
+        a.setAttribute('data-ss-idx', String(idx));
+        a.className = 'block rounded-lg px-3 py-2.5 no-underline transition hover:bg-surface-soft';
+
+        var top = document.createElement('div');
+        top.className = 'flex items-center justify-between gap-2';
+
+        var left = document.createElement('div');
+        left.className = 'flex min-w-0 items-center gap-2';
+        if (item.k) {
+          var tk = document.createElement('span');
+          tk.className = 'shrink-0 rounded bg-accent-soft px-1.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-accent-dark';
+          tk.textContent = item.k;
+          left.appendChild(tk);
+        }
+        var titleSpan = document.createElement('span');
+        titleSpan.className = 'truncate text-sm font-semibold text-ink';
+        titleSpan.textContent = item.h;
+        left.appendChild(titleSpan);
+
+        var badge = document.createElement('span');
+        badge.className = 'shrink-0 rounded-full bg-surface-soft px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-ink-muted';
+        badge.textContent = TYPE_LABELS[item.t] || item.t;
+
+        top.appendChild(left);
+        top.appendChild(badge);
+        a.appendChild(top);
+
+        var meta = document.createElement('p');
+        meta.className = 'mt-0.5 truncate text-xs text-ink-muted';
+        meta.textContent = [item.c, item.d].filter(Boolean).join(' — ');
+        a.appendChild(meta);
+
+        li.appendChild(a);
+        resultsEl.appendChild(li);
+      });
+      updateHighlight();
+    }
+
+    // Wire triggers
+    document.querySelectorAll('[data-ss-open-search]').forEach(function (btn) {
+      btn.addEventListener('click', openModal);
+    });
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) closeModal();
+    });
+    input.addEventListener('input', render);
+
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeFilter = btn.getAttribute('data-ss-filter') || 'all';
+        filterBtns.forEach(function (b) {
+          var on = b === btn;
+          b.className = 'ss-filter-btn rounded-full px-2.5 py-1 font-medium transition ' +
+            (on ? 'bg-accent text-white' : 'bg-surface text-ink-muted hover:bg-border/60 hover:text-ink');
+        });
+        render();
+        input.focus();
+      });
+    });
+
+    document.addEventListener('keydown', function (e) {
+      var isOpen = !modal.classList.contains('hidden');
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        if (isOpen) closeModal();
+        else openModal();
+        return;
+      }
+      if (!isOpen && e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test((document.activeElement && document.activeElement.tagName) || '')) {
+        e.preventDefault();
+        openModal();
+        return;
+      }
+      if (!isOpen) return;
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeModal();
+      } else if (e.key === 'ArrowDown' && lastMatches.length) {
+        e.preventDefault();
+        activeIdx = (activeIdx + 1) % lastMatches.length;
+        updateHighlight();
+      } else if (e.key === 'ArrowUp' && lastMatches.length) {
+        e.preventDefault();
+        activeIdx = (activeIdx - 1 + lastMatches.length) % lastMatches.length;
+        updateHighlight();
+      } else if (e.key === 'Enter' && activeIdx >= 0 && lastMatches[activeIdx]) {
+        e.preventDefault();
+        window.location.href = lastMatches[activeIdx].u;
+      }
+    });
+  })();
+</script>

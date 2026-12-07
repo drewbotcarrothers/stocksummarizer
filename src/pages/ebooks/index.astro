@@ -3,38 +3,65 @@ import Layout from '../../layouts/Layout.astro';
 import EbookCard from '../../components/EbookCard.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import AffiliateCTA from '../../components/AffiliateCTA.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import { breadcrumbLd } from '../../lib/seo';
 ---
 
 <Layout
-  title="Ebooks & Guides"
-  description="Paid digital guides that package literacy and frameworks on top of free StockSummarizer briefs — not a paywall on daily content."
+  title="Ebooks, Checklists & DIY Guides"
+  description="Download the free Canadian Bank & Dividend Earnings Checklist PDF and join waitlists for upcoming StockSummarizer DIY investor playbooks."
+  canonicalPath="/ebooks/"
 >
+  <JsonLd slot="head" data={[breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Ebooks & Guides', url: '/ebooks/' }])]} />
   <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-    <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Products</p>
-    <h1 class="mt-2 font-display text-4xl font-bold">Ebooks & Guides</h1>
+    <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Checklists &amp; Playbooks</p>
+    <h1 class="mt-2 font-display text-4xl font-bold">Ebooks &amp; Guides</h1>
     <p class="mt-3 max-w-2xl text-lg text-ink-muted">
-      Deeper, ownable assets for DIY investors. Daily stock briefs stay free; ebooks go further on frameworks and literacy.
+      Practical, printable checklists and deeper frameworks for Canadian DIY investors. Daily stock briefs and peer tables stay free.
     </p>
+
+    <div id="bank-checklist" class="mt-8">
+      <NewsletterSignup
+        variant="banner"
+        source="ebook-bank-dividend-checklist"
+        eyebrow="Free PDF Download · Available Now"
+        heading="The Canadian Bank & Dividend Earnings Checklist"
+        subheading="A 2-page printable earnings-day framework: the 6 numbers that move Big Six bank stocks (PCLs, CET1, ROE vs P/B, NIM, payout), our live Big Six + EQB valuation benchmark, and a 10-point TSX dividend checklist. Enter your email to unlock instant download."
+        ctaLabel="Unlock free PDF"
+        downloadUrl="/downloads/canadian-bank-dividend-earnings-checklist.pdf"
+        downloadLabel="Download Checklist PDF (2 pages)"
+      />
+    </div>
 
     <AdSlot size="leaderboard" />
 
-    <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-      <EbookCard
-        title="How to Read an Earnings Release"
-        description="A practical checklist: revenue vs. profit, guidance language, one-time items, and the three numbers that usually drive the stock."
-        priceLabel="Guide · TBD"
-      />
-      <EbookCard
-        title="Bull / Bear / Watch — A Briefing Framework"
-        description="Apply our brief structure to any name: separate facts from narrative, map risks, and write watchlist notes you’ll actually use."
-        priceLabel="Playbook · TBD"
-      />
-      <EbookCard
-        title="Beginner-to-DIY Investor Kit"
-        description="From overwhelm to a repeatable research habit — without tipster noise or fake certainty."
-        priceLabel="Kit · TBD"
-      />
-    </div>
+    <section class="mt-10" aria-labelledby="upcoming-guides-heading">
+      <h2 id="upcoming-guides-heading" class="font-display text-2xl font-semibold">Upcoming playbooks (waitlist open)</h2>
+      <p class="mt-1 text-sm text-ink-muted">
+        Join a guide’s waitlist to get early access when it launches — no spam, and you can unsubscribe anytime.
+      </p>
+      <div class="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <EbookCard
+          title="How to Read an Earnings Release"
+          description="A practical checklist: revenue vs. profit, guidance language, one-time items, and the three numbers that usually drive the stock."
+          priceLabel="Guide · Waitlist"
+          waitlistKey="earnings-release"
+        />
+        <EbookCard
+          title="Bull / Bear / Watch — A Briefing Framework"
+          description="Apply our brief structure to any name: separate facts from narrative, map risks, and write watchlist notes you’ll actually use."
+          priceLabel="Playbook · Waitlist"
+          waitlistKey="bull-bear-watch"
+        />
+        <EbookCard
+          title="Beginner-to-DIY Investor Kit"
+          description="From overwhelm to a repeatable Canadian research habit — TFSA/RRSP/FHSA placement, peer multiples, and watchlist discipline."
+          priceLabel="Kit · Waitlist"
+          waitlistKey="diy-investor-kit"
+        />
+      </div>
+    </section>
 
     <AffiliateCTA />
   </div>

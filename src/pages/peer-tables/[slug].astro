@@ -2,6 +2,8 @@
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import JsonLd from '../../components/JsonLd.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
 import { extractPeerTables, inlineMd, type PeerTable } from '../../lib/peer-tables';
 import { SITE, breadcrumbLd, fmtLong, peerTableDatasetLd } from '../../lib/seo';
 
@@ -27,9 +29,10 @@ const closeDateLabel = sector.data.screenerCloseDate ? fmtLong(sector.data.scree
 const asOfSummary = closeDateLabel
   ? `${closeDateLabel} close (exported ${exportDateLabel}${sector.data.screenerFile ? ` from ${sector.data.screenerFile}` : ''})`
   : exportDateLabel;
+const shortAsOf = closeDateLabel ?? exportDateLabel;
 const pageUrl = `/peer-tables/${sector.id}/`;
 const sectorUrl = `/sectors/${sector.id}/`;
-const description = `Free, embeddable ${sector.data.sector.toLowerCase()} peer tables for TSX stocks: price, market cap, returns, valuation, dividends and analyst targets (${closeDateLabel ?? exportDateLabel}).`;
+const description = `Free, embeddable ${sector.data.sector.toLowerCase()} peer tables for TSX stocks: price, market cap, returns, valuation, dividends and analyst targets (${shortAsOf}).`;
 const datasetLd = peerTableDatasetLd({
   name: `${sector.data.sector} TSX peer comparison tables`,
   description,
@@ -67,12 +70,37 @@ const embedCode = (t: PeerTable) =>
     <h1 class="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">{sector.data.sector} peer comparison tables</h1>
     <p class="mt-3 text-lg text-ink-muted">
       Data as of {asOfSummary}. For the story behind these numbers, read the{' '}
-      <a href={sectorUrl}>{sector.data.sector.toLowerCase()} sector deep dive</a>. Each table below has free embed code.
+      <a href={sectorUrl}>{sector.data.sector.toLowerCase()} sector deep dive</a>. Copy any table, export as a PNG card, or grab free embed code below.
     </p>
+    <ShareBar title={`${sector.data.sector} TSX Peer Comparison Tables (${shortAsOf})`} path={pageUrl} />
+
     <div class="prose-brief">
       {tables.map((t) => (
-        <section id={t.key}>
+        <section id={t.key} data-peer-table-section data-table-title={t.title} data-table-slug={`${sector.id}-${t.key}`} data-table-asof={shortAsOf}>
           <h2>{t.title}</h2>
+          <div class="not-prose mb-2 flex flex-wrap items-center gap-2 text-xs">
+            <button
+              type="button"
+              data-copy-table="tsv"
+              class="cursor-pointer rounded-md border border-border bg-surface-soft px-2.5 py-1.5 font-medium text-ink transition hover:border-accent/50 hover:text-accent-dark"
+            >
+              Copy for Sheets
+            </button>
+            <button
+              type="button"
+              data-copy-table="md"
+              class="cursor-pointer rounded-md border border-border bg-surface-soft px-2.5 py-1.5 font-medium text-ink transition hover:border-accent/50 hover:text-accent-dark"
+            >
+              Copy Markdown
+            </button>
+            <button
+              type="button"
+              data-download-png
+              class="cursor-pointer rounded-md border border-accent/40 bg-accent-soft/60 px-2.5 py-1.5 font-semibold text-accent-dark transition hover:bg-accent hover:text-white"
+            >
+              Download PNG
+            </button>
+          </div>
           <table>
             <thead><tr>{t.header.map((h, i) => <th style={`text-align:${t.align[i] ?? 'left'}`} set:html={inlineMd(h)} />)}</tr></thead>
             <tbody>{t.rows.map((r) => <tr>{r.map((c, i) => <td style={`text-align:${t.align[i] ?? 'left'}`} set:html={inlineMd(c)} />)}</tr>)}</tbody>
@@ -85,6 +113,208 @@ const embedCode = (t: PeerTable) =>
         </section>
       ))}
     </div>
-    <p class="mt-8 text-sm text-ink-muted">Not investment advice. Free to embed or quote with a link to StockSummarizer.</p>
+
+    <NewsletterSignup
+      variant="inline"
+      source={`peer-table-${sector.id}`}
+      heading={`Track weekly ${sector.data.sector.toLowerCase()} valuation & TSX close updates`}
+      subheading="Get our free weekday 4:30 PM ET TSX Close & Earnings Brief plus weekly peer-table refreshes."
+    />
+
+    <p class="mt-8 text-sm text-ink-muted">Not investment advice. Free to embed, export, or quote with a link to StockSummarizer.</p>
   </article>
 </Layout>
+
+<script is:inline>
+  (function () {
+    function readTable(section) {
+      var table = section.querySelector('table');
+      if (!table) return null;
+      var headers = Array.prototype.map.call(table.querySelectorAll('thead th'), function (th) {
+        return th.textContent.trim();
+      });
+      var aligns = Array.prototype.map.call(table.querySelectorAll('thead th'), function (th) {
+        return th.style.textAlign || 'left';
+      });
+      var rows = Array.prototype.map.call(table.querySelectorAll('tbody tr'), function (tr) {
+        return Array.prototype.map.call(tr.querySelectorAll('td'), function (td) {
+          return td.textContent.trim();
+        });
+      });
+      return { headers: headers, aligns: aligns, rows: rows };
+    }
+
+    function flash(btn, label) {
+      var prev = btn.textContent;
+      btn.textContent = label;
+      setTimeout(function () { btn.textContent = prev; }, 1600);
+    }
+
+    function renderTablePng(section) {
+      var data = readTable(section);
+      if (!data) return;
+      var title = section.getAttribute('data-table-title') || 'TSX Peer Table';
+      var asOf = section.getAttribute('data-table-asof') || '';
+      var slug = section.getAttribute('data-table-slug') || 'peer-table';
+
+      var dpr = 2;
+      var padX = 28;
+      var padY = 24;
+      var cellPadX = 14;
+      var rowH = 34;
+      var headerH = 38;
+      var titleBlockH = 56;
+      var footerH = 32;
+
+      var measureCanvas = document.createElement('canvas');
+      var mctx = measureCanvas.getContext('2d');
+      var colWidths = data.headers.map(function (h, ci) {
+        mctx.font = '600 12px Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+        var w = mctx.measureText(h.toUpperCase()).width;
+        mctx.font = '500 13px Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+        data.rows.forEach(function (r) {
+          var cw = mctx.measureText(r[ci] || '').width;
+          if (cw > w) w = cw;
+        });
+        return Math.ceil(w + cellPadX * 2 + 6);
+      });
+
+      var tableW = colWidths.reduce(function (a, b) { return a + b; }, 0);
+      var minW = 720;
+      if (tableW < minW) {
+        var extra = Math.floor((minW - tableW) / colWidths.length);
+        colWidths = colWidths.map(function (w) { return w + extra; });
+        tableW = colWidths.reduce(function (a, b) { return a + b; }, 0);
+      }
+
+      var W = tableW + padX * 2;
+      var H = padY + titleBlockH + headerH + data.rows.length * rowH + footerH + padY;
+
+      var canvas = document.createElement('canvas');
+      canvas.width = W * dpr;
+      canvas.height = H * dpr;
+      var ctx = canvas.getContext('2d');
+      ctx.scale(dpr, dpr);
+
+      // Background + top teal accent bar
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = '#0d9488';
+      ctx.fillRect(0, 0, W, 6);
+
+      // Title + subtitle
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '700 20px Georgia, "Times New Roman", serif';
+      ctx.textBaseline = 'top';
+      ctx.textAlign = 'left';
+      ctx.fillText(title, padX, padY);
+
+      ctx.fillStyle = '#475569';
+      ctx.font = '500 12px Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      ctx.fillText('TSX Peer Comparison · As of ' + asOf + ' · CAD', padX, padY + 28);
+
+      var y = padY + titleBlockH;
+
+      // Dark header
+      ctx.fillStyle = '#0f172a';
+      ctx.fillRect(padX, y, tableW, headerH);
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '600 11px Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      ctx.textBaseline = 'middle';
+      var x = padX;
+      data.headers.forEach(function (h, ci) {
+        var align = data.aligns[ci] === 'right' ? 'right' : 'left';
+        ctx.textAlign = align;
+        var tx = align === 'right' ? x + colWidths[ci] - cellPadX : x + cellPadX;
+        ctx.fillText(h.toUpperCase(), tx, y + headerH / 2);
+        x += colWidths[ci];
+      });
+      y += headerH;
+
+      // Body rows
+      data.rows.forEach(function (r, ri) {
+        var isAvg = /^average$/i.test(r[0] || '');
+        ctx.fillStyle = isAvg ? '#eef2f6' : ri % 2 === 1 ? '#f8fafc' : '#ffffff';
+        ctx.fillRect(padX, y, tableW, rowH);
+
+        ctx.strokeStyle = isAvg ? '#cbd5e1' : '#e2e8f0';
+        ctx.lineWidth = isAvg ? 1.5 : 1;
+        ctx.beginPath();
+        ctx.moveTo(padX, y);
+        ctx.lineTo(padX + tableW, y);
+        ctx.stroke();
+
+        ctx.fillStyle = '#0f172a';
+        ctx.font = (isAvg ? '600' : '500') + ' 13px Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+        var rx = padX;
+        r.forEach(function (cell, ci) {
+          var align = data.aligns[ci] === 'right' ? 'right' : 'left';
+          ctx.textAlign = align;
+          var tx = align === 'right' ? rx + colWidths[ci] - cellPadX : rx + cellPadX;
+          ctx.fillText(cell, tx, y + rowH / 2);
+          rx += colWidths[ci];
+        });
+        y += rowH;
+      });
+
+      // Outer table border
+      ctx.strokeStyle = '#e2e8f0';
+      ctx.lineWidth = 1;
+      ctx.strokeRect(padX, padY + titleBlockH, tableW, headerH + data.rows.length * rowH);
+
+      // Footer attribution
+      ctx.fillStyle = '#64748b';
+      ctx.font = '600 11px Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('Data by StockSummarizer · stocksummarizer.com', padX, y + footerH / 2 + 4);
+      ctx.textAlign = 'right';
+      ctx.font = '400 11px Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      ctx.fillText('Educational only — not financial advice', padX + tableW, y + footerH / 2 + 4);
+
+      var link = document.createElement('a');
+      link.download = slug + '-stocksummarizer.png';
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    }
+
+    document.querySelectorAll('[data-peer-table-section]').forEach(function (section) {
+      section.querySelectorAll('[data-copy-table]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-copy-table');
+          var data = readTable(section);
+          if (!data) return;
+          var title = section.getAttribute('data-table-title') || '';
+          var out = '';
+          if (mode === 'md') {
+            var sep = data.aligns.map(function (a) { return a === 'right' ? '--:' : ':--'; });
+            out = [
+              '| ' + data.headers.join(' | ') + ' |',
+              '| ' + sep.join(' | ') + ' |',
+            ].concat(data.rows.map(function (r) { return '| ' + r.join(' | ') + ' |'; })).join('\n') +
+              '\n\n*Source: [StockSummarizer](' + window.location.href + ')*';
+          } else {
+            out = [data.headers.join('\t')]
+              .concat(data.rows.map(function (r) { return r.join('\t'); }))
+              .join('\n');
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(out).then(function () {
+              flash(btn, mode === 'md' ? 'Markdown copied!' : 'Copied for Sheets!');
+            });
+          } else {
+            flash(btn, 'Copied!');
+          }
+        });
+      });
+
+      var pngBtn = section.querySelector('[data-download-png]');
+      if (pngBtn) {
+        pngBtn.addEventListener('click', function () {
+          renderTablePng(section);
+          flash(pngBtn, 'PNG downloaded!');
+        });
+      }
+    });
+  })();
+</script>

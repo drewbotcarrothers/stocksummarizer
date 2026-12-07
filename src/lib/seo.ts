@@ -212,6 +212,14 @@ export function websiteLd() {
     description:
       'Clear, structured TSX stock summaries, sector snapshots, peer tables, and daily market wraps for Canadian DIY investors.',
     publisher: { '@id': `${SITE}/#organization` },
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: {
+        '@type': 'EntryPoint',
+        urlTemplate: `${SITE}/summaries/?q={search_term_string}`,
+      },
+      'query-input': 'required name=search_term_string',
+    },
   };
 }
 

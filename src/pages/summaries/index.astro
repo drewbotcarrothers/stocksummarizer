@@ -9,6 +9,7 @@ import { breadcrumbLd, collectionPageLd } from '../../lib/seo';
 const briefs = (await getCollection('briefs', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
+const sectors = Array.from(new Set(briefs.map((b) => b.data.sector))).sort((a, b) => a.localeCompare(b));
 const description =
   'Free single-stock TSX briefs: what happened, why it matters, bull case, bear case, peer valuation tables, and what to watch next.';
 const collectionLd = collectionPageLd({
@@ -31,13 +32,131 @@ const collectionLd = collectionPageLd({
     <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Content pillar</p>
     <h1 class="mt-2 font-display text-4xl font-bold">Stock Summaries</h1>
     <p class="mt-3 max-w-2xl text-ink-muted">
-      Structured briefs for DIY investors. Same sections every time so you know what you’ll get — and nothing here is paywalled.
+      Structured TSX briefs for Canadian DIY investors. Same sections every time so you know what you’ll get — and nothing here is paywalled.
     </p>
+
+    <div class="mt-6 rounded-xl border border-border bg-surface-soft p-4">
+      <div class="grid gap-3 md:grid-cols-12">
+        <div class="md:col-span-6">
+          <label for="summaries-search" class="sr-only">Search by ticker, company, or topic</label>
+          <input
+            id="summaries-search"
+            type="search"
+            placeholder="Filter by ticker (NA, BMO, TD, ENB), company, or keyword…"
+            autocomplete="off"
+            class="w-full rounded-lg border border-border bg-surface px-3.5 py-2 text-sm text-ink placeholder:text-ink-muted focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+          />
+        </div>
+        <div class="md:col-span-3">
+          <label for="summaries-sector" class="sr-only">Filter by sector</label>
+          <select
+            id="summaries-sector"
+            class="w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+          >
+            <option value="">All sectors ({sectors.length})</option>
+            {sectors.map((s) => <option value={s}>{s}</option>)}
+          </select>
+        </div>
+        <div class="md:col-span-3">
+          <label for="summaries-sort" class="sr-only">Sort summaries</label>
+          <select
+            id="summaries-sort"
+            class="w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+          >
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="ticker">Ticker (A–Z)</option>
+            <option value="company">Company (A–Z)</option>
+          </select>
+        </div>
+      </div>
+      <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted">
+        <span id="summaries-count">Showing {briefs.length} of {briefs.length} stock summaries</span>
+        <button id="summaries-reset" type="button" class="hidden cursor-pointer font-semibold text-accent-dark hover:underline">
+          Clear filters
+        </button>
+      </div>
+    </div>
 
     <AdSlot size="leaderboard" />
 
-    <div class="mt-2 grid gap-5 md:grid-cols-2">
-      {briefs.map((brief) => <BriefCard brief={brief} />)}
+    <div id="summaries-grid" class="mt-4 grid gap-5 md:grid-cols-2">
+      {briefs.map((brief) => (
+        <div
+          class="summary-item"
+          data-ticker={brief.data.ticker.toLowerCase()}
+          data-company={brief.data.company.toLowerCase()}
+          data-sector={brief.data.sector}
+          data-date={brief.data.pubDate.toISOString()}
+          data-text={`${brief.data.ticker} ${brief.data.company} ${brief.data.sector} ${brief.data.title} ${brief.data.description}`.toLowerCase()}
+        >
+          <BriefCard brief={brief} />
+        </div>
+      ))}
     </div>
+    <p id="summaries-empty" class="mt-8 hidden rounded-xl border border-dashed border-border bg-surface-soft p-8 text-center text-sm text-ink-muted">
+      No stock summaries match your filter. Try clearing filters or searching another TSX ticker.
+    </p>
   </div>
 </Layout>
+
+<script is:inline>
+  (function () {
+    var search = document.getElementById('summaries-search');
+    var sectorSel = document.getElementById('summaries-sector');
+    var sortSel = document.getElementById('summaries-sort');
+    var grid = document.getElementById('summaries-grid');
+    var countEl = document.getElementById('summaries-count');
+    var resetBtn = document.getElementById('summaries-reset');
+    var emptyEl = document.getElementById('summaries-empty');
+    if (!search || !sectorSel || !sortSel || !grid) return;
+
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.summary-item'));
+    var total = cards.length;
+
+    // Initialize from ?q= and ?sector= query parameters (supports WebSite SearchAction)
+    var params = new URLSearchParams(window.location.search);
+    if (params.get('q')) search.value = params.get('q');
+    if (params.get('sector')) sectorSel.value = params.get('sector');
+
+    function apply() {
+      var q = search.value.trim().toLowerCase();
+      var sec = sectorSel.value;
+      var sort = sortSel.value;
+
+      cards.sort(function (a, b) {
+        if (sort === 'oldest') return (a.dataset.date || '').localeCompare(b.dataset.date || '');
+        if (sort === 'ticker') return (a.dataset.ticker || '').localeCompare(b.dataset.ticker || '');
+        if (sort === 'company') return (a.dataset.company || '').localeCompare(b.dataset.company || '');
+        return (b.dataset.date || '').localeCompare(a.dataset.date || '');
+      });
+
+      var shown = 0;
+      cards.forEach(function (el) {
+        var matchSec = !sec || el.dataset.sector === sec;
+        var matchQ = !q || (el.dataset.text || '').includes(q);
+        var ok = matchSec && matchQ;
+        el.classList.toggle('hidden', !ok);
+        if (ok) shown++;
+        grid.appendChild(el);
+      });
+
+      if (countEl) countEl.textContent = 'Showing ' + shown + ' of ' + total + ' stock summaries';
+      if (emptyEl) emptyEl.classList.toggle('hidden', shown > 0);
+      if (resetBtn) resetBtn.classList.toggle('hidden', !q && !sec && sort === 'newest');
+    }
+
+    search.addEventListener('input', apply);
+    sectorSel.addEventListener('change', apply);
+    sortSel.addEventListener('change', apply);
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        search.value = '';
+        sectorSel.value = '';
+        sortSel.value = 'newest';
+        apply();
+      });
+    }
+    apply();
+  })();
+</script>

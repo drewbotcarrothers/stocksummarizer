@@ -30,8 +30,10 @@ export const GET: APIRoute = async () => {
     `- [Investing Literacy](${SITE}/investing/): Evergreen Canadian DIY guides across ${INVESTING_CATEGORIES.length} topic hubs`,
     '',
     '## Free Datasets & Embeddable Peer Tables',
+    `- [TSX Data & Free Datasets Hub](${SITE}/data/): Central directory of CSV datasets, weekly peer tables, PDF checklist, and RSS feeds`,
     `- [Q3 2026 TSX Earnings Season Dataset](${SITE}/data/q3-2026-earnings/): Structured summary table of TSX Q3 2026 earnings coverage with beat/miss verdicts and stock reactions`,
     `- [Q3 2026 TSX Earnings CSV Download](${SITE}/data/q3-2026-earnings.csv): Direct UTF-8 CSV download`,
+    `- [The Canadian Bank & Dividend Earnings Checklist (Free PDF)](${SITE}/ebooks/#bank-checklist): 2-page printable Big Six & TSX dividend earnings framework`,
     ...sortedSectors.map(
       (s) =>
         `- [${s.data.sector} Peer Comparison Tables](${SITE}/peer-tables/${s.id}/): Overview, performance, valuation, dividend, and analyst-target tables (close ${iso(s.data.screenerCloseDate ?? s.data.screenerDate)})`,

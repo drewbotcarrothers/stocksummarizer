@@ -71,24 +71,91 @@ const collectionLd = collectionPageLd({
     </ul>
 
     {posts.length > 0 && (
-      <section class="mt-14">
-        <h2 class="font-display text-2xl font-bold text-ink">All literacy guides</h2>
-        <ul class="mt-4 divide-y divide-border rounded-xl border border-border bg-surface">
+      <section class="mt-14" aria-labelledby="all-guides-heading">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <h2 id="all-guides-heading" class="font-display text-2xl font-bold text-ink">All literacy guides</h2>
+          <span id="inv-count" class="text-xs font-medium text-ink-muted">Showing {posts.length} of {posts.length} guides</span>
+        </div>
+
+        <div class="mt-4 rounded-xl border border-border bg-surface-soft p-4">
+          <div class="grid gap-3 md:grid-cols-12">
+            <div class="md:col-span-5">
+              <label for="inv-search" class="sr-only">Search investing guides</label>
+              <input
+                id="inv-search"
+                type="search"
+                placeholder="Search guides (P/E, TFSA, dividend yield, REIT, banks…)"
+                autocomplete="off"
+                class="w-full rounded-lg border border-border bg-surface px-3.5 py-2 text-sm text-ink placeholder:text-ink-muted focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+              />
+            </div>
+            <div class="md:col-span-3">
+              <label for="inv-cat" class="sr-only">Filter by category</label>
+              <select
+                id="inv-cat"
+                class="w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+              >
+                <option value="">All categories ({INVESTING_CATEGORIES.length})</option>
+                {INVESTING_CATEGORIES.map((c) => <option value={c.slug}>{c.name}</option>)}
+              </select>
+            </div>
+            <div class="md:col-span-2">
+              <label for="inv-role" class="sr-only">Filter by role</label>
+              <select
+                id="inv-role"
+                class="w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+              >
+                <option value="">All types</option>
+                <option value="Hub">Hubs only</option>
+                <option value="Spoke">Spokes only</option>
+              </select>
+            </div>
+            <div class="md:col-span-2">
+              <label for="inv-sort" class="sr-only">Sort guides</label>
+              <select
+                id="inv-sort"
+                class="w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+              >
+                <option value="newest">Newest</option>
+                <option value="alpha">A–Z</option>
+              </select>
+            </div>
+          </div>
+          <div class="mt-2.5 flex justify-end">
+            <button id="inv-reset" type="button" class="hidden cursor-pointer text-xs font-semibold text-accent-dark hover:underline">
+              Clear filters
+            </button>
+          </div>
+        </div>
+
+        <ul id="inv-list" class="mt-4 divide-y divide-border rounded-xl border border-border bg-surface">
           {posts.map((p) => {
             const { category, slug } = splitInvestingId(p.id);
             return (
-              <li>
+              <li
+                class="inv-item"
+                data-cat={category}
+                data-role={p.data.role}
+                data-title={p.data.title.toLowerCase()}
+                data-date={p.data.pubDate.toISOString()}
+                data-text={`${p.data.title} ${p.data.description} ${category}`.toLowerCase()}
+              >
                 <a
                   href={`/investing/${category}/${slug}/`}
                   class="flex flex-col gap-1 px-5 py-4 no-underline hover:bg-surface-soft sm:flex-row sm:items-center sm:justify-between"
                 >
                   <span class="font-medium text-ink">{p.data.title}</span>
-                  <span class="text-xs font-medium uppercase tracking-wide text-ink-muted">{category}</span>
+                  <span class="shrink-0 text-xs font-medium uppercase tracking-wide text-ink-muted">
+                    {p.data.role === 'Hub' ? 'Hub · ' : ''}{category}
+                  </span>
                 </a>
               </li>
             );
           })}
         </ul>
+        <p id="inv-empty" class="mt-4 hidden rounded-xl border border-dashed border-border bg-surface-soft p-8 text-center text-sm text-ink-muted">
+          No investing guides match that filter.
+        </p>
       </section>
     )}
 
@@ -97,3 +164,62 @@ const collectionLd = collectionPageLd({
     </p>
   </div>
 </Layout>
+
+<script is:inline>
+  (function () {
+    var search = document.getElementById('inv-search');
+    var catSel = document.getElementById('inv-cat');
+    var roleSel = document.getElementById('inv-role');
+    var sortSel = document.getElementById('inv-sort');
+    var list = document.getElementById('inv-list');
+    var countEl = document.getElementById('inv-count');
+    var resetBtn = document.getElementById('inv-reset');
+    var emptyEl = document.getElementById('inv-empty');
+    if (!search || !catSel || !roleSel || !sortSel || !list) return;
+
+    var items = Array.prototype.slice.call(list.querySelectorAll('.inv-item'));
+    var total = items.length;
+    var params = new URLSearchParams(window.location.search);
+    if (params.get('q')) search.value = params.get('q');
+    if (params.get('category')) catSel.value = params.get('category');
+
+    function apply() {
+      var q = search.value.trim().toLowerCase();
+      var cat = catSel.value;
+      var role = roleSel.value;
+      var sort = sortSel.value;
+
+      items.sort(function (a, b) {
+        if (sort === 'alpha') return (a.dataset.title || '').localeCompare(b.dataset.title || '');
+        return (b.dataset.date || '').localeCompare(a.dataset.date || '');
+      });
+
+      var shown = 0;
+      items.forEach(function (el) {
+        var ok = (!cat || el.dataset.cat === cat) && (!role || el.dataset.role === role) && (!q || (el.dataset.text || '').includes(q));
+        el.classList.toggle('hidden', !ok);
+        if (ok) shown++;
+        list.appendChild(el);
+      });
+
+      if (countEl) countEl.textContent = 'Showing ' + shown + ' of ' + total + ' guides';
+      if (emptyEl) emptyEl.classList.toggle('hidden', shown > 0);
+      if (resetBtn) resetBtn.classList.toggle('hidden', !q && !cat && !role && sort === 'newest');
+    }
+
+    search.addEventListener('input', apply);
+    catSel.addEventListener('change', apply);
+    roleSel.addEventListener('change', apply);
+    sortSel.addEventListener('change', apply);
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        search.value = '';
+        catSel.value = '';
+        roleSel.value = '';
+        sortSel.value = 'newest';
+        apply();
+      });
+    }
+    apply();
+  })();
+</script>

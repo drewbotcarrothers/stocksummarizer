@@ -73,19 +73,19 @@
 ## 3. P1 — UX, Navigation & Owned Retention Loops (Days 7–21)
 
 ### 3.1 Surface Your Best Linkable Assets in Navigation
-- [ ] **Add `Peer Tables` (`/peer-tables/`) and `Data` (`/data/`) to primary header and footer navigation.** These are your most differentiated, bookmarkable, and link-worthy pages.
+- [x] **Add `Peer Tables` (`/peer-tables/`) and `Data` (`/data/`) to primary header and footer navigation.** These are your most differentiated, bookmarkable, and link-worthy pages.
 
 ### 3.2 Instant Global Ticker & Content Search
-- [ ] **Add a header search bar + `Cmd+K` modal** powered by **Pagefind** (zero-backend static search built right into Astro build) or a lightweight static JSON index (`tickers.json` + guides).
-- [ ] **Add search, ticker lookup, sector filter, and sort controls** on `/summaries/` and `/investing/`.
+- [x] **Add a header search bar + `Cmd+K` modal** powered by **Pagefind** (zero-backend static search built right into Astro build) or a lightweight static JSON index (`tickers.json` + guides).
+- [x] **Add search, ticker lookup, sector filter, and sort controls** on `/summaries/` and `/investing/`.
 
 ### 3.3 Email Capture & Newsletter Automation (Stop Leaking 95% of Visitors)
-- [ ] **Launch a Daily or Weekly Brief Newsletter** (repurposing the `/market-wrap/` you already write):
+- [x] **Launch a Daily or Weekly Brief Newsletter** (repurposing the `/market-wrap/` you already write):
   - Pitch: *"The 3-Minute TSX Close & Earnings Brief — free every weekday at 4:30 PM ET."*
   - Placements: Homepage hero/below-fold bar, inline mid-article box on stock summaries, end of every Market Wrap, and sticky/footer card.
-- [ ] **Replace `"Coming soon"` dead ends on `/ebooks/`:**
+- [x] **Replace `"Coming soon"` dead ends on `/ebooks/`:**
   - Ship 1 focused PDF lead magnet immediately (e.g., *"The Canadian Bank & Dividend Earnings Checklist"*) behind an email capture form, plus waitlist forms for upcoming guides.
-- [ ] **Add frictionless share buttons** (Copy Link, Share on X with `$TICKER` cashtag prefilled, Reddit share) and one-click **"Copy Table / Download PNG"** on peer tables.
+- [x] **Add frictionless share buttons** (Copy Link, Share on X with `$TICKER` cashtag prefilled, Reddit share) and one-click **"Copy Table / Download PNG"** on peer tables.
 
 ---
 
@@ -170,11 +170,11 @@ Currently, off-site mentions are near zero outside your YouTube channel (`@stock
 ## 7. 30 / 60 / 90-Day Execution Roadmap
 
 ### Days 1–30: Fix Leaks, Trust Signals & Retention
-- [ ] Fix title/meta lengths, JSON-LD truncation, missing hub schemas, homepage `og:image`, and `max-image-preview:large`.
-- [ ] Fix build-time `dateModified`, `/sectors/banks/` stale text, `"thebanks"` typo, and broken homepage `<img>` tags.
-- [ ] Add `/rss.xml`, `/llms.txt`, custom `404.astro`, and add `/peer-tables/` + `/data/` to primary nav.
-- [ ] Move sister-site network links out of global footer; upgrade `/author/andrew/` and `/about/` E-E-A-T.
-- [ ] Ship global ticker search (`Pagefind`), newsletter signup across site, and 1 live PDF lead magnet on `/ebooks/`.
+- [x] Fix title/meta lengths, JSON-LD truncation, missing hub schemas, homepage `og:image`, and `max-image-preview:large`.
+- [x] Fix build-time `dateModified`, `/sectors/banks/` stale text, `"thebanks"` typo, and broken homepage `<img>` tags.
+- [x] Add `/rss.xml`, `/llms.txt`, custom `404.astro`, and add `/peer-tables/` + `/data/` to primary nav.
+- [x] Move sister-site network links out of global footer; upgrade `/author/andrew/` and `/about/` E-E-A-T.
+- [x] Ship global ticker search (`Pagefind` / `/search-index.json`), newsletter signup across site, and 1 live PDF lead magnet on `/ebooks/`.
 
 ### Days 31–60: Unlock Programmatic TSX Wedge & Distribution
 - [ ] Launch `/stocks/tsx/[ticker]/` canonical hubs for the top 300 liquid TSX companies from your screener CSV.

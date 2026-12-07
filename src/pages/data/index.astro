@@ -1,0 +1,169 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import { extractPeerTables } from '../../lib/peer-tables';
+import { DATASET_AS_OF, DATASET_CSV, DATASET_PATH, getEarningsRows } from '../../lib/earnings-q3-2026';
+import { breadcrumbLd, collectionPageLd, fmtLong } from '../../lib/seo';
+
+const [sectorsRaw, earningsRows] = await Promise.all([
+  getCollection('sectors', ({ data }) => !data.draft),
+  getEarningsRows(),
+]);
+
+const sectors = sectorsRaw
+  .map((s) => ({ s, tables: extractPeerTables(s.body ?? '') }))
+  .filter((x) => x.tables.length > 0)
+  .sort((a, b) => a.s.data.sector.localeCompare(b.s.data.sector));
+
+const description =
+  'Free TSX datasets, CSV downloads, and weekly embeddable peer comparison tables across 12 Canadian stock sectors — built from SEDAR+ filings and screener merges.';
+
+const collectionLd = collectionPageLd({
+  name: 'TSX Data, Free CSV Datasets & Peer Tables',
+  description,
+  url: '/data/',
+  order: 'unordered',
+  items: [
+    { name: 'Q3 2026 TSX Earnings Season Dataset (CSV)', url: DATASET_PATH },
+    { name: 'All TSX Peer Comparison Tables', url: '/peer-tables/' },
+    ...sectors.map(({ s }) => ({
+      name: `${s.data.sector} Peer Comparison Tables (TSX)`,
+      url: `/peer-tables/${s.id}/`,
+    })),
+  ],
+});
+---
+
+<Layout
+  title="TSX Data, Free CSVs & Peer Tables"
+  description={description}
+  canonicalPath="/data/"
+>
+  <JsonLd slot="head" data={[collectionLd, breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Data', url: '/data/' }])]} />
+
+  <div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+    <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Open TSX Research Data</p>
+    <h1 class="mt-2 font-display text-4xl font-bold leading-tight">TSX Data, Free CSVs &amp; Peer Tables</h1>
+    <p class="mt-3 max-w-3xl text-lg text-ink-muted">
+      Every structured dataset and weekly sector peer table published by StockSummarizer — free to download, quote,
+      or embed with a link back to StockSummarizer.
+    </p>
+
+    <section class="mt-10" aria-labelledby="featured-datasets-heading">
+      <h2 id="featured-datasets-heading" class="font-display text-2xl font-semibold">Featured CSV datasets &amp; downloads</h2>
+      <div class="mt-4 grid gap-5 md:grid-cols-2">
+        <article class="flex flex-col rounded-2xl border border-accent/30 bg-surface p-6 shadow-sm">
+          <div class="flex items-center justify-between gap-2 text-xs font-semibold uppercase tracking-wide text-accent-dark">
+            <span>Structured CSV Dataset</span>
+            <span class="text-ink-muted">{earningsRows.length} TSX companies</span>
+          </div>
+          <h3 class="mt-2 font-display text-xl font-semibold text-ink">
+            <a href={DATASET_PATH} class="text-ink no-underline hover:text-accent-dark">
+              Q3 2026 TSX Earnings Season Summary
+            </a>
+          </h3>
+          <p class="mt-2 flex-1 text-sm leading-6 text-ink-muted">
+            One row per TSX issuer we covered between October 22 and November 26, 2026: headline results, beat/miss verdict,
+            earnings-day stock reaction, and summary link. As of {fmtLong(DATASET_AS_OF)}.
+          </p>
+          <div class="mt-5 flex flex-wrap gap-3">
+            <a
+              href={DATASET_PATH}
+              class="inline-flex rounded-md bg-accent px-4 py-2 text-sm font-semibold text-white no-underline hover:bg-accent-dark"
+            >
+              Explore interactive table
+            </a>
+            <a
+              href={DATASET_CSV}
+              download
+              class="inline-flex rounded-md border border-border bg-surface-soft px-4 py-2 text-sm font-semibold text-ink no-underline hover:border-accent/50"
+            >
+              Download CSV
+            </a>
+          </div>
+        </article>
+
+        <article class="flex flex-col rounded-2xl border border-border bg-surface p-6 shadow-sm">
+          <div class="flex items-center justify-between gap-2 text-xs font-semibold uppercase tracking-wide text-accent-dark">
+            <span>Free PDF Playbook</span>
+            <span class="text-ink-muted">2 pages · Printable</span>
+          </div>
+          <h3 class="mt-2 font-display text-xl font-semibold text-ink">
+            <a href="/ebooks/#bank-checklist" class="text-ink no-underline hover:text-accent-dark">
+              The Canadian Bank &amp; Dividend Earnings Checklist
+            </a>
+          </h3>
+          <p class="mt-2 flex-1 text-sm leading-6 text-ink-muted">
+            A 10-point earnings-day worksheet plus our Big Six + EQB valuation and dividend benchmark table
+            (PCL ratios, CET1, P/B vs ROE, payout guardrails, and Canadian account-location checks).
+          </p>
+          <div class="mt-5">
+            <a
+              href="/ebooks/#bank-checklist"
+              class="inline-flex rounded-md border border-accent bg-accent-soft/60 px-4 py-2 text-sm font-semibold text-accent-dark no-underline hover:bg-accent-soft"
+            >
+              Get the free PDF →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="mt-12" aria-labelledby="sector-tables-heading">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 id="sector-tables-heading" class="font-display text-2xl font-semibold">Weekly TSX peer comparison tables</h2>
+          <p class="mt-1 text-sm text-ink-muted">
+            {sectors.length} sectors × 5 tables each (overview, returns, valuation, dividends, analyst targets) — with copy, PNG export, and iframe embed code.
+          </p>
+        </div>
+        <a href="/peer-tables/" class="text-sm font-semibold text-accent-dark no-underline hover:underline">
+          Open Peer Tables index →
+        </a>
+      </div>
+      <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {sectors.map(({ s, tables }) => (
+          <li class="rounded-xl border border-border bg-surface p-4 transition hover:border-accent/40 hover:shadow-sm">
+            <a href={`/peer-tables/${s.id}/`} class="block font-semibold text-ink no-underline hover:text-accent-dark">
+              {s.data.sector}
+            </a>
+            <p class="mt-1 text-xs text-ink-muted">
+              {tables.length} tables · {fmtLong(s.data.screenerCloseDate ?? s.data.screenerDate)} close
+            </p>
+            <div class="mt-2.5 flex gap-3 text-xs font-medium">
+              <a href={`/peer-tables/${s.id}/`}>Peer tables</a>
+              <span class="text-border" aria-hidden="true">·</span>
+              <a href={`/sectors/${s.id}/`}>Deep dive</a>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="mt-12 rounded-2xl border border-border bg-surface-soft p-6" aria-labelledby="feeds-heading">
+      <h2 id="feeds-heading" class="font-display text-xl font-semibold">Machine-readable feeds &amp; methodology</h2>
+      <p class="mt-2 text-sm leading-6 text-ink-muted">
+        Automate alerts or cite StockSummarizer cleanly using our structured feeds and documented data pipeline:
+      </p>
+      <ul class="mt-4 grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-4">
+        <li><a href="/rss.xml" class="font-semibold">Combined RSS Feed</a><span class="block text-xs text-ink-muted">/rss.xml</span></li>
+        <li><a href="/summaries/rss.xml" class="font-semibold">Stock Summaries RSS</a><span class="block text-xs text-ink-muted">/summaries/rss.xml</span></li>
+        <li><a href="/market-wrap/rss.xml" class="font-semibold">Market Wrap RSS</a><span class="block text-xs text-ink-muted">/market-wrap/rss.xml</span></li>
+        <li><a href="/llms.txt" class="font-semibold">AI Index (llms.txt)</a><span class="block text-xs text-ink-muted">/llms.txt</span></li>
+      </ul>
+      <p class="mt-4 text-xs text-ink-muted">
+        See how we collect and verify TSX screener snapshots, MarketBeat consensus targets, and SEDAR+ filings in our{' '}
+        <a href="/about/#editorial-methodology">Editorial &amp; Data Methodology</a>.
+      </p>
+    </section>
+
+    <NewsletterSignup
+      variant="inline"
+      source="data-hub"
+      heading="Get weekly TSX peer-table refreshes & daily close wraps"
+      subheading="One concise email at 4:30 PM ET with S&P/TSX close movers, new earnings briefs, and updated sector valuation tables."
+    />
+  </div>
+</Layout>

@@ -7,6 +7,7 @@ import AdSlot from '../components/AdSlot.astro';
 import AffiliateCTA from '../components/AffiliateCTA.astro';
 import EbookCard from '../components/EbookCard.astro';
 import JsonLd from '../components/JsonLd.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
 import { organizationLd, websiteLd } from '../lib/seo';
 
 const briefs = (await getCollection('briefs', ({ data }) => !data.draft)).sort(
@@ -50,16 +51,24 @@ const fmtDate = (d: Date) =>
           Browse stock summaries
         </a>
         <a
-          href="/about/"
+          href="/peer-tables/"
           class="inline-flex rounded-md border border-border bg-surface px-5 py-3 text-sm font-semibold text-ink no-underline hover:border-accent/40"
         >
-          How we work
+          TSX peer tables
         </a>
+        <button
+          type="button"
+          data-ss-open-search
+          class="inline-flex cursor-pointer items-center gap-2 rounded-md border border-border bg-surface px-4 py-3 text-sm font-semibold text-ink-muted hover:border-accent/40 hover:text-ink"
+        >
+          Search tickers <kbd class="rounded border border-border bg-surface-soft px-1.5 py-0.5 font-mono text-[11px]">⌘K</kbd>
+        </button>
       </div>
     </div>
   </section>
 
   <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <NewsletterSignup variant="banner" source="homepage" />
     <AdSlot size="leaderboard" />
 
     {latestWrap && (
@@ -214,14 +223,18 @@ const fmtDate = (d: Date) =>
       </div>
       <div class="mt-6 grid gap-5 md:grid-cols-2">
         <EbookCard
-          title="How to Read an Earnings Release"
-          description="A practical checklist for DIY investors: revenue vs. profit, guidance, footnotes, and the three numbers that usually matter most."
-          priceLabel="Guide · TBD"
+          title="The Canadian Bank & Dividend Earnings Checklist"
+          description="A 2-page printable earnings-day framework: PCLs, CET1, ROE vs P/B, NIM, Big Six + EQB valuation benchmark, and a 10-point TSX dividend checklist."
+          status="available"
+          priceLabel="Free PDF · 2 pages"
+          href="/ebooks/#bank-checklist"
+          ctaLabel="Unlock free PDF →"
         />
         <EbookCard
           title="Bull / Bear / Watch — A Briefing Framework"
-          description="Use our brief structure on any stock: separate facts from narrative, map risks, and write your own watchlist notes."
-          priceLabel="Playbook · TBD"
+          description="Use our brief structure on any TSX stock: separate facts from narrative, map risks, and write watchlist notes you’ll actually use."
+          priceLabel="Playbook · Waitlist"
+          waitlistKey="bull-bear-watch"
         />
       </div>
     </section>

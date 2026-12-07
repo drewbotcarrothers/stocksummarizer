@@ -1,0 +1,70 @@
+---
+import { SITE } from '../lib/seo';
+
+interface Props {
+  title: string;
+  path: string;
+  ticker?: string;
+  label?: string;
+}
+
+const { title, path, ticker, label = 'Share' } = Astro.props;
+const fullUrl = new URL(path, SITE).toString();
+const cashtag = ticker ? `$${ticker.toUpperCase().replace(/\.TO$/i, '')}.TO ` : '#TSX ';
+const xText = `${cashtag}${title} via @stocksummarizer`;
+const xHref = `https://x.com/intent/tweet?text=${encodeURIComponent(xText)}&url=${encodeURIComponent(fullUrl)}`;
+const redditHref = `https://www.reddit.com/submit?url=${encodeURIComponent(fullUrl)}&title=${encodeURIComponent(title)}`;
+---
+
+<div class="mt-5 flex flex-wrap items-center gap-2 text-xs" aria-label="Share this page">
+  <span class="font-semibold uppercase tracking-wide text-ink-muted">{label}:</span>
+  <button
+    type="button"
+    data-ss-copy-url={fullUrl}
+    class="inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-border bg-surface px-2.5 py-1.5 font-medium text-ink transition hover:border-accent/50 hover:text-accent-dark"
+  >
+    <span data-ss-copy-label>Copy link</span>
+  </button>
+  <a
+    href={xHref}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="inline-flex items-center gap-1.5 rounded-md border border-border bg-surface px-2.5 py-1.5 font-medium text-ink no-underline transition hover:border-accent/50 hover:text-accent-dark"
+  >
+    Share on X {ticker ? `($${ticker.toUpperCase().replace(/\.TO$/i, '')}.TO)` : ''}
+  </a>
+  <a
+    href={redditHref}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="inline-flex items-center gap-1.5 rounded-md border border-border bg-surface px-2.5 py-1.5 font-medium text-ink no-underline transition hover:border-accent/50 hover:text-accent-dark"
+  >
+    Share on Reddit
+  </a>
+</div>
+
+<script is:inline>
+  (function () {
+    if (window.__ssShareBound) return;
+    window.__ssShareBound = true;
+    document.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest('[data-ss-copy-url]') : null;
+      if (!btn) return;
+      var url = btn.getAttribute('data-ss-copy-url');
+      var label = btn.querySelector('[data-ss-copy-label]');
+      if (!url) return;
+      var onCopied = function () {
+        if (label) {
+          var prev = label.textContent;
+          label.textContent = 'Copied!';
+          setTimeout(function () { label.textContent = prev || 'Copy link'; }, 1800);
+        }
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(onCopied).catch(onCopied);
+      } else {
+        onCopied();
+      }
+    });
+  })();
+</script>

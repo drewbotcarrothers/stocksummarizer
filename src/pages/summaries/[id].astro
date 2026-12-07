@@ -10,6 +10,8 @@ import Layout from '../../layouts/Layout.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import AffiliateCTA from '../../components/AffiliateCTA.astro';
 import FeaturedImage from '../../components/FeaturedImage.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import ShareBar from '../../components/ShareBar.astro';
 import { FEATURED_W, FEATURED_H } from '../../lib/featured-image';
 
 export async function getStaticPaths() {
@@ -72,6 +74,7 @@ const schemaHeadline = brief.data.seoTitle ?? brief.data.title;
       <h1 class="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">{brief.data.title}</h1>
       <p class="mt-3 text-lg text-ink-muted">{brief.data.description}</p>
       <Byline published={dates.published} updated={dates.updated} />
+      <ShareBar title={metaTitle} path={url} ticker={brief.data.ticker} />
       {brief.data.image && (
         <figure class="mt-6 overflow-hidden rounded-xl border border-border bg-surface-soft shadow-sm">
           <FeaturedImage
@@ -112,6 +115,13 @@ const schemaHeadline = brief.data.seoTitle ?? brief.data.title;
     <div class="prose-brief">
       <Content />
     </div>
+
+    <NewsletterSignup
+      variant="inline"
+      source={`summary-${brief.data.ticker.toLowerCase()}`}
+      heading={`Follow ${brief.data.company} (${brief.data.ticker}) & TSX earnings in 3 minutes a day`}
+      subheading="Get the free weekday 4:30 PM ET TSX Close & Earnings Brief — new stock summaries, sector peer tables, and market movers."
+    />
 
     <AffiliateCTA
       title="Research tools that fit DIY investors"
