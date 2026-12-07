@@ -1,10 +1,14 @@
 ---
 title: "Canadian software and tech stocks: the one-month rebound, Celestica’s quarter, valuation and targets"
-description: "Shopify, Thomson Reuters, Constellation, Celestica, CGI, Descartes, OpenText, Topicus and Kinaxis on the November 20, 2026 close: returns, multiples and which targets are CAD."
+description: "Shopify, Thomson Reuters, Constellation, Celestica, CGI, Descartes, OpenText, Topicus and Kinaxis on the November 30, 2026 close: returns, multiples and which targets are CAD."
 sector: "Software & tech"
 thesis: "Canadian tech recovered with the AI bounce — the median fresh row rose about 4.3% between the November 20 and November 30 closes, against about +5.3% for the TSX — but the one-month median is still about −3.6% and the one-year median about −9%; Celestica led the week, OpenText and Kinaxis trade above their December 1 consensus, and Shopify is still missing from the newest export."
+pubDate: 2026-10-27
 updatedDate: 2026-12-01
 screenerDate: 2026-12-01
+screenerCloseDate: 2026-11-30
+screenerFile: "tsx-2026-12-01.csv"
+screenerRows: 2605
 image: "/images/sectors/software-tech.jpg"
 imageAlt: "The former Southam Press Building on Duncan Street in Toronto, a historic brick block beside the glass Thomson Reuters tower"
 imageCredit: "Former Southam Press Building, now part of the Thomson Reuters complex at 19 Duncan Street, Toronto. Photo by Can Pac Swire, Toronto, CC BY-SA 2.0, via Wikimedia Commons. Cropped and resized."
@@ -90,7 +94,7 @@ Peer set: **Shopify (SHOP), Thomson Reuters (TRI), Constellation Software (CSU),
 | Kinaxis (KXS) | $236.46 | $6.4B | $872M | $125M |
 | *Average* | — | $59.3B | $11.3B | $1.3B |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 1 export, so their rows still carry the last screener values the page had for them: SHOP.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 1 export, so their rows still carry the last screener values the page had for them: SHOP.*
 
 Shopify is the index. Thomson Reuters and Constellation are the next tier, near **CA$72–75 billion**, with very different earnings: Thomson Reuters earned about **CA$2.3 billion** on **CA$10.8 billion** of revenue, Constellation about **CA$1.3 billion** on **CA$17.5 billion**. Celestica’s **CA$21.6 billion** of trailing revenue is the hardware scale, larger than Shopify’s revenue and a fraction of Shopify’s market cap. CGI is the Canadian-dollar IT-services name, **CA$23.5 billion**, with more trailing profit than Constellation (**CA$1.7 billion** versus **CA$1.3 billion**) at a third of the market cap. Topicus at **CA$58 million** of trailing profit is a spin-off, not a second Constellation.
 
@@ -109,7 +113,7 @@ Shopify is the index. Thomson Reuters and Constellation are the next tier, near 
 | **Kinaxis (KXS)** | **+22.4%** | +33.5% | +40.2% | +35.5% | **+34.4%** | +16% | +267% |
 | *Average* | +0.4% | +8.7% | +11.4% | −6.2% | −8.1% | +261% | +781% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
 Year-to-date is the sober column. Kinaxis **+14.7%** and Descartes **+9.1%** lead. Topicus is **−23.7%**, OpenText **−13.4%**, Celestica **−11.1%**. Constellation’s year-to-date is only **+2.5%** after a one-month surge, which is what a stock looks like when the year was spent in a hole and October filled part of it.
 
@@ -128,7 +132,7 @@ Year-to-date is the sober column. Kinaxis **+14.7%** and Descartes **+9.1%** lea
 | Kinaxis (KXS) | 53.2 | 33.6 | 0.32 | 7.48 | 11.15 | 31.0 |
 | *Average* | 43.1 | 27.7 | 0.75 | 5.88 | 7.15 | 30.8 |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
 **OpenText is the cheap stock** on almost every column: **11.0x** trailing, **7.1x** forward, **1.31x** sales, **1.66x** book, **8.5x** free cash flow. It is also down **28.5%** over one year. **CGI at 14.2x / 12.8x** is the other reasonable multiple, and it reports in Canadian dollars. **Constellation at 54.3x trailing and 20.6x forward** is the compounder gap this whole sub-sector is priced on: you are paying a trailing premium for a forward multiple that assumes the acquisition machine keeps earning. **Shopify at 114.6x trailing and 87.7x forward** is a different planet, and that forward figure is this page’s estimate method, not a claim that the October 25 file printed 87.7. **Celestica at 27.4x trailing and 59.1x free cash flow** is the hardware warning: earnings ran ahead of cash, which is the same point as the cut to the 2026 free-cash-flow outlook.
 
@@ -147,7 +151,7 @@ Year-to-date is the sober column. Kinaxis **+14.7%** and Descartes **+9.1%** lea
 | Kinaxis (KXS) | $0.00 | — | 0.0% |
 | *Average* | $1.39 | 1.66% | 16.2% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
 OpenText’s **3.46%** is the only yield an income investor would notice, with a **42.6%** payout. Thomson Reuters pays **1.70%** and distributes about two-thirds of trailing earnings. Constellation’s **C$5.56** dividend is **0.17%** of a **$3,395** stock, and the payout is under **9%**. The bull case here is reinvestment, not the coupon.
 

@@ -1,10 +1,14 @@
 ---
 title: "Canadian insurance stocks: life vs P&C valuation, dividends, catastrophe losses and analyst targets"
-description: "How Canadian insurance stocks look on the November 20, 2026 close: Manulife, Great-West, Sun Life, Intact, Fairfax and peers on performance, valuation, dividends and analyst targets, plus the November earnings window."
+description: "How Canadian insurance stocks look on the November 30, 2026 close: Manulife, Great-West, Sun Life, Intact, Fairfax and peers on performance, valuation, dividends and analyst targets, plus the November earnings window."
 sector: "Insurers"
 thesis: "Canadian insurers rose with the market but did not lead it — the peer median gained about 4.0% between the November 20 and November 30 closes, against about +5.3% for the TSX — leaving the one-year median near +24% versus about +11% for the index; Great-West and Power trade slightly above their December 1 consensus, implied upside elsewhere runs up to about 18% (Intact), and the December 9 rate decision is the next macro test."
+pubDate: 2026-10-27
 updatedDate: 2026-12-01
 screenerDate: 2026-12-01
+screenerCloseDate: 2026-11-30
+screenerFile: "tsx-2026-12-01.csv"
+screenerRows: 2605
 image: "/images/sectors/insurers.jpg"
 imageAlt: "Sun Life Centre in Toronto, a pair of light-coloured office towers at King Street West and University Avenue"
 imageCredit: "Sun Life Centre, Toronto, at King Street West and University Avenue. The photographer’s description identifies the complex as Sun Life’s Toronto headquarters. Photo by Ken Lund, CC BY-SA 2.0, via Wikimedia Commons. Cropped and resized."
@@ -89,7 +93,7 @@ Peer set: **Manulife (MFC), Great-West Lifeco (GWO), Sun Life (SLF), Power Corpo
 | Definity (DFY) | $72.91 | $8.9B | $7.1B | $242M |
 | *Average* | — | $54.7B | $38.3B | $3.4B |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row.*
 
 Manulife is the scale pole at about **CA$103 billion**. Great-West, Sun Life, Power and Fairfax sit in a **CA$55–80 billion** band. Intact is the P&C leader at about **CA$47 billion**. iA and Definity are the smaller operating companies in the set. Fairfax’s profit (about **CA$6.2 billion**) is close to Manulife’s on a smaller revenue base, which is why the earnings multiple looks so different in the next table.
 
@@ -107,7 +111,7 @@ Manulife is the scale pole at about **CA$103 billion**. Great-West, Sun Life, Po
 | Definity (DFY) | −1.4% | −0.8% | +9.6% | −3.8% | +1.4% | +159% | +160% |
 | *Average* | −0.6% | +4.9% | +14.1% | +16.1% | +20.8% | +166% | +202% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
 One-year is the lifeco story. One-month is Fairfax and, to a lesser extent, Intact. Three-month returns are negative for Intact (**−8.7%**) and Definity (**−7.3%**), which lines up with a market that had the catastrophe season in view before the October 6 estimate made the number explicit.
 
@@ -125,7 +129,7 @@ One-year is the lifeco story. One-month is Fairfax and, to a lesser extent, Inta
 | Definity (DFY) | 36.7 | 16.2 | — | 1.23 | 2.11 | 21.9 |
 | *Average* | 20.1 | 13.5 | 5.80 | 1.44 | 2.35 | 18.3 |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
 **Fairfax** is the discount on trailing P/E (**8.7x**), forward P/E (**9.1x**), sales (**0.90x**) and book (**1.33x**). **Great-West** is the rich book multiple (**3.01x**), which fits a stock that has led the one-year tape. **Intact** screens cheaper than the lifecos on trailing earnings (**14.7x**) and then more expensive on the forward multiple (**15.9x**) — the catastrophe year is in that gap. **Definity** is similar: trailing and forward P/E both sit near **19x**. **Power Corp** is the most expensive trailing earnings multiple (**22.7x**) and compresses to **13.8x** forward, with the lowest price-to-sales ratio among the non-Fairfax names (**1.01x**), which is what a holding-company structure often looks like.
 
@@ -143,7 +147,7 @@ One-year is the lifeco story. One-month is Fairfax and, to a lesser extent, Inta
 | Definity (DFY) | $0.78 | 1.18% | 0.0% |
 | *Average* | $5.11 | 2.38% | 38.5% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
 This is a total-return sector with a coupon, not an income sleeve. Sun Life’s **3.47%** indicated yield leads the operating companies. Intact and iA pay out about a third of trailing earnings. Definity’s payout is about **21%**. Fairfax’s yield is under **1%**; the owner’s return there has been book-value compounding, which is what the five-year chart is showing.
 

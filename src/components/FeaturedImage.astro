@@ -21,6 +21,7 @@ const fi = featuredImage(image);
       srcset={fi.jpgSrcset}
       sizes={sizes}
       alt={alt}
+      aria-hidden={alt === '' ? 'true' : undefined}
       width={FEATURED_W}
       height={FEATURED_H}
       loading={hero ? 'eager' : 'lazy'}

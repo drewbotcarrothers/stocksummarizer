@@ -1,10 +1,14 @@
 ---
 title: "Canadian telecom stocks: dividend resets, Quebecor’s run, valuation and analyst targets"
-description: "How BCE, TELUS, Rogers, Quebecor and Cogeco look after the dividend resets: November 20, 2026 close prices, yields, valuation and MarketBeat targets for TSX telecom investors."
+description: "How BCE, TELUS, Rogers, Quebecor and Cogeco look after the dividend resets: November 30, 2026 close prices, yields, valuation and MarketBeat targets for TSX telecom investors."
 sector: "Telecom"
 thesis: "Canadian telecom stocks were the one peer set that fell — the median fresh row dropped about 2.2% between the November 20 and November 30 closes, against about +5.3% for the TSX — even though the one-month median is still about +4.3% on TELUS’s bid-window gain; implied upside to the December 1 consensus runs from about 9% (TELUS) to 22% (BCE), Rogers and Quebecor are still missing from the newest export, and no outcome from the November 23 TELUS–Quebecor meeting had been reported through November 30."
+pubDate: 2026-10-27
 updatedDate: 2026-12-01
 screenerDate: 2026-12-01
+screenerCloseDate: 2026-11-30
+screenerFile: "tsx-2026-12-01.csv"
+screenerRows: 2605
 image: "/images/sectors/telecom.jpg"
 imageAlt: "Bell office tower in downtown Montreal, a dark glass skyscraper with the Bell logo near the top against a blue sky"
 imageCredit: "Édifice Bell, 1050 Côte du Beaver Hall, Montréal. Photo by Jeangagnon, CC BY-SA 3.0, via Wikimedia Commons. Cropped and resized."
@@ -86,7 +90,7 @@ Peer set: **BCE (BCE), Rogers (RCI.B), TELUS (T), Quebecor (QBR.B) and Cogeco Co
 | Cogeco (CCA) | $55.26 | $2.3B | $2.8B | −$1.1B |
 | *Average* | — | $18.9B | $15.3B | $241M |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 1 export, so their rows still carry the last screener values the page had for them: RCI.B, QBR.B.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 1 export, so their rows still carry the last screener values the page had for them: RCI.B, QBR.B.*
 
 BCE, Rogers and TELUS are the national revenue pool, each above **CA$20 billion** of trailing revenue. Quebecor earns about as much as Rogers (**CA$944 million** versus **CA$897 million**) on about a quarter of the revenue. That is the margin story behind the one-year chart. Cogeco is a **CA$2.3 billion** cable company next to them, liquid enough to matter for an income investor and too small to move the combined **CA$88 billion**.
 
@@ -101,7 +105,7 @@ BCE, Rogers and TELUS are the national revenue pool, each above **CA$20 billion*
 | Cogeco (CCA) | +4.3% | −7.3% | −15.8% | −17.3% | −18.4% | −44% | −15% |
 | *Average* | +7.2% | −0.7% | −6.6% | −5.3% | −2.0% | −13% | +27% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
 Five-year and ten-year returns say the same thing as the one-year, with more time on the clock. BCE, TELUS and Cogeco are down about half over five years. Rogers is down about a quarter. Quebecor has doubled over five years and more than tripled over ten. The ten-year average of **+24%** is Quebecor’s **+244%** doing all of the lifting.
 
@@ -116,7 +120,7 @@ Five-year and ten-year returns say the same thing as the one-year, with more tim
 | Cogeco (CCA) | — | 7.8 | — | 0.83 | 1.22 | 5.1 |
 | *Average* | 18.4 | 13.1 | 0.69 | 1.38 | 2.24 | 9.0 |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
 **Do not buy BCE because it says 4.3x.** That multiple is the one-time-item problem from the September brief, still in the trailing earnings. On forward earnings BCE is **11.1x**, Rogers is **9.6x**, and Cogeco is **6.1x**. TELUS at **17.6x** forward is the expensive repair story: the market is not paying a distressed multiple for the post-cut equity. Quebecor at **16.0x** trailing and **15.2x** forward, and **5.34x** book, is the quality multiple. It earned it with the one-year return. Cogeco’s **6.1x** price to free cash flow is the cheap cell, and it sits next to a trailing loss.
 
@@ -139,7 +143,7 @@ Five-year and ten-year returns say the same thing as the one-year, with more tim
 | Cogeco (CCA) | $3.95 | 7.29% | — |
 | *Average* | $2.26 | 5.03% | 74.9% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
 Cogeco is the yield. TELUS and BCE are the reset yields, both just over **6%**, and they are only as good as the free-cash-flow guides. Rogers at **4.41%** with a payout above **100%** of trailing earnings is a covered-or-not question the October 23 quarter was supposed to start answering. Quebecor at **2.75%** and a **36%** payout is the compounder that happens to pay a dividend.
 

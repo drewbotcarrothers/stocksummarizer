@@ -1,10 +1,14 @@
 ---
 title: "Canadian utility stocks: Emera’s deal, rate-base growth, yields and analyst targets"
-description: "How Canadian utility stocks look on the November 20, 2026 close: Fortis, Hydro One, Emera, Canadian Utilities, ATCO, Algonquin, Brookfield Renewable and Capital Power."
+description: "How Canadian utility stocks look on the November 30, 2026 close: Fortis, Hydro One, Emera, Canadian Utilities, ATCO, Algonquin, Brookfield Renewable and Capital Power."
 sector: "Utilities"
 thesis: "Canadian utilities lagged the TSX rebound as December rate-hike odds rose — the median of the names in both screener files fell about 1.2% between the November 20 and November 30 closes, against about +5.3% for the Composite — though the one-month median is still about +5.5% and the one-year median about +11%, in line with the index; Fortis, ATCO and Algonquin trade above their December 1 consensus, Capital Power shows about 22% implied upside, and Brookfield Renewable is back in the newest export."
+pubDate: 2026-10-27
 updatedDate: 2026-12-01
 screenerDate: 2026-12-01
+screenerCloseDate: 2026-11-30
+screenerFile: "tsx-2026-12-01.csv"
+screenerRows: 2605
 image: "/images/sectors/utilities.jpg"
 imageAlt: "Sir Adam Beck hydroelectric generating station beside the Niagara River, with green water in the foreground and the powerhouse along the far bank"
 imageCredit: "Sir Adam Beck Hydroelectric Generating Station beside the Niagara River. Photo by Changku88, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -89,7 +93,7 @@ Peer set: **Fortis (FTS), Hydro One (H), Emera (EMA), Canadian Utilities (CU), B
 | Algonquin (AQN) | $8.20 | $6.3B | $3.6B | $236M |
 | *Average* | — | $19.2B | $7.1B | $571M |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row.*
 
 Fortis and Hydro One are the scale poles, together about **CA$74 billion**. Emera is the deal issuer at **CA$21 billion**. Canadian Utilities’ **CA$124 million** of trailing earnings is why its trailing multiple is not usable; the October 3 brief already flagged one-off items. Brookfield Renewable is a partnership with a trailing loss, not a provincial rate-base utility. ATCO is smaller than the subsidiary it controls because the market is capitalizing the parent, not a second full copy of Canadian Utilities — which is also why adding the two market caps overstates the group.
 
@@ -107,7 +111,7 @@ Fortis and Hydro One are the scale poles, together about **CA$74 billion**. Emer
 | Algonquin (AQN) | +8.6% | +3.9% | +0.2% | −3.0% | −4.2% | −53% | −26% |
 | *Average* | +6.5% | +7.1% | +4.2% | +18.0% | +16.6% | +41% | +93% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
 The one-year average of **+8.4%** is ATCO and Canadian Utilities doing the work. Strip the deal and the sector looks like a bond proxy that lost to the index. Three-month returns are negative for every name except ATCO. That is the digestion after a spring rally, visible in Fortis’s year-to-date **+13.8%** against its three-month **−1.7%**.
 
@@ -125,7 +129,7 @@ The one-year average of **+8.4%** is ATCO and Canadian Utilities doing the work.
 | Algonquin (AQN) | 28.6 | 15.1 | — | 1.78 | 1.00 | — |
 | *Average* | 87.2 | 19.7 | 4.20 | 2.63 | 2.10 | 102.7 |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
 **Emera (21.6x trailing, 18.6x forward)** is the cleanest large-cap multiple in the regulated group. **Fortis and Hydro One** cluster just above **23x**, and Hydro One’s forward multiple (**23.5x**) does not compress. **Canadian Utilities at 292.9x** and **Capital Power at 114.8x** are thin-earnings artifacts; Canadian Utilities’ forward multiple (**19.2x**) is the number that belongs in a comparison, and Capital Power’s **42.8x** forward says the Street’s next-year earnings estimate is still modest. **Algonquin at 0.95x book** is the only name in the set under book. **ATCO at 16.8x forward** is cheap against Fortis only if the New ATCO spin-off is worth what the October jump implied.
 
@@ -151,7 +155,7 @@ The one-year average of **+8.4%** is ATCO and Canadian Utilities doing the work.
 | Algonquin (AQN) | $0.36 | 4.44% | 127.2% |
 | *Average* | $1.96 | 3.59% | 285.9% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
 Hydro One and ATCO yield about **2.5%**. They are total-return wires, not the income sleeve. Emera at **4.31%** still carries the sector’s flagship coupon, with a payout just under **100%** of trailing accounting earnings. Algonquin’s **4.82%** and Brookfield Renewable’s **5.39%** are the high yields, and both sit on weaker earnings coverage. ATCO’s payout above **100%** is the parent’s accounting, not a second Canadian Utilities dividend.
 

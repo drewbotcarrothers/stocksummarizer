@@ -3,23 +3,120 @@ import { execFileSync } from 'node:child_process';
 import youtubeVideos from '../data/youtube-videos.json';
 
 export const SITE = 'https://stocksummarizer.com';
+export const YOUTUBE_URL = 'https://www.youtube.com/@stocksummarizer';
 export const AUTHOR_NAME = 'Andrew';
 export const AUTHOR_URL = `${SITE}/author/andrew/`;
 export const AUTHOR_BIO =
   'Andrew is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada. With over 19 years of corporate experience at a leading Canadian company, Andrew combines deep industry knowledge with a passion for technology to help others navigate personal finance and streamline their daily lives.';
 export const LOGO_URL = `${SITE}/logo.png`;
+export const DEFAULT_OG_IMAGE = '/og-default.png';
+export const DEFAULT_OG_W = 1200;
+export const DEFAULT_OG_H = 630;
 
 export const fmtLong = (d: Date) =>
   d.toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
+const DANGLING_WORDS = new Set([
+  'a', 'an', 'and', 'as', 'at', 'by', 'for', 'from', 'in', 'into', 'of', 'on', 'or', 'the', 'to', 'vs', 'with',
+]);
+
+/** Cleanly truncate text on a word boundary (never mid-word) within maxLen characters. */
+export function truncateAtWord(input: string, maxLen: number): string {
+  const clean = input.replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  const budget = Math.max(1, maxLen - 1); // reserve 1 char for ellipsis
+  let slice = clean.slice(0, budget + 1);
+  const lastSpace = slice.lastIndexOf(' ');
+  if (lastSpace > Math.floor(budget * 0.5)) {
+    slice = slice.slice(0, lastSpace);
+  } else {
+    slice = clean.slice(0, budget);
+  }
+  // Strip trailing punctuation and dangling connector words.
+  slice = slice.replace(/[\s,;:\-–—(/]+$/g, '');
+  const parts = slice.split(' ');
+  while (parts.length > 2 && DANGLING_WORDS.has(parts[parts.length - 1].toLowerCase())) {
+    parts.pop();
+  }
+  const out = parts.join(' ').replace(/[\s,;:\-–—(/]+$/g, '');
+  return `${out}…`;
+}
+
+/**
+ * Format a page <title> capped at <=60 chars with clean word-boundary handling.
+ * Keeps ` · StockSummarizer` when it fits cleanly within 60 chars; otherwise keeps a clean
+ * descriptive title <=60 chars without mid-word cuts.
+ */
+export function formatSeoTitle(rawTitle: string, maxLen = 60): string {
+  const clean = rawTitle.replace(/\s+/g, ' ').trim();
+  const suffix = ' · StockSummarizer';
+  if (clean.includes('StockSummarizer')) {
+    return truncateAtWord(clean, maxLen);
+  }
+  if (clean.length + suffix.length <= maxLen) {
+    return `${clean}${suffix}`;
+  }
+  if (clean.length <= maxLen) {
+    return clean;
+  }
+  // Prefer the lead clause before a semicolon when it forms a clean headline.
+  const semi = clean.indexOf(';');
+  if (semi >= 24 && semi <= maxLen) {
+    const lead = clean.slice(0, semi).trim();
+    return lead.length + suffix.length <= maxLen ? `${lead}${suffix}` : lead;
+  }
+  return truncateAtWord(clean, maxLen);
+}
+
+/**
+ * Format a meta description capped at <=155 chars.
+ * Prefers ending on a complete sentence between 85 and 155 chars before falling back to word truncation.
+ */
+export function formatMetaDescription(rawDesc: string, maxLen = 155): string {
+  const clean = rawDesc.replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  const window = clean.slice(0, maxLen + 1);
+  // Look for the last sentence boundary inside [85, maxLen].
+  let bestSentence = -1;
+  const sentenceRe = /[.!?](?=\s|$)/g;
+  let m: RegExpExecArray | null;
+  while ((m = sentenceRe.exec(window))) {
+    const end = m.index + 1;
+    if (end >= 85 && end <= maxLen) bestSentence = end;
+  }
+  if (bestSentence !== -1) {
+    return clean.slice(0, bestSentence).trim();
+  }
+  return truncateAtWord(clean, maxLen);
+}
+
+let shallowRepo: boolean | undefined;
+function isShallowRepo(): boolean {
+  if (shallowRepo !== undefined) return shallowRepo;
+  try {
+    const out = execFileSync('git', ['rev-parse', '--is-shallow-repository'], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+    shallowRepo = out === 'true';
+  } catch {
+    shallowRepo = true;
+  }
+  return shallowRepo;
+}
+
 const gitCache = new Map<string, { first?: Date; last?: Date }>();
-/** First/last commit dates for a content file (empty when git is unavailable, e.g. shallow host build). */
+/**
+ * First/last commit dates for a content file.
+ * Returns empty on shallow clones or when git is unavailable so HEAD's commit timestamp
+ * is never falsely stamped onto unrelated pages.
+ */
 export function gitDates(filePath?: string): { first?: Date; last?: Date } {
-  if (!filePath) return {};
+  if (!filePath || isShallowRepo()) return {};
   if (gitCache.has(filePath)) return gitCache.get(filePath)!;
   let out: { first?: Date; last?: Date } = {};
   try {
-    const log = execFileSync('git', ['log', '--follow', '--format=%aI', '--', filePath], {
+    const log = execFileSync('git', ['log', '--follow', '--format=%cI', '--', filePath], {
       encoding: 'utf8',
       stdio: ['ignore', 'pipe', 'ignore'],
     })
@@ -71,13 +168,112 @@ export function wrapPublishedAt(sessionDate: Date, publishedAt?: Date): Date {
   return torontoInstant(sessionDate.toISOString().slice(0, 10), 17, 0);
 }
 
-/** Resolve published + updated dates: frontmatter first, then git, then slug date. */
+/**
+ * Resolve published + updated dates without build-time or shallow-clone drift:
+ *  - published: explicit frontmatter pubDate -> full-history git first commit -> slug date -> explicit updated -> fallback.
+ *  - updated: explicit frontmatter updatedDate when present; otherwise equals published so unrelated deploys never stamp fake dateModified values.
+ */
 export function resolveDates(opts: { id: string; filePath?: string; pub?: Date; updated?: Date }) {
-  const g = gitDates(opts.filePath);
-  const published = opts.pub ?? g.first ?? slugDate(opts.id) ?? new Date();
-  let updated = opts.updated ?? g.last ?? published;
+  const needsGit = !opts.pub;
+  const g = needsGit ? gitDates(opts.filePath) : {};
+  const published = opts.pub ?? g.first ?? slugDate(opts.id) ?? opts.updated ?? new Date();
+  let updated = opts.updated ?? published;
   if (updated < published) updated = published;
   return { published, updated };
+}
+
+export function organizationLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': `${SITE}/#organization`,
+    name: 'StockSummarizer',
+    url: SITE,
+    description:
+      'Plain-English TSX stock summaries, weekly Canadian sector peer tables, daily S&P/TSX market wraps, and investing literacy guides for DIY investors.',
+    logo: {
+      '@type': 'ImageObject',
+      url: LOGO_URL,
+      width: 256,
+      height: 256,
+    },
+    sameAs: [YOUTUBE_URL],
+  };
+}
+
+export function websiteLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITE}/#website`,
+    name: 'StockSummarizer',
+    url: SITE,
+    inLanguage: 'en-CA',
+    description:
+      'Clear, structured TSX stock summaries, sector snapshots, peer tables, and daily market wraps for Canadian DIY investors.',
+    publisher: { '@id': `${SITE}/#organization` },
+  };
+}
+
+export function collectionPageLd(o: {
+  name: string;
+  description: string;
+  url: string;
+  items: { name: string; url: string }[];
+  order?: 'descending' | 'ascending' | 'unordered';
+}) {
+  const orderMap = {
+    descending: 'https://schema.org/ItemListOrderDescending',
+    ascending: 'https://schema.org/ItemListOrderAscending',
+    unordered: 'https://schema.org/ItemListUnordered',
+  } as const;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: o.name,
+    description: formatMetaDescription(o.description),
+    url: new URL(o.url, SITE).toString(),
+    inLanguage: 'en-CA',
+    isPartOf: { '@type': 'WebSite', '@id': `${SITE}/#website`, name: 'StockSummarizer', url: SITE },
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: o.items.length,
+      itemListOrder: orderMap[o.order ?? 'unordered'],
+      itemListElement: o.items.map((item, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        url: new URL(item.url, SITE).toString(),
+        name: item.name,
+      })),
+    },
+  };
+}
+
+export function peerTableDatasetLd(o: {
+  name: string;
+  description: string;
+  url: string;
+  dateModified: Date;
+  tableTitles: string[];
+  aboutUrl?: string;
+}) {
+  const fullUrl = new URL(o.url, SITE).toString();
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: o.name,
+    description: formatMetaDescription(o.description),
+    url: fullUrl,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': fullUrl },
+    creator: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'StockSummarizer', url: SITE },
+    author: { '@type': 'Person', name: AUTHOR_NAME, url: AUTHOR_URL },
+    dateModified: o.dateModified.toISOString().slice(0, 10),
+    inLanguage: 'en-CA',
+    spatialCoverage: 'Canada',
+    isAccessibleForFree: true,
+    variableMeasured: o.tableTitles,
+    ...(o.aboutUrl ? { isBasedOn: new URL(o.aboutUrl, SITE).toString() } : {}),
+  };
 }
 
 export function articleLd(o: {
@@ -94,21 +290,24 @@ export function articleLd(o: {
   return {
     '@context': 'https://schema.org',
     '@type': o.type ?? 'BlogPosting',
-    headline: o.headline.slice(0, 110),
-    description: o.description,
-    image: [new URL(o.image ?? '/logo.png', SITE).toString()],
+    headline: truncateAtWord(o.headline, 110),
+    description: formatMetaDescription(o.description),
+    image: [new URL(o.image ?? DEFAULT_OG_IMAGE, SITE).toString()],
     datePublished: o.published.toISOString(),
     dateModified: o.updated.toISOString(),
+    inLanguage: 'en-CA',
+    isAccessibleForFree: true,
     author: { '@type': 'Person', name: AUTHOR_NAME, url: AUTHOR_URL },
     publisher: {
       '@type': 'Organization',
+      '@id': `${SITE}/#organization`,
       name: 'StockSummarizer',
       url: SITE,
       logo: { '@type': 'ImageObject', url: LOGO_URL },
+      sameAs: [YOUTUBE_URL],
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': new URL(o.url, SITE).toString() },
     ...(o.section ? { articleSection: o.section } : {}),
-    ...(o.type === 'NewsArticle' ? { inLanguage: 'en-CA', isAccessibleForFree: true } : {}),
   };
 }
 

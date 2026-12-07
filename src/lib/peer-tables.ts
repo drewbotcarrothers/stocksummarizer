@@ -21,7 +21,28 @@ function splitRow(line: string): string[] {
   return line.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map((c) => c.trim());
 }
 
-export function extractPeerTables(body: string): PeerTable[] {
+export interface ScreenerMeta {
+  file?: string;
+  rows?: number;
+  exportDate?: Date;
+  closeDate?: Date;
+}
+
+const fmtLongUtc = (d: Date) =>
+  d.toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+
+const fmtMonthDayUtc = (d: Date) =>
+  d.toLocaleDateString('en-CA', { month: 'long', day: 'numeric', timeZone: 'UTC' });
+
+function syncScreenerNote(note: string | undefined, meta?: ScreenerMeta): string | undefined {
+  if (!note || !meta?.file || !meta.exportDate) return note;
+  const rowsPart = meta.rows ? `${meta.rows.toLocaleString('en-US')} rows, ` : '';
+  const closePart = meta.closeDate ? `; ${fmtMonthDayUtc(meta.closeDate)} close` : '';
+  const replacement = `Source: TSX screener merge \`${meta.file}\` (${rowsPart}${fmtLongUtc(meta.exportDate)} file${closePart})`;
+  return note.replace(/^Source:\s*TSX screener merge\s*`[^`]+`\s*\([^)]*\)/i, replacement);
+}
+
+export function extractPeerTables(body: string, meta?: ScreenerMeta): PeerTable[] {
   const lines = body.split('\n');
   const start = lines.findIndex((l) => /^## .*peer comparison/i.test(l));
   if (start < 0) return [];
@@ -45,7 +66,7 @@ export function extractPeerTables(body: string): PeerTable[] {
       for (let k = j; k < end && k < j + 3; k++) {
         const t = lines[k].trim();
         if (!t) continue;
-        if (/^\*[^*].*\*$/.test(t)) note = t.slice(1, -1);
+        if (/^\*[^*].*\*$/.test(t)) note = syncScreenerNote(t.slice(1, -1), meta);
         break;
       }
       let key = KEYS.find(([re]) => re.test(title))?.[1] ?? `table-${out.length + 1}`;

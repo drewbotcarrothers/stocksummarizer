@@ -1,19 +1,35 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
+import JsonLd from '../../components/JsonLd.astro';
 import { extractPeerTables } from '../../lib/peer-tables';
+import { breadcrumbLd, collectionPageLd, fmtLong } from '../../lib/seo';
 
 const sectors = (await getCollection('sectors', ({ data }) => !data.draft))
   .map((s) => ({ s, tables: extractPeerTables(s.body ?? '') }))
   .filter((x) => x.tables.length > 0)
   .sort((a, b) => a.s.data.sector.localeCompare(b.s.data.sector));
+
+const description =
+  'Free, embeddable peer comparison tables for 12 TSX sectors: price, market cap, returns, valuation, dividends and analyst targets, refreshed weekly.';
+const collectionLd = collectionPageLd({
+  name: 'TSX Peer Comparison Tables',
+  description,
+  url: '/peer-tables/',
+  order: 'ascending',
+  items: sectors.map(({ s }) => ({
+    name: `${s.data.sector} peer comparison tables (TSX)`,
+    url: `/peer-tables/${s.id}/`,
+  })),
+});
 ---
 
 <Layout
-  title="Free TSX peer comparison tables you can embed"
-  description="Free, embeddable peer comparison tables for 12 TSX sectors: price, market cap, returns, valuation, dividends and analyst targets for Canadian stocks, refreshed weekly."
+  title="TSX Peer Comparison Tables (Free Embeds)"
+  description={description}
   canonicalPath="/peer-tables/"
 >
+  <JsonLd slot="head" data={[collectionLd, breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Peer Tables', url: '/peer-tables/' }])]} />
   <section class="mx-auto max-w-3xl px-4 py-12 sm:px-6">
     <h1 class="font-display text-3xl font-bold leading-tight sm:text-4xl">TSX peer comparison tables</h1>
     <p class="mt-3 text-lg text-ink-muted">
@@ -25,7 +41,9 @@ const sectors = (await getCollection('sectors', ({ data }) => !data.draft))
       {sectors.map(({ s, tables }) => (
         <li class="rounded-xl border border-border p-4">
           <a href={`/peer-tables/${s.id}/`} class="font-semibold">{s.data.sector} peer tables</a>
-          <p class="mt-1 text-sm text-ink-muted">{tables.length} tables · data as of {s.data.screenerDate.toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}</p>
+          <p class="mt-1 text-sm text-ink-muted">
+            {tables.length} tables · {s.data.screenerCloseDate ? `${fmtLong(s.data.screenerCloseDate)} close` : `data as of ${fmtLong(s.data.screenerDate)}`}
+          </p>
         </li>
       ))}
     </ul>

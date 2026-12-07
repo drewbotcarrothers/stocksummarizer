@@ -1,10 +1,14 @@
 ---
 title: "Canadian pipeline stocks: Enbridge, TC Energy and Pembina on yield, valuation and Pacific Link"
-description: "How Canadian pipeline and midstream stocks look on the November 20, 2026 close: Enbridge, TC Energy, Pembina, Keyera, South Bow, Gibson and AltaGas on yield, valuation, dividends and analyst targets."
+description: "How Canadian pipeline and midstream stocks look on the November 30, 2026 close: Enbridge, TC Energy, Pembina, Keyera, South Bow, Gibson and AltaGas on yield, valuation, dividends and analyst targets."
 sector: "Midstream & pipelines"
 thesis: "Canadian midstream stocks rose with energy’s late-week recovery — the peer median gained about 3.7% between the November 20 and November 30 closes, against about +5.3% for the TSX — and the one-year median is still about +27% versus about +11% for the index; Pembina trades slightly above its December 1 consensus, Keyera shows about 33% implied upside, and South Bow still has no CAD target (the NYSE consensus is US$32.71 from 16 analysts)."
+pubDate: 2026-10-27
 updatedDate: 2026-12-01
 screenerDate: 2026-12-01
+screenerCloseDate: 2026-11-30
+screenerFile: "tsx-2026-12-01.csv"
+screenerRows: 2605
 image: "/images/sectors/midstream-pipelines.jpg"
 imageAlt: "Construction of a large-diameter pipeline in a forested right-of-way in Alberta, with pipe sections and heavy equipment"
 imageCredit: "Pipeline construction in Alberta. Photo by Jason Woodhead, CC BY 2.0, via Wikimedia Commons. Cropped and resized."
@@ -88,7 +92,7 @@ Peer set: **Enbridge (ENB), TC Energy (TRP), Pembina (PPL), AltaGas (ALA), Keyer
 | Gibson Energy (GEI) | $32.73 | $5.6B | $13.6B | $200M |
 | *Average* | — | $48.3B | $21.9B | $2.1B |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row.*
 
 Enbridge is almost half the combined market cap. TC Energy is the gas-and-power major after the liquids spin. Pembina is the large Western Canadian pipe and processing company. AltaGas, Keyera, South Bow and Gibson are the **CA$6–17 billion** tier. Revenue is a poor ranking tool here. Enbridge’s **CA$83 billion** and Gibson’s **CA$13 billion** include energy marketing that passes through the income statement. Gibson’s price-to-sales ratio of **0.45x** in the valuation table is that pass-through, not a deep-value signal. Net income is the cleaner size check: Enbridge about **CA$6.1 billion**, TC Energy about **CA$3.6 billion**, Pembina about **CA$1.8 billion**, and then a steep drop.
 
@@ -105,7 +109,7 @@ Enbridge is almost half the combined market cap. TC Energy is the gas-and-power 
 | Gibson Energy (GEI) | −3.7% | +3.7% | +11.9% | +29.7% | +29.8% | +40% | +83% |
 | *Average* | −1.3% | −0.6% | −0.8% | +25.3% | +23.9% | +73% | +60% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
 Three months are still red for everyone except Gibson. The sector rallied over six and twelve months, then gave some of it back into late summer, and October has been a partial repair — sharpest at Pembina and Gibson. Enbridge’s five-year and ten-year price returns (**+28%** and **+16%**) are the reminder that a high yield has done more of the long-run work than the share price.
 
@@ -130,7 +134,7 @@ Three months are still red for everyone except Gibson. The sector rallied over s
 | Gibson Energy (GEI) | 28.1 | 20.0 | 1.00 | 0.41 | 5.50 | 18.8 |
 | *Average* | 29.8 | 21.1 | 1.21 | 2.88 | 3.17 | 40.2 |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
 **South Bow** is the cheap earnings multiple (**17.2x** trailing, **19.7x** forward). **Keyera** is the expensive trailing multiple (**38.7x**) and the one that compresses the most on the forward figure (**18.8x**). Enbridge, TC Energy, Pembina, AltaGas and Gibson all still sit near **22–23x** forward earnings. Gibson’s **0.45x** sales multiple and **5.65x** book multiple should be read together: marketing revenue inflates sales, and the equity is not cheap against book. Enbridge at **62.5x** price to free cash flow is the number that says the distribution is being funded with a balance sheet and with the equity issued in September, not with a wide free-cash-flow surplus on this screener’s definition.
 
@@ -147,7 +151,7 @@ Three months are still red for everyone except Gibson. The sector rallied over s
 | Gibson Energy (GEI) | $1.72 | 5.50% | 152.0% |
 | *Average* | $2.55 | 4.50% | 127.0% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
 Yield is the point of the sector, and it is not evenly shared. **Enbridge (5.76%)**, **South Bow (5.75%)** and **Gibson (5.36%)** are the income names. Pembina, Keyera and TC Energy cluster near **4.0–4.2%**. AltaGas at **2.41%** is priced more like a utility growth story than a pipeline coupon. Payout ratios above 100% at Enbridge, Keyera and Gibson are in the screener because dividends exceed trailing accounting earnings. That is common in this business. It is also why a single soft cash quarter matters more here than a single soft earnings multiple.
 

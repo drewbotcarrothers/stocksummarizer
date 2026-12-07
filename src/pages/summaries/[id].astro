@@ -28,15 +28,23 @@ const date = brief.data.pubDate.toLocaleDateString('en-CA', {
   day: 'numeric',
   timeZone: 'UTC',
 });
-const dates = resolveDates({ id: brief.id, filePath: brief.filePath, pub: brief.data.pubDate });
+const dates = resolveDates({
+  id: brief.id,
+  filePath: brief.filePath,
+  pub: brief.data.pubDate,
+  updated: brief.data.updatedDate,
+});
 const related = await relatedForBrief(brief.id);
 const url = `/summaries/${brief.id}/`;
+const metaTitle = brief.data.seoTitle ?? brief.data.title;
+const metaDescription = brief.data.seoDescription ?? brief.data.description;
+const schemaHeadline = brief.data.seoTitle ?? brief.data.title;
 
 ---
 
 <Layout
-  title={brief.data.title}
-  description={brief.data.description}
+  title={metaTitle}
+  description={metaDescription}
   ogType="article"
   canonicalPath={`/summaries/${brief.id}/`}
   image={brief.data.image}
@@ -44,7 +52,7 @@ const url = `/summaries/${brief.id}/`;
   imageWidth={brief.data.image ? FEATURED_W : undefined}
   imageHeight={brief.data.image ? FEATURED_H : undefined}
 >
-  <JsonLd slot="head" data={[articleLd({ url, headline: brief.data.title, description: brief.data.description, image: brief.data.image, ...dates, section: 'Stock Summaries' }), breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Stock Summaries', url: '/summaries/' }, { name: brief.data.title, url }]), faqLd(brief.body), videoLd(brief.body)]} />
+  <JsonLd slot="head" data={[articleLd({ url, headline: schemaHeadline, description: metaDescription, image: brief.data.image, ...dates, section: 'Stock Summaries' }), breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Stock Summaries', url: '/summaries/' }, { name: brief.data.title, url }]), faqLd(brief.body), videoLd(brief.body)]} />
   <article class="mx-auto max-w-3xl px-4 py-12 sm:px-6">
     <nav class="text-sm text-ink-muted">
       <a href="/summaries/" class="no-underline hover:text-accent-dark">Stock Summaries</a>

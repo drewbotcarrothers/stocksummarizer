@@ -1,10 +1,14 @@
 ---
 title: "Canadian gold stocks: the October pullback, Barrick’s IPO, valuation and targets"
-description: "Agnico Eagle, Barrick, Wheaton, Franco-Nevada, Kinross, Pan American, Lundin Gold, Alamos and Eldorado on the November 20, 2026 close: returns, multiples and which targets are CAD."
+description: "Agnico Eagle, Barrick, Wheaton, Franco-Nevada, Kinross, Pan American, Lundin Gold, Alamos and Eldorado on the November 30, 2026 close: returns, multiples and which targets are CAD."
 sector: "Gold & precious metals"
 thesis: "Gold miners led the TSX rebound — the peer median rose about 13.3% between the November 20 and November 30 closes, against about +5.3% for the Composite — which turns the one-month median positive at about +3.6% while the one-year median is still about −11% against +11.4% for the index; implied upside to the December 1 consensus runs from about 1% (Franco-Nevada) to 91% (Alamos), and the December 9 rate decision is the next macro test after gold’s bounce off a 14-month low."
+pubDate: 2026-10-27
 updatedDate: 2026-12-01
 screenerDate: 2026-12-01
+screenerCloseDate: 2026-11-30
+screenerFile: "tsx-2026-12-01.csv"
+screenerRows: 2605
 image: "/images/sectors/gold-precious-metals.jpg"
 imageAlt: "The Cortez Hills open-pit gold mine in Nevada, with terraced pit walls and a haul road in the foreground"
 imageCredit: "Cortez Hills pit, Nevada, 2013. Photo by jhm_, CC BY 2.0, via Wikimedia Commons. Cropped and resized."
@@ -90,7 +94,7 @@ Peer set: **Agnico Eagle (AEM), Barrick (ABX), Wheaton Precious Metals (WPM), Fr
 | Eldorado (ELD) | $42.70 | $11.2B | $2.9B | $927M |
 | *Average* | — | $51.8B | $9.6B | $3.7B |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row.*
 
 Barrick is the biggest business and the second-biggest market cap. Agnico earns **CA$8.1 billion** on **CA$20.1 billion** of revenue and is valued at **CA$124 billion**. The streamers are the other way around: Wheaton and Franco-Nevada together are about **CA$139 billion** of market value on about **CA$7.6 billion** of combined revenue. That is the royalty model. Lundin Gold’s **CA$1.3 billion** of trailing profit on **CA$2.8 billion** of revenue is a high-grade single mine, not a second Barrick.
 
@@ -109,7 +113,7 @@ Barrick is the biggest business and the second-biggest market cap. Agnico earns 
 | Eldorado (ELD) | −1.2% | −28.5% | −4.8% | −14.9% | −2.7% | +268% | +137% |
 | *Average* | +3.9% | −15.3% | −9.0% | −9.9% | −6.2% | +271% | +484% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
 Year-to-date is red for six of the nine. Franco-Nevada **+12.4%** is the year-to-date leader. Lundin Gold is **−22.9%** year to date even after the October 9 production pop, which is what a stock looks like when the year was spent going down and one session did not repair it. Barrick’s five-year **+121%** and ten-year **+137%** are still the laggards next to Kinross and Wheaton. The October 19 brief made that point on the October 8 file. The exchange-close series here says the same thing at different percentages.
 
@@ -128,7 +132,7 @@ Year-to-date is red for six of the nine. Franco-Nevada **+12.4%** is the year-to
 | Eldorado (ELD) | 10.2 | 6.8 | 0.16 | 3.89 | 1.13 | — |
 | *Average* | 15.6 | 14.6 | 0.20 | 7.88 | 5.80 | 25.5 |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
 **Kinross is the cheap stock on earnings and cash:** **8.6x** trailing, **9.0x** forward, **8.7x** free cash flow. **Barrick at 9.9x / 10.8x / 11.4x** free cash flow is the other large-cap miner that still screens like a value stock after a **+19.4%** year. **Agnico at 15.1x trailing and 15.0x forward** is the quality multiple: the forward figure does not compress. **Wheaton at 27.1x and Franco-Nevada at 30.3x** are the price of a royalty. **Lundin Gold at 26.49x book** is a single-asset balance sheet, not a second Franco-Nevada. **Alamos at 40.3x free cash flow** against **10.9x** earnings is the cash warning inside an otherwise ordinary earnings multiple. A PEG of **0.05 to 0.17** on the miners is what a gold-price spike does to trailing growth. It is not a reason to treat Kinross as a compounder at a fraction of fair value.
 
@@ -147,7 +151,7 @@ Year-to-date is red for six of the nine. Franco-Nevada **+12.4%** is the year-to
 | Eldorado (ELD) | $0.00 | 0.70% | 0.0% |
 | *Average* | $1.01 | 0.99% | 14.8% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
 Barrick’s **2.17%** and Lundin Gold’s **1.96%** are the yields an income investor would notice, and both payouts are under **31%** of trailing earnings. Kinross pays **C$0.19**, a **0.52%** yield, with a **5.8%** payout. The bull case in this group is the metal and the multiple, not the coupon. Buybacks did the heavy lifting at Barrick in the second quarter.
 

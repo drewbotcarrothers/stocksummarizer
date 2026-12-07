@@ -1,28 +1,51 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { AUTHOR_BIO, SITE, YOUTUBE_URL, breadcrumbLd } from '../lib/seo';
+
+const sisterSites = [
+  { name: 'Canadian Optimizer', href: 'https://canadianoptimizer.com', blurb: 'Tax, investing, and retirement strategies for Canadians' },
+  { name: 'Canadian Credit Card Finder', href: 'https://canadiancreditcardfinder.com', blurb: 'Find the best Canadian credit cards' },
+  { name: 'Latest Mortgage Rates', href: 'https://latestmortgagerates.ca', blurb: 'Compare Canadian mortgage rates' },
+  { name: 'Canadian Data Insights', href: 'https://canadiandatainsights.com', blurb: 'Statistics Canada data made interactive' },
+  { name: 'Make Money Optimizer', href: 'https://makemoneyoptimizer.com', blurb: 'Canadian side hustle guides' },
+  { name: 'Saving Optimizer', href: 'https://savingoptimizer.com', blurb: 'Canadian money-saving tips' },
+  { name: 'AI Tools Optimizer', href: 'https://aitoolsoptimizer.com', blurb: 'Find and compare AI tools' },
+];
+
+const aboutLd = {
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  name: 'About StockSummarizer — Editorial & Data Methodology',
+  url: `${SITE}/about/`,
+  inLanguage: 'en-CA',
+  mainEntity: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'StockSummarizer', url: SITE },
+};
 ---
 
 <Layout
-  title="About"
-  description="StockSummarizer is a research-clarity brand: plain-English stock, sector, and market briefs for DIY investors."
+  title="About & Editorial Methodology"
+  description="How StockSummarizer researches TSX stocks, refreshes weekly screener peer tables, verifies SEDAR+ filings, and stays independent for DIY investors."
+  canonicalPath="/about/"
 >
+  <JsonLd slot="head" data={[aboutLd, breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'About', url: '/about/' }])]} />
   <div class="mx-auto max-w-3xl px-4 py-12 sm:px-6">
     <h1 class="font-display text-4xl font-bold">About StockSummarizer</h1>
     <p class="mt-4 text-lg leading-8 text-ink-muted">
-      We turn noisy market data into plain-English summaries so everyday DIY investors can decide faster, with less overwhelm.
+      We turn noisy market data into plain-English summaries so everyday Canadian DIY investors can decide faster, with less overwhelm.
     </p>
 
     <section class="mt-10 space-y-4 text-[1.05rem] leading-7">
       <h2 class="font-display text-2xl font-semibold">Who it’s for</h2>
       <p>
-        Retail and DIY investors who research their own picks — comfortable buying individual stocks or ETFs, but short on time.
+        Retail and DIY investors who research their own picks — comfortable buying individual TSX stocks or ETFs, but short on time.
         You want understanding more than hot tips.
       </p>
 
       <h2 class="mt-10 font-display text-2xl font-semibold">What we do</h2>
       <p>
-        We analyze and summarize individual stocks, sectors, and the broader market in clear, structured briefs.
-        Unlike tipsters, meme-stock hype, or dense institutional research, we explain <em>what happened</em>,
+        We analyze and summarize individual stocks, sectors, and the broader Canadian market in clear, structured briefs.
+        Unlike tipsters, meme-stock hype, or dense institutional research, we explain <em>what happened</em>,{' '}
         <em>why it matters</em>, and <em>what to watch next</em> — without pretending to pick winners for you.
       </p>
 
@@ -30,24 +53,88 @@ import Layout from '../layouts/Layout.astro';
       <p>Every brief leaves you clearer than you started — in minutes, not hours.</p>
       <ul class="list-disc space-y-2 pl-6">
         <li>Consistent structure so you know what you’ll get</li>
-        <li>Plain language; jargon explained carefully</li>
-        <li>Sourced claims — no mystery “sources say”</li>
-        <li>Explicit “not financial advice” framing</li>
+        <li>Plain language; financial jargon explained carefully</li>
+        <li>Named primary sources — no mystery “sources say”</li>
+        <li>Explicit “educational only, not financial advice” framing</li>
       </ul>
 
       <h2 class="mt-10 font-display text-2xl font-semibold">Voice</h2>
       <p><strong>Clear. Grounded. Useful.</strong> Calm and direct — specific numbers and catalysts, honest about uncertainty.</p>
+    </section>
 
-      <h2 class="mt-10 font-display text-2xl font-semibold">How we stay free</h2>
+    <section id="editorial-methodology" class="mt-12 space-y-4 border-t border-border pt-10 text-[1.05rem] leading-7">
+      <h2 class="font-display text-2xl font-semibold">Editorial &amp; Data Methodology</h2>
       <p>
-        Briefs are free and not paywalled. We plan to support the site with tasteful ads, disclosed affiliate partnerships,
-        and optional digital ebooks/guides. See <a href="/disclosures/">disclosures</a>.
+        Finance content affects real money. Every StockSummarizer brief, sector deep dive, peer table, and daily market wrap follows
+        a documented data and verification process so readers can trace where every number comes from and when it was captured.
+      </p>
+
+      <h3 class="mt-6 font-display text-xl font-semibold">Primary data sources</h3>
+      <ul class="list-disc space-y-2 pl-6">
+        <li>
+          <strong>Company filings &amp; earnings releases:</strong> Quarterly and annual results, MD&amp;A, press releases, and dividend
+          notices filed on SEDAR+ and published on issuer investor-relations pages.
+        </li>
+        <li>
+          <strong>TSX screener snapshots:</strong> Structured market-cap, price-return, valuation-multiple, and dividend tables built
+          from weekly TradingView TSX screener exports (covering ~2,400–2,600 Toronto Stock Exchange listings), explicitly stamped with
+          the export file and market-close date.
+        </li>
+        <li>
+          <strong>Consensus targets &amp; market closes:</strong> MarketBeat TSE consensus target pages (noting analyst counts and CAD vs. USD
+          currency treatment), S&amp;P/TSX Composite index closes, Bank of Canada rate announcements, and Statistics Canada macro releases.
+        </li>
+      </ul>
+
+      <h3 class="mt-6 font-display text-xl font-semibold">Update cadence &amp; timestamps</h3>
+      <ul class="list-disc space-y-2 pl-6">
+        <li><strong>Daily TSX Market Wraps:</strong> Published after the Toronto close each trading session with explicit Eastern Time timestamps.</li>
+        <li><strong>Stock Summaries:</strong> Point-in-time single-company briefs triggered by earnings, M&amp;A, dividend changes, or major catalysts, paired with our <a href={YOUTUBE_URL} target="_blank" rel="noopener">YouTube coverage</a>.</li>
+        <li><strong>Sector Deep Dives &amp; Peer Tables:</strong> Living pages refreshed weekly from the latest TSX screener export; every table and dataset lists the exact market-close date and source file.</li>
+        <li><strong>Investing Literacy Guides:</strong> Evergreen Canadian DIY reference articles updated when tax rules, account limits, or market conventions change.</li>
+      </ul>
+
+      <h3 class="mt-6 font-display text-xl font-semibold">Fact-checking &amp; currency discipline</h3>
+      <ul class="list-disc space-y-2 pl-6">
+        <li>Every metric distinguishes reported (GAAP/IFRS) figures from management’s adjusted or normalized metrics.</li>
+        <li>Reporting currency (C$ vs. US$) is labelled explicitly, especially for dual-listed TSX energy, mining, and software issuers.</li>
+        <li>When an issuer is absent from a weekly export or lacks consensus coverage, cells are marked explicitly rather than estimated.</li>
+      </ul>
+
+      <h3 class="mt-6 font-display text-xl font-semibold">Corrections &amp; independence</h3>
+      <p>
+        If a number, date, or citation is wrong, we fix it promptly and note material updates with a visible <em>Updated</em> date.
+        Coverage decisions are never bought or dictated by sponsors or affiliates. Briefs remain free and un-paywalled, supported
+        by clearly labelled advertising, disclosed affiliate partnerships, and optional educational guides — see our full{' '}
+        <a href="/disclosures/">disclosures</a>.
       </p>
     </section>
 
-    <section class="mt-10 space-y-4 text-[1.05rem] leading-7">
+    <section class="mt-12 space-y-4 border-t border-border pt-10 text-[1.05rem] leading-7">
       <h2 class="font-display text-2xl font-semibold">Who writes StockSummarizer</h2>
-      <p>StockSummarizer is written by <a href="/author/andrew/" rel="author">Andrew</a>. Andrew is a personal finance expert, DIY investor and life optimizer based in Toronto, Canada. With over 19 years of corporate experience at a leading Canadian company, Andrew combines deep industry knowledge with a passion for technology to help others navigate personal finance and streamline their daily lives.</p>
+      <p>
+        StockSummarizer is written and maintained by <a href="/author/andrew/" rel="author">Andrew</a>. {AUTHOR_BIO}
+      </p>
+      <p class="text-sm text-ink-muted">
+        Read more on <a href="/author/andrew/">Andrew’s author profile</a> or watch video briefs on{' '}
+        <a href={YOUTUBE_URL} target="_blank" rel="noopener">YouTube (@stocksummarizer)</a>.
+      </p>
+    </section>
+
+    <section class="mt-12 border-t border-border pt-10" aria-labelledby="about-sister-sites-heading">
+      <h2 id="about-sister-sites-heading" class="font-display text-2xl font-semibold">Other independent Canadian sites by our founder</h2>
+      <p class="mt-3 text-sm leading-6 text-ink-muted">
+        StockSummarizer stays strictly focused on stocks, sectors, and market literacy. For broader Canadian personal finance and data tools,
+        Andrew also publishes these standalone sites:
+      </p>
+      <ul class="mt-4 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
+        {sisterSites.map((site) => (
+          <li>
+            <a href={site.href} target="_blank" rel="noopener" class="font-medium text-ink no-underline hover:text-accent-dark">{site.name}</a>
+            <span class="block text-ink-muted">{site.blurb}</span>
+          </li>
+        ))}
+      </ul>
     </section>
   </div>
 </Layout>

@@ -1,10 +1,14 @@
 ---
 title: "Canadian transportation stocks: CN’s quarter, Mullen’s spike, Waste Connections and targets"
-description: "CPKC, CN, Waste Connections, GFL, TFI, Exchange Income, Air Canada, Mullen and Cargojet on the November 20, 2026 close: returns, multiples and which targets are CAD."
+description: "CPKC, CN, Waste Connections, GFL, TFI, Exchange Income, Air Canada, Mullen and Cargojet on the November 30, 2026 close: returns, multiples and which targets are CAD."
 sector: "Transportation"
 thesis: "Canadian transportation stocks rose with the rebound — the median fresh row gained about 4.1% between the November 20 and November 30 closes, against about +5.3% for the TSX — and the one-year median is still about +32% versus about +11% for the index; Mullen led the week, Waste Connections and Mullen trade above their December 1 consensus, and GFL is still missing from the newest export and still has no CAD target."
+pubDate: 2026-10-27
 updatedDate: 2026-12-01
 screenerDate: 2026-12-01
+screenerCloseDate: 2026-11-30
+screenerFile: "tsx-2026-12-01.csv"
+screenerRows: 2605
 image: "/images/sectors/transportation.jpg"
 imageAlt: "Three Canadian National locomotives leading a freight train through forest between Hinton and Jasper, Alberta"
 imageCredit: "CN freight train between Hinton and Jasper, Alberta. Photo by Kabelleger / David Gubler, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -92,7 +96,7 @@ Peer set: **CPKC (CP), CN Rail (CNR), Waste Connections (WCN), GFL Environmental
 | Cargojet (CJT) | $110.85 | $1.6B | $1.1B | $56.8M |
 | *Average* | — | $38.5B | $11.0B | $1.3B |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 1 export, so their rows still carry the last screener values the page had for them: GFL.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 1 export, so their rows still carry the last screener values the page had for them: GFL.*
 
 CN earns more than CPKC (**CA$4.8 billion** against **CA$3.9 billion**) on more revenue, at a slightly smaller market cap. That is the valuation gap in the next table. TFI’s **CA$464 million** of profit on **CA$11.2 billion** of revenue is the trucking margin. Air Canada’s **CA$430 million** on **CA$23.6 billion** is the airline margin. Waste Connections earns **CA$1.6 billion** on **CA$13.8 billion** and is valued like a compounder. GFL, the other waste name, lost **CA$174 million**.
 
@@ -111,7 +115,7 @@ CN earns more than CPKC (**CA$4.8 billion** against **CA$3.9 billion**) on more 
 | **Cargojet (CJT)** | **+29.4%** | +31.9% | +30.7% | +32.1% | +36.4% | −35% | +117% |
 | *Average* | +6.3% | +5.8% | +10.7% | +30.2% | +33.8% | +52% | +168% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
 CN’s five-year **+3%** against CPKC’s **+33%**, and CN’s ten-year **+97%** against CPKC’s **+220%**, is the long-window gap the October 20 brief described with the screener’s own percentages. The one-year window has flipped: CN **+28.5%**, CPKC **+18.1%**. TFI’s three-month **−26.7%** is the trucking drawdown inside a one-year gain of **+26.3%**. Cargojet’s five-year **−58%** is a different business from its one-year flat line. Mullen’s ten-year **+50%** is ordinary next to its one-year **+100%**. The compound was recent.
 
@@ -130,7 +134,7 @@ CN’s five-year **+3%** against CPKC’s **+33%**, and CN’s ten-year **+97%**
 | Cargojet (CJT) | 29.3 | 22.2 | — | 1.49 | 2.20 | 30.6 |
 | *Average* | 28.0 | 29.3 | 1.37 | 3.03 | 3.37 | 30.9 |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
 **CN is cheaper than CPKC on earnings and on cash:** **22.2x** against **29.1x** trailing, **21.2x** against **24.4x** forward, **29.5x** free cash flow against **46.3x**. CN’s **4.76x** book is the mark of years of buybacks. The October 20 brief made that point at the October 8 multiples. It is still true on October 23. **Air Canada at 14.8x trailing and 0.25x sales** is the statistical cheap stock, and the **29.0x** forward figure says the cheap trailing number may be the peak of the earnings, not the base. **TFI at 18.9x forward** and **Mullen at 19.8x forward** are the truckers, with Mullen’s one-year chart already up **100%**. **Waste Connections at 42.1x / 32.6x** is the premium, wider than it was in the October 8 table in the brief, because the price went from **C$221.28** on that file to **$261.10**. **GFL at 78.7x forward**, with a trailing loss, is not a second Waste Connections. A buyer who wants the waste business at a Waste Connections multiple is paying for the margins in the October 21 print. GFL does not have those earnings yet.
 
@@ -157,7 +161,7 @@ CN’s five-year **+3%** against CPKC’s **+33%**, and CN’s ten-year **+97%**
 | Cargojet (CJT) | $1.40 | 1.39% | 39.7% |
 | *Average* | $1.53 | 1.49% | 39.4% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
 Mullen’s **2.92%** and Exchange Income’s **2.56%** are the yields in this set that clear **2.5%**, with payouts of **65%** and **72%**. CN at **2.12%** and a **46%** payout is the railway coupon. CPKC at **0.79%** and Waste Connections at **0.70%** are not income stocks. GFL’s **C$0.09** is a token next to a trailing loss.
 

@@ -3,8 +3,10 @@ import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import FeaturedImage from '../../components/FeaturedImage.astro';
+import JsonLd from '../../components/JsonLd.astro';
 import { INVESTING_CATEGORIES } from '../../lib/investing-categories';
 import { splitInvestingId } from '../../lib/investing-categories';
+import { breadcrumbLd, collectionPageLd } from '../../lib/seo';
 
 const posts = (await getCollection('investing', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
@@ -16,12 +18,24 @@ const counts = Object.fromEntries(
     posts.filter((p) => splitInvestingId(p.id).category === c.slug || p.data.category === c.slug).length,
   ])
 );
+
+const description =
+  'How to research TSX stocks, read multiples, place dividends in the right account, and build a Canadian DIY investing process.';
+const collectionLd = collectionPageLd({
+  name: 'Investing Literacy — Canadian DIY Stock Investing Guides',
+  description,
+  url: '/investing/',
+  order: 'unordered',
+  items: INVESTING_CATEGORIES.map((c) => ({ name: c.name, url: `/investing/${c.slug}/` })),
+});
 ---
 
 <Layout
   title="Investing Literacy"
-  description="How to research TSX stocks, read multiples, place dividends in the right account, and build a DIY process — without becoming a personal-finance clone."
+  description={description}
+  canonicalPath="/investing/"
 >
+  <JsonLd slot="head" data={[collectionLd, breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Investing Literacy', url: '/investing/' }])]} />
   <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
     <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Content pillar</p>
     <h1 class="mt-2 font-display text-4xl font-bold">Investing Literacy</h1>

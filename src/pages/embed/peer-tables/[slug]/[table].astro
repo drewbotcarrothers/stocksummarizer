@@ -11,7 +11,7 @@ export async function getStaticPaths() {
 
 const { sector, t } = Astro.props as { sector: any; t: PeerTable };
 const page = `https://stocksummarizer.com/peer-tables/${sector.id}/`;
-const asOf = sector.data.screenerDate.toLocaleDateString('en-CA', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+const asOf = (sector.data.screenerCloseDate ?? sector.data.screenerDate).toLocaleDateString('en-CA', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
 ---
 <!doctype html>
 <html lang="en">

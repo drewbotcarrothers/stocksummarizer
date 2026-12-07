@@ -1,10 +1,14 @@
 ---
 title: "Canadian oil and gas stocks: oil-sands producers vs gas, valuation, dividends and analyst targets"
-description: "How Canadian oil and gas producer stocks look on the November 20, 2026 close: Canadian Natural, Suncor, Imperial, Cenovus, Tourmaline and peers on performance, valuation, dividends and analyst targets, with WTI and WCS."
+description: "How Canadian oil and gas producer stocks look on the November 30, 2026 close: Canadian Natural, Suncor, Imperial, Cenovus, Tourmaline and peers on performance, valuation, dividends and analyst targets, with WTI and WCS."
 sector: "Oil & gas producers"
 thesis: "Canadian oil and gas producers recovered only part of last month’s crude-driven slide — the peer median rose about 2.9% between the November 20 and November 30 closes, against about +5.3% for the TSX — leaving the one-month median near −13% while the one-year median is still about +43%; Imperial Oil and Athabasca trade above their December 1 consensus, Tamarack shows the widest implied upside at about 29%, and Strathcona was the one name that fell."
+pubDate: 2026-10-27
 updatedDate: 2026-12-01
 screenerDate: 2026-12-01
+screenerCloseDate: 2026-11-30
+screenerFile: "tsx-2026-12-01.csv"
+screenerRows: 2605
 image: "/images/sectors/oil-gas-producers.jpg"
 imageAlt: "Aerial view of the Syncrude Mildred Lake oil-sands mine in northeast Alberta, with tailings basins and yellow sulfur stockpiles"
 imageCredit: "Aerial view of Syncrude’s Mildred Lake oil-sands mine in northeast Alberta, including the tailings basin and sulfur stockpiles, with the Athabasca River in the background. Photo by Dicklyon, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -93,7 +97,7 @@ Peer set: **Canadian Natural (CNQ), Suncor (SU), Imperial Oil (IMO), Cenovus (CV
 | Peyto (PEY) | $24.99 | $5.2B | $1.3B | $559M |
 | *Average* | — | $47.2B | $24.5B | $4.4B |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row.*
 
 Four companies are the sector: Canadian Natural, Suncor, Imperial and Cenovus, together about **CA$464 billion** of the **CA$542 billion**. Canadian Natural earns the most (about **CA$11.8 billion**) on less revenue than Suncor, Imperial or Cenovus, which is the upstream oil-sands model against the integrated refiners. Tourmaline and Whitecap are the next tier, near **CA$25 billion**. Below that, Strathcona, Tamarack, Athabasca and Peyto are liquid enough for the table and small enough that one well result moves the stock more than it moves the TSX.
 
@@ -113,7 +117,7 @@ Four companies are the sector: Canadian Natural, Suncor, Imperial and Cenovus, t
 | **Peyto (PEY)** | **−2.4%** | −1.6% | −3.7% | +12.2% | +13.3% | +129% | −28% |
 | *Average* | −10.1% | −5.3% | −3.1% | +42.5% | +33.4% | +226% | +182% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
 One-year and year-to-date are an oil tape. Three-month returns are still positive for nine of the ten; Peyto is the exception at **−1.9%**. Imperial’s long-run record (**+343%** over five years, **+337%** over ten) is the compounder that did less of the catching up this year, which is also why it is the one large name the Street rates a Sell.
 
@@ -141,7 +145,7 @@ One-year and year-to-date are an oil tape. Three-month returns are still positiv
 | Peyto (PEY) | 9.3 | 12.9 | 0.20 | 4.07 | 1.66 | 11.8 |
 | *Average* | 14.9 | 10.1 | 0.36 | 2.77 | 2.30 | 23.4 |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
 On trailing earnings, **Peyto (10.7x)**, **Strathcona (11.2x)**, **Cenovus (12.8x)** and **Canadian Natural (13.7x)** are the cheap end of the names whose earnings are large enough to read. **Suncor** is **14.8x** trailing and **9.0x** forward. **Imperial** is the rich large-cap trailing multiple (**22.2x**) and a normal forward one (**10.8x**), which matches a stock the Street thinks has run ahead. **Cenovus at 7.7x forward** is the low forward multiple among the four majors. **Tourmaline at 1.62x book** and **Peyto at 1.72x book** are the cheap assets on book value, and Tourmaline’s **124.5x** price to free cash flow says trailing cash flow is the depressed line.
 
@@ -161,7 +165,7 @@ On trailing earnings, **Peyto (10.7x)**, **Strathcona (11.2x)**, **Cenovus (12.8
 | Peyto (PEY) | $1.32 | 6.24% | 50.2% |
 | *Average* | $1.37 | 3.29% | 37.5% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
 **Peyto’s 5.64%** indicated yield leads. Whitecap (**3.57%**), Canadian Natural (**3.24%**) and Tourmaline (**3.16%**) are the other income-leaning names. Suncor, Cenovus and Imperial yield under **2.2%**, with payout ratios in the **20s and 30s** — total-return stocks that have also been buying back stock, as the company briefs on Suncor and Canadian Natural describe. Athabasca does not show a dividend on this merge. Tamarack’s **234%** payout and **CA$0.15** annual dividend are a small coupon on a stock that has already doubled and more.
 

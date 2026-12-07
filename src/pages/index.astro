@@ -6,6 +6,8 @@ import MarketWrapCard from '../components/MarketWrapCard.astro';
 import AdSlot from '../components/AdSlot.astro';
 import AffiliateCTA from '../components/AffiliateCTA.astro';
 import EbookCard from '../components/EbookCard.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { organizationLd, websiteLd } from '../lib/seo';
 
 const briefs = (await getCollection('briefs', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
@@ -25,9 +27,11 @@ const fmtDate = (d: Date) =>
 ---
 
 <Layout
-  title="StockSummarizer — Plain-English stock & market briefs"
-  description="Clear, structured stock summaries, sector snapshots, and market wraps for DIY investors. Free briefs — no paywall."
+  title="StockSummarizer — Plain-English TSX Stock & Market Briefs"
+  description="Clear, structured TSX stock summaries, weekly sector peer tables, and daily market wraps for Canadian DIY investors. Free — no paywall."
+  canonicalPath="/"
 >
+  <JsonLd slot="head" data={[organizationLd(), websiteLd()]} />
   <section class="border-b border-border bg-gradient-to-b from-accent-soft/40 to-surface">
     <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
       <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Clear. Grounded. Useful.</p>

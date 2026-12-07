@@ -7,11 +7,16 @@ const briefs = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    /** Optional compact SERP title (≤60 chars) while editorial H1 stays descriptive. */
+    seoTitle: z.string().optional(),
+    /** Optional compact SERP meta description (≤155 chars). */
+    seoDescription: z.string().optional(),
     ticker: z.string(),
     company: z.string(),
     market: z.string(),
     sector: z.string(),
     pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
     price: z.string().optional(),
     change: z.string().optional(),
     marketCap: z.string().optional(),
@@ -32,10 +37,19 @@ const sectors = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    seoTitle: z.string().optional(),
+    seoDescription: z.string().optional(),
     sector: z.string(),
     thesis: z.string(),
+    pubDate: z.coerce.date().optional(),
     updatedDate: z.coerce.date(),
     screenerDate: z.coerce.date(),
+    /** Market close date inside the screener snapshot (e.g. 2026-11-30 for the Dec 1 export). */
+    screenerCloseDate: z.coerce.date().optional(),
+    /** Source screener CSV filename (e.g. tsx-2026-12-01.csv). */
+    screenerFile: z.string().optional(),
+    /** Row count in the source screener CSV snapshot. */
+    screenerRows: z.number().int().positive().optional(),
     // Featured image under public/images/sectors/<slug>.jpg, with .webp and -640
     // siblings (same 1280×720 / 640×360 contract as summary thumbnails).
     image: z.string().startsWith('/images/').optional(),
@@ -52,7 +66,10 @@ const marketWrap = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    seoTitle: z.string().optional(),
+    seoDescription: z.string().optional(),
     pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
     // Actual publish moment in ET with offset, e.g. 2026-12-03T16:25:00-05:00. Optional: when absent,
     // schema datePublished falls back to 5:00 PM America/Toronto on the session date.
     publishedAt: z.coerce.date().optional(),
@@ -79,6 +96,8 @@ const investing = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    seoTitle: z.string().optional(),
+    seoDescription: z.string().optional(),
     category: z.enum([
       'analyze',
       'valuation',

@@ -29,15 +29,23 @@ const date = wrap.data.pubDate.toLocaleDateString('en-CA', {
   timeZone: 'UTC',
 });
 const changeUp = wrap.data.tsxChange.startsWith('+') || wrap.data.tsxChange.startsWith('(+');
-const dates = resolveDates({ id: wrap.id, filePath: wrap.filePath, pub: wrapPublishedAt(wrap.data.pubDate, wrap.data.publishedAt) });
+const dates = resolveDates({
+  id: wrap.id,
+  filePath: wrap.filePath,
+  pub: wrapPublishedAt(wrap.data.pubDate, wrap.data.publishedAt),
+  updated: wrap.data.updatedDate,
+});
 const related = await relatedForWrap(wrap.id, wrap.body);
 const url = `/market-wrap/${wrap.id}/`;
+const metaTitle = wrap.data.seoTitle ?? wrap.data.title;
+const metaDescription = wrap.data.seoDescription ?? wrap.data.description;
+const schemaHeadline = wrap.data.seoTitle ?? wrap.data.title;
 
 ---
 
 <Layout
-  title={wrap.data.title}
-  description={wrap.data.description}
+  title={metaTitle}
+  description={metaDescription}
   ogType="article"
   canonicalPath={`/market-wrap/${wrap.id}/`}
   image={wrap.data.image}
@@ -45,7 +53,7 @@ const url = `/market-wrap/${wrap.id}/`;
   imageWidth={wrap.data.image ? FEATURED_W : undefined}
   imageHeight={wrap.data.image ? FEATURED_H : undefined}
 >
-  <JsonLd slot="head" data={[articleLd({ url, headline: wrap.data.title, description: wrap.data.description, image: wrap.data.image, ...dates, section: 'Market Wrap', type: 'NewsArticle' }), breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Market Wrap', url: '/market-wrap/' }, { name: wrap.data.title, url }]), faqLd(wrap.body)]} />
+  <JsonLd slot="head" data={[articleLd({ url, headline: schemaHeadline, description: metaDescription, image: wrap.data.image, ...dates, section: 'Market Wrap', type: 'NewsArticle' }), breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Market Wrap', url: '/market-wrap/' }, { name: wrap.data.title, url }]), faqLd(wrap.body)]} />
   <article class="mx-auto max-w-3xl px-4 py-12 sm:px-6">
     <nav class="text-sm text-ink-muted">
       <a href="/market-wrap/" class="no-underline hover:text-accent-dark">Market Wrap</a>

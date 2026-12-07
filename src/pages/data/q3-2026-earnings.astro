@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Byline from '../../components/Byline.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import { getEarningsRows, DATASET_AS_OF, DATASET_PATH, DATASET_CSV } from '../../lib/earnings-q3-2026';
+import { breadcrumbLd } from '../../lib/seo';
 
 const rows = await getEarningsRows();
 const site = 'https://stocksummarizer.com';
@@ -35,11 +36,11 @@ const datasetLd = {
 ---
 
 <Layout
-  title="Q3 2026 TSX earnings season: free summary dataset (CSV)"
-  description={`Free Q3 2026 TSX earnings season dataset: ${rows.length} Canadian companies with headline results, beat or miss, stock reaction and links to plain-English summaries. Download the CSV.`}
+  title="Q3 2026 TSX Earnings Dataset (Free CSV)"
+  description={`Free Q3 2026 TSX earnings dataset: ${rows.length} Canadian companies with headline results, beat/miss, stock reaction and summary links. Download CSV.`}
   canonicalPath={DATASET_PATH}
 >
-  <JsonLd data={[datasetLd]} />
+  <JsonLd slot="head" data={[datasetLd, breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Q3 2026 TSX Earnings Dataset', url: DATASET_PATH }])]} />
   <article class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
     <nav class="text-sm text-ink-muted">
       <a href="/" class="no-underline hover:text-accent-dark">Home</a>
@@ -106,7 +107,7 @@ const datasetLd = {
     <section id="use-this-data" class="mt-10 max-w-3xl">
       <h2 class="font-display text-2xl font-bold">Use this data</h2>
       <p class="mt-3 text-ink-muted">
-        This dataset is free to use with a link back to StockSummarizer. Quote it, chart it or drop the
+        This dataset is free to use with a link back to StockSummarizer. Quote it, chart it or drop the{' '}
         <a href={DATASET_CSV} download>CSV</a> into a spreadsheet for a blog post, newsletter or class. Please cite it like this:
       </p>
       <p class="mt-4 text-sm font-medium">HTML</p>

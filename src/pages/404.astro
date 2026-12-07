@@ -1,0 +1,197 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import { fmtLong } from '../lib/seo';
+
+const [briefs, sectors, wraps] = await Promise.all([
+  getCollection('briefs', ({ data }) => !data.draft),
+  getCollection('sectors', ({ data }) => !data.draft),
+  getCollection('marketWrap', ({ data }) => !data.draft),
+]);
+
+const sortedBriefs = briefs.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const latestBriefs = sortedBriefs.slice(0, 6);
+const latestWrap = wraps.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())[0];
+const popularSectors = sectors.sort((a, b) => a.data.sector.localeCompare(b.data.sector)).slice(0, 6);
+
+const searchIndex = [
+  ...sortedBriefs.map((b) => ({
+    label: `${b.data.ticker} — ${b.data.company}`,
+    sub: b.data.title,
+    href: `/summaries/${b.id}/`,
+    kind: 'Stock Brief',
+  })),
+  ...sectors.map((s) => ({
+    label: `${s.data.sector} Peer Tables`,
+    sub: s.data.title,
+    href: `/peer-tables/${s.id}/`,
+    kind: 'Peer Table',
+  })),
+  ...sectors.map((s) => ({
+    label: `${s.data.sector} Sector Deep Dive`,
+    sub: s.data.title,
+    href: `/sectors/${s.id}/`,
+    kind: 'Sector',
+  })),
+];
+---
+
+<Layout
+  title="Page Not Found (404)"
+  description="The page you requested could not be found on StockSummarizer. Search TSX tickers or browse latest briefs, peer tables, and market wraps."
+  canonicalPath="/404/"
+  noindex={true}
+>
+  <section class="mx-auto max-w-5xl px-4 py-14 sm:px-6">
+    <div class="max-w-2xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">404 · Page not found</p>
+      <h1 class="mt-2 font-display text-4xl font-bold leading-tight text-ink">We couldn’t find that page.</h1>
+      <p class="mt-4 text-lg leading-8 text-ink-muted">
+        The link may have moved or the ticker slug may be mistyped. Search our published TSX briefs and peer tables below,
+        or jump straight to a section.
+      </p>
+
+      <div class="mt-6">
+        <label for="not-found-search" class="block text-sm font-semibold text-ink">
+          Quick lookup by ticker, company, or sector
+        </label>
+        <input
+          id="not-found-search"
+          type="search"
+          placeholder="Try RY, TD, BNS, NA, banks, pipelines, gold…"
+          autocomplete="off"
+          class="mt-2 w-full rounded-lg border border-border bg-surface px-4 py-3 text-sm text-ink placeholder:text-ink-muted focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+        />
+        <ul id="not-found-results" class="mt-2 hidden divide-y divide-border rounded-lg border border-border bg-surface shadow-sm"></ul>
+      </div>
+
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a
+          href="/"
+          class="inline-flex rounded-md bg-accent px-4 py-2.5 text-sm font-semibold text-white no-underline hover:bg-accent-dark"
+        >
+          Back to homepage
+        </a>
+        <a
+          href="/summaries/"
+          class="inline-flex rounded-md border border-border bg-surface px-4 py-2.5 text-sm font-semibold text-ink no-underline hover:border-accent/40"
+        >
+          All stock summaries
+        </a>
+        <a
+          href="/peer-tables/"
+          class="inline-flex rounded-md border border-border bg-surface px-4 py-2.5 text-sm font-semibold text-ink no-underline hover:border-accent/40"
+        >
+          TSX peer tables
+        </a>
+        {latestWrap && (
+          <a
+            href={`/market-wrap/${latestWrap.id}/`}
+            class="inline-flex rounded-md border border-border bg-surface px-4 py-2.5 text-sm font-semibold text-ink no-underline hover:border-accent/40"
+          >
+            Latest TSX close
+          </a>
+        )}
+      </div>
+    </div>
+
+    <div class="mt-14 grid gap-10 md:grid-cols-2">
+      <section aria-labelledby="nf-briefs-heading">
+        <div class="flex items-baseline justify-between">
+          <h2 id="nf-briefs-heading" class="font-display text-2xl font-semibold">Latest stock briefs</h2>
+          <a href="/summaries/" class="text-sm font-semibold text-accent-dark no-underline hover:underline">View all</a>
+        </div>
+        <ul class="mt-4 space-y-3">
+          {latestBriefs.map((b) => (
+            <li class="rounded-lg border border-border bg-surface px-4 py-3">
+              <div class="flex items-center gap-2 text-xs font-medium uppercase tracking-wide text-ink-muted">
+                <span class="rounded bg-accent-soft px-2 py-0.5 text-accent-dark">{b.data.ticker}</span>
+                <time datetime={b.data.pubDate.toISOString()}>{fmtLong(b.data.pubDate)}</time>
+              </div>
+              <a href={`/summaries/${b.id}/`} class="mt-1 block text-sm font-semibold text-ink no-underline hover:text-accent-dark">
+                {b.data.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="nf-tables-heading">
+        <div class="flex items-baseline justify-between">
+          <h2 id="nf-tables-heading" class="font-display text-2xl font-semibold">Popular TSX peer tables</h2>
+          <a href="/peer-tables/" class="text-sm font-semibold text-accent-dark no-underline hover:underline">All 12 sectors</a>
+        </div>
+        <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+          {popularSectors.map((s) => (
+            <li>
+              <a
+                href={`/peer-tables/${s.id}/`}
+                class="block h-full rounded-lg border border-border bg-surface p-4 no-underline transition hover:border-accent/40 hover:shadow-sm"
+              >
+                <span class="block text-sm font-semibold text-ink">{s.data.sector}</span>
+                <span class="mt-1 block text-xs text-ink-muted">Valuation, yield &amp; targets →</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <div class="mt-4 rounded-lg border border-border bg-surface-soft p-4">
+          <a href="/data/q3-2026-earnings/" class="text-sm font-semibold text-accent-dark">
+            Q3 2026 TSX Earnings Dataset (CSV) →
+          </a>
+          <p class="mt-1 text-xs text-ink-muted">
+            Structured beat/miss verdicts, headline results, and stock reactions across our Q3 coverage.
+          </p>
+        </div>
+      </section>
+    </div>
+  </section>
+</Layout>
+
+<script is:inline define:vars={{ searchIndex }}>
+  (function () {
+    var input = document.getElementById('not-found-search');
+    var list = document.getElementById('not-found-results');
+    if (!input || !list) return;
+    input.addEventListener('input', function () {
+      var q = input.value.trim().toLowerCase();
+      list.innerHTML = '';
+      if (!q) {
+        list.classList.add('hidden');
+        return;
+      }
+      var matches = searchIndex
+        .filter(function (item) {
+          return item.label.toLowerCase().includes(q) || item.sub.toLowerCase().includes(q);
+        })
+        .slice(0, 8);
+      if (!matches.length) {
+        var li = document.createElement('li');
+        li.className = 'px-4 py-3 text-sm text-ink-muted';
+        li.textContent = 'No matching TSX briefs or peer tables found.';
+        list.appendChild(li);
+      } else {
+        matches.forEach(function (item) {
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.href = item.href;
+          a.className = 'block px-4 py-3 no-underline hover:bg-surface-soft';
+          var top = document.createElement('span');
+          top.className = 'flex items-center justify-between gap-2 text-sm font-semibold text-ink';
+          top.textContent = item.label;
+          var badge = document.createElement('span');
+          badge.className = 'rounded bg-accent-soft px-2 py-0.5 text-[11px] font-medium uppercase tracking-wide text-accent-dark';
+          badge.textContent = item.kind;
+          top.appendChild(badge);
+          var sub = document.createElement('span');
+          sub.className = 'mt-0.5 block truncate text-xs text-ink-muted';
+          sub.textContent = item.sub;
+          a.appendChild(top);
+          a.appendChild(sub);
+          li.appendChild(a);
+          list.appendChild(li);
+        });
+      }
+      list.classList.remove('hidden');
+    });
+  })();
+</script>

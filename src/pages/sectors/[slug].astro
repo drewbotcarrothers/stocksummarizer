@@ -29,21 +29,29 @@ const updated = sector.data.updatedDate.toLocaleDateString('en-CA', {
   day: 'numeric',
   timeZone: 'UTC',
 });
-const screener = sector.data.screenerDate.toLocaleDateString('en-CA', {
+const screenerClose = (sector.data.screenerCloseDate ?? sector.data.screenerDate).toLocaleDateString('en-CA', {
   year: 'numeric',
   month: 'long',
   day: 'numeric',
   timeZone: 'UTC',
 });
-const dates = resolveDates({ id: sector.id, filePath: sector.filePath, updated: sector.data.updatedDate });
+const dates = resolveDates({
+  id: sector.id,
+  filePath: sector.filePath,
+  pub: sector.data.pubDate,
+  updated: sector.data.updatedDate,
+});
 const related = await relatedForSector(sector.id);
 const url = `/sectors/${sector.id}/`;
+const metaTitle = sector.data.seoTitle ?? sector.data.title;
+const metaDescription = sector.data.seoDescription ?? sector.data.description;
+const schemaHeadline = sector.data.seoTitle ?? sector.data.title;
 
 ---
 
 <Layout
-  title={sector.data.title}
-  description={sector.data.description}
+  title={metaTitle}
+  description={metaDescription}
   ogType="article"
   canonicalPath={`/sectors/${sector.id}/`}
   image={sector.data.image}
@@ -51,7 +59,7 @@ const url = `/sectors/${sector.id}/`;
   imageWidth={sector.data.image ? FEATURED_W : undefined}
   imageHeight={sector.data.image ? FEATURED_H : undefined}
 >
-  <JsonLd slot="head" data={[articleLd({ url, headline: sector.data.title, description: sector.data.description, image: sector.data.image, ...dates, section: 'Sector Snapshots' }), breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Sector Snapshots', url: '/sectors/' }, { name: sector.data.title, url }]), faqLd(sector.body)]} />
+  <JsonLd slot="head" data={[articleLd({ url, headline: schemaHeadline, description: metaDescription, image: sector.data.image, ...dates, section: 'Sector Snapshots' }), breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Sector Snapshots', url: '/sectors/' }, { name: sector.data.title, url }]), faqLd(sector.body)]} />
   <article class="mx-auto max-w-3xl px-4 py-12 sm:px-6">
     <nav class="text-sm text-ink-muted">
       <a href="/sectors/" class="no-underline hover:text-accent-dark">Sector Snapshots</a>
@@ -66,7 +74,10 @@ const url = `/sectors/${sector.id}/`;
         <span aria-hidden="true">·</span>
         <span>Updated <time datetime={sector.data.updatedDate.toISOString()}>{updated}</time></span>
         <span aria-hidden="true">·</span>
-        <span>Screener as of <time datetime={sector.data.screenerDate.toISOString()}>{screener}</time></span>
+        <span>
+          {sector.data.screenerCloseDate ? 'Screener close ' : 'Screener as of '}
+          <time datetime={(sector.data.screenerCloseDate ?? sector.data.screenerDate).toISOString()}>{screenerClose}</time>
+        </span>
       </div>
       <h1 class="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">{sector.data.title}</h1>
       <p class="mt-3 text-lg text-ink-muted">{sector.data.thesis}</p>
@@ -93,7 +104,7 @@ const url = `/sectors/${sector.id}/`;
     </div>
 
     <p class="mt-6 text-sm text-ink-muted">
-      Want these tables on your own site? Grab free embed code on the
+      Want these tables on your own site? Grab free embed code on the{' '}
       <a href={`/peer-tables/${sector.id}/`}>{sector.data.sector.toLowerCase()} peer tables page</a>.
     </p>
 

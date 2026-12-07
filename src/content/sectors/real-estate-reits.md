@@ -1,10 +1,14 @@
 ---
 title: "Canadian REIT stocks: the rate decision, First Capital’s multiple, CAPREIT’s year and targets"
-description: "Choice, Chartwell, RioCan, Granite, First Capital, CAPREIT, SmartCentres, CT REIT, Dream Industrial, Boardwalk, Crombie and H&R on the November 20, 2026 close: yields, multiples and which targets are CAD."
+description: "Choice, Chartwell, RioCan, Granite, First Capital, CAPREIT, SmartCentres, CT REIT, Dream Industrial, Boardwalk, Crombie and H&R on the November 30, 2026 close: yields, multiples and which targets are CAD."
 sector: "Real estate / REITs"
 thesis: "Canadian REITs rose modestly through a window when rate-hike odds climbed — the peer median gained about 1.8% between the November 20 and November 30 closes, against about +5.3% for the TSX — leaving the one-month median near +2.8% and the one-year median near +6.6% versus about +11.4% for the index; CAPREIT led the week and still shows the widest implied upside, and Granite’s 3-for-1 unit split on November 24 means its MarketBeat target is left blank until the consensus is split-adjusted."
+pubDate: 2026-10-27
 updatedDate: 2026-12-01
 screenerDate: 2026-12-01
+screenerCloseDate: 2026-11-30
+screenerFile: "tsx-2026-12-01.csv"
+screenerRows: 2605
 image: "/images/sectors/real-estate-reits.jpg"
 imageAlt: "Apartment buildings beside the North Saskatchewan River at the end of Edmonton’s High Level Bridge, with autumn trees in the foreground"
 imageCredit: "Apartment buildings at the end of the High Level Bridge, Edmonton. Photo by Chris Woodrich, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -95,7 +99,7 @@ Peer set: **Choice Properties (CHP.UN), Chartwell (CSH.UN), RioCan (REI.UN), Gra
 | H&R (HR.UN) | $9.50 | $2.5B | $730M | −$745M |
 | *Average* | — | $5.2B | $867M | $172M |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row.*
 
 Choice is the scale, at **CA$10.8 billion**, and it lost **CA$74 million**. H&R is the smallest, at **CA$2.6 billion**, and it lost **CA$571 million**. Granite earned **CA$365 million** on **CA$646 million** of revenue. First Capital earned **CA$1.0 billion** on **CA$756 million**. CAPREIT, the large apartment REIT, lost **CA$132 million** on **CA$990 million** of revenue. The earnings column is not the ranking investors use to buy these units. The yield column is closer. The earnings column is here because every other sector page on this site carries it, and because hiding it would hide the accounting.
 
@@ -117,7 +121,7 @@ Choice is the scale, at **CA$10.8 billion**, and it lost **CA$74 million**. H&R 
 | H&R (HR.UN) | +0.3% | −4.0% | −8.8% | −6.9% | −8.2% | −41% | −56% |
 | *Average* | +3.0% | +1.5% | −2.2% | +6.2% | +5.6% | +1% | +21% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
 The three-month column is red for eleven of the twelve. First Capital, **+2.4%**, is the exception. Granite’s three-month **−12.3%** sits inside a ten-year **+218%**. CAPREIT’s five-year **−37%** is the apartment drawdown. Chartwell’s five-year **+117%** is a retirement-residence re-rating that did not continue over the last year (**+4.1%**). Dream Industrial’s five-year is about flat and its ten-year is **+200%**. The compound was the earlier decade. H&R’s ten-year **−11%** is the diversified trust that did not come back.
 
@@ -139,7 +143,7 @@ The three-month column is red for eleven of the twelve. First Capital, **+2.4%**
 | H&R (HR.UN) | — | — | −0.04 | 3.51 | 0.68 | 8.1 |
 | *Average* | 21.4 | — | 0.20 | 5.95 | 1.26 | 25.2 |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
 **CT REIT at 10.0x trailing and 11.6x forward, and 8.4x free cash flow, is the cheap retail REIT on the earnings fields that exist.** RioCan at **13.2x** forward and Granite at **14.1x** trailing are the other low teens. **First Capital at 4.8x trailing and 18.1x forward** is the trap inside the one-year winner: the trailing profit is **CA$1.0 billion** on **CA$756 million** of revenue, so 4.8x is an accounting result. The forward multiple says the next-year earnings estimate is a different number. **Chartwell at 797x and 141x** is what a **CA$9 million** profit and a **$0.15** next-year EPS estimate look like under a **CA$7.0 billion** market cap. It is in the average on purpose, the way GFL’s forward multiple is in the transportation average, so the average is not mistaken for the median. **CAPREIT has no multiple** on either earnings column. The apartment REIT that lagged the year is the one the forward EPS estimate has as a loss. **H&R at 0.62x book** and **CAPREIT at 0.58x book** are the discounts to accounting book. Choice at **2.57x** and Chartwell at **3.75x** are the premiums. Most of the rest cluster between **0.6x** and **1.7x** book.
 
@@ -169,7 +173,7 @@ The three-month column is red for eleven of the twelve. First Capital, **+2.4%**
 | H&R (HR.UN) | $0.60 | 6.32% | 0.0% |
 | *Average* | $1.06 | 4.84% | 84.5% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
 SmartCentres at **6.81%** and H&R at **6.12%** are the yields above **6%**, and H&R’s payout is blank because the trailing loss is **CA$571 million**. A yield without earnings coverage in the payout column is a distribution the accounting earnings do not pay for. RioCan’s **133.8%** and Dream Industrial’s **121.2%** are accounting payouts above 100% with profits that exist. Granite’s **58%** and CT REIT’s **41%** are the payouts that look like a normal equity. Boardwalk’s **2.77%** is the low yield on a **$62** unit. The October 5 occupancy update is the operating news. The yield is not why the unit is in the table.
 

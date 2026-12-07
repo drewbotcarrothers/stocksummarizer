@@ -1,10 +1,14 @@
 ---
 title: "Canadian base-metals stocks: the one-year copper run, October’s drop, valuation and targets"
-description: "Teck, First Quantum, Lundin Mining, Hudbay, Ivanhoe, Capstone and Ero Copper on the November 20, 2026 close: returns, multiples and Canadian-dollar targets."
+description: "Teck, First Quantum, Lundin Mining, Hudbay, Ivanhoe, Capstone and Ero Copper on the November 30, 2026 close: returns, multiples and Canadian-dollar targets."
 sector: "Base metals & mining"
 thesis: "Copper miners recovered part of last month’s rout — the median fresh row rose about 7.7% between the November 20 and November 30 closes as copper rebounded, against about +5.3% for the TSX — but the one-month median is still about −18% and the one-year median about −10%, implied upside to the December 1 consensus still runs from about 12% (Teck, on MarketBeat’s price) to 106% (Ivanhoe), Ero’s Tucumã mine was halted on November 26, and Teck’s row is still stale because it is missing from the newest export."
+pubDate: 2026-10-27
 updatedDate: 2026-12-01
 screenerDate: 2026-12-01
+screenerCloseDate: 2026-11-30
+screenerFile: "tsx-2026-12-01.csv"
+screenerRows: 2605
 image: "/images/sectors/base-metals-mining.jpg"
 imageAlt: "Highland Valley copper mine in British Columbia, an open pit beside a turquoise tailings pond with roads along the ridge"
 imageCredit: "Highland Valley Copper Mine, British Columbia, and its tailings dam. Photo by Alvestrand, CC BY-SA 3.0, via Wikimedia Commons. Cropped and resized."
@@ -88,7 +92,7 @@ Peer set: **Teck Class B (TECK.B), First Quantum (FM), Lundin Mining (LUN), Hudb
 | Ero Copper (ERO) | $30.84 | $3.2B | $1.7B | $543M |
 | *Average* | — | $16.6B | $5.7B | $998M |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 1 export, so their rows still carry the last screener values the page had for them: TECK.B.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 1 export, so their rows still carry the last screener values the page had for them: TECK.B.*
 
 Teck is the only name with **CA$14 billion** of trailing revenue, and it earned **CA$2.5 billion**. Lundin Mining earned **CA$2.1 billion** on **CA$5.9 billion** of revenue, a higher margin than Teck’s, at a smaller market cap. First Quantum’s **CA$7.9 billion** of revenue produced a loss. Ivanhoe’s market cap is almost the same as Hudbay’s, on about a quarter of the revenue. Ero is the small cap that earned **CA$430 million** and led the one-year tape.
 
@@ -105,7 +109,7 @@ Teck is the only name with **CA$14 billion** of trailing revenue, and it earned 
 | Ero Copper (ERO) | −25.6% | −38.3% | −29.2% | −22.0% | −10.3% | +47% | +527% |
 | *Average* | −18.8% | −32.3% | −34.4% | −19.6% | −7.2% | +77% | +320% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
 Ero is the only name up over three months (**+13.0%**) and over six months (**+12.8%**). Everyone else is red on both of those windows. Year-to-date, Teck **+25.9%** and Hudbay **+12.8%** still show the year’s run. Ivanhoe is **−42.1%** year to date. First Quantum’s five-year return is only **+14%**, the weakest senior in the set, which fits a stock the market has spent years re-pricing around a troubled asset base rather than around a clean copper multiple. This page does not add a status report on any single mine beyond what the earnings and the price already show.
 
@@ -122,7 +126,7 @@ Ero is the only name up over three months (**+13.0%**) and over six months (**+1
 | Ero Copper (ERO) | 6.0 | 4.6 | 0.03 | 1.96 | 1.70 | 9.7 |
 | *Average* | 28.4 | 11.4 | 0.66 | 3.56 | 1.54 | 26.3 |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
 **Ero is the cheap stock on forward earnings: 7.5x**, with a trailing multiple of **10.3x**. It is also the one-year leader, so the cheap forward number is what is left after a **+46%** year, not a stock the market ignored. **Lundin Mining at 12.1x trailing** is the other clean producer multiple, and the forward figure **15.8x** does not compress. **Teck at 16.2x / 13.1x** and **Capstone at 13.1x / 13.2x** are the middle. **Hudbay at 39.5x free cash flow** against **13.1x** earnings is the cash gap. **First Quantum and Ivanhoe are the rows to keep out of a mental average.** Book value is the quiet column: the set sits between **1.49x** and **2.55x**, and Ivanhoe’s **1.54x** book does not look like its **16.2x** sales.
 
@@ -139,7 +143,7 @@ Ero is the only name up over three months (**+13.0%**) and over six months (**+1
 | Ero Copper (ERO) | $0.00 | — | 0.0% |
 | *Average* | $0.10 | 0.40% | 2.3% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
 Teck’s **0.60%** is the income line in this table, with a **9.8%** payout. Anyone buying this set for a coupon is in the wrong sector. The gold page’s Barrick yield is more than triple Teck’s. The case here is the copper price and the multiple.
 

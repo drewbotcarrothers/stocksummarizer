@@ -1,10 +1,14 @@
 ---
 title: "Canadian retail stocks: Aritzia’s plan, Dollarama’s multiple, Metro’s year and which targets are CAD"
-description: "Loblaw, Couche-Tard, Dollarama, Restaurant Brands, Weston, Metro, Aritzia, Empire, Canadian Tire, North West, Pet Valu and Canada Goose on the November 20, 2026 close: returns, multiples and which targets are CAD."
+description: "Loblaw, Couche-Tard, Dollarama, Restaurant Brands, Weston, Metro, Aritzia, Empire, Canadian Tire, North West, Pet Valu and Canada Goose on the November 30, 2026 close: returns, multiples and which targets are CAD."
 sector: "Retail & consumer"
 thesis: "Canadian retailers split in two: Aritzia jumped about 20% and the peer median still rose about 1.5% between the November 20 and November 30 closes, against about +5.3% for the TSX, but the grocers gave back late in the window; the one-year median is about +12%, in line with the index, Dollarama and Canadian Tire trade above their December 1 consensus, and Restaurant Brands and Canadian Tire are still missing from the newest export."
+pubDate: 2026-10-27
 updatedDate: 2026-12-01
 screenerDate: 2026-12-01
+screenerCloseDate: 2026-11-30
+screenerFile: "tsx-2026-12-01.csv"
+screenerRows: 2605
 image: "/images/sectors/retail-consumer.jpg"
 imageAlt: "A Dollarama storefront on Yonge Street in Toronto, red sign above the entrance and sale posters in the windows"
 imageCredit: "Dollarama at 730 Yonge Street, Toronto, May 22, 2026. Photo by Dillan Payne, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -93,7 +97,7 @@ Peer set: **Loblaw (L), Couche-Tard (ATD), Dollarama (DOL), Restaurant Brands (Q
 | Canada Goose (GOOS) | $11.35 | $1.1B | $1.5B | $45.5M |
 | *Average* | — | $31.3B | $29.4B | $1.3B |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 1 export, so their rows still carry the last screener values the page had for them: QSR, CTC.A.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 1 export, so their rows still carry the last screener values the page had for them: QSR, CTC.A.*
 
 Couche-Tard’s **CA$112 billion** of revenue is fuel. The profit is **CA$4.4 billion**, the largest in the set, on a **CA$76.5 billion** market cap that is just under Loblaw’s **CA$79.0 billion**. Dollarama earns **CA$1.4 billion** on **CA$7.9 billion** of sales and is valued at **CA$55.7 billion**. That is the margin the multiple is paying for. Empire earns **CA$219 million** on **CA$32.2 billion** of sales. Aritzia earns **CA$592 million** on **CA$4.3 billion**. Canadian Tire earns **CA$679 million** on **CA$16.5 billion** and is valued at **CA$10.7 billion**, which is why it is the book-value name in the next table. As of March 16, 2026, Weston beneficially owned about **52.6%** of Loblaw. Weston’s annual information form for the year ended December 31, 2025 also had Weston at about **61.7%** of Choice Properties. Choice is on the [REIT page](/sectors/real-estate-reits/), not in this market-cap sum.
 
@@ -115,7 +119,7 @@ Couche-Tard’s **CA$112 billion** of revenue is fuel. The profit is **CA$4.4 bi
 | Canada Goose (GOOS) | +1.0% | +0.2% | −16.1% | −36.9% | −40.6% | −80% | −52% |
 | *Average* | +4.5% | +12.4% | +9.2% | +7.7% | +6.9% | +90% | +230% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
 Dollarama’s five-year **+275%** and ten-year **+525%** are the long compound, against a one-year **+11.7%** and a year-to-date **+1.0%**. Aritzia’s ten-year **+741%** is the other compound, and unlike Dollarama it is also the one-year chart. Canada Goose’s five-year **−77%** and Pet Valu’s five-year **−28%** are the specialty drawdowns. Pet Valu’s one-month **+12.0%** is a bounce inside a one-year **−44%**. Couche-Tard’s three-month **−5.8%** is the dip the October 15 brief described, and the one-month **+6.2%** is the Irving tape after it. Metro’s year-to-date **−0.6%** is the Laval year in one cell.
 
@@ -137,7 +141,7 @@ Dollarama’s five-year **+275%** and ten-year **+525%** are the long compound, 
 | Canada Goose (GOOS) | 26.2 | 12.7 | 0.36 | 0.72 | 2.39 | 10.2 |
 | *Average* | 26.5 | 20.4 | 2.33 | 1.92 | 9.16 | 18.4 |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
 **Couche-Tard at 17.4x trailing and 0.69x sales is the large cheap name, and the cheapness is partly fuel in the revenue.** Canadian Tire at **16.0x** trailing, **14.4x** forward and **1.78x** book is the cheap name that is not a fuel retailer. Pet Valu at **13.8x** and **12.5x** is cheaper still, on a stock that is down **44%** over the year. **Dollarama at 41.6x and 40.3x**, and **7.15x** sales, is the premium that did not come in when the one-year return was only **12%**. **Aritzia at 31.3x trailing and 29.5x forward**, with a PEG of **0.30**, is the growth multiple the October 10 brief described at **32x** before the jump. The PEG is low because trailing earnings grew fast, including the tariff refund the brief flagged. **Empire at 51.7x trailing and 14.1x forward** is a depressed trailing year. Use the forward column. **Weston at 41.3x trailing and 22.7x forward** is the parent, not a second Loblaw multiple. Loblaw itself is **29.1x** and **27.0x**. **Canada Goose at 10.9x forward** is the low forward multiple on a stock down **40%** over the year. The earnings estimate is doing work the trailing **20.5x** does not show.
 
@@ -167,7 +171,7 @@ Dollarama’s five-year **+275%** and ten-year **+525%** are the long compound, 
 | Canada Goose (GOOS) | $0.00 | — | 0.0% |
 | *Average* | $1.51 | 1.92% | 35.6% |
 
-*Source: TSX screener merge `tsx-2026-11-23.csv` (2,448 rows, November 23, 2026 file; November 20 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
 Empire’s **92%** payout is the coverage on the depressed trailing profit, the same profit that produces the **51.7x** trailing P/E. Dollarama’s **9%** payout and **0.22%** yield are what a **$207** stock does to a small dividend. Canadian Tire’s **3.51%** is the income in general merchandise, with a **56%** payout. Restaurant Brands at **3.41%** and a **75%** payout is the franchise coupon. Loblaw at **0.86%** is a total-return grocer after the split, not a bond proxy. Metro at **1.65%** yields more than Loblaw and returned less over the year.
 

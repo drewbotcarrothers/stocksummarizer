@@ -31,8 +31,8 @@ const toIso = (v, hourUtc = 12) => {
 function buildLastmod() {
   const map = new Map();
   const sections = {
-    'market-wrap': { dir: 'src/content/market-wrap', keys: ['publishedAt', 'pubDate'] },
-    summaries: { dir: 'src/content/briefs', keys: ['pubDate'] },
+    'market-wrap': { dir: 'src/content/market-wrap', keys: ['updatedDate', 'publishedAt', 'pubDate'] },
+    summaries: { dir: 'src/content/briefs', keys: ['updatedDate', 'pubDate'] },
     sectors: { dir: 'src/content/sectors', keys: ['updatedDate'] },
   };
   const newest = {};
@@ -86,7 +86,7 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
-      filter: (page) => !page.includes('/embed/'),
+      filter: (page) => !page.includes('/embed/') && !page.endsWith('/404/') && !page.endsWith('/404.html'),
       serialize(item) {
         const lm = lastmod.get(item.url);
         if (lm) item.lastmod = lm;

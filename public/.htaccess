@@ -10,3 +10,6 @@ RewriteRule ^(.*)$ https://stocksummarizer.com/$1 [R=301,L]
 RewriteEngine On
 RewriteRule ^sitemap\.xml$ https://stocksummarizer.com/sitemap-index.xml [R=301,L]
 </IfModule>
+
+# Serve the branded static 404 page
+ErrorDocument 404 /404.html

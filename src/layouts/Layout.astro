@@ -2,6 +2,14 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import {
+  DEFAULT_OG_H,
+  DEFAULT_OG_IMAGE,
+  DEFAULT_OG_W,
+  SITE,
+  formatMetaDescription,
+  formatSeoTitle,
+} from '../lib/seo';
 
 interface Props {
   title?: string;
@@ -17,8 +25,8 @@ interface Props {
 }
 
 const {
-  title = 'StockSummarizer — Plain-English stock & market briefs',
-  description = 'StockSummarizer turns noisy market data into clear, structured briefs so DIY investors can decide faster — with less overwhelm.',
+  title = 'StockSummarizer — Plain-English Stock & Market Briefs',
+  description = 'StockSummarizer turns noisy market data into clear, structured TSX briefs so Canadian DIY investors can decide faster.',
   ogType = 'website',
   canonicalPath,
   noindex = false,
@@ -28,10 +36,18 @@ const {
   imageHeight,
 } = Astro.props;
 
-const site = 'https://stocksummarizer.com';
-const canonical = new URL(canonicalPath ?? Astro.url.pathname, site).toString();
-const ogImage = image ? new URL(image, site).toString() : undefined;
-const fullTitle = title.includes('StockSummarizer') ? title : `${title} · StockSummarizer`;
+const canonical = new URL(canonicalPath ?? Astro.url.pathname, SITE).toString();
+const resolvedImage = image ?? DEFAULT_OG_IMAGE;
+const ogImage = new URL(resolvedImage, SITE).toString();
+const ogImageWidth = image ? imageWidth : DEFAULT_OG_W;
+const ogImageHeight = image ? imageHeight : DEFAULT_OG_H;
+const ogImageAlt =
+  imageAlt ??
+  (image
+    ? title
+    : 'StockSummarizer — Plain-English TSX stock summaries, sector peer tables, and daily market wraps');
+const fullTitle = formatSeoTitle(title);
+const metaDescription = formatMetaDescription(description);
 ---
 
 <!doctype html>
@@ -55,33 +71,40 @@ const fullTitle = title.includes('StockSummarizer') ? title : `${title} · Stock
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
     <link rel="canonical" href={canonical} />
     <title>{fullTitle}</title>
-    <meta name="description" content={description} />
-    {noindex ? <meta name="robots" content="noindex,nofollow" /> : <meta name="robots" content="index,follow" />}
+    <meta name="description" content={metaDescription} />
+    {
+      noindex ? (
+        <meta name="robots" content="noindex,nofollow" />
+      ) : (
+        <meta name="robots" content="index,follow,max-image-preview:large" />
+      )
+    }
     <meta name="generator" content={Astro.generator} />
 
     <!-- Open Graph -->
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="StockSummarizer" />
     <meta property="og:title" content={fullTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="en_CA" />
-    {ogImage && <meta property="og:image" content={ogImage} />}
-    {ogImage && ogImage.startsWith('https:') && <meta property="og:image:secure_url" content={ogImage} />}
-    {ogImage && imageWidth && <meta property="og:image:width" content={String(imageWidth)} />}
-    {ogImage && imageHeight && <meta property="og:image:height" content={String(imageHeight)} />}
-    {ogImage && imageAlt && <meta property="og:image:alt" content={imageAlt} />}
+    <meta property="og:image" content={ogImage} />
+    {ogImage.startsWith('https:') && <meta property="og:image:secure_url" content={ogImage} />}
+    {ogImageWidth && <meta property="og:image:width" content={String(ogImageWidth)} />}
+    {ogImageHeight && <meta property="og:image:height" content={String(ogImageHeight)} />}
+    {ogImageAlt && <meta property="og:image:alt" content={ogImageAlt} />}
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
-    <meta name="twitter:description" content={description} />
-    {ogImage && <meta name="twitter:image" content={ogImage} />}
-    {ogImage && imageAlt && <meta name="twitter:image:alt" content={imageAlt} />}
+    <meta name="twitter:description" content={metaDescription} />
+    <meta name="twitter:image" content={ogImage} />
+    {ogImageAlt && <meta name="twitter:image:alt" content={ogImageAlt} />}
 
     <slot name="head" />
     <!-- Google "Add to favorites" button library (standard JavaScript implementation) -->
     <script is:inline async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+    <link rel="alternate" type="application/rss+xml" title="StockSummarizer" href="/rss.xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

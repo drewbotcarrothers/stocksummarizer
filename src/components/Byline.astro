@@ -8,6 +8,12 @@ const showUpdated = fmtLong(updated) !== fmtLong(published);
   <span>By <a href="/author/andrew/" rel="author" class="font-semibold text-ink no-underline hover:text-accent-dark">Andrew</a></span>
   <span aria-hidden="true">·</span>
   <span>Published <time datetime={published.toISOString()}>{fmtLong(published)}</time></span>
-  <span aria-hidden="true">·</span>
-  <span>Updated <time datetime={updated.toISOString()}>{fmtLong(showUpdated ? updated : published)}</time></span>
+  {
+    showUpdated && (
+      <>
+        <span aria-hidden="true">·</span>
+        <span>Updated <time datetime={updated.toISOString()}>{fmtLong(updated)}</time></span>
+      </>
+    )
+  }
 </p>

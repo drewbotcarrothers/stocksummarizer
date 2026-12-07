@@ -49,6 +49,7 @@ const collectionLd = {
 
 <Layout title={title} description={description} canonicalPath="/market-wrap/">
   <JsonLd slot="head" data={[collectionLd, breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Market Wrap', url: '/market-wrap/' }])]} />
+  <link slot="head" rel="alternate" type="application/rss+xml" title="StockSummarizer — TSX Market Wrap" href="/market-wrap/rss.xml" />
   <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
     <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Daily TSX close</p>
     <h1 class="mt-2 font-display text-4xl font-bold">TSX today: the S&amp;P/TSX close and market wrap</h1>

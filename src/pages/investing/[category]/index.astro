@@ -3,7 +3,9 @@ import { getCollection } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import FeaturedImage from '../../../components/FeaturedImage.astro';
+import JsonLd from '../../../components/JsonLd.astro';
 import { INVESTING_CATEGORIES, categoryBySlug, splitInvestingId } from '../../../lib/investing-categories';
+import { breadcrumbLd, collectionPageLd } from '../../../lib/seo';
 
 export async function getStaticPaths() {
   return INVESTING_CATEGORIES.map((c) => ({ params: { category: c.slug } }));
@@ -27,13 +29,38 @@ const posts = (
   if (byRole !== 0) return byRole;
   return b.data.pubDate.valueOf() - a.data.pubDate.valueOf();
 });
+
+const categoryUrl = `/investing/${meta.slug}/`;
+const collectionLd = collectionPageLd({
+  name: `${meta.name} — Investing Literacy`,
+  description: meta.blurb,
+  url: categoryUrl,
+  order: 'unordered',
+  items: posts.slice(0, 30).map((p) => {
+    const { slug } = splitInvestingId(p.id);
+    return { name: p.data.title, url: `/investing/${meta.slug}/${slug}/` };
+  }),
+});
 ---
 
 <Layout
   title={`${meta.name} — Investing Literacy`}
   description={meta.blurb}
-  canonicalPath={`/investing/${meta.slug}/`}
+  canonicalPath={categoryUrl}
+  image={meta.image}
+  imageAlt={meta.imageAlt}
 >
+  <JsonLd
+    slot="head"
+    data={[
+      collectionLd,
+      breadcrumbLd([
+        { name: 'Home', url: '/' },
+        { name: 'Investing Literacy', url: '/investing/' },
+        { name: meta.name, url: categoryUrl },
+      ]),
+    ]}
+  />
   <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
     <nav class="text-sm text-ink-muted">
       <a href="/investing/" class="no-underline hover:text-accent-dark">Investing Literacy</a>
@@ -66,7 +93,7 @@ const posts = (
                   <span class="-mx-5 -mt-5 mb-4 block border-b border-border">
                     <FeaturedImage
                       image={p.data.image}
-                      alt={p.data.imageAlt ?? ''}
+                      alt={p.data.imageAlt ?? p.data.title}
                       sizes="(min-width: 768px) 560px, 100vw"
                     />
                   </span>
