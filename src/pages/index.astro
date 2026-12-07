@@ -195,17 +195,44 @@ const fmtDate = (d: Date) =>
     </section>
 
     <section class="py-12">
-      <h2 class="font-display text-2xl font-semibold sm:text-3xl">Explore by pillar</h2>
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 class="font-display text-2xl font-semibold sm:text-3xl">TSX stock hubs, comparisons &amp; screens</h2>
+          <p class="mt-1 text-sm text-ink-muted">Evergreen Canadian equity pages refreshed weekly from our TSX screener.</p>
+        </div>
+        <a href="/stocks/tsx/" class="text-sm font-semibold text-accent-dark no-underline hover:underline">All 134 TSX hubs →</a>
+      </div>
       <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {[
-          { href: '/summaries/', title: 'Stock Summaries', body: 'Single-name briefs with a consistent structure.' },
-          { href: '/sectors/', title: 'Sector Snapshots', body: 'Theme, leaders/laggards, and simple framing.' },
-          { href: '/market-wrap/', title: 'Market Wrap', body: 'The broader tape in plain English.' },
-          { href: '/investing/', title: 'Investing Literacy', body: 'How to read earnings, multiples, and more.' },
+          { href: '/stocks/tsx/', title: 'TSX Stock Hubs', body: 'Canonical pages with multiples, dividends, peers & briefs.' },
+          { href: '/compare/', title: 'Stock vs. Stock', body: '70 side-by-side TSX matchups: RY vs TD, ENB vs TRP, BCE vs T.' },
+          { href: '/screens/', title: 'Dynamic TSX Screens', body: 'Weekly lists: highest dividends, cheapest P/E, 10Y compounders.' },
+          { href: '/peer-tables/', title: 'Embeddable Peer Tables', body: '12 Canadian sectors with Sheets copy, Markdown & PNG export.' },
         ].map((item) => (
           <a href={item.href} class="rounded-xl border border-border bg-surface p-5 no-underline transition hover:border-accent/40 hover:shadow-sm">
             <h3 class="font-display text-lg font-semibold text-ink">{item.title}</h3>
             <p class="mt-2 text-sm text-ink-muted">{item.body}</p>
+          </a>
+        ))}
+      </div>
+      <div class="mt-4 flex flex-wrap gap-2 text-xs">
+        {[
+          { href: '/compare/ry-vs-td/', label: 'RY vs TD' },
+          { href: '/compare/bns-vs-bmo/', label: 'BNS vs BMO' },
+          { href: '/compare/cm-vs-na/', label: 'CM vs NA' },
+          { href: '/compare/bce-vs-t/', label: 'BCE vs T' },
+          { href: '/compare/enb-vs-trp/', label: 'ENB vs TRP' },
+          { href: '/compare/cnq-vs-su/', label: 'CNQ vs SU' },
+          { href: '/compare/cnr-vs-cp/', label: 'CNR vs CP' },
+          { href: '/compare/fts-vs-ema/', label: 'FTS vs EMA' },
+          { href: '/screens/highest-dividend-tsx-stocks/', label: 'Highest TSX Dividends' },
+          { href: '/screens/cheapest-tsx-stocks-by-pe/', label: 'Cheapest TSX P/E' },
+        ].map((chip) => (
+          <a
+            href={chip.href}
+            class="rounded-full border border-border bg-surface-soft px-3 py-1.5 font-medium text-ink no-underline transition hover:border-accent/50 hover:text-accent-dark"
+          >
+            {chip.label}
           </a>
         ))}
       </div>

@@ -1,0 +1,272 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import ShareBar from '../../../components/ShareBar.astro';
+import NewsletterSignup from '../../../components/NewsletterSignup.astro';
+import AuthorBox from '../../../components/AuthorBox.astro';
+import { getAllScreens, type TsxScreen } from '../../../lib/screens';
+import { SITE, breadcrumbLd, collectionPageLd, fmtLong } from '../../../lib/seo';
+
+export async function getStaticPaths() {
+  const screens = await getAllScreens();
+  return screens.map((screen) => ({
+    params: { slug: screen.slug },
+    props: { screen },
+  }));
+}
+
+const { screen } = Astro.props as { screen: TsxScreen };
+const allScreens = await getAllScreens();
+const otherScreens = allScreens.filter((s) => s.slug !== screen.slug).slice(0, 6);
+const pageUrl = `/screens/${screen.slug}/`;
+const asOfLabel = fmtLong(screen.asOfDate);
+const leader = screen.stocks[0];
+
+const collectionLd = collectionPageLd({
+  name: screen.title,
+  description: screen.description,
+  url: pageUrl,
+  order: 'descending',
+  items: screen.stocks.map((s) => ({
+    name: `${s.company} (TSX: ${s.ticker})`,
+    url: `/stocks/tsx/${s.slug}/`,
+  })),
+});
+
+const faqs = [
+  {
+    q: `How are stocks selected for the "${screen.title}" screen?`,
+    a: `${screen.criteria} Figures are pulled from our weekly TSX screener snapshot (as of ${asOfLabel}) in CAD unless noted.`,
+  },
+  {
+    q: `Which TSX stock currently ranks #1 on this screen?`,
+    a: leader
+      ? `As of ${asOfLabel}, ${leader.company} (TSX: ${leader.ticker}) leads this list with ${screen.primaryMetricLabel.toLowerCase()} of ${String(leader[screen.primaryMetricKey] ?? 'n/a')} (price ${leader.price ?? 'n/a'}, market cap ${leader.marketCap ?? 'n/a'}).`
+      : `See the live table above for the current leaders as of ${asOfLabel}.`,
+  },
+  {
+    q: `What risks should Canadian DIY investors watch on this screen?`,
+    a: screen.caution,
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: screen.title,
+  description: screen.description,
+  url: `${SITE}${pageUrl}`,
+  dateModified: screen.asOfDate.toISOString().slice(0, 10),
+  spatialCoverage: 'Canada',
+  isAccessibleForFree: true,
+  creator: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'StockSummarizer', url: SITE },
+};
+---
+
+<Layout
+  title={screen.seoTitle}
+  description={screen.description}
+  canonicalPath={pageUrl}
+>
+  <JsonLd
+    slot="head"
+    data={[
+      collectionLd,
+      datasetSchema,
+      breadcrumbLd([
+        { name: 'Home', url: '/' },
+        { name: 'TSX Screens', url: '/screens/' },
+        { name: screen.title, url: pageUrl },
+      ]),
+      faqSchema,
+    ]}
+  />
+
+  <article class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+    <nav class="text-sm text-ink-muted">
+      <a href="/screens/" class="no-underline hover:text-accent-dark">TSX Screens</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <span>{screen.title}</span>
+    </nav>
+
+    <header class="mt-4 border-b border-border pb-8">
+      <div class="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wide text-ink-muted">
+        <span class="rounded bg-accent-soft px-2 py-0.5 text-accent-dark">{screen.eyebrow}</span>
+        <span>Weekly TSX Screen</span>
+        <span aria-hidden="true">·</span>
+        <span>As of <time datetime={screen.asOfDate.toISOString().slice(0, 10)}>{asOfLabel}</time></span>
+      </div>
+      <h1 class="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">{screen.title}</h1>
+      <p class="mt-3 max-w-3xl text-lg text-ink-muted">{screen.description}</p>
+      <ShareBar title={screen.title} path={pageUrl} />
+
+      <dl class="mt-6 grid grid-cols-2 gap-3 rounded-xl border border-border bg-surface-soft p-4 text-sm sm:grid-cols-4">
+        <div class="rounded-lg border border-border/70 bg-surface p-3">
+          <dt class="text-xs text-ink-muted">Matching TSX stocks</dt>
+          <dd class="mt-1 text-lg font-bold text-ink">{screen.stocks.length}</dd>
+        </div>
+        <div class="rounded-lg border border-border/70 bg-surface p-3">
+          <dt class="text-xs text-ink-muted">#1 on screen ({screen.primaryMetricLabel})</dt>
+          <dd class="mt-1 text-lg font-bold text-accent-dark">
+            {leader ? `${leader.ticker} · ${String(leader[screen.primaryMetricKey] ?? '—')}` : '—'}
+          </dd>
+        </div>
+        <div class="rounded-lg border border-border/70 bg-surface p-3">
+          <dt class="text-xs text-ink-muted">Screen median yield</dt>
+          <dd class="mt-1 text-lg font-bold text-ink">
+            {screen.medianYield !== undefined ? `${screen.medianYield.toFixed(2)}%` : '—'}
+          </dd>
+        </div>
+        <div class="rounded-lg border border-border/70 bg-surface p-3">
+          <dt class="text-xs text-ink-muted">Screen median P/E</dt>
+          <dd class="mt-1 text-lg font-bold text-ink">
+            {screen.medianPe !== undefined ? `${screen.medianPe.toFixed(1)}x` : '—'}
+          </dd>
+        </div>
+      </dl>
+    </header>
+
+    <section class="mt-8" aria-labelledby="screen-table-heading">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 id="screen-table-heading" class="font-display text-2xl font-semibold">Ranked TSX screener table</h2>
+        <p class="text-xs text-ink-muted">Click any column header to re-sort · Click any ticker for full hub</p>
+      </div>
+
+      <div class="mt-4 overflow-x-auto rounded-xl border border-border bg-surface">
+        <table id="screen-table" class="min-w-full border-collapse text-sm" style="font-variant-numeric: tabular-nums;">
+          <thead>
+            <tr class="bg-ink text-left text-xs font-semibold uppercase tracking-wide text-white">
+              <th class="px-3 py-3">#</th>
+              <th class="cursor-pointer px-3 py-3" data-sort="text">Ticker</th>
+              <th class="cursor-pointer px-3 py-3" data-sort="text">Company</th>
+              <th class="cursor-pointer px-3 py-3" data-sort="text">Sector</th>
+              <th class="cursor-pointer px-3 py-3 text-right" data-sort="num">Price</th>
+              <th class="cursor-pointer px-3 py-3 text-right" data-sort="num">Mkt Cap</th>
+              <th class="cursor-pointer px-3 py-3 text-right" data-sort="num">P/E</th>
+              <th class="cursor-pointer px-3 py-3 text-right" data-sort="num">Fwd P/E</th>
+              <th class="cursor-pointer px-3 py-3 text-right" data-sort="num">Yield</th>
+              <th class="cursor-pointer px-3 py-3 text-right" data-sort="num">Payout</th>
+              <th class="cursor-pointer px-3 py-3 text-right" data-sort="num">1Y</th>
+              <th class="cursor-pointer px-3 py-3 text-right" data-sort="num">Upside</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border">
+            {screen.stocks.map((s, idx) => (
+              <tr class="hover:bg-surface-soft">
+                <td class="px-3 py-2.5 text-xs text-ink-muted">{idx + 1}</td>
+                <td class="whitespace-nowrap px-3 py-2.5 font-semibold" data-val={s.ticker}>
+                  <a href={`/stocks/tsx/${s.slug}/`} class="rounded bg-accent-soft px-2 py-0.5 text-xs font-bold uppercase text-accent-dark no-underline hover:bg-accent hover:text-white">
+                    {s.ticker}
+                  </a>
+                </td>
+                <td class="px-3 py-2.5 font-medium text-ink" data-val={s.company}>
+                  <a href={`/stocks/tsx/${s.slug}/`} class="text-ink no-underline hover:text-accent-dark">{s.company}</a>
+                </td>
+                <td class="whitespace-nowrap px-3 py-2.5 text-xs text-ink-muted" data-val={s.sectorName}>{s.sectorName}</td>
+                <td class="whitespace-nowrap px-3 py-2.5 text-right" data-val={String(s.priceNum ?? '')}>{s.price ?? '—'}</td>
+                <td class="whitespace-nowrap px-3 py-2.5 text-right" data-val={String(s.marketCapB ?? '')}>{s.marketCap ?? '—'}</td>
+                <td class="whitespace-nowrap px-3 py-2.5 text-right" data-val={String(s.peNum ?? '')}>{s.pe ? `${s.pe}x` : '—'}</td>
+                <td class="whitespace-nowrap px-3 py-2.5 text-right" data-val={String(s.fwdPeNum ?? '')}>{s.fwdPe ? `${s.fwdPe}x` : '—'}</td>
+                <td class="whitespace-nowrap px-3 py-2.5 text-right font-semibold text-accent-dark" data-val={String(s.yieldNum ?? '')}>{s.yieldPct ?? '—'}</td>
+                <td class="whitespace-nowrap px-3 py-2.5 text-right" data-val={String(s.payoutNum ?? '')}>{s.payoutPct ?? '—'}</td>
+                <td class="whitespace-nowrap px-3 py-2.5 text-right" data-val={String(s.r1yNum ?? '')}>{s.r1y ?? '—'}</td>
+                <td class="whitespace-nowrap px-3 py-2.5 text-right" data-val={String(s.upsideNum ?? '')}>{s.upsidePct ?? '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mt-8 rounded-xl border border-accent/30 bg-accent-soft/40 p-5 text-sm leading-6">
+      <h2 class="font-display text-lg font-semibold text-ink">Screen criteria &amp; what to watch out for</h2>
+      <p class="mt-2 text-ink"><strong>Criteria:</strong> {screen.criteria}</p>
+      <p class="mt-2 text-ink-muted"><strong class="text-ink">DIY Investor Caution:</strong> {screen.caution}</p>
+    </section>
+
+    <section class="mt-10" aria-labelledby="screen-faq-heading">
+      <h2 id="screen-faq-heading" class="font-display text-2xl font-semibold">Frequently asked questions</h2>
+      <div class="mt-4 space-y-4">
+        {faqs.map((f) => (
+          <div class="rounded-xl border border-border bg-surface-soft p-5">
+            <h3 class="font-display text-base font-semibold text-ink">{f.q}</h3>
+            <p class="mt-2 text-sm leading-6 text-ink-muted">{f.a}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="mt-10" aria-labelledby="more-screens-heading">
+      <div class="flex items-baseline justify-between">
+        <h2 id="more-screens-heading" class="font-display text-2xl font-semibold">More TSX screens</h2>
+        <a href="/screens/" class="text-sm font-semibold text-accent-dark no-underline hover:underline">All screens →</a>
+      </div>
+      <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {otherScreens.map((os) => (
+          <li>
+            <a href={`/screens/${os.slug}/`} class="block rounded-xl border border-border bg-surface p-4 no-underline transition hover:border-accent/40">
+              <span class="text-xs font-bold uppercase text-accent-dark">{os.eyebrow}</span>
+              <span class="mt-1 block text-sm font-semibold text-ink">{os.title}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <NewsletterSignup variant="inline" source={`screen-${screen.slug}`} />
+
+    <p class="mt-8 rounded-lg border border-border bg-surface-soft p-4 text-sm text-ink-muted">
+      <strong class="text-ink">Educational only — not financial advice.</strong> Data reflects our {asOfLabel} TSX screener snapshot in CAD unless noted. Always verify current filings before investing.
+    </p>
+    <AuthorBox />
+  </article>
+</Layout>
+
+<script is:inline>
+  (function () {
+    var table = document.getElementById('screen-table');
+    if (!table) return;
+    var headers = table.querySelectorAll('th[data-sort]');
+    headers.forEach(function (th) {
+      th.setAttribute('role', 'button');
+      th.setAttribute('tabindex', '0');
+      var dir = -1;
+      function doSort() {
+        var idx = Array.prototype.indexOf.call(th.parentNode.children, th);
+        var kind = th.getAttribute('data-sort');
+        var tbody = table.tBodies[0];
+        var rows = Array.prototype.slice.call(tbody.rows);
+        rows.sort(function (a, b) {
+          var av = a.cells[idx].getAttribute('data-val') || '';
+          var bv = b.cells[idx].getAttribute('data-val') || '';
+          if (kind === 'num') {
+            var an = av === '' ? NaN : parseFloat(av);
+            var bn = bv === '' ? NaN : parseFloat(bv);
+            if (isNaN(an) && isNaN(bn)) return 0;
+            if (isNaN(an)) return 1;
+            if (isNaN(bn)) return -1;
+            return (an - bn) * dir;
+          }
+          return av.localeCompare(bv) * dir;
+        });
+        rows.forEach(function (r, i) {
+          r.cells[0].textContent = String(i + 1);
+          tbody.appendChild(r);
+        });
+        dir = -dir;
+      }
+      th.addEventListener('click', doSort);
+      th.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); doSort(); } });
+    });
+  })();
+</script>

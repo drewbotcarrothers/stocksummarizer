@@ -1,0 +1,503 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import JsonLd from '../../../../components/JsonLd.astro';
+import ShareBar from '../../../../components/ShareBar.astro';
+import NewsletterSignup from '../../../../components/NewsletterSignup.astro';
+import AuthorBox from '../../../../components/AuthorBox.astro';
+import { getAllTsxStocks, getSectorPeers, median, type TsxStock } from '../../../../lib/tsx-stocks';
+import { getComparisonsForTicker } from '../../../../lib/comparisons';
+import { LOGO_URL, SITE, breadcrumbLd, fmtLong } from '../../../../lib/seo';
+
+export async function getStaticPaths() {
+  const stocks = await getAllTsxStocks();
+  return stocks.map((stock) => ({
+    params: { ticker: stock.slug },
+    props: { stock },
+  }));
+}
+
+const { stock } = Astro.props as { stock: TsxStock };
+const peers = await getSectorPeers(stock);
+const comparisons = await getComparisonsForTicker(stock.ticker);
+const pageUrl = `/stocks/tsx/${stock.slug}/`;
+const asOfLabel = fmtLong(stock.asOfDate);
+
+// Sector medians for peer-relative context (never guessed; computed directly from peer set)
+const peerMedPe = median(peers.map((p) => (p.peNum && p.peNum > 0 ? p.peNum : undefined)));
+const peerMedFwdPe = median(peers.map((p) => (p.fwdPeNum && p.fwdPeNum > 0 ? p.fwdPeNum : undefined)));
+const peerMedYield = median(peers.map((p) => p.yieldNum));
+const peerMed1y = median(peers.map((p) => p.r1yNum));
+
+// Compact SEO title (<=60 chars) & meta description (<=155 chars)
+const seoTitle = `${stock.company} (TSX: ${stock.ticker}) Valuation & Dividend`;
+const descParts: string[] = [`${stock.company} (TSX: ${stock.ticker}) stock analysis as of ${asOfLabel}:`];
+if (stock.price) descParts.push(`price ${stock.price}`);
+if (stock.pe) descParts.push(`P/E ${stock.pe}x`);
+if (stock.yieldPct) descParts.push(`yield ${stock.yieldPct}`);
+if (stock.target1y) descParts.push(`target ${stock.target1y}`);
+descParts.push('peer valuation table & Bull/Bear takeaways.');
+const metaDescription = descParts.join(', ').replace(':,', ':');
+
+// Factual FAQPage questions grounded strictly in verified metrics
+const faqs: { q: string; a: string }[] = [];
+if (stock.pe || stock.fwdPe || stock.pb) {
+  const mults = [
+    stock.pe ? `a trailing P/E of ${stock.pe}x` : null,
+    stock.fwdPe ? `a forward P/E of ${stock.fwdPe}x` : null,
+    stock.pb ? `a price-to-book ratio of ${stock.pb}x` : null,
+  ].filter(Boolean);
+  const peerCmp =
+    peerMedPe !== undefined && stock.peNum && stock.peNum > 0
+      ? ` The ${stock.sectorName} peer median trailing P/E is ${peerMedPe.toFixed(1)}x.`
+      : '';
+  faqs.push({
+    q: `How is ${stock.company} (TSX: ${stock.ticker}) valued compared with TSX peers?`,
+    a: `As of ${asOfLabel}, ${stock.company} (${stock.ticker}) trades at ${mults.join(', ')}.${peerCmp}`,
+  });
+}
+if (stock.yieldPct || stock.dps) {
+  faqs.push({
+    q: `What is ${stock.company} (${stock.ticker})'s dividend yield and payout ratio?`,
+    a: `${stock.company} (TSX: ${stock.ticker}) has an indicated dividend yield of ${stock.yieldPct ?? 'n/a'}${stock.dps ? ` (${stock.dps} annualized per share)` : ''}${stock.payoutPct ? ` with a trailing payout ratio of ${stock.payoutPct}` : ''} as of ${asOfLabel}.`,
+  });
+}
+if (stock.target1y) {
+  faqs.push({
+    q: `What is the 1-year analyst price target for ${stock.company} (TSX: ${stock.ticker})?`,
+    a: `The MarketBeat TSE 1-year consensus target for ${stock.company} (${stock.ticker}) is ${stock.target1y}${stock.analysts ? ` across ${stock.analysts} covering analysts` : ''}${stock.upsidePct ? `, representing ${stock.upsidePct} implied upside versus the ${stock.price ?? ''} close` : ''}.`,
+  });
+}
+if (stock.r1y) {
+  faqs.push({
+    q: `How has ${stock.company} (${stock.ticker}) stock performed over the past year?`,
+    a: `${stock.company} (${stock.ticker}) has a 1-year price return of ${stock.r1y}${stock.rYtd ? ` (${stock.rYtd} year-to-date)` : ''}${peerMed1y !== undefined ? `, compared with the ${stock.sectorName} peer median of ${peerMed1y >= 0 ? '+' : ''}${peerMed1y.toFixed(1)}%` : ''} as of ${asOfLabel}.`,
+  });
+}
+
+const faqSchema =
+  faqs.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      }
+    : undefined;
+
+const videoSchema = stock.video
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'VideoObject',
+      name: stock.video.title,
+      description: stock.video.description,
+      thumbnailUrl: [`https://i.ytimg.com/vi/${stock.video.id}/maxresdefault.jpg`],
+      uploadDate: stock.video.uploadDate,
+      duration: `PT${Math.floor(stock.video.durationSeconds / 60)}M${stock.video.durationSeconds % 60}S`,
+      embedUrl: `https://www.youtube.com/embed/${stock.video.id}`,
+      contentUrl: `https://www.youtube.com/watch?v=${stock.video.id}`,
+      publisher: {
+        '@type': 'Organization',
+        '@id': `${SITE}/#organization`,
+        name: 'StockSummarizer',
+        url: SITE,
+        logo: { '@type': 'ImageObject', url: LOGO_URL },
+      },
+    }
+  : undefined;
+
+const webPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: `${stock.company} (TSX: ${stock.ticker}) Stock Analysis, Valuation & Dividend`,
+  description: metaDescription,
+  url: `${SITE}${pageUrl}`,
+  inLanguage: 'en-CA',
+  dateModified: stock.asOfDate.toISOString().slice(0, 10),
+  about: {
+    '@type': 'Corporation',
+    name: stock.company,
+    tickerSymbol: `TSX:${stock.ticker}`,
+  },
+};
+
+const snapshotItems = [
+  { label: 'Price (CAD)', value: stock.price },
+  { label: 'Market Cap', value: stock.marketCap },
+  { label: 'Trailing P/E', value: stock.pe ? `${stock.pe}x` : undefined },
+  { label: 'Forward P/E', value: stock.fwdPe ? `${stock.fwdPe}x` : undefined },
+  { label: 'Price / Book', value: stock.pb ? `${stock.pb}x` : undefined },
+  { label: 'Dividend Yield', value: stock.yieldPct },
+  { label: '1Y Return', value: stock.r1y },
+  {
+    label: '1Y Consensus Target',
+    value: stock.target1y ? `${stock.target1y}${stock.upsidePct ? ` (${stock.upsidePct})` : ''}` : undefined,
+  },
+].filter((x) => x.value);
+---
+
+<Layout
+  title={seoTitle}
+  description={metaDescription}
+  canonicalPath={pageUrl}
+  noindex={!stock.indexable}
+  image={stock.briefs[0]?.image}
+  imageAlt={stock.briefs[0]?.imageAlt ?? `${stock.company} (TSX: ${stock.ticker}) stock analysis`}
+>
+  <JsonLd
+    slot="head"
+    data={[
+      webPageSchema,
+      breadcrumbLd([
+        { name: 'Home', url: '/' },
+        { name: 'TSX Stocks', url: '/stocks/tsx/' },
+        { name: `${stock.company} (${stock.ticker})`, url: pageUrl },
+      ]),
+      faqSchema,
+      videoSchema,
+    ]}
+  />
+
+  <article class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+    <nav class="text-sm text-ink-muted">
+      <a href="/stocks/tsx/" class="no-underline hover:text-accent-dark">TSX Stocks</a>
+      {stock.sectorSlug && (
+        <>
+          <span class="mx-2" aria-hidden="true">/</span>
+          <a href={`/sectors/${stock.sectorSlug}/`} class="no-underline hover:text-accent-dark">{stock.sectorName}</a>
+        </>
+      )}
+      <span class="mx-2" aria-hidden="true">/</span>
+      <span>{stock.ticker}</span>
+    </nav>
+
+    <header class="mt-4 border-b border-border pb-8">
+      <div class="flex flex-wrap items-center gap-3">
+        {stock.logo && (
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-border bg-white p-1.5">
+            <img src={stock.logo} alt={`${stock.company} logo`} width="40" height="40" class="h-full w-full object-contain" />
+          </span>
+        )}
+        <div class="flex flex-wrap items-center gap-2 text-xs font-medium uppercase tracking-wide text-ink-muted">
+          <span class="rounded bg-accent-soft px-2 py-0.5 font-bold text-accent-dark">{stock.market}: {stock.ticker}</span>
+          <span>{stock.sectorName}</span>
+          <span aria-hidden="true">·</span>
+          <span>Data as of <time datetime={stock.asOfDate.toISOString().slice(0, 10)}>{asOfLabel}</time></span>
+        </div>
+      </div>
+
+      <h1 class="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">
+        {stock.company} ({stock.market}: {stock.ticker}): Valuation, Dividend &amp; Peer Analysis
+      </h1>
+
+      <p class="mt-3 text-lg leading-7 text-ink-muted">
+        {stock.latestTakeaways?.shortVersion ??
+          `Canonical TSX stock hub for ${stock.company} (${stock.ticker}) in Canadian ${stock.sectorName.toLowerCase()}. Compare valuation multiples, dividend yield, multi-year returns, and analyst targets against direct TSX peers.`}
+      </p>
+
+      <ShareBar title={`${stock.company} (TSX: ${stock.ticker}) Valuation & Peer Analysis`} path={pageUrl} ticker={stock.ticker} />
+
+      {snapshotItems.length > 0 && (
+        <dl class="mt-6 grid grid-cols-2 gap-3 rounded-xl border border-border bg-surface-soft p-4 text-sm sm:grid-cols-4">
+          {snapshotItems.map((item) => (
+            <div class="rounded-lg border border-border/70 bg-surface p-3">
+              <dt class="text-xs font-medium text-ink-muted">{item.label}</dt>
+              <dd class="mt-1 text-base font-bold text-ink" style="font-variant-numeric: tabular-nums;">{item.value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+    </header>
+
+    {/* Analytical Takeaways / Bull-Bear-Watch */}
+    <section class="mt-10" aria-labelledby="analysis-heading">
+      <h2 id="analysis-heading" class="font-display text-2xl font-semibold">
+        {stock.latestTakeaways ? `Latest Bull / Bear / Watch Takeaways` : `Peer-Relative Snapshot: How ${stock.ticker} Stacks Up`}
+      </h2>
+
+      {stock.latestTakeaways ? (
+        <div class="mt-4 space-y-5">
+          {stock.latestTakeaways.bottomLine && (
+            <p class="rounded-xl border border-accent/30 bg-accent-soft/40 p-4 text-sm leading-6 text-ink">
+              <strong class="text-accent-dark">Bottom line:</strong> {stock.latestTakeaways.bottomLine}
+            </p>
+          )}
+          <div class="grid gap-4 md:grid-cols-3">
+            {stock.latestTakeaways.bull.length > 0 && (
+              <div class="rounded-xl border border-border bg-surface p-5">
+                <h3 class="text-sm font-bold uppercase tracking-wide text-accent-dark">Bull case</h3>
+                <ul class="mt-3 list-disc space-y-2 pl-4 text-sm leading-6 text-ink-muted">
+                  {stock.latestTakeaways.bull.map((b) => <li>{b}</li>)}
+                </ul>
+              </div>
+            )}
+            {stock.latestTakeaways.bear.length > 0 && (
+              <div class="rounded-xl border border-border bg-surface p-5">
+                <h3 class="text-sm font-bold uppercase tracking-wide text-danger">Bear case &amp; risks</h3>
+                <ul class="mt-3 list-disc space-y-2 pl-4 text-sm leading-6 text-ink-muted">
+                  {stock.latestTakeaways.bear.map((b) => <li>{b}</li>)}
+                </ul>
+              </div>
+            )}
+            {stock.latestTakeaways.watch.length > 0 && (
+              <div class="rounded-xl border border-border bg-surface p-5">
+                <h3 class="text-sm font-bold uppercase tracking-wide text-ink">What to watch</h3>
+                <ul class="mt-3 list-disc space-y-2 pl-4 text-sm leading-6 text-ink-muted">
+                  {stock.latestTakeaways.watch.map((w) => <li>{w}</li>)}
+                </ul>
+              </div>
+            )}
+          </div>
+          {stock.briefs[0] && (
+            <p class="text-sm text-ink-muted">
+              Pulled from our latest dated brief ({fmtLong(stock.briefs[0].pubDate)}):{' '}
+              <a href={stock.briefs[0].url} class="font-semibold text-accent-dark">
+                {stock.briefs[0].title} →
+              </a>
+            </p>
+          )}
+        </div>
+      ) : (
+        <div class="mt-4 grid gap-4 sm:grid-cols-2">
+          <div class="rounded-xl border border-border bg-surface p-5 text-sm leading-6">
+            <h3 class="font-display text-base font-semibold text-ink">Valuation vs. {stock.sectorName} peers</h3>
+            <p class="mt-2 text-ink-muted">
+              {stock.pe
+                ? `${stock.company} trades at ${stock.pe}x trailing earnings${stock.fwdPe ? ` and ${stock.fwdPe}x forward earnings` : ''}.`
+                : `${stock.company} does not print a positive trailing P/E${stock.fwdPe ? `, trading at ${stock.fwdPe}x forward earnings` : ''}.`}
+              {peerMedPe !== undefined && ` Across our ${peers.length}-stock ${stock.sectorName} peer set, the median trailing P/E is ${peerMedPe.toFixed(1)}x`}
+              {peerMedFwdPe !== undefined && ` (forward median ${peerMedFwdPe.toFixed(1)}x).`}
+            </p>
+          </div>
+          <div class="rounded-xl border border-border bg-surface p-5 text-sm leading-6">
+            <h3 class="font-display text-base font-semibold text-ink">Income, momentum &amp; Street targets</h3>
+            <p class="mt-2 text-ink-muted">
+              {stock.yieldPct
+                ? `Indicated dividend yield is ${stock.yieldPct}${stock.payoutPct ? ` on a ${stock.payoutPct} trailing payout` : ''}`
+                : `${stock.company} is a non-dividend or minimal-yield name`}
+              {peerMedYield !== undefined ? ` (sector median ${peerMedYield.toFixed(2)}%).` : '.'}
+              {stock.target1y && ` MarketBeat 1-year consensus target sits at ${stock.target1y}${stock.upsidePct ? ` (${stock.upsidePct} implied upside)` : ''}.`}
+            </p>
+          </div>
+        </div>
+      )}
+    </section>
+
+    {/* Full Valuation, Returns & Dividend Metrics Grid */}
+    {(stock.revenue || stock.r5y || stock.dps || stock.rating) && (
+      <section class="mt-10" aria-labelledby="fundamentals-heading">
+        <h2 id="fundamentals-heading" class="font-display text-2xl font-semibold">Key Fundamentals, Returns &amp; Analyst View</h2>
+        <div class="mt-4 grid gap-4 md:grid-cols-2">
+          <div class="rounded-xl border border-border bg-surface p-5">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-ink-muted">Scale &amp; Multiples</h3>
+            <dl class="mt-3 divide-y divide-border text-sm" style="font-variant-numeric: tabular-nums;">
+              {[
+                ['Revenue (LTM)', stock.revenue],
+                ['Net Income (LTM)', stock.netIncome],
+                ['Trailing P/E', stock.pe ? `${stock.pe}x` : undefined],
+                ['Forward P/E', stock.fwdPe ? `${stock.fwdPe}x` : undefined],
+                ['PEG Ratio', stock.peg],
+                ['Price / Sales', stock.ps ? `${stock.ps}x` : undefined],
+                ['Price / Book', stock.pb ? `${stock.pb}x` : undefined],
+                ['Price / FCF', stock.pfcf ? `${stock.pfcf}x` : undefined],
+              ].filter(([, v]) => v).map(([k, v]) => (
+                <div class="flex justify-between py-2">
+                  <dt class="text-ink-muted">{k}</dt>
+                  <dd class="font-semibold text-ink">{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+
+          <div class="rounded-xl border border-border bg-surface p-5">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-ink-muted">Returns, Dividend &amp; Consensus</h3>
+            <dl class="mt-3 divide-y divide-border text-sm" style="font-variant-numeric: tabular-nums;">
+              {[
+                ['1-Month Return', stock.r1m],
+                ['Year-to-Date Return', stock.rYtd],
+                ['1-Year Return', stock.r1y],
+                ['5-Year Return', stock.r5y],
+                ['10-Year Return', stock.r10y],
+                ['Annual Dividend / Share', stock.dps],
+                ['Indicated Yield / Payout', stock.yieldPct ? `${stock.yieldPct}${stock.payoutPct ? ` (${stock.payoutPct} payout)` : ''}` : undefined],
+                ['Analyst Rating / Target', stock.target1y ? `${stock.rating ?? 'Consensus'} · ${stock.target1y}${stock.analysts ? ` (${stock.analysts} analysts)` : ''}` : stock.rating],
+              ].filter(([, v]) => v).map(([k, v]) => (
+                <div class="flex justify-between gap-4 py-2">
+                  <dt class="text-ink-muted">{k}</dt>
+                  <dd class="text-right font-semibold text-ink">{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </div>
+      </section>
+    )}
+
+    {/* Valuation vs. Sector Peers Table */}
+    {peers.length > 1 && (
+      <section class="mt-12" aria-labelledby="peers-heading">
+        <div class="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h2 id="peers-heading" class="font-display text-2xl font-semibold">
+              {stock.ticker} vs. {stock.sectorName} TSX Peers
+            </h2>
+            <p class="mt-1 text-sm text-ink-muted">
+              Side-by-side valuation, dividend yield, and 1-year returns across liquid Canadian {stock.sectorName.toLowerCase()} peers (as of {asOfLabel}).
+            </p>
+          </div>
+          {stock.sectorSlug && (
+            <a href={`/peer-tables/${stock.sectorSlug}/`} class="text-sm font-semibold text-accent-dark no-underline hover:underline">
+              Full embeddable peer tables →
+            </a>
+          )}
+        </div>
+
+        <div class="mt-4 overflow-x-auto rounded-xl border border-border bg-surface">
+          <table class="min-w-full border-collapse text-sm" style="font-variant-numeric: tabular-nums;">
+            <thead>
+              <tr class="bg-ink text-left text-xs font-semibold uppercase tracking-wide text-white">
+                <th class="px-3 py-2.5">Company</th>
+                <th class="px-3 py-2.5 text-right">Price</th>
+                <th class="px-3 py-2.5 text-right">Mkt Cap</th>
+                <th class="px-3 py-2.5 text-right">P/E</th>
+                <th class="px-3 py-2.5 text-right">Fwd P/E</th>
+                <th class="px-3 py-2.5 text-right">P/B</th>
+                <th class="px-3 py-2.5 text-right">Yield</th>
+                <th class="px-3 py-2.5 text-right">1Y</th>
+                <th class="px-3 py-2.5 text-right">Upside</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              {peers.map((p) => {
+                const isFocus = p.ticker === stock.ticker;
+                return (
+                  <tr class:list={[isFocus ? 'bg-accent-soft/45 font-semibold' : 'hover:bg-surface-soft']}>
+                    <td class:list={['whitespace-nowrap px-3 py-2.5', isFocus ? 'border-l-4 border-accent' : '']}>
+                      {isFocus ? (
+                        <span class="text-ink">{p.company} ({p.ticker})</span>
+                      ) : (
+                        <a href={`/stocks/tsx/${p.slug}/`} class="text-accent-dark no-underline hover:underline">
+                          {p.company} ({p.ticker})
+                        </a>
+                      )}
+                    </td>
+                    <td class="whitespace-nowrap px-3 py-2.5 text-right">{p.price ?? '—'}</td>
+                    <td class="whitespace-nowrap px-3 py-2.5 text-right">{p.marketCap ?? '—'}</td>
+                    <td class="whitespace-nowrap px-3 py-2.5 text-right">{p.pe ? `${p.pe}x` : '—'}</td>
+                    <td class="whitespace-nowrap px-3 py-2.5 text-right">{p.fwdPe ? `${p.fwdPe}x` : '—'}</td>
+                    <td class="whitespace-nowrap px-3 py-2.5 text-right">{p.pb ? `${p.pb}x` : '—'}</td>
+                    <td class="whitespace-nowrap px-3 py-2.5 text-right">{p.yieldPct ?? '—'}</td>
+                    <td class="whitespace-nowrap px-3 py-2.5 text-right">{p.r1y ?? '—'}</td>
+                    <td class="whitespace-nowrap px-3 py-2.5 text-right">{p.upsidePct ?? '—'}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    {/* Embedded YouTube Video */}
+    {stock.videoEmbedId && (
+      <section class="mt-12" aria-labelledby="video-heading">
+        <h2 id="video-heading" class="font-display text-2xl font-semibold">Watch: {stock.company} ({stock.ticker}) Video Brief</h2>
+        <div class="mt-4 overflow-hidden rounded-xl border border-border bg-ink shadow-sm" style="aspect-ratio: 16 / 9;">
+          <iframe
+            src={`https://www.youtube.com/embed/${stock.videoEmbedId}`}
+            title={stock.video?.title ?? `${stock.company} (${stock.ticker}) StockSummarizer video brief`}
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            class="h-full w-full border-0"
+          />
+        </div>
+        {stock.video?.title && <p class="mt-2 text-xs text-ink-muted">{stock.video.title}</p>}
+      </section>
+    )}
+
+    {/* Historical Briefs Timeline */}
+    {stock.briefs.length > 0 && (
+      <section class="mt-12" aria-labelledby="briefs-timeline-heading">
+        <h2 id="briefs-timeline-heading" class="font-display text-2xl font-semibold">
+          {stock.company} ({stock.ticker}) Coverage Timeline
+        </h2>
+        <ul class="mt-4 space-y-3">
+          {stock.briefs.map((b) => (
+            <li class="rounded-xl border border-border bg-surface p-4 transition hover:border-accent/40">
+              <time class="text-xs font-semibold uppercase tracking-wide text-accent-dark" datetime={b.pubDate.toISOString()}>
+                {fmtLong(b.pubDate)}
+              </time>
+              <a href={b.url} class="mt-1 block font-display text-lg font-semibold text-ink no-underline hover:text-accent-dark">
+                {b.title}
+              </a>
+              <p class="mt-1 text-sm leading-6 text-ink-muted">{b.description}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {/* Head-to-Head Comparisons */}
+    {comparisons.length > 0 && (
+      <section class="mt-12" aria-labelledby="comparisons-heading">
+        <div class="flex flex-wrap items-end justify-between gap-2">
+          <h2 id="comparisons-heading" class="font-display text-2xl font-semibold">Compare {stock.ticker} Against TSX Peers</h2>
+          <a href="/compare/" class="text-sm font-semibold text-accent-dark no-underline hover:underline">All comparisons →</a>
+        </div>
+        <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {comparisons.map((pair) => {
+            const other = pair.a.ticker === stock.ticker ? pair.b : pair.a;
+            return (
+              <li>
+                <a
+                  href={`/compare/${pair.slug}/`}
+                  class="block rounded-xl border border-border bg-surface p-4 no-underline transition hover:border-accent/40 hover:shadow-sm"
+                >
+                  <span class="text-xs font-bold uppercase tracking-wide text-accent-dark">
+                    {pair.a.ticker} vs {pair.b.ticker}
+                  </span>
+                  <span class="mt-1 block text-sm font-semibold text-ink">
+                    {stock.ticker} vs. {other.company} ({other.ticker})
+                  </span>
+                  <span class="mt-1 block text-xs text-ink-muted">Valuation, dividend &amp; returns →</span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    )}
+
+    {/* Factual FAQ Section */}
+    {faqs.length > 0 && (
+      <section class="mt-12" aria-labelledby="faq-heading">
+        <h2 id="faq-heading" class="font-display text-2xl font-semibold">Frequently asked questions about {stock.ticker}</h2>
+        <div class="mt-4 space-y-4">
+          {faqs.map((f) => (
+            <div class="rounded-xl border border-border bg-surface-soft p-5">
+              <h3 class="font-display text-base font-semibold text-ink">{f.q}</h3>
+              <p class="mt-2 text-sm leading-6 text-ink-muted">{f.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <NewsletterSignup
+      variant="inline"
+      source={`ticker-hub-${stock.slug}`}
+      heading={`Follow ${stock.company} (${stock.ticker}) & TSX earnings`}
+      subheading="Get the free weekday 4:30 PM ET TSX Close & Earnings Brief plus weekly sector peer-table updates."
+    />
+
+    <p class="mt-8 rounded-lg border border-border bg-surface-soft p-4 text-sm text-ink-muted">
+      <strong class="text-ink">Educational only — not financial advice.</strong> Figures reflect the {asOfLabel} snapshot
+      {stock.screenerFile ? ` (${stock.screenerFile})` : ''} in CAD unless noted and can lag live markets. See our{' '}
+      <a href="/about/#editorial-methodology">methodology</a> and <a href="/disclosures/">disclosures</a>.
+    </p>
+    <AuthorBox />
+  </article>
+</Layout>

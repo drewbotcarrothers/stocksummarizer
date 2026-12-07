@@ -95,32 +95,36 @@
 > **Rule #1 for Programmatic Finance SEO:** Never dump 2,448 thin pages into Google at once. Gate indexation with quality thresholds (market cap, liquidity, complete data fields) and pair structured screener metrics with genuine analytical commentary, peer context, and dynamic takeaways.
 
 ### 4.1 Canonical Evergreen Ticker Hubs (`/stocks/tsx/[ticker]/`)
-- [ ] **Phase 1 Rollout:** Top **300–500 liquid TSX stocks** from your 2,448-row screener CSV (index only tickers meeting minimum market cap/volume thresholds; `noindex` illiquid shells/microcaps until enriched).
-- [ ] **Required Page Modules (per ticker):**
-  1. Compact SEO `<title>`: `National Bank (TSX: NA) Stock Analysis, Valuation & Dividend | StockSummarizer`
-  2. Latest Snapshot Strip: Price, Market Cap, P/E, P/B, Dividend Yield, 52W Range, As-Of Date (all synced to CSV).
-  3. **Valuation vs. Sector Peers Table** (auto-generated from your sector screener data).
-  4. **Latest Earnings & Bull / Bear / Watch Summary** (pulled from the newest dated brief).
+- [x] **Phase 1 Rollout:** Built canonical `/stocks/tsx/[ticker]/` hubs for all **134 verified TSX stocks** currently in the repo (103 weekly-screener sector leaders + 31 additional covered brief tickers) with built-in CSV drop-in support (`src/data/tsx-screener.csv`) and market-cap indexation gating (`noindex` for thin shells) to scale immediately to 300–500 liquid TSX stocks once the full CSV is committed.
+- [x] **Required Page Modules (per ticker):**
+  1. Compact SEO `<title>`: `National Bank (TSX: NA) Valuation & Dividend` (capped ≤60 chars)
+  2. Latest Snapshot Strip: Price, Market Cap, P/E, Forward P/E, P/B, Dividend Yield, 1Y Return, 1Y Target & Upside, As-Of Date (all synced to CSV/sector snapshot).
+  3. **Valuation vs. Sector Peers Table** (auto-generated from sector screener data).
+  4. **Latest Earnings & Bull / Bear / Watch Summary** (pulled from the newest dated brief, with peer-relative commentary fallback).
   5. **Embedded YouTube Video / Short** (when available) with `VideoObject` schema.
   6. **Historical Briefs Timeline** linking to `/summaries/YYYY-MM-DD-.../` (which link *up* to `/stocks/tsx/[ticker]/` to concentrate link equity).
-  7. **Related Comparisons** (`NA vs RY`, `NA vs CM`, `NA vs BMO`) + `FAQPage` schema answering common ticker questions.
+  7. **Related Comparisons** (`NA vs RY`, `NA vs CM`, `NA vs BMO`, etc.) + `FAQPage` schema answering common ticker questions.
 
 ### 4.2 High-Intent "Stock vs. Stock" Comparison Pages (`/compare/[a]-vs-[b]/`)
-- [ ] Launch top **50–100 Canadian retail matchups** first, then expand:
-  - Banks: `ry-vs-td`, `bns-vs-bmo`, `cm-vs-na`, `ry-vs-bns`
-  - Telecoms & Utilities: `bce-vs-t`, `t-vs-rci-b`, `fts-vs-ema`
-  - Energy & Pipelines: `enb-vs-trp`, `cnq-vs-su`, `ppl-vs-key`
-  - Rails & Retailers: `cnr-vs-cp`, `atd-vs-dol`, `l-vs-mr`
-  - Canadian ETFs: `xeqt-vs-veqt`, `vfv-vs-vsp`, `xiu-vs-xic`, `zwb-vs-zeb`
-- [ ] Include: Side-by-side metrics table, dividend & valuation winner breakdown, risk profile comparison, and plain-English "Which fits which investor" verdict.
+- [x] Launched **70 high-intent Canadian retail TSX matchups** across all 11 major sectors (Banks, Telecoms, Utilities, Pipelines, Oil & Gas, Rails & Transport, Retail, Insurers, Gold & Mining, Software & Tech, REITs):
+  - Banks: `ry-vs-td`, `bns-vs-bmo`, `cm-vs-na`, `ry-vs-bns`, plus 11 more Big Six + EQB pairs
+  - Telecoms & Utilities: `bce-vs-t`, `t-vs-rci-b`, `fts-vs-ema`, `fts-vs-h`, `ema-vs-cu`, etc.
+  - Energy & Pipelines: `enb-vs-trp`, `cnq-vs-su`, `ppl-vs-key`, `cnq-vs-imo`, `tou-vs-pey`, etc.
+  - Rails, Retailers, Insurers, Mining, Tech & REITs: `cnr-vs-cp`, `atd-vs-dol`, `l-vs-mru`, `mfc-vs-slf`, `aem-vs-abx`, `shop-vs-csu`, `rei-un-vs-sru-un`, etc.
+- [x] Includes: At-a-glance scorecard, full side-by-side metrics table, dividend & valuation winner breakdown, plain-English "Which fits which investor" verdict, and `FAQPage` schema.
 
 ### 4.3 Dynamic Screener Lists (`/screens/[slug]/`)
-- [ ] Auto-generate weekly refreshed lists from your CSV:
+- [x] Auto-generated **10 weekly refreshed TSX screens** from screener data:
   - `/screens/highest-dividend-tsx-stocks/`
-  - `/screens/tsx-dividend-aristocrats/`
+  - `/screens/tsx-dividend-covered-income/`
   - `/screens/cheapest-tsx-stocks-by-pe/`
-  - `/screens/top-tsx-stocks-by-roe/`
+  - `/screens/cheapest-tsx-stocks-by-forward-pe/`
   - `/screens/canadian-bank-dividend-yields/`
+  - `/screens/canadian-reit-yields/`
+  - `/screens/top-tsx-stocks-by-1y-return/`
+  - `/screens/top-tsx-compounders-10y/`
+  - `/screens/tsx-stocks-with-most-analyst-upside/`
+  - `/screens/largest-tsx-stocks-by-market-cap/`
 
 ### 4.4 TAM Expansion Beyond TSX (The 100x Multiplier)
 TSX-only limits English search volume to ~5–10% of retail investor demand. Expand in two deliberate phases once TSX templates rank:

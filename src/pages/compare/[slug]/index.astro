@@ -1,0 +1,348 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import ShareBar from '../../../components/ShareBar.astro';
+import NewsletterSignup from '../../../components/NewsletterSignup.astro';
+import AuthorBox from '../../../components/AuthorBox.astro';
+import { getAllComparisons, type ComparisonPair } from '../../../lib/comparisons';
+import { SITE, breadcrumbLd, fmtLong } from '../../../lib/seo';
+
+export async function getStaticPaths() {
+  const pairs = await getAllComparisons();
+  return pairs.map((pair) => ({
+    params: { slug: pair.slug },
+    props: { pair },
+  }));
+}
+
+const { pair } = Astro.props as { pair: ComparisonPair };
+const { a, b } = pair;
+const allPairs = await getAllComparisons();
+const relatedPairs = allPairs
+  .filter((p) => p.slug !== pair.slug && (p.a.ticker === a.ticker || p.b.ticker === a.ticker || p.a.ticker === b.ticker || p.b.ticker === b.ticker))
+  .slice(0, 6);
+
+const pageUrl = `/compare/${pair.slug}/`;
+const asOfDate = a.asOfDate >= b.asOfDate ? a.asOfDate : b.asOfDate;
+const asOfLabel = fmtLong(asOfDate);
+
+const seoTitle = `${a.ticker} vs ${b.ticker}: Valuation, Dividend & Returns (TSX)`;
+const metaDescription = `Compare ${a.company} (${a.ticker}) vs ${b.company} (${b.ticker}) on TSX as of ${asOfLabel}: P/E (${a.pe ?? 'n/a'}x vs ${b.pe ?? 'n/a'}x), dividend yield (${a.yieldPct ?? 'n/a'} vs ${b.yieldPct ?? 'n/a'}), returns, and targets.`;
+
+function lowerWins(va?: number, vb?: number): 'a' | 'b' | 'tie' {
+  if (va === undefined || vb === undefined || va <= 0 || vb <= 0) return 'tie';
+  if (Math.abs(va - vb) < 0.01) return 'tie';
+  return va < vb ? 'a' : 'b';
+}
+function higherWins(va?: number, vb?: number): 'a' | 'b' | 'tie' {
+  if (va === undefined || vb === undefined) return 'tie';
+  if (Math.abs(va - vb) < 0.01) return 'tie';
+  return va > vb ? 'a' : 'b';
+}
+
+const fwdPeWin = lowerWins(a.fwdPeNum, b.fwdPeNum);
+const peWin = lowerWins(a.peNum, b.peNum);
+const yieldWin = higherWins(a.yieldNum, b.yieldNum);
+const r1yWin = higherWins(a.r1yNum, b.r1yNum);
+const upsideWin = higherWins(a.upsideNum, b.upsideNum);
+
+const winnerLabel = (w: 'a' | 'b' | 'tie', aVal?: string, bVal?: string) => {
+  if (w === 'a') return { ticker: a.ticker, company: a.company, detail: `${aVal ?? '—'} vs ${bVal ?? '—'}` };
+  if (w === 'b') return { ticker: b.ticker, company: b.company, detail: `${bVal ?? '—'} vs ${aVal ?? '—'}` };
+  return { ticker: 'Even / n/a', company: 'Close or incomplete', detail: `${aVal ?? '—'} vs ${bVal ?? '—'}` };
+};
+
+const winnerCards = [
+  { label: 'Cheaper Forward P/E', ...winnerLabel(fwdPeWin, a.fwdPe ? `${a.fwdPe}x` : undefined, b.fwdPe ? `${b.fwdPe}x` : undefined) },
+  { label: 'Higher Dividend Yield', ...winnerLabel(yieldWin, a.yieldPct, b.yieldPct) },
+  { label: 'Stronger 1-Year Return', ...winnerLabel(r1yWin, a.r1y, b.r1y) },
+  { label: 'Wider Analyst Upside', ...winnerLabel(upsideWin, a.upsidePct, b.upsidePct) },
+];
+
+type RowDef = {
+  label: string;
+  va?: string;
+  vb?: string;
+  edge?: 'a' | 'b' | 'tie';
+};
+
+const tableRows: RowDef[] = [
+  { label: 'Share Price (CAD)', va: a.price, vb: b.price },
+  { label: 'Market Cap', va: a.marketCap, vb: b.marketCap },
+  { label: 'Revenue (LTM)', va: a.revenue, vb: b.revenue },
+  { label: 'Net Income (LTM)', va: a.netIncome, vb: b.netIncome },
+  { label: 'Trailing P/E', va: a.pe ? `${a.pe}x` : undefined, vb: b.pe ? `${b.pe}x` : undefined, edge: peWin },
+  { label: 'Forward P/E', va: a.fwdPe ? `${a.fwdPe}x` : undefined, vb: b.fwdPe ? `${b.fwdPe}x` : undefined, edge: fwdPeWin },
+  { label: 'Price / Book', va: a.pb ? `${a.pb}x` : undefined, vb: b.pb ? `${b.pb}x` : undefined, edge: lowerWins(a.pbNum, b.pbNum) },
+  { label: 'Price / Sales', va: a.ps ? `${a.ps}x` : undefined, vb: b.ps ? `${b.ps}x` : undefined, edge: lowerWins(a.psNum, b.psNum) },
+  { label: 'Price / FCF', va: a.pfcf ? `${a.pfcf}x` : undefined, vb: b.pfcf ? `${b.pfcf}x` : undefined, edge: lowerWins(a.pfcfNum, b.pfcfNum) },
+  { label: 'Annual Dividend / Share', va: a.dps, vb: b.dps },
+  { label: 'Indicated Dividend Yield', va: a.yieldPct, vb: b.yieldPct, edge: yieldWin },
+  { label: 'Trailing Payout Ratio', va: a.payoutPct, vb: b.payoutPct, edge: lowerWins(a.payoutNum, b.payoutNum) },
+  { label: '1-Month Return', va: a.r1m, vb: b.r1m, edge: higherWins(a.r1mNum, b.r1mNum) },
+  { label: 'Year-to-Date Return', va: a.rYtd, vb: b.rYtd, edge: higherWins(a.rYtdNum, b.rYtdNum) },
+  { label: '1-Year Return', va: a.r1y, vb: b.r1y, edge: r1yWin },
+  { label: '5-Year Return', va: a.r5y, vb: b.r5y, edge: higherWins(a.r5yNum, b.r5yNum) },
+  { label: '10-Year Return', va: a.r10y, vb: b.r10y, edge: higherWins(a.r10yNum, b.r10yNum) },
+  { label: 'Screener Rating', va: a.rating, vb: b.rating },
+  { label: '1Y Consensus Target', va: a.target1y, vb: b.target1y },
+  { label: 'Implied Upside', va: a.upsidePct, vb: b.upsidePct, edge: upsideWin },
+  { label: 'Covering Analysts', va: a.analysts, vb: b.analysts },
+];
+
+// Plain-English investor-fit summary derived directly from verified numbers
+const cheaperStock = fwdPeWin === 'a' ? a : fwdPeWin === 'b' ? b : peWin === 'a' ? a : peWin === 'b' ? b : undefined;
+const incomeStock = yieldWin === 'a' ? a : yieldWin === 'b' ? b : undefined;
+const momentumStock = r1yWin === 'a' ? a : r1yWin === 'b' ? b : undefined;
+
+const faqs = [
+  {
+    q: `Is ${a.ticker} or ${b.ticker} cheaper right now on the TSX?`,
+    a:
+      fwdPeWin === 'a'
+        ? `As of ${asOfLabel}, ${a.company} (${a.ticker}) trades cheaper on forward earnings at ${a.fwdPe}x forward P/E versus ${b.fwdPe}x for ${b.company} (${b.ticker}). On trailing P/E, ${a.ticker} is ${a.pe ? `${a.pe}x` : 'n/a'} vs ${b.pe ? `${b.pe}x` : 'n/a'} for ${b.ticker}.`
+        : fwdPeWin === 'b'
+          ? `As of ${asOfLabel}, ${b.company} (${b.ticker}) trades cheaper on forward earnings at ${b.fwdPe}x forward P/E versus ${a.fwdPe}x for ${a.company} (${a.ticker}). On trailing P/E, ${b.ticker} is ${b.pe ? `${b.pe}x` : 'n/a'} vs ${a.pe ? `${a.pe}x` : 'n/a'} for ${a.ticker}.`
+          : `As of ${asOfLabel}, ${a.ticker} trades at ${a.pe ? `${a.pe}x` : 'n/a'} trailing P/E (${a.fwdPe ? `${a.fwdPe}x` : 'n/a'} forward) versus ${b.pe ? `${b.pe}x` : 'n/a'} trailing (${b.fwdPe ? `${b.fwdPe}x` : 'n/a'} forward) for ${b.ticker}.`,
+  },
+  {
+    q: `Which pays a higher dividend: ${a.company} (${a.ticker}) or ${b.company} (${b.ticker})?`,
+    a:
+      yieldWin === 'a'
+        ? `${a.company} (${a.ticker}) offers the higher indicated dividend yield at ${a.yieldPct}${a.payoutPct ? ` (${a.payoutPct} payout)` : ''}, compared with ${b.yieldPct ?? 'n/a'}${b.payoutPct ? ` (${b.payoutPct} payout)` : ''} for ${b.company} (${b.ticker}) as of ${asOfLabel}.`
+        : yieldWin === 'b'
+          ? `${b.company} (${b.ticker}) offers the higher indicated dividend yield at ${b.yieldPct}${b.payoutPct ? ` (${b.payoutPct} payout)` : ''}, compared with ${a.yieldPct ?? 'n/a'}${a.payoutPct ? ` (${a.payoutPct} payout)` : ''} for ${a.company} (${a.ticker}) as of ${asOfLabel}.`
+          : `As of ${asOfLabel}, indicated dividend yields are ${a.yieldPct ?? 'n/a'} for ${a.ticker} and ${b.yieldPct ?? 'n/a'} for ${b.ticker}.`,
+  },
+  {
+    q: `Which stock performed better over the past year: ${a.ticker} or ${b.ticker}?`,
+    a: `Over the trailing 12 months to ${asOfLabel}, ${a.company} (${a.ticker}) returned ${a.r1y ?? 'n/a'} and ${b.company} (${b.ticker}) returned ${b.r1y ?? 'n/a'}. Over 5 years, ${a.ticker} returned ${a.r5y ?? 'n/a'} versus ${b.r5y ?? 'n/a'} for ${b.ticker}.`,
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const webPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: `${a.company} (${a.ticker}) vs ${b.company} (${b.ticker}) — TSX Comparison`,
+  description: metaDescription,
+  url: `${SITE}${pageUrl}`,
+  inLanguage: 'en-CA',
+  dateModified: asOfDate.toISOString().slice(0, 10),
+};
+---
+
+<Layout title={seoTitle} description={metaDescription} canonicalPath={pageUrl}>
+  <JsonLd
+    slot="head"
+    data={[
+      webPageSchema,
+      breadcrumbLd([
+        { name: 'Home', url: '/' },
+        { name: 'Compare TSX Stocks', url: '/compare/' },
+        { name: `${a.ticker} vs ${b.ticker}`, url: pageUrl },
+      ]),
+      faqSchema,
+    ]}
+  />
+
+  <article class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+    <nav class="text-sm text-ink-muted">
+      <a href="/compare/" class="no-underline hover:text-accent-dark">Compare TSX Stocks</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <span>{a.ticker} vs {b.ticker}</span>
+    </nav>
+
+    <header class="mt-4 border-b border-border pb-8">
+      <div class="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wide text-ink-muted">
+        <span class="rounded bg-accent-soft px-2 py-0.5 text-accent-dark">{pair.category}</span>
+        <span>TSX Comparison</span>
+        <span aria-hidden="true">·</span>
+        <span>Data as of <time datetime={asOfDate.toISOString().slice(0, 10)}>{asOfLabel}</time></span>
+      </div>
+
+      <h1 class="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">
+        {a.company} ({a.ticker}) vs. {b.company} ({b.ticker}): Valuation, Dividend &amp; Returns
+      </h1>
+      <p class="mt-3 text-lg leading-7 text-ink-muted">
+        Side-by-side comparison of TSX: {a.ticker} and TSX: {b.ticker} using weekly Canadian screener metrics — earnings multiples,
+        dividend yield and payout safety, multi-year price returns, and Street consensus targets.
+      </p>
+
+      <ShareBar title={`${a.ticker} vs ${b.ticker}: Valuation, Dividend & Returns (TSX)`} path={pageUrl} ticker={a.ticker} />
+    </header>
+
+    {/* At-a-Glance Category Winners */}
+    <section class="mt-8" aria-labelledby="winners-heading">
+      <h2 id="winners-heading" class="font-display text-2xl font-semibold">At-a-glance scorecard</h2>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {winnerCards.map((c) => (
+          <div class="rounded-xl border border-border bg-surface-soft p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">{c.label}</p>
+            <p class="mt-1.5 font-display text-xl font-bold text-accent-dark">{c.ticker}</p>
+            <p class="mt-1 text-xs text-ink-muted" style="font-variant-numeric: tabular-nums;">{c.detail}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    {/* Full Side-by-Side Table */}
+    <section class="mt-10" aria-labelledby="side-by-side-heading">
+      <h2 id="side-by-side-heading" class="font-display text-2xl font-semibold">
+        {a.ticker} vs. {b.ticker} side-by-side metrics
+      </h2>
+      <p class="mt-1 text-sm text-ink-muted">
+        Highlighted cells mark the lower multiple (or lower payout ratio) and higher dividend yield / return / consensus upside.
+      </p>
+
+      <div class="mt-4 overflow-x-auto rounded-xl border border-border bg-surface">
+        <table class="min-w-full border-collapse text-sm" style="font-variant-numeric: tabular-nums;">
+          <thead>
+            <tr class="bg-ink text-left text-xs font-semibold uppercase tracking-wide text-white">
+              <th class="px-4 py-3">Metric</th>
+              <th class="px-4 py-3 text-right">
+                <a href={`/stocks/tsx/${a.slug}/`} class="text-white underline decoration-white/40 hover:decoration-white">
+                  {a.company} ({a.ticker})
+                </a>
+              </th>
+              <th class="px-4 py-3 text-right">
+                <a href={`/stocks/tsx/${b.slug}/`} class="text-white underline decoration-white/40 hover:decoration-white">
+                  {b.company} ({b.ticker})
+                </a>
+              </th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border">
+            {tableRows.map((row) => (
+              <tr class="hover:bg-surface-soft">
+                <td class="px-4 py-2.5 font-medium text-ink">{row.label}</td>
+                <td class:list={['whitespace-nowrap px-4 py-2.5 text-right', row.edge === 'a' ? 'bg-accent-soft/45 font-bold text-accent-dark' : 'text-ink']}>
+                  {row.va ?? '—'}
+                </td>
+                <td class:list={['whitespace-nowrap px-4 py-2.5 text-right', row.edge === 'b' ? 'bg-accent-soft/45 font-bold text-accent-dark' : 'text-ink']}>
+                  {row.vb ?? '—'}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    {/* Plain-English Verdict */}
+    <section class="mt-10 rounded-2xl border border-accent/30 bg-surface-soft p-6" aria-labelledby="verdict-heading">
+      <h2 id="verdict-heading" class="font-display text-2xl font-semibold">Which fits which Canadian DIY investor?</h2>
+      <div class="mt-4 grid gap-4 md:grid-cols-2">
+        <div class="rounded-xl border border-border bg-surface p-5">
+          <h3 class="font-display text-lg font-semibold text-ink">
+            Why look at <a href={`/stocks/tsx/${a.slug}/`} class="text-accent-dark">{a.company} ({a.ticker})</a>
+          </h3>
+          <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-ink-muted">
+            {cheaperStock?.ticker === a.ticker && (
+              <li>Screens cheaper on valuation ({a.fwdPe ? `${a.fwdPe}x forward P/E` : `${a.pe}x trailing P/E`}) than {b.ticker}.</li>
+            )}
+            {incomeStock?.ticker === a.ticker && (
+              <li>Higher current income: {a.yieldPct} indicated yield{a.payoutPct ? ` on a ${a.payoutPct} payout ratio` : ''} vs {b.yieldPct ?? 'n/a'} for {b.ticker}.</li>
+            )}
+            {momentumStock?.ticker === a.ticker && (
+              <li>Stronger 1-year tape ({a.r1y} vs {b.r1y ?? 'n/a'} for {b.ticker}).</li>
+            )}
+            {upsideWin === 'a' && a.upsidePct && (
+              <li>Wider implied upside to 1-year consensus targets ({a.upsidePct} vs {b.upsidePct ?? 'n/a'}).</li>
+            )}
+            <li>Market cap of {a.marketCap ?? 'n/a'} with {a.r5y ? `${a.r5y} 5-year price return` : 'established TSX liquidity'}.</li>
+          </ul>
+        </div>
+
+        <div class="rounded-xl border border-border bg-surface p-5">
+          <h3 class="font-display text-lg font-semibold text-ink">
+            Why look at <a href={`/stocks/tsx/${b.slug}/`} class="text-accent-dark">{b.company} ({b.ticker})</a>
+          </h3>
+          <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-ink-muted">
+            {cheaperStock?.ticker === b.ticker && (
+              <li>Screens cheaper on valuation ({b.fwdPe ? `${b.fwdPe}x forward P/E` : `${b.pe}x trailing P/E`}) than {a.ticker}.</li>
+            )}
+            {incomeStock?.ticker === b.ticker && (
+              <li>Higher current income: {b.yieldPct} indicated yield{b.payoutPct ? ` on a ${b.payoutPct} payout ratio` : ''} vs {a.yieldPct ?? 'n/a'} for {a.ticker}.</li>
+            )}
+            {momentumStock?.ticker === b.ticker && (
+              <li>Stronger 1-year tape ({b.r1y} vs {a.r1y ?? 'n/a'} for {a.ticker}).</li>
+            )}
+            {upsideWin === 'b' && b.upsidePct && (
+              <li>Wider implied upside to 1-year consensus targets ({b.upsidePct} vs {a.upsidePct ?? 'n/a'}).</li>
+            )}
+            <li>Market cap of {b.marketCap ?? 'n/a'} with {b.r5y ? `${b.r5y} 5-year price return` : 'established TSX liquidity'}.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-5 flex flex-wrap gap-3 text-sm">
+        <a href={`/stocks/tsx/${a.slug}/`} class="rounded-md bg-accent px-4 py-2 font-semibold text-white no-underline hover:bg-accent-dark">
+          Full {a.ticker} stock hub →
+        </a>
+        <a href={`/stocks/tsx/${b.slug}/`} class="rounded-md border border-border bg-surface px-4 py-2 font-semibold text-ink no-underline hover:border-accent/50">
+          Full {b.ticker} stock hub →
+        </a>
+        {a.sectorSlug && (
+          <a href={`/peer-tables/${a.sectorSlug}/`} class="rounded-md border border-border bg-surface px-4 py-2 font-semibold text-ink no-underline hover:border-accent/50">
+            All {a.sectorName} peer tables →
+          </a>
+        )}
+      </div>
+    </section>
+
+    {/* FAQ */}
+    <section class="mt-10" aria-labelledby="compare-faq-heading">
+      <h2 id="compare-faq-heading" class="font-display text-2xl font-semibold">Frequently asked questions</h2>
+      <div class="mt-4 space-y-4">
+        {faqs.map((f) => (
+          <div class="rounded-xl border border-border bg-surface-soft p-5">
+            <h3 class="font-display text-base font-semibold text-ink">{f.q}</h3>
+            <p class="mt-2 text-sm leading-6 text-ink-muted">{f.a}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    {/* Related Comparisons */}
+    {relatedPairs.length > 0 && (
+      <section class="mt-10" aria-labelledby="related-compare-heading">
+        <h2 id="related-compare-heading" class="font-display text-2xl font-semibold">Related TSX comparisons</h2>
+        <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {relatedPairs.map((rp) => (
+            <li>
+              <a
+                href={`/compare/${rp.slug}/`}
+                class="block rounded-xl border border-border bg-surface p-4 no-underline transition hover:border-accent/40"
+              >
+                <span class="text-xs font-bold uppercase text-accent-dark">{rp.a.ticker} vs {rp.b.ticker}</span>
+                <span class="mt-1 block text-sm font-semibold text-ink">{rp.a.company} vs. {rp.b.company}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <NewsletterSignup
+      variant="inline"
+      source={`compare-${pair.slug}`}
+      heading={`Track ${a.ticker}, ${b.ticker} & TSX earnings every weekday`}
+      subheading="Get the free 4:30 PM ET TSX Close & Earnings Brief plus weekly sector peer-table updates."
+    />
+
+    <p class="mt-8 rounded-lg border border-border bg-surface-soft p-4 text-sm text-ink-muted">
+      <strong class="text-ink">Educational only — not financial advice.</strong> Figures reflect the {asOfLabel} TSX screener snapshot in CAD unless noted. Always check latest SEDAR+ filings before investing.
+    </p>
+    <AuthorBox />
+  </article>
+</Layout>

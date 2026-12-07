@@ -1,13 +1,19 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { INVESTING_CATEGORIES } from '../lib/investing-categories';
+import { getAllTsxStocks } from '../lib/tsx-stocks';
+import { getAllComparisons } from '../lib/comparisons';
+import { getAllScreens } from '../lib/screens';
 import { SITE, YOUTUBE_URL } from '../lib/seo';
 
 export const GET: APIRoute = async () => {
-  const [briefs, sectors, wraps] = await Promise.all([
+  const [briefs, sectors, wraps, tsxStocks, comparisons, screens] = await Promise.all([
     getCollection('briefs', ({ data }) => !data.draft),
     getCollection('sectors', ({ data }) => !data.draft),
     getCollection('marketWrap', ({ data }) => !data.draft),
+    getAllTsxStocks(),
+    getAllComparisons(),
+    getAllScreens(),
   ]);
 
   const sortedBriefs = [...briefs].sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
@@ -19,15 +25,26 @@ export const GET: APIRoute = async () => {
   const lines: string[] = [
     '# StockSummarizer',
     '',
-    '> Plain-English TSX stock summaries, weekly Canadian sector deep dives and embeddable peer comparison tables, daily S&P/TSX Composite market wraps, and evergreen investing literacy guides for Canadian DIY investors. Free to read; educational only, not financial advice.',
+    '> Plain-English TSX stock summaries, canonical Canadian ticker hubs, head-to-head stock comparisons, dynamic weekly TSX stock screens, weekly sector deep dives and embeddable peer comparison tables, daily S&P/TSX Composite market wraps, and evergreen investing literacy guides for Canadian DIY investors. Free to read; educational only, not financial advice.',
     '',
     '## Core Pillars',
     `- [Homepage](${SITE}/): Overview of latest TSX close, recent stock briefs, sector deep dives, and guides`,
+    `- [Canonical TSX Stock Hubs](${SITE}/stocks/tsx/): ${tsxStocks.length} evergreen TSX ticker pages with valuation multiples, dividend yields, peer tables, and coverage timelines`,
+    `- [TSX Stock vs. Stock Comparisons](${SITE}/compare/): ${comparisons.length} side-by-side Canadian stock matchups (RY vs TD, ENB vs TRP, BCE vs T, CNQ vs SU, and more)`,
+    `- [Dynamic TSX Stock Screens](${SITE}/screens/): ${screens.length} weekly refreshed Canadian stock lists (highest dividends, covered payouts, cheapest P/E, 10Y compounders, analyst upside)`,
     `- [Stock Summaries](${SITE}/summaries/): ${sortedBriefs.length} single-name TSX stock briefs with bull/bear cases, peer tables, and catalysts`,
     `- [Sector Snapshots](${SITE}/sectors/): ${sortedSectors.length} living Canadian sector deep dives refreshed weekly from TSX screener data`,
     `- [TSX Peer Comparison Tables](${SITE}/peer-tables/): Free embeddable valuation, return, dividend, and analyst-target tables across ${sortedSectors.length} TSX sectors`,
     `- [Daily TSX Market Wrap](${SITE}/market-wrap/): ${sortedWraps.length} daily S&P/TSX Composite close recaps`,
     `- [Investing Literacy](${SITE}/investing/): Evergreen Canadian DIY guides across ${INVESTING_CATEGORIES.length} topic hubs`,
+    '',
+    '## Dynamic TSX Screens',
+    ...screens.map((sc) => `- [${sc.title}](${SITE}/screens/${sc.slug}/): ${sc.stocks.length} matching TSX stocks`),
+    '',
+    '## Popular TSX Stock Comparisons',
+    ...comparisons.slice(0, 20).map(
+      (p) => `- [${p.a.ticker} vs ${p.b.ticker} (${p.a.company} vs ${p.b.company})](${SITE}/compare/${p.slug}/)`,
+    ),
     '',
     '## Free Datasets & Embeddable Peer Tables',
     `- [TSX Data & Free Datasets Hub](${SITE}/data/): Central directory of CSV datasets, weekly peer tables, PDF checklist, and RSS feeds`,

@@ -13,6 +13,7 @@ import FeaturedImage from '../../components/FeaturedImage.astro';
 import NewsletterSignup from '../../components/NewsletterSignup.astro';
 import ShareBar from '../../components/ShareBar.astro';
 import { FEATURED_W, FEATURED_H } from '../../lib/featured-image';
+import { tickerToSlug } from '../../lib/tsx-stocks';
 
 export async function getStaticPaths() {
   const briefs = await getCollection('briefs', ({ data }) => !data.draft);
@@ -38,6 +39,7 @@ const dates = resolveDates({
 });
 const related = await relatedForBrief(brief.id);
 const url = `/summaries/${brief.id}/`;
+const tickerHubUrl = `/stocks/tsx/${tickerToSlug(brief.data.ticker)}/`;
 const metaTitle = brief.data.seoTitle ?? brief.data.title;
 const metaDescription = brief.data.seoDescription ?? brief.data.description;
 const schemaHeadline = brief.data.seoTitle ?? brief.data.title;
@@ -54,17 +56,19 @@ const schemaHeadline = brief.data.seoTitle ?? brief.data.title;
   imageWidth={brief.data.image ? FEATURED_W : undefined}
   imageHeight={brief.data.image ? FEATURED_H : undefined}
 >
-  <JsonLd slot="head" data={[articleLd({ url, headline: schemaHeadline, description: metaDescription, image: brief.data.image, ...dates, section: 'Stock Summaries' }), breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Stock Summaries', url: '/summaries/' }, { name: brief.data.title, url }]), faqLd(brief.body), videoLd(brief.body)]} />
+  <JsonLd slot="head" data={[articleLd({ url, headline: schemaHeadline, description: metaDescription, image: brief.data.image, ...dates, section: 'Stock Summaries' }), breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Stock Summaries', url: '/summaries/' }, { name: `${brief.data.company} (${brief.data.ticker})`, url: tickerHubUrl }, { name: brief.data.title, url }]), faqLd(brief.body), videoLd(brief.body)]} />
   <article class="mx-auto max-w-3xl px-4 py-12 sm:px-6">
     <nav class="text-sm text-ink-muted">
       <a href="/summaries/" class="no-underline hover:text-accent-dark">Stock Summaries</a>
       <span class="mx-2" aria-hidden="true">/</span>
-      <span>{brief.data.ticker}</span>
+      <a href={tickerHubUrl} class="no-underline hover:text-accent-dark">{brief.data.ticker} Hub</a>
     </nav>
 
     <header class="mt-4 border-b border-border pb-8">
       <div class="flex flex-wrap items-center gap-2 text-xs font-medium uppercase tracking-wide text-ink-muted">
-        <span class="rounded bg-accent-soft px-2 py-0.5 text-accent-dark">{brief.data.ticker}</span>
+        <a href={tickerHubUrl} class="rounded bg-accent-soft px-2 py-0.5 font-bold text-accent-dark no-underline hover:bg-accent hover:text-white">
+          {brief.data.ticker}
+        </a>
         <span>{brief.data.market}</span>
         <span aria-hidden="true">·</span>
         <span>{brief.data.sector}</span>
@@ -73,6 +77,12 @@ const schemaHeadline = brief.data.seoTitle ?? brief.data.title;
       </div>
       <h1 class="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">{brief.data.title}</h1>
       <p class="mt-3 text-lg text-ink-muted">{brief.data.description}</p>
+      <p class="mt-3 text-sm text-ink-muted">
+        Looking for live valuation multiples, peer tables, and all coverage? Visit the{' '}
+        <a href={tickerHubUrl} class="font-semibold text-accent-dark">
+          {brief.data.company} (TSX: {brief.data.ticker}) canonical stock hub →
+        </a>
+      </p>
       <Byline published={dates.published} updated={dates.updated} />
       <ShareBar title={metaTitle} path={url} ticker={brief.data.ticker} />
       {brief.data.image && (

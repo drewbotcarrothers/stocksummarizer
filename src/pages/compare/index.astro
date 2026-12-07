@@ -1,0 +1,107 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import { getAllComparisons, type ComparisonPair } from '../../lib/comparisons';
+import { breadcrumbLd, collectionPageLd } from '../../lib/seo';
+
+const pairs = await getAllComparisons();
+const grouped = pairs.reduce<Record<string, ComparisonPair[]>>((acc, p) => {
+  (acc[p.category] ??= []).push(p);
+  return acc;
+}, {});
+
+const description = `Side-by-side TSX stock comparisons across ${pairs.length} popular Canadian retail matchups: Big Six banks, telecoms, pipelines, oil & gas, utilities, REITs, rails, and tech.`;
+const collectionLd = collectionPageLd({
+  name: 'TSX Stock vs. Stock Comparisons',
+  description,
+  url: '/compare/',
+  order: 'unordered',
+  items: pairs.slice(0, 50).map((p) => ({
+    name: `${p.a.ticker} vs ${p.b.ticker} (${p.a.company} vs ${p.b.company})`,
+    url: `/compare/${p.slug}/`,
+  })),
+});
+---
+
+<Layout
+  title="TSX Stock vs. Stock Comparisons (Canada)"
+  description={description}
+  canonicalPath="/compare/"
+>
+  <JsonLd slot="head" data={[collectionLd, breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'Compare TSX Stocks', url: '/compare/' }])]} />
+
+  <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Head-to-Head Matchups</p>
+    <h1 class="mt-2 font-display text-4xl font-bold leading-tight">TSX Stock vs. Stock Comparisons</h1>
+    <p class="mt-3 max-w-3xl text-lg text-ink-muted">
+      {pairs.length} side-by-side Canadian stock matchups with live weekly valuation multiples, dividend yields, payout ratios,
+      multi-year returns, and plain-English verdicts.
+    </p>
+
+    <div class="mt-6 max-w-lg">
+      <label for="compare-filter" class="sr-only">Filter comparisons by ticker or sector</label>
+      <input
+        id="compare-filter"
+        type="search"
+        placeholder="Filter matchups by ticker or company (e.g. RY, TD, ENB, BCE, CNQ)…"
+        autocomplete="off"
+        class="w-full rounded-lg border border-border bg-surface px-4 py-2.5 text-sm text-ink placeholder:text-ink-muted focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+      />
+    </div>
+
+    <div id="compare-groups" class="mt-10 space-y-10">
+      {Object.entries(grouped).map(([category, list]) => (
+        <section class="compare-group">
+          <h2 class="font-display text-2xl font-semibold text-ink">{category}</h2>
+          <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {list.map((p) => (
+              <li
+                class="compare-card"
+                data-text={`${p.a.ticker} ${p.b.ticker} ${p.a.company} ${p.b.company} ${category}`.toLowerCase()}
+              >
+                <a
+                  href={`/compare/${p.slug}/`}
+                  class="flex h-full flex-col justify-between rounded-xl border border-border bg-surface p-4 no-underline transition hover:border-accent/40 hover:shadow-sm"
+                >
+                  <div>
+                    <span class="text-xs font-bold uppercase tracking-wide text-accent-dark">
+                      {p.a.ticker} vs {p.b.ticker}
+                    </span>
+                    <p class="mt-1 font-display text-base font-semibold text-ink">
+                      {p.a.company} vs. {p.b.company}
+                    </p>
+                  </div>
+                  <p class="mt-2.5 text-xs text-ink-muted">
+                    Yield: {p.a.yieldPct ?? '—'} vs {p.b.yieldPct ?? '—'} · Fwd P/E: {p.a.fwdPe ? `${p.a.fwdPe}x` : '—'} vs {p.b.fwdPe ? `${p.b.fwdPe}x` : '—'}
+                  </p>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+
+    <NewsletterSignup variant="inline" source="compare-index" />
+  </div>
+</Layout>
+
+<script is:inline>
+  (function () {
+    var input = document.getElementById('compare-filter');
+    if (!input) return;
+    input.addEventListener('input', function () {
+      var q = input.value.trim().toLowerCase();
+      document.querySelectorAll('.compare-group').forEach(function (group) {
+        var visible = 0;
+        group.querySelectorAll('.compare-card').forEach(function (card) {
+          var ok = !q || (card.dataset.text || '').includes(q);
+          card.classList.toggle('hidden', !ok);
+          if (ok) visible++;
+        });
+        group.classList.toggle('hidden', visible === 0);
+      });
+    });
+  })();
+</script>

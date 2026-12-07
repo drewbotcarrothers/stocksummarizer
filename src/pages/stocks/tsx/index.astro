@@ -1,0 +1,211 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import NewsletterSignup from '../../../components/NewsletterSignup.astro';
+import { getAllTsxStocks } from '../../../lib/tsx-stocks';
+import { breadcrumbLd, collectionPageLd, fmtLong } from '../../../lib/seo';
+
+const stocks = await getAllTsxStocks();
+const sectors = Array.from(new Set(stocks.map((s) => s.sectorName))).sort((a, b) => a.localeCompare(b));
+const latestAsOf =
+  stocks
+    .filter((s) => s.hasFullScreener)
+    .map((s) => s.asOfDate)
+    .sort((a, b) => b.valueOf() - a.valueOf())[0] ?? new Date();
+
+const description = `Evergreen TSX stock analysis hubs for ${stocks.length} Canadian companies: valuation multiples, dividend yields, peer tables, Bull/Bear briefs, and analyst targets.`;
+const collectionLd = collectionPageLd({
+  name: 'TSX Stock Analysis Hubs',
+  description,
+  url: '/stocks/tsx/',
+  order: 'unordered',
+  items: stocks.slice(0, 50).map((s) => ({
+    name: `${s.company} (TSX: ${s.ticker})`,
+    url: `/stocks/tsx/${s.slug}/`,
+  })),
+});
+---
+
+<Layout
+  title="TSX Stock Analysis, Valuation & Dividend Hubs"
+  description={description}
+  canonicalPath="/stocks/tsx/"
+>
+  <JsonLd slot="head" data={[collectionLd, breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'TSX Stocks', url: '/stocks/tsx/' }])]} />
+
+  <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Canonical Ticker Hubs</p>
+    <h1 class="mt-2 font-display text-4xl font-bold leading-tight">TSX Stock Analysis &amp; Valuation Hubs</h1>
+    <p class="mt-3 max-w-3xl text-lg text-ink-muted">
+      {stocks.length} evergreen Canadian stock pages combining weekly TSX screener metrics (as of {fmtLong(latestAsOf)}),
+      sector peer comparisons, dividend yields, analyst targets, and our historical earnings briefs.
+    </p>
+
+    <div class="mt-6 flex flex-wrap gap-3 text-sm">
+      <a href="/compare/" class="rounded-md border border-border bg-surface-soft px-3.5 py-2 font-semibold text-ink no-underline hover:border-accent/50 hover:text-accent-dark">
+        Stock vs. Stock Comparisons →
+      </a>
+      <a href="/screens/" class="rounded-md border border-border bg-surface-soft px-3.5 py-2 font-semibold text-ink no-underline hover:border-accent/50 hover:text-accent-dark">
+        Dynamic TSX Screens →
+      </a>
+      <a href="/peer-tables/" class="rounded-md border border-border bg-surface-soft px-3.5 py-2 font-semibold text-ink no-underline hover:border-accent/50 hover:text-accent-dark">
+        Sector Peer Tables →
+      </a>
+    </div>
+
+    <div class="mt-6 rounded-xl border border-border bg-surface-soft p-4">
+      <div class="grid gap-3 md:grid-cols-12">
+        <div class="md:col-span-5">
+          <label for="tsx-search" class="sr-only">Filter TSX stocks</label>
+          <input
+            id="tsx-search"
+            type="search"
+            placeholder="Lookup TSX ticker or company (RY, TD, NA, ENB, CNQ, SHOP…)"
+            autocomplete="off"
+            class="w-full rounded-lg border border-border bg-surface px-3.5 py-2 text-sm text-ink placeholder:text-ink-muted focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+          />
+        </div>
+        <div class="md:col-span-4">
+          <label for="tsx-sector" class="sr-only">Filter by sector</label>
+          <select
+            id="tsx-sector"
+            class="w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+          >
+            <option value="">All sectors ({sectors.length})</option>
+            {sectors.map((sec) => <option value={sec}>{sec}</option>)}
+          </select>
+        </div>
+        <div class="md:col-span-3">
+          <label for="tsx-sort" class="sr-only">Sort stocks</label>
+          <select
+            id="tsx-sort"
+            class="w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+          >
+            <option value="mcap">Largest market cap</option>
+            <option value="yield">Highest dividend yield</option>
+            <option value="pe">Lowest trailing P/E</option>
+            <option value="r1y">Best 1Y return</option>
+            <option value="ticker">Ticker (A–Z)</option>
+          </select>
+        </div>
+      </div>
+      <div class="mt-3 flex items-center justify-between text-xs text-ink-muted">
+        <span id="tsx-count">Showing {stocks.length} of {stocks.length} TSX stocks</span>
+        <button id="tsx-reset" type="button" class="hidden cursor-pointer font-semibold text-accent-dark hover:underline">
+          Clear filters
+        </button>
+      </div>
+    </div>
+
+    <div class="mt-6 overflow-x-auto rounded-xl border border-border bg-surface">
+      <table class="min-w-full border-collapse text-sm" style="font-variant-numeric: tabular-nums;">
+        <thead>
+          <tr class="bg-ink text-left text-xs font-semibold uppercase tracking-wide text-white">
+            <th class="px-3.5 py-3">Ticker</th>
+            <th class="px-3.5 py-3">Company</th>
+            <th class="px-3.5 py-3">Sector</th>
+            <th class="px-3.5 py-3 text-right">Price</th>
+            <th class="px-3.5 py-3 text-right">Mkt Cap</th>
+            <th class="px-3.5 py-3 text-right">P/E</th>
+            <th class="px-3.5 py-3 text-right">Fwd P/E</th>
+            <th class="px-3.5 py-3 text-right">Yield</th>
+            <th class="px-3.5 py-3 text-right">1Y</th>
+            <th class="px-3.5 py-3 text-right">Briefs</th>
+          </tr>
+        </thead>
+        <tbody id="tsx-tbody" class="divide-y divide-border">
+          {stocks.map((s) => (
+            <tr
+              class="tsx-row hover:bg-surface-soft"
+              data-ticker={s.ticker.toLowerCase()}
+              data-sector={s.sectorName}
+              data-mcap={String(s.marketCapB ?? -1)}
+              data-yield={String(s.yieldNum ?? -1)}
+              data-pe={String(s.peNum && s.peNum > 0 ? s.peNum : 99999)}
+              data-r1y={String(s.r1yNum ?? -99999)}
+              data-text={`${s.ticker} ${s.company} ${s.sectorName}`.toLowerCase()}
+            >
+              <td class="whitespace-nowrap px-3.5 py-2.5 font-semibold">
+                <a href={`/stocks/tsx/${s.slug}/`} class="rounded bg-accent-soft px-2 py-0.5 text-xs font-bold uppercase text-accent-dark no-underline hover:bg-accent hover:text-white">
+                  {s.ticker}
+                </a>
+              </td>
+              <td class="px-3.5 py-2.5 font-medium text-ink">
+                <a href={`/stocks/tsx/${s.slug}/`} class="text-ink no-underline hover:text-accent-dark">{s.company}</a>
+              </td>
+              <td class="whitespace-nowrap px-3.5 py-2.5 text-xs text-ink-muted">{s.sectorName}</td>
+              <td class="whitespace-nowrap px-3.5 py-2.5 text-right">{s.price ?? '—'}</td>
+              <td class="whitespace-nowrap px-3.5 py-2.5 text-right">{s.marketCap ?? '—'}</td>
+              <td class="whitespace-nowrap px-3.5 py-2.5 text-right">{s.pe ? `${s.pe}x` : '—'}</td>
+              <td class="whitespace-nowrap px-3.5 py-2.5 text-right">{s.fwdPe ? `${s.fwdPe}x` : '—'}</td>
+              <td class="whitespace-nowrap px-3.5 py-2.5 text-right font-medium text-accent-dark">{s.yieldPct ?? '—'}</td>
+              <td class="whitespace-nowrap px-3.5 py-2.5 text-right">{s.r1y ?? '—'}</td>
+              <td class="whitespace-nowrap px-3.5 py-2.5 text-right text-xs text-ink-muted">
+                {s.briefs.length > 0 ? `${s.briefs.length}` : '—'}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p id="tsx-empty" class="mt-6 hidden rounded-xl border border-dashed border-border bg-surface-soft p-8 text-center text-sm text-ink-muted">
+      No TSX stocks match your filter.
+    </p>
+
+    <NewsletterSignup variant="inline" source="stocks-tsx-index" />
+  </div>
+</Layout>
+
+<script is:inline>
+  (function () {
+    var search = document.getElementById('tsx-search');
+    var sectorSel = document.getElementById('tsx-sector');
+    var sortSel = document.getElementById('tsx-sort');
+    var tbody = document.getElementById('tsx-tbody');
+    var countEl = document.getElementById('tsx-count');
+    var resetBtn = document.getElementById('tsx-reset');
+    var emptyEl = document.getElementById('tsx-empty');
+    if (!search || !sectorSel || !sortSel || !tbody) return;
+
+    var rows = Array.prototype.slice.call(tbody.querySelectorAll('.tsx-row'));
+    var total = rows.length;
+
+    function apply() {
+      var q = search.value.trim().toLowerCase();
+      var sec = sectorSel.value;
+      var sort = sortSel.value;
+
+      rows.sort(function (a, b) {
+        if (sort === 'ticker') return (a.dataset.ticker || '').localeCompare(b.dataset.ticker || '');
+        if (sort === 'yield') return parseFloat(b.dataset.yield) - parseFloat(a.dataset.yield);
+        if (sort === 'pe') return parseFloat(a.dataset.pe) - parseFloat(b.dataset.pe);
+        if (sort === 'r1y') return parseFloat(b.dataset.r1y) - parseFloat(a.dataset.r1y);
+        return parseFloat(b.dataset.mcap) - parseFloat(a.dataset.mcap);
+      });
+
+      var shown = 0;
+      rows.forEach(function (tr) {
+        var ok = (!sec || tr.dataset.sector === sec) && (!q || (tr.dataset.text || '').includes(q));
+        tr.classList.toggle('hidden', !ok);
+        if (ok) shown++;
+        tbody.appendChild(tr);
+      });
+
+      if (countEl) countEl.textContent = 'Showing ' + shown + ' of ' + total + ' TSX stocks';
+      if (emptyEl) emptyEl.classList.toggle('hidden', shown > 0);
+      if (resetBtn) resetBtn.classList.toggle('hidden', !q && !sec && sort === 'mcap');
+    }
+
+    search.addEventListener('input', apply);
+    sectorSel.addEventListener('change', apply);
+    sortSel.addEventListener('change', apply);
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        search.value = '';
+        sectorSel.value = '';
+        sortSel.value = 'mcap';
+        apply();
+      });
+    }
+  })();
+</script>

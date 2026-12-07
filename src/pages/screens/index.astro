@@ -1,0 +1,60 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import { getAllScreens } from '../../lib/screens';
+import { breadcrumbLd, collectionPageLd, fmtLong } from '../../lib/seo';
+
+const screens = await getAllScreens();
+const description =
+  'Weekly refreshed Canadian TSX stock screens: highest dividend yields, covered payouts, cheapest P/E and forward P/E, 1-year winners, 10-year compounders, and analyst upside.';
+const collectionLd = collectionPageLd({
+  name: 'TSX Dynamic Stock Screens',
+  description,
+  url: '/screens/',
+  order: 'unordered',
+  items: screens.map((sc) => ({ name: sc.title, url: `/screens/${sc.slug}/` })),
+});
+---
+
+<Layout
+  title="TSX Stock Screens: Dividends, Value & Momentum"
+  description={description}
+  canonicalPath="/screens/"
+>
+  <JsonLd slot="head" data={[collectionLd, breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'TSX Screens', url: '/screens/' }])]} />
+
+  <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Weekly TSX Screener Lists</p>
+    <h1 class="mt-2 font-display text-4xl font-bold leading-tight">Dynamic TSX Stock Screens</h1>
+    <p class="mt-3 max-w-3xl text-lg text-ink-muted">
+      Auto-generated weekly Canadian stock lists pulled from our 12-sector TSX screener snapshot — ranking liquid TSX stocks
+      by dividend yield, payout coverage, trailing and forward P/E, returns, and Street consensus upside.
+    </p>
+
+    <ul class="mt-8 grid gap-5 md:grid-cols-2">
+      {screens.map((sc) => (
+        <li class="flex flex-col rounded-2xl border border-border bg-surface p-6 shadow-sm transition hover:border-accent/40 hover:shadow-md">
+          <div class="flex items-center justify-between gap-2 text-xs font-semibold uppercase tracking-wide text-accent-dark">
+            <span>{sc.eyebrow}</span>
+            <span class="text-ink-muted">{sc.stocks.length} stocks · {fmtLong(sc.asOfDate)}</span>
+          </div>
+          <h2 class="mt-2 font-display text-xl font-semibold text-ink">
+            <a href={`/screens/${sc.slug}/`} class="text-ink no-underline hover:text-accent-dark">{sc.title}</a>
+          </h2>
+          <p class="mt-2 flex-1 text-sm leading-6 text-ink-muted">{sc.description}</p>
+          <div class="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-border pt-3 text-xs">
+            <span class="text-ink-muted">
+              {sc.stocks[0] ? `Top: ${sc.stocks[0].ticker} (${String(sc.stocks[0][sc.primaryMetricKey] ?? '—')})` : ''}
+            </span>
+            <a href={`/screens/${sc.slug}/`} class="font-semibold text-accent-dark no-underline hover:underline">
+              Open screen →
+            </a>
+          </div>
+        </li>
+      ))}
+    </ul>
+
+    <NewsletterSignup variant="inline" source="screens-index" />
+  </div>
+</Layout>
