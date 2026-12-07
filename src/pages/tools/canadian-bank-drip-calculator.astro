@@ -1,0 +1,552 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import { getAllTsxStocks } from '../../lib/tsx-stocks';
+import { breadcrumbLd, fmtLong, webAppLd } from '../../lib/seo';
+
+const allStocks = await getAllTsxStocks();
+const bankTickers = ['RY', 'TD', 'BMO', 'BNS', 'CM', 'NA', 'EQB'];
+const banks = bankTickers
+  .map((tk) => allStocks.find((s) => s.ticker === tk))
+  .filter((s): s is NonNullable<typeof s> => Boolean(s));
+
+const bigSix = banks.filter((b) => b.ticker !== 'EQB');
+const avgYield = bigSix.length
+  ? bigSix.reduce((acc, b) => acc + (b.yieldNum ?? 0), 0) / bigSix.length
+  : 2.9;
+const avgPrice = bigSix.length
+  ? bigSix.reduce((acc, b) => acc + (b.priceNum ?? 0), 0) / bigSix.length
+  : 190;
+const asOfDate = banks[0]?.asOfDate ?? new Date('2026-11-30T12:00:00Z');
+const screenerFile = banks[0]?.screenerFile ?? 'tsx-2026-12-01.csv';
+
+const bankPresets = [
+  {
+    ticker: 'BIG6',
+    name: 'Equal-Weight Big Six Basket',
+    price: Number(avgPrice.toFixed(2)),
+    yieldPct: Number(avgYield.toFixed(2)),
+    payout: '46.7%',
+    dps: 'Basket avg',
+    slug: '',
+  },
+  ...banks.map((b) => ({
+    ticker: b.ticker,
+    name: b.company,
+    price: Number((b.priceNum ?? 100).toFixed(2)),
+    yieldPct: Number((b.yieldNum ?? 3.0).toFixed(2)),
+    payout: b.payoutPct ?? '—',
+    dps: b.dps ?? '—',
+    slug: b.slug,
+  })),
+];
+
+const pagePath = '/tools/canadian-bank-drip-calculator/';
+const title = 'Canadian Bank DRIP & Dividend Income Calculator';
+const description =
+  'Model Canadian bank DRIP compounding and future dividend income with live RY, TD, BMO, BNS, CM, NA, and EQB yields from our weekly TSX screener.';
+
+const faqs = [
+  {
+    q: 'How does a DRIP work on Canadian bank stocks (RY, TD, BMO, BNS, CM, NA)?',
+    a: 'A Dividend Reinvestment Plan (DRIP) automatically uses your quarterly bank cash dividends to buy additional shares of the same bank without trading commissions. Over 10 to 25 years, compounding newly acquired shares alongside annual dividend increases materially accelerates both your annual cash payout and your Yield on Cost (YoC).',
+  },
+  {
+    q: 'Does DRIP work inside a TFSA or RRSP in Canada?',
+    a: 'Yes. Most Canadian discount brokerages support synthetic DRIPs (whole-share reinvestment) or fractional DRIPs inside TFSA, RRSP, FHSA, and non-registered accounts. Reinvested dividends inside a TFSA or RRSP do not use additional contribution room and compound free of Canadian tax drag.',
+  },
+  {
+    q: 'Do reinvested DRIP dividends affect Adjusted Cost Base (ACB) in a taxable account?',
+    a: 'Yes. In a non-registered taxable account, DRIP dividends are still taxed in the year paid (receiving the Canadian eligible dividend tax credit on your T5 slip), and each reinvested purchase increases your Adjusted Cost Base (ACB) so you are not double-taxed on those dollars when you eventually sell.',
+  },
+  {
+    q: 'Where do the pre-loaded Big Six bank yields come from?',
+    a: `All pre-loaded RY, TD, BMO, BNS, CM, NA, and EQB prices, indicated yields, and payout ratios are pulled directly from StockSummarizer’s weekly TSX screener (${screenerFile}, ${fmtLong(asOfDate)} close). You can also override any input to model custom TSX dividend stocks.`,
+  },
+];
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<Layout title={title} description={description} canonicalPath={pagePath}>
+  <JsonLd
+    slot="head"
+    data={[
+      webAppLd({
+        name: title,
+        description,
+        url: pagePath,
+        featureList: [
+          'Pre-loaded with live RY, TD, BMO, BNS, CM, NA, EQB, and Equal-Weight Big Six screener yields',
+          'Quarterly dividend compounding with DRIP ON vs. DRIP OFF comparison',
+          'Projects future annual & monthly dividend income, Yield on Cost, and share count',
+          'Interactive SVG dividend-income growth chart and year-by-year schedule',
+        ],
+      }),
+      breadcrumbLd([
+        { name: 'Home', url: '/' },
+        { name: 'Tools', url: '/tools/' },
+        { name: 'Canadian Bank DRIP Calculator', url: pagePath },
+      ]),
+      faqJsonLd,
+    ]}
+  />
+
+  <div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+    <nav class="text-sm text-ink-muted" aria-label="Breadcrumb">
+      <a href="/" class="no-underline hover:text-accent-dark">Home</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <a href="/tools/" class="no-underline hover:text-accent-dark">Tools</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <span>Canadian Bank DRIP Calculator</span>
+    </nav>
+
+    <p class="mt-4 text-xs font-semibold uppercase tracking-wider text-accent-dark">
+      Live TSX Screener Yields · {fmtLong(asOfDate)} Close
+    </p>
+    <h1 class="mt-2 font-display text-3xl font-bold leading-tight sm:text-4xl">
+      Canadian Bank DRIP &amp; Dividend Income Calculator
+    </h1>
+    <p class="mt-3 max-w-3xl text-base leading-7 text-ink-muted">
+      Pick any of Canada’s Big Six banks (or an equal-weight basket) pre-loaded with our latest TSX screener yields to project quarterly
+      <strong>dividend reinvestment (DRIP)</strong>, future monthly income, Yield on Cost, and the compounding gap versus taking cash dividends.
+    </p>
+
+    <ShareBar title="Canadian Bank DRIP & Dividend Income Calculator (Live Big Six Yields)" path={pagePath} />
+
+    <!-- Live Bank Preset Selector -->
+    <section class="mt-6" aria-label="Select a Canadian bank preset">
+      <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Quick-load live TSX bank data ({fmtLong(asOfDate)} close)</p>
+      <div class="mt-2 flex flex-wrap gap-2" id="drip-presets">
+        {bankPresets.map((p, idx) => (
+          <button
+            type="button"
+            data-drip-preset={p.ticker}
+            class:list={[
+              'drip-preset-btn cursor-pointer rounded-lg border px-3 py-1.5 text-xs font-semibold transition',
+              idx === 0
+                ? 'border-accent bg-accent text-white'
+                : 'border-border bg-surface text-ink hover:border-accent/50 hover:text-accent-dark',
+            ]}
+          >
+            {p.ticker === 'BIG6' ? `Big Six Basket (${p.yieldPct.toFixed(2)}%)` : `${p.ticker} (${p.yieldPct.toFixed(2)}%)`}
+          </button>
+        ))}
+      </div>
+    </section>
+
+    <section class="mt-6 grid gap-6 lg:grid-cols-12" aria-label="DRIP inputs and projections">
+      <!-- Inputs -->
+      <div class="rounded-2xl border border-border bg-surface p-6 shadow-sm lg:col-span-5">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <h2 id="drip-active-name" class="font-display text-xl font-semibold">Equal-Weight Big Six Basket</h2>
+            <p id="drip-active-meta" class="text-xs text-ink-muted">Pre-loaded from {screenerFile}</p>
+          </div>
+          <a id="drip-hub-link" href="/sectors/banks/" class="text-xs font-semibold text-accent-dark no-underline hover:underline">
+            Sector hub →
+          </a>
+        </div>
+
+        <div class="mt-5 space-y-4">
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="drip-initial" class="block text-xs font-semibold text-ink">Initial Investment (C$)</label>
+              <input id="drip-initial" type="number" min="0" max="5000000" step="1000" value="25000" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+            <div>
+              <label for="drip-monthly" class="block text-xs font-semibold text-ink">Monthly Contribution (C$)</label>
+              <input id="drip-monthly" type="number" min="0" max="50000" step="100" value="500" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between text-xs font-semibold text-ink">
+              <label for="drip-years">Compounding Horizon</label>
+              <span id="drip-years-label" class="font-mono text-accent-dark">20 years</span>
+            </div>
+            <input id="drip-years" type="range" min="1" max="35" step="1" value="20" class="mt-1.5 w-full accent-accent" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="drip-price" class="block text-xs font-semibold text-ink">Starting Share Price (C$)</label>
+              <input id="drip-price" type="number" min="1" max="5000" step="0.5" value={avgPrice.toFixed(2)} class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+            <div>
+              <label for="drip-yield" class="block text-xs font-semibold text-ink">Starting Yield (%)</label>
+              <input id="drip-yield" type="number" min="0" max="20" step="0.05" value={avgYield.toFixed(2)} class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="drip-div-growth" class="block text-xs font-semibold text-ink">Annual Dividend Growth (%)</label>
+              <input id="drip-div-growth" type="number" min="0" max="20" step="0.25" value="5.5" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+            <div>
+              <label for="drip-price-growth" class="block text-xs font-semibold text-ink">Annual Price Growth (%)</label>
+              <input id="drip-price-growth" type="number" min="-5" max="20" step="0.25" value="5.5" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="drip-tax" class="block text-xs font-semibold text-ink">Dividend Tax Drag (%)</label>
+              <select id="drip-tax" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 text-xs">
+                <option value="0" selected>0% (TFSA / RRSP / FHSA)</option>
+                <option value="12">12% (Non-Reg mid bracket)</option>
+                <option value="25">25% (Non-Reg upper bracket)</option>
+                <option value="39">39% (Non-Reg top bracket)</option>
+              </select>
+            </div>
+            <div class="flex items-end pb-1">
+              <label class="inline-flex cursor-pointer items-center gap-2 text-xs font-semibold text-ink">
+                <input id="drip-enabled" type="checkbox" checked class="h-4 w-4 rounded accent-accent" />
+                <span>Reinvest dividends (DRIP)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Outputs -->
+      <div class="space-y-5 lg:col-span-7">
+        <div class="grid gap-3 sm:grid-cols-2">
+          <div class="rounded-xl border border-accent/35 bg-accent-soft/30 p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-accent-dark">Year-<span class="drip-end-yr">20</span> Annual Dividends</p>
+            <p id="drip-out-ann-div" class="mt-1 font-mono text-2xl font-bold text-ink">—</p>
+            <p id="drip-out-mo-div" class="mt-1 text-xs font-medium text-accent-dark">— / month</p>
+          </div>
+          <div class="rounded-xl border border-border bg-surface p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Ending Portfolio Value</p>
+            <p id="drip-out-value" class="mt-1 font-mono text-2xl font-bold text-ink">—</p>
+            <p id="drip-out-shares" class="mt-1 text-xs text-ink-muted">— shares · Total contributed —</p>
+          </div>
+          <div class="rounded-xl border border-border bg-surface p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Yield on Cost (YoC)</p>
+            <p id="drip-out-yoc" class="mt-1 font-mono text-xl font-bold text-ink">—</p>
+            <p id="drip-out-cum-div" class="mt-1 text-xs text-ink-muted">Cumulative dividends: —</p>
+          </div>
+          <div class="rounded-xl border border-border bg-surface p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">DRIP Compounding Bonus</p>
+            <p id="drip-out-bonus" class="mt-1 font-mono text-xl font-bold text-accent-dark">—</p>
+            <p id="drip-out-bonus-inc" class="mt-1 text-xs text-ink-muted">Extra annual income vs. taking cash</p>
+          </div>
+        </div>
+
+        <!-- SVG Annual Dividend Income Bar Chart -->
+        <div class="rounded-2xl border border-border bg-surface p-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="font-display text-lg font-semibold">Projected Annual Dividend Income (C$)</h2>
+            <div class="flex gap-3 text-[11px] font-semibold">
+              <span class="inline-flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-xs bg-[#0d9488]"></span>With DRIP</span>
+              <span class="inline-flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-xs bg-[#cbd5e1]"></span>Without DRIP (Cash)</span>
+            </div>
+          </div>
+          <div id="drip-chart" class="mt-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Year-by-year schedule -->
+    <section class="mt-10 rounded-2xl border border-border bg-surface p-6 shadow-sm" aria-labelledby="drip-schedule-heading">
+      <h2 id="drip-schedule-heading" class="font-display text-2xl font-semibold">Year-by-Year DRIP Schedule</h2>
+      <div class="mt-4 max-h-96 overflow-auto">
+        <table class="min-w-full border-collapse text-xs sm:text-sm">
+          <thead class="sticky top-0 bg-ink text-left text-xs uppercase tracking-wide text-white">
+            <tr>
+              <th class="px-3 py-2">Year</th>
+              <th class="px-3 py-2 text-right">Shares</th>
+              <th class="px-3 py-2 text-right">Share Price</th>
+              <th class="px-3 py-2 text-right">Annual Div</th>
+              <th class="px-3 py-2 text-right">Yield on Cost</th>
+              <th class="px-3 py-2 text-right">Portfolio (DRIP)</th>
+              <th class="px-3 py-2 text-right">Portfolio (No DRIP)</th>
+            </tr>
+          </thead>
+          <tbody id="drip-table-body" class="divide-y divide-border font-mono"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Live Big Six Benchmark Table -->
+    <section class="mt-10 rounded-2xl border border-border bg-surface p-6 shadow-sm" aria-labelledby="bank-bench-heading">
+      <div class="flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <h2 id="bank-bench-heading" class="font-display text-2xl font-semibold">Live Big Six &amp; EQB Dividend Benchmark</h2>
+          <p class="mt-1 text-xs text-ink-muted">
+            Source: TSX screener {screenerFile} ({fmtLong(asOfDate)} close · CAD). Click any ticker to inspect its full stock hub.
+          </p>
+        </div>
+        <a href="/peer-tables/banks/" class="text-sm font-semibold text-accent-dark no-underline hover:underline">Full Banks Peer Tables →</a>
+      </div>
+      <div class="mt-4 overflow-x-auto">
+        <table class="min-w-full border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-border bg-ink text-left text-xs uppercase tracking-wide text-white">
+              <th class="px-3 py-2">Bank</th>
+              <th class="px-3 py-2 text-right">Price</th>
+              <th class="px-3 py-2 text-right">Annual DPS</th>
+              <th class="px-3 py-2 text-right">Ind. Yield</th>
+              <th class="px-3 py-2 text-right">Payout Ratio</th>
+              <th class="px-3 py-2 text-right">Fwd P/E</th>
+              <th class="px-3 py-2 text-right">P/B</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border">
+            {banks.map((b) => (
+              <tr class="hover:bg-surface-soft">
+                <td class="px-3 py-2 font-semibold">
+                  <a href={`/stocks/tsx/${b.slug}/`} class="text-ink no-underline hover:text-accent-dark">
+                    {b.company} ({b.ticker})
+                  </a>
+                </td>
+                <td class="px-3 py-2 text-right font-mono">{b.price ?? '—'}</td>
+                <td class="px-3 py-2 text-right font-mono">{b.dps ?? '—'}</td>
+                <td class="px-3 py-2 text-right font-mono font-semibold text-accent-dark">{b.yieldPct ?? '—'}</td>
+                <td class="px-3 py-2 text-right font-mono">{b.payoutPct ?? '—'}</td>
+                <td class="px-3 py-2 text-right font-mono">{b.fwdPe ? `${b.fwdPe}x` : '—'}</td>
+                <td class="px-3 py-2 text-right font-mono">{b.pb ? `${b.pb}x` : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div class="mt-4 flex flex-wrap gap-2 text-xs">
+        <a href="/compare/ry-vs-td/" class="rounded-full border border-border bg-surface-soft px-3 py-1 font-medium text-ink no-underline hover:border-accent">RY vs TD</a>
+        <a href="/compare/bns-vs-bmo/" class="rounded-full border border-border bg-surface-soft px-3 py-1 font-medium text-ink no-underline hover:border-accent">BNS vs BMO</a>
+        <a href="/compare/cm-vs-na/" class="rounded-full border border-border bg-surface-soft px-3 py-1 font-medium text-ink no-underline hover:border-accent">CM vs NA</a>
+        <a href="/screens/canadian-bank-dividend-yields/" class="rounded-full border border-border bg-surface-soft px-3 py-1 font-medium text-ink no-underline hover:border-accent">Bank Yield Screen</a>
+        <a href="/ebooks/#bank-checklist" class="rounded-full border border-accent/40 bg-accent-soft/40 px-3 py-1 font-semibold text-accent-dark no-underline hover:bg-accent-soft">Free Bank Earnings PDF</a>
+      </div>
+    </section>
+
+    <section class="mt-12" aria-labelledby="drip-faq-heading">
+      <h2 id="drip-faq-heading" class="font-display text-2xl font-semibold">Frequently Asked Questions</h2>
+      <div class="mt-4 space-y-4">
+        {faqs.map((f) => (
+          <details class="rounded-xl border border-border bg-surface p-4" open>
+            <summary class="cursor-pointer font-semibold text-ink">{f.q}</summary>
+            <p class="mt-2 text-sm leading-6 text-ink-muted">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <NewsletterSignup
+      variant="inline"
+      source="tool-bank-drip"
+      heading="Track every Big Six bank dividend hike & Q4/Q1 earnings print"
+      subheading="Free 3-minute TSX close recaps and plain-English bank earnings briefs."
+    />
+
+    <p class="mt-8 text-xs leading-5 text-ink-muted">
+      Educational illustration only — not investment advice. Dividends are not guaranteed and can be held flat or cut during recessions. Share prices fluctuate daily; modeled growth rates are user-selected hypotheticals.
+    </p>
+  </div>
+</Layout>
+
+<script is:inline define:vars={{ bankPresets }}>
+  (function () {
+    var initEl = document.getElementById('drip-initial');
+    var monthlyEl = document.getElementById('drip-monthly');
+    var yearsEl = document.getElementById('drip-years');
+    var yearsLabel = document.getElementById('drip-years-label');
+    var priceEl = document.getElementById('drip-price');
+    var yieldEl = document.getElementById('drip-yield');
+    var divGrowEl = document.getElementById('drip-div-growth');
+    var priceGrowEl = document.getElementById('drip-price-growth');
+    var taxEl = document.getElementById('drip-tax');
+    var enabledEl = document.getElementById('drip-enabled');
+    var nameEl = document.getElementById('drip-active-name');
+    var metaEl = document.getElementById('drip-active-meta');
+    var hubLinkEl = document.getElementById('drip-hub-link');
+
+    if (!initEl || !yearsEl) return;
+
+    var presetMap = {};
+    bankPresets.forEach(function (p) { presetMap[p.ticker] = p; });
+
+    function fmtCad(n) {
+      return 'C$' + Math.round(n).toLocaleString('en-CA');
+    }
+
+    function selectPreset(ticker) {
+      var p = presetMap[ticker];
+      if (!p) return;
+      priceEl.value = p.price.toFixed(2);
+      yieldEl.value = p.yieldPct.toFixed(2);
+      nameEl.textContent = p.name;
+      metaEl.textContent = p.ticker === 'BIG6'
+        ? 'Equal-weight average of RY, TD, BMO, BNS, CM & NA'
+        : 'TSX: ' + p.ticker + ' · DPS ' + p.dps + ' · Payout ' + p.payout;
+      hubLinkEl.href = p.slug ? '/stocks/tsx/' + p.slug + '/' : '/sectors/banks/';
+      hubLinkEl.textContent = p.slug ? p.ticker + ' Stock Hub →' : 'Banks Sector Hub →';
+
+      document.querySelectorAll('.drip-preset-btn').forEach(function (btn) {
+        var on = btn.getAttribute('data-drip-preset') === ticker;
+        btn.className = 'drip-preset-btn cursor-pointer rounded-lg border px-3 py-1.5 text-xs font-semibold transition ' +
+          (on ? 'border-accent bg-accent text-white' : 'border-border bg-surface text-ink hover:border-accent/50 hover:text-accent-dark');
+      });
+      simulate();
+    }
+
+    function runSim(doDrip) {
+      var initial = Math.max(0, Number(initEl.value) || 0);
+      var monthly = Math.max(0, Number(monthlyEl.value) || 0);
+      var years = Math.max(1, Math.min(35, Number(yearsEl.value) || 20));
+      var startPrice = Math.max(0.5, Number(priceEl.value) || 100);
+      var startYield = Math.max(0, Number(yieldEl.value) || 0) / 100;
+      var divGrowth = (Number(divGrowEl.value) || 0) / 100;
+      var priceGrowth = (Number(priceGrowEl.value) || 0) / 100;
+      var taxRate = Math.max(0, Math.min(0.6, (Number(taxEl.value) || 0) / 100));
+
+      var shares = initial / startPrice;
+      var cashDividends = 0;
+      var cumDividends = 0;
+      var contributed = initial;
+      var annualDps = startPrice * startYield;
+      var price = startPrice;
+      var rows = [];
+
+      var qPriceFactor = Math.pow(1 + priceGrowth, 0.25);
+
+      for (var yr = 1; yr <= years; yr++) {
+        var yrDivNet = 0;
+        var qDps = annualDps / 4;
+        for (var q = 0; q < 4; q++) {
+          // 3 monthly contributions during the quarter
+          var qContrib = monthly * 3;
+          contributed += qContrib;
+          shares += qContrib / price;
+
+          // Quarterly dividend paid on shares held
+          var divNet = shares * qDps * (1 - taxRate);
+          yrDivNet += divNet;
+          cumDividends += divNet;
+          if (doDrip) {
+            shares += divNet / price;
+          } else {
+            cashDividends += divNet;
+          }
+          price *= qPriceFactor;
+        }
+        rows.push({
+          yr: yr,
+          shares: shares,
+          price: price,
+          annualDiv: yrDivNet,
+          contributed: contributed,
+          yoc: contributed > 0 ? yrDivNet / contributed : 0,
+          value: shares * price + cashDividends,
+          cumDividends: cumDividends,
+        });
+        annualDps *= (1 + divGrowth);
+      }
+      return rows;
+    }
+
+    function simulate() {
+      var years = Math.max(1, Math.min(35, Number(yearsEl.value) || 20));
+      yearsLabel.textContent = years + ' years';
+      document.querySelectorAll('.drip-end-yr').forEach(function (el) { el.textContent = String(years); });
+
+      var dripRows = runSim(true);
+      var cashRows = runSim(false);
+      var activeRows = enabledEl.checked ? dripRows : cashRows;
+
+      var lastActive = activeRows[activeRows.length - 1];
+      var lastDrip = dripRows[dripRows.length - 1];
+      var lastCash = cashRows[cashRows.length - 1];
+
+      document.getElementById('drip-out-ann-div').textContent = fmtCad(lastActive.annualDiv) + '/yr';
+      document.getElementById('drip-out-mo-div').textContent = fmtCad(lastActive.annualDiv / 12) + ' / month (net)';
+      document.getElementById('drip-out-value').textContent = fmtCad(lastActive.value);
+      document.getElementById('drip-out-shares').textContent =
+        lastActive.shares.toFixed(1) + ' shares · Contributed ' + fmtCad(lastActive.contributed);
+      document.getElementById('drip-out-yoc').textContent = (lastActive.yoc * 100).toFixed(2) + '%';
+      document.getElementById('drip-out-cum-div').textContent = 'Cumulative dividends: ' + fmtCad(lastActive.cumDividends);
+
+      var wealthBonus = Math.max(0, lastDrip.value - lastCash.value);
+      var incomeBonus = Math.max(0, lastDrip.annualDiv - lastCash.annualDiv);
+      document.getElementById('drip-out-bonus').textContent = '+' + fmtCad(wealthBonus);
+      document.getElementById('drip-out-bonus-inc').textContent =
+        '+' + fmtCad(incomeBonus) + '/yr extra dividend income with DRIP ON';
+
+      // Table
+      document.getElementById('drip-table-body').innerHTML = dripRows.map(function (r, idx) {
+        var c = cashRows[idx];
+        return (
+          '<tr class="hover:bg-surface-soft">' +
+          '<td class="px-3 py-2 font-sans font-semibold text-ink">Year ' + r.yr + '</td>' +
+          '<td class="px-3 py-2 text-right">' + (enabledEl.checked ? r.shares : c.shares).toFixed(1) + '</td>' +
+          '<td class="px-3 py-2 text-right">C$' + r.price.toFixed(2) + '</td>' +
+          '<td class="px-3 py-2 text-right font-semibold text-accent-dark">' + fmtCad(enabledEl.checked ? r.annualDiv : c.annualDiv) + '</td>' +
+          '<td class="px-3 py-2 text-right">' + ((enabledEl.checked ? r.yoc : c.yoc) * 100).toFixed(2) + '%</td>' +
+          '<td class="px-3 py-2 text-right font-semibold">' + fmtCad(r.value) + '</td>' +
+          '<td class="px-3 py-2 text-right text-ink-muted">' + fmtCad(c.value) + '</td>' +
+          '</tr>'
+        );
+      }).join('');
+
+      // SVG Bar Chart of Annual Dividend Income (DRIP vs No DRIP)
+      var W = 560, H = 215, padL = 58, padR = 12, padT = 14, padB = 28;
+      var plotW = W - padL - padR;
+      var plotH = H - padT - padB;
+      var maxDiv = Math.max(lastDrip.annualDiv, 100);
+
+      var grid = '';
+      for (var s = 0; s <= 4; s++) {
+        var gv = (maxDiv * s) / 4;
+        var gy = padT + plotH - (gv / maxDiv) * plotH;
+        var lbl = gv >= 1000 ? '$' + (gv / 1000).toFixed(1) + 'k' : '$' + Math.round(gv);
+        grid += '<line x1="' + padL + '" y1="' + gy.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + gy.toFixed(1) + '" stroke="#e2e8f0" />';
+        grid += '<text x="' + (padL - 8) + '" y="' + (gy + 4).toFixed(1) + '" font-size="10" fill="#475569" text-anchor="end" font-family="ui-monospace, monospace">' + lbl + '</text>';
+      }
+
+      var barSlot = plotW / years;
+      var bars = '';
+      for (var i = 0; i < years; i++) {
+        var dVal = dripRows[i].annualDiv;
+        var cVal = cashRows[i].annualDiv;
+        var x = padL + i * barSlot + barSlot * 0.14;
+        var bw = Math.max(3, barSlot * 0.72);
+        var dH = (dVal / maxDiv) * plotH;
+        var cH = (cVal / maxDiv) * plotH;
+        bars += '<rect x="' + x.toFixed(1) + '" y="' + (padT + plotH - dH).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + dH.toFixed(1) + '" rx="2" fill="#0d9488" />';
+        bars += '<rect x="' + x.toFixed(1) + '" y="' + (padT + plotH - cH).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + cH.toFixed(1) + '" rx="2" fill="#cbd5e1" opacity="0.85" />';
+        if (i === 0 || i === years - 1 || (years >= 10 && (i + 1) % 5 === 0)) {
+          bars += '<text x="' + (x + bw / 2).toFixed(1) + '" y="' + (H - 8) + '" font-size="10" fill="#475569" text-anchor="middle" font-family="system-ui, sans-serif">Y' + (i + 1) + '</text>';
+        }
+      }
+
+      document.getElementById('drip-chart').innerHTML =
+        '<svg viewBox="0 0 ' + W + ' ' + H + '" class="w-full h-auto" role="img" aria-label="Projected annual Canadian bank dividend income with and without DRIP">' +
+        grid + bars + '</svg>';
+    }
+
+    document.querySelectorAll('.drip-preset-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        selectPreset(btn.getAttribute('data-drip-preset'));
+      });
+    });
+
+    [initEl, monthlyEl, yearsEl, priceEl, yieldEl, divGrowEl, priceGrowEl, taxEl, enabledEl].forEach(function (el) {
+      el.addEventListener('input', simulate);
+      el.addEventListener('change', simulate);
+    });
+
+    simulate();
+  })();
+</script>

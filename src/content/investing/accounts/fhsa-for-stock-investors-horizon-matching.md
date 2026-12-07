@@ -4,6 +4,7 @@ description: "How stock investors should think about an FHSA: match equity risk 
 category: "accounts"
 role: "Spoke"
 pubDate: 2026-11-26
+updatedDate: 2026-12-07
 image: "/images/investing/fhsa-for-stock-investors-horizon-matching.jpg"
 imageAlt: "Tower crane above the blue Concord CityPlace sales signage on a Toronto condominium construction site"
 imageCredit: "Concord condo construction photograph by veggiefrog, CC BY 2.0, via Wikimedia Commons. Cropped and resized."
@@ -95,12 +96,29 @@ If you don't buy a qualifying home, CRA allows the FHSA balance to be transferre
 | What happens if I don't buy? | RRSP transfer changes the horizon |
 | Am I treating the FHSA like a trading account? | Short horizons and frequent trading add risk |
 
+## FHSA vs. TFSA for Canadian dividend stocks
+
+If you are deciding whether to put Canadian dividend leaders such as [Royal Bank (RY)](/stocks/tsx/ry/), [Enbridge (ENB)](/stocks/tsx/enb/), or [Fortis (FTS)](/stocks/tsx/fts/) into an FHSA or a TFSA, weigh the **upfront tax deduction** against **withdrawal flexibility**:
+
+| Dimension | FHSA | TFSA |
+|:--|:--|:--|
+| Tax deduction on contribution | Yes (reduces taxable income like an RRSP) | No (funded with after-tax dollars) |
+| Qualifying withdrawal tax | **0%** for a qualifying first home | **0%** for any purpose |
+| Contribution room cap | $8,000/yr ($40,000 lifetime) | Annual CRA dollar limit (cumulative since age 18) |
+| Canadian eligible dividends | 0% tax inside account | 0% tax inside account |
+| US-listed stock dividends | **15% US withholding tax** (not treaty-exempt) | **15% US withholding tax** (not treaty-exempt) |
+| If you withdraw early (non-home) | Fully taxable as income; room lost permanently | Tax-free; room returns Jan 1 of next year |
+
+**Practical rule of thumb:** For an eligible first-time home buyer with a 7–15 year horizon (or who plans to roll unused funds into an RRSP), the FHSA's upfront tax deduction makes it mathematically superior to a TFSA for Canadian dividend compounders — *provided* you keep short-horizon down-payment money out of volatile individual stocks. Run your exact numbers in our [TFSA vs. RRSP vs. FHSA Stock & Dividend Growth Calculator](/tools/tfsa-vs-rrsp-vs-fhsa-calculator/).
+
 ## Go deeper
 
 For the account most stock investors start with, read [TFSA for stock investors](/investing/accounts/tfsa-for-stock-investors/). For how risk and position size fit together, see [core-satellite design across Canadian accounts](/investing/accounts/core-satellite-canadian-accounts/).
 
-## Related reading
+## Related reading & calculators
 
+- Interactive tool: [TFSA vs. RRSP vs. FHSA Stock & Dividend Growth Calculator](/tools/tfsa-vs-rrsp-vs-fhsa-calculator/)
+- Interactive tool: [Canadian Eligible Dividend Tax Credit Calculator](/tools/canadian-dividend-tax-calculator/)
 - [Account location for growth stocks you expect to compound](/investing/accounts/account-location-growth-stocks/)
 - [How to stress test dividend safety in a recession](/investing/dividends/stress-test-dividend-safety-recession/)
 - [Behavioural biases for stock pickers](/investing/process/behavioural-biases-stock-pickers/)

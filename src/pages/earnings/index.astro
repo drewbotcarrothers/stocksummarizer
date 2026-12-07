@@ -1,0 +1,98 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import { DATASET_PATH } from '../../lib/earnings-q3-2026';
+import { breadcrumbLd, collectionPageLd, fmtLong } from '../../lib/seo';
+
+const trackers = (await getCollection('earnings', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.reportDate.valueOf() - a.data.reportDate.valueOf(),
+);
+
+const pagePath = '/earnings/';
+const title = 'TSX Earnings Calendar, Previews & Results Hub';
+const description =
+  'Follow TSX earnings week by week: live calendar hub, rapid earnings-day actuals vs. consensus, Big Six bank dividend trackers, and free historical CSV datasets.';
+
+const collectionLd = collectionPageLd({
+  name: 'TSX Earnings Coverage Hub',
+  description,
+  url: pagePath,
+  order: 'descending',
+  items: [
+    { name: 'TSX Earnings Calendar — This Week', url: '/earnings/tsx-this-week/' },
+    { name: 'Q3 2026 TSX Earnings Dataset (CSV)', url: DATASET_PATH },
+    ...trackers.map((t) => ({ name: t.data.title, url: `/earnings/${t.id}/` })),
+  ],
+});
+---
+
+<Layout title={title} description={description} canonicalPath={pagePath}>
+  <JsonLd
+    slot="head"
+    data={[
+      collectionLd,
+      breadcrumbLd([
+        { name: 'Home', url: '/' },
+        { name: 'Earnings', url: pagePath },
+      ]),
+    ]}
+  />
+
+  <div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+    <p class="text-xs font-semibold uppercase tracking-wider text-accent-dark">TSX Earnings Coverage</p>
+    <h1 class="mt-2 font-display text-4xl font-bold leading-tight">TSX Earnings Calendar, Previews &amp; Results</h1>
+    <p class="mt-3 max-w-3xl text-lg text-ink-muted">
+      Plain-English Canadian earnings tracking: pre-release previews updated on the exact same URL within an hour of results, plus weekly scorecards and downloadable quarterly CSV datasets.
+    </p>
+
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a
+        href="/earnings/tsx-this-week/"
+        class="inline-flex rounded-md bg-accent px-5 py-2.5 text-sm font-semibold text-white no-underline hover:bg-accent-dark"
+      >
+        Open TSX This Week Calendar →
+      </a>
+      <a
+        href={DATASET_PATH}
+        class="inline-flex rounded-md border border-border bg-surface px-5 py-2.5 text-sm font-semibold text-ink no-underline hover:border-accent/50"
+      >
+        Q3 2026 Earnings CSV Dataset
+      </a>
+    </div>
+
+    <section class="mt-10" aria-labelledby="trackers-heading">
+      <h2 id="trackers-heading" class="font-display text-2xl font-semibold">Latest Earnings Trackers (Preview → Actuals)</h2>
+      <div class="mt-4 grid gap-4 md:grid-cols-2">
+        {trackers.map((t) => (
+          <article class="flex flex-col rounded-xl border border-border bg-surface p-5 shadow-sm transition hover:border-accent/40">
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <span class="font-bold uppercase tracking-wide text-accent-dark">{t.data.ticker} · {t.data.quarter}</span>
+              <span class="rounded-full bg-surface-soft px-2 py-0.5 font-semibold text-ink-muted">
+                {t.data.verdict} · {fmtLong(t.data.reportDate)}
+              </span>
+            </div>
+            <h3 class="mt-2 font-display text-xl font-semibold leading-snug">
+              <a href={`/earnings/${t.id}/`} class="text-ink no-underline hover:text-accent-dark">
+                {t.data.discoverHeadline ?? t.data.title}
+              </a>
+            </h3>
+            <p class="mt-2 flex-1 text-sm text-ink-muted">{t.data.description}</p>
+            <div class="mt-4 flex flex-wrap items-center gap-3 text-xs font-medium">
+              <a href={`/earnings/${t.id}/`} class="font-semibold text-accent-dark">Read earnings report →</a>
+              {t.data.dividendAction && <span class="text-ink-muted">Dividend: {t.data.dividendAction}</span>}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <NewsletterSignup
+      variant="inline"
+      source="earnings-index"
+      heading="Never miss a major TSX earnings print"
+      subheading="Daily 4:30 PM ET market wrap plus Big Six bank and TSX dividend earnings recaps."
+    />
+  </div>
+</Layout>

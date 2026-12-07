@@ -238,6 +238,34 @@ const fmtDate = (d: Date) =>
       </div>
     </section>
 
+    <section class="py-8" aria-labelledby="tools-earnings-heading">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 id="tools-earnings-heading" class="font-display text-2xl font-semibold sm:text-3xl">Canadian calculators &amp; TSX earnings hub</h2>
+          <p class="mt-1 text-sm text-ink-muted">Free interactive tax, DRIP, and valuation tools plus our weekly TSX earnings scoreboard.</p>
+        </div>
+        <div class="flex gap-4 text-sm font-semibold">
+          <a href="/tools/" class="text-accent-dark no-underline hover:underline">All 4 calculators →</a>
+          <a href="/earnings/tsx-this-week/" class="text-accent-dark no-underline hover:underline">TSX earnings calendar →</a>
+        </div>
+      </div>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        {[
+          { href: '/tools/canadian-dividend-tax-calculator/', tag: '2026 Tax', title: 'Eligible Dividend Tax Credit', body: 'All 13 provinces · 38% gross-up vs. capital gains & GICs.' },
+          { href: '/tools/tfsa-vs-rrsp-vs-fhsa-calculator/', tag: '15% US WHT', title: 'TFSA vs. RRSP vs. FHSA', body: 'Models US dividend withholding & tax refund reinvestment.' },
+          { href: '/tools/canadian-bank-drip-calculator/', tag: 'Live Yields', title: 'Canadian Bank DRIP', body: 'Pre-loaded with RY, TD, BMO, BNS, CM & NA yields.' },
+          { href: '/tools/reverse-dcf-fair-value-calculator/', tag: 'Valuation', title: 'Reverse DCF & Multiples', body: 'Solve for market-implied growth + 5×5 sensitivity grid.' },
+          { href: '/earnings/tsx-this-week/', tag: 'This Week', title: 'TSX Earnings Calendar', body: 'Big Six Q4 scoreboard, dividend hikes & BoC catalysts.' },
+        ].map((card) => (
+          <a href={card.href} class="flex flex-col rounded-xl border border-border bg-surface p-4 no-underline transition hover:border-accent/50 hover:shadow-sm">
+            <span class="text-[11px] font-bold uppercase tracking-wide text-accent-dark">{card.tag}</span>
+            <h3 class="mt-1 font-display text-base font-semibold text-ink">{card.title}</h3>
+            <p class="mt-1.5 text-xs leading-5 text-ink-muted">{card.body}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
     <AffiliateCTA />
 
     <section class="pb-12">

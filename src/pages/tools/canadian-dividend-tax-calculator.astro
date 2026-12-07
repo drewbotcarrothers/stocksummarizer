@@ -1,0 +1,631 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import {
+  CAPITAL_GAINS_INCLUSION,
+  ELIGIBLE_GROSS_UP,
+  FEDERAL_2026,
+  FEDERAL_ELIGIBLE_DTC,
+  OAS_CLAWBACK_THRESHOLD_2026,
+  PROVINCES_2026,
+} from '../../lib/ca-tax-2026';
+import { breadcrumbLd, webAppLd } from '../../lib/seo';
+
+const pagePath = '/tools/canadian-dividend-tax-calculator/';
+const title = 'Canadian Eligible Dividend Tax Credit Calculator';
+const description =
+  'Calculate 2026 federal and provincial tax on Canadian eligible dividends (38% gross-up & DTC) across all 13 provinces and compare vs. capital gains and interest.';
+
+const faqs = [
+  {
+    q: 'How does the Canadian eligible dividend tax credit work in 2026?',
+    a: 'Eligible dividends paid by large Canadian public corporations (such as TSX banks, utilities, pipelines, and telecoms) are grossed up by 38% to calculate taxable income. You then receive a federal eligible dividend tax credit equal to 15.0198% of the grossed-up dividend (20.7273% of the cash dividend) plus a provincial dividend tax credit that ranges from 5.51% in Nunavut to 14.0% in New Brunswick.',
+  },
+  {
+    q: 'Can the marginal tax rate on Canadian eligible dividends actually be negative?',
+    a: 'Yes. In lower income brackets in several provinces (including Ontario, British Columbia, and Alberta), the combined federal and provincial dividend tax credit exceeds the statutory tax on the grossed-up dividend. That excess non-refundable credit reduces tax owed on your other taxable income such as salary or pension income — though it cannot generate a cash refund if you owe zero tax overall.',
+  },
+  {
+    q: 'Why do eligible Canadian dividends affect OAS clawback?',
+    a: 'Old Age Security (OAS) recovery tax is calculated on your net world income (Line 23400), which includes the 38% grossed-up taxable dividend rather than the cash amount received. Every $1,000 of eligible cash dividends adds $1,380 to net income for OAS clawback purposes.',
+  },
+  {
+    q: 'Are Canadian REIT distributions eligible for the dividend tax credit?',
+    a: 'Usually no. Most Canadian REITs are trusts whose distributions consist of other income (taxed like interest), return of capital (reduces adjusted cost base), and capital gains rather than eligible corporate dividends. REITs generally fit better inside a TFSA or RRSP.',
+  },
+];
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const taxPayload = {
+  federal: FEDERAL_2026,
+  provinces: PROVINCES_2026,
+  grossUp: ELIGIBLE_GROSS_UP,
+  fedDtc: FEDERAL_ELIGIBLE_DTC,
+  capGainsInclusion: CAPITAL_GAINS_INCLUSION,
+  oasThreshold: OAS_CLAWBACK_THRESHOLD_2026,
+};
+---
+
+<Layout title={title} description={description} canonicalPath={pagePath}>
+  <JsonLd
+    slot="head"
+    data={[
+      webAppLd({
+        name: title,
+        description,
+        url: pagePath,
+        featureList: [
+          'All 13 Canadian provinces and territories (2026 indexed brackets)',
+          '38% eligible dividend gross-up and federal + provincial DTC breakdown',
+          'Ontario surtax and Quebec 16.5% federal abatement modeling',
+          'Side-by-side comparison vs. capital gains and interest / US dividends',
+          'OAS clawback gross-up alert and equivalent GIC yield calculator',
+        ],
+      }),
+      breadcrumbLd([
+        { name: 'Home', url: '/' },
+        { name: 'Tools', url: '/tools/' },
+        { name: 'Eligible Dividend Tax Calculator', url: pagePath },
+      ]),
+      faqJsonLd,
+    ]}
+  />
+
+  <div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+    <nav class="text-sm text-ink-muted" aria-label="Breadcrumb">
+      <a href="/" class="no-underline hover:text-accent-dark">Home</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <a href="/tools/" class="no-underline hover:text-accent-dark">Tools</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <span>Canadian Dividend Tax Calculator</span>
+    </nav>
+
+    <p class="mt-4 text-xs font-semibold uppercase tracking-wider text-accent-dark">2026 Tax Reference · All 13 Provinces &amp; Territories</p>
+    <h1 class="mt-2 font-display text-3xl font-bold leading-tight sm:text-4xl">
+      Canadian Eligible Dividend Tax Credit Calculator
+    </h1>
+    <p class="mt-3 max-w-3xl text-base leading-7 text-ink-muted">
+      Estimate how much tax you pay on TSX eligible dividends in a non-registered Canadian account after the
+      <strong>38% gross-up</strong> and <strong>federal + provincial dividend tax credits</strong> — and compare the after-tax cash kept against interest, US dividends, and capital gains.
+    </p>
+
+    <ShareBar title="Canadian Eligible Dividend Tax Credit Calculator (2026)" path={pagePath} />
+
+    <section class="mt-8 grid gap-6 lg:grid-cols-12" aria-label="Calculator inputs and summary">
+      <!-- Inputs panel -->
+      <div class="rounded-2xl border border-border bg-surface p-6 shadow-sm lg:col-span-5">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="font-display text-xl font-semibold">Your 2026 Inputs</h2>
+          <button
+            type="button"
+            id="dtc-reset"
+            class="cursor-pointer rounded-md border border-border px-2.5 py-1 text-xs font-medium text-ink-muted hover:bg-surface-soft hover:text-ink"
+          >
+            Reset
+          </button>
+        </div>
+
+        <div class="mt-4 space-y-4">
+          <div>
+            <label for="dtc-province" class="block text-sm font-semibold text-ink">Province or Territory</label>
+            <select
+              id="dtc-province"
+              class="mt-1.5 w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+            >
+              {PROVINCES_2026.map((p) => (
+                <option value={p.code} selected={p.code === 'ON'}>
+                  {p.name} ({(p.eligibleDtcRate * 100).toFixed(2)}% prov. DTC)
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between">
+              <label for="dtc-other-income" class="text-sm font-semibold text-ink">Other Taxable Income (C$)</label>
+              <span class="text-xs text-ink-muted">Salary, pension, etc.</span>
+            </div>
+            <input
+              id="dtc-other-income"
+              type="number"
+              min="0"
+              max="2000000"
+              step="1000"
+              value="90000"
+              class="mt-1.5 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm text-ink focus:border-accent focus:outline-none"
+            />
+            <input
+              id="dtc-other-range"
+              type="range"
+              min="0"
+              max="300000"
+              step="2500"
+              value="90000"
+              aria-label="Other taxable income slider"
+              class="mt-2 w-full accent-accent"
+            />
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between">
+              <label for="dtc-dividends" class="text-sm font-semibold text-ink">Eligible Canadian Dividends (C$)</label>
+              <span class="text-xs text-ink-muted">Actual cash received</span>
+            </div>
+            <input
+              id="dtc-dividends"
+              type="number"
+              min="0"
+              max="500000"
+              step="250"
+              value="10000"
+              class="mt-1.5 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm text-ink focus:border-accent focus:outline-none"
+            />
+            <input
+              id="dtc-div-range"
+              type="range"
+              min="0"
+              max="100000"
+              step="500"
+              value="10000"
+              aria-label="Eligible Canadian dividends slider"
+              class="mt-2 w-full accent-accent"
+            />
+          </div>
+
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Quick scenarios</p>
+            <div class="mt-2 flex flex-wrap gap-2">
+              {[
+                { label: '$50k + $5k div', inc: 50000, div: 5000 },
+                { label: '$90k + $10k div', inc: 90000, div: 10000 },
+                { label: '$140k + $20k div', inc: 140000, div: 20000 },
+                { label: '$0 + $50k div only', inc: 0, div: 50000 },
+              ].map((sc) => (
+                <button
+                  type="button"
+                  data-dtc-preset
+                  data-inc={sc.inc}
+                  data-div={sc.div}
+                  class="cursor-pointer rounded-full border border-border bg-surface-soft px-3 py-1 text-xs font-medium text-ink hover:border-accent hover:text-accent-dark"
+                >
+                  {sc.label}
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI + Comparison panel -->
+      <div class="space-y-5 lg:col-span-7">
+        <div class="grid gap-3 sm:grid-cols-2">
+          <div class="rounded-xl border border-accent/30 bg-accent-soft/30 p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-accent-dark">Net Tax on Dividends</p>
+            <p id="dtc-out-net-tax" class="mt-1 font-mono text-2xl font-bold text-ink">—</p>
+            <p id="dtc-out-eff-rate" class="mt-1 text-xs text-ink-muted">Effective rate on cash dividends: —</p>
+          </div>
+          <div class="rounded-xl border border-border bg-surface p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">After-Tax Dividends Kept</p>
+            <p id="dtc-out-kept" class="mt-1 font-mono text-2xl font-bold text-ink">—</p>
+            <p id="dtc-out-savings" class="mt-1 text-xs text-accent-dark font-medium">—</p>
+          </div>
+          <div class="rounded-xl border border-border bg-surface p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Marginal Tax Rates (Next $1)</p>
+            <p id="dtc-out-marginal" class="mt-1 font-mono text-xl font-bold text-ink">—</p>
+            <p id="dtc-out-marginal-note" class="mt-1 text-xs text-ink-muted">vs. Interest / Capital Gains</p>
+          </div>
+          <div class="rounded-xl border border-border bg-surface p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Equivalent Interest / GIC Yield</p>
+            <p id="dtc-out-gic-equiv" class="mt-1 font-mono text-xl font-bold text-ink">—</p>
+            <p class="mt-1 text-xs text-ink-muted">GIC yield needed to match a 4.0% TSX eligible dividend</p>
+          </div>
+        </div>
+
+        <div id="dtc-oas-alert" class="hidden rounded-xl border border-amber-300 bg-amber-50 p-4 text-xs leading-5 text-amber-950">
+          <strong class="font-semibold">OAS Clawback Watch:</strong> Your taxable net income with the 38% dividend gross-up (<span id="dtc-oas-income" class="font-mono font-semibold"></span>) exceeds the estimated 2026 OAS recovery threshold (~$95,323). Remember that the 38% gross-up inflates Line 23400 net income even when dividend tax is low.
+        </div>
+
+        <!-- SVG comparison chart -->
+        <div class="rounded-2xl border border-border bg-surface p-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="font-display text-lg font-semibold">After-Tax Cash Kept on Same Investment Income</h2>
+            <button
+              type="button"
+              id="dtc-copy-summary"
+              class="cursor-pointer rounded-md border border-border bg-surface-soft px-3 py-1 text-xs font-semibold text-ink hover:border-accent"
+            >
+              Copy summary
+            </button>
+          </div>
+          <p class="mt-1 text-xs text-ink-muted">
+            Compares keeping the same dollar amount as <strong>Eligible Canadian Dividends</strong> vs. <strong>Capital Gains (50% inclusion)</strong> vs. <strong>Interest / Foreign (US) Dividends</strong> on top of your other income.
+          </p>
+          <div id="dtc-chart" class="mt-4"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step-by-step CRA T5 breakdown table -->
+    <section class="mt-10 rounded-2xl border border-border bg-surface p-6 shadow-sm" aria-labelledby="t5-breakdown-heading">
+      <h2 id="t5-breakdown-heading" class="font-display text-2xl font-semibold">Step-by-Step CRA T5 Dividend Tax Breakdown</h2>
+      <p class="mt-1 text-sm text-ink-muted">
+        Exact incremental impact of adding your eligible Canadian dividends on top of your other taxable income.
+      </p>
+      <div class="mt-4 overflow-x-auto">
+        <table class="min-w-full border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-border bg-ink text-left text-xs uppercase tracking-wide text-white">
+              <th class="px-3 py-2.5">Line item</th>
+              <th class="px-3 py-2.5 text-right">Amount (C$)</th>
+              <th class="px-3 py-2.5">Formula / Notes</th>
+            </tr>
+          </thead>
+          <tbody id="dtc-breakdown-body" class="divide-y divide-border font-mono text-xs sm:text-sm"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Provincial comparison table -->
+    <section class="mt-10 rounded-2xl border border-border bg-surface p-6 shadow-sm" aria-labelledby="prov-compare-heading">
+      <h2 id="prov-compare-heading" class="font-display text-2xl font-semibold">Provincial Comparison for Your Inputs</h2>
+      <p class="mt-1 text-sm text-ink-muted">
+        See how the exact same income and eligible dividend amount is taxed across all 13 Canadian jurisdictions.
+      </p>
+      <div class="mt-4 overflow-x-auto">
+        <table class="min-w-full border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-border bg-ink text-left text-xs uppercase tracking-wide text-white">
+              <th class="px-3 py-2">Province / Territory</th>
+              <th class="px-3 py-2 text-right">Prov. DTC</th>
+              <th class="px-3 py-2 text-right">Dividend Tax</th>
+              <th class="px-3 py-2 text-right">Eff. Div Rate</th>
+              <th class="px-3 py-2 text-right">Marginal Div Rate</th>
+              <th class="px-3 py-2 text-right">Tax Saved vs. Interest</th>
+            </tr>
+          </thead>
+          <tbody id="dtc-prov-body" class="divide-y divide-border"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Related tools & reading -->
+    <section class="mt-10 grid gap-4 sm:grid-cols-3" aria-label="Next steps">
+      <a href="/tools/tfsa-vs-rrsp-vs-fhsa-calculator/" class="rounded-xl border border-border bg-surface p-4 no-underline hover:border-accent/50">
+        <p class="text-xs font-semibold uppercase tracking-wide text-accent-dark">Next Calculator</p>
+        <p class="mt-1 font-semibold text-ink">TFSA vs. RRSP vs. FHSA Calculator</p>
+        <p class="mt-1 text-xs text-ink-muted">Compare registered accounts &amp; 15% US withholding tax.</p>
+      </a>
+      <a href="/tools/canadian-bank-drip-calculator/" class="rounded-xl border border-border bg-surface p-4 no-underline hover:border-accent/50">
+        <p class="text-xs font-semibold uppercase tracking-wide text-accent-dark">Live Yields</p>
+        <p class="mt-1 font-semibold text-ink">Canadian Bank DRIP Calculator</p>
+        <p class="mt-1 text-xs text-ink-muted">Model RY, TD, BMO, BNS, CM &amp; NA dividend compounding.</p>
+      </a>
+      <a href="/screens/highest-dividend-tsx-stocks/" class="rounded-xl border border-border bg-surface p-4 no-underline hover:border-accent/50">
+        <p class="text-xs font-semibold uppercase tracking-wide text-accent-dark">TSX Screen</p>
+        <p class="mt-1 font-semibold text-ink">Highest-Dividend TSX Stocks</p>
+        <p class="mt-1 text-xs text-ink-muted">Weekly ranked list with yields &amp; payout ratios.</p>
+      </a>
+    </section>
+
+    <!-- FAQ -->
+    <section class="mt-12" aria-labelledby="dtc-faq-heading">
+      <h2 id="dtc-faq-heading" class="font-display text-2xl font-semibold">Frequently Asked Questions</h2>
+      <div class="mt-4 space-y-4">
+        {faqs.map((f) => (
+          <details class="rounded-xl border border-border bg-surface p-4" open>
+            <summary class="cursor-pointer font-semibold text-ink">{f.q}</summary>
+            <p class="mt-2 text-sm leading-6 text-ink-muted">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <NewsletterSignup
+      variant="inline"
+      source="tool-dividend-tax"
+      heading="Get weekly Canadian dividend tables & TSX market recaps"
+      subheading="Free 3-minute 4:30 PM ET close brief plus Big Six bank and TSX dividend coverage."
+    />
+
+    <p class="mt-8 text-xs leading-5 text-ink-muted">
+      Educational planning estimate based on 2026 indexed federal and provincial tax brackets, 38% eligible dividend gross-up, 15.0198% federal DTC, provincial DTC rates, Ontario surtax, and Quebec 16.5% federal abatement. Excludes provincial health premiums, AMT (Alternative Minimum Tax) on very large dividend-only incomes, and individual deductions/credits beyond the Basic Personal Amount. Not tax advice — consult CRA guidance or a qualified CPA.
+    </p>
+  </div>
+</Layout>
+
+<script is:inline define:vars={{ taxPayload }}>
+  (function () {
+    var provSel = document.getElementById('dtc-province');
+    var incInput = document.getElementById('dtc-other-income');
+    var incRange = document.getElementById('dtc-other-range');
+    var divInput = document.getElementById('dtc-dividends');
+    var divRange = document.getElementById('dtc-div-range');
+    var resetBtn = document.getElementById('dtc-reset');
+    var copyBtn = document.getElementById('dtc-copy-summary');
+
+    if (!provSel || !incInput || !divInput) return;
+
+    var provMap = {};
+    taxPayload.provinces.forEach(function (p) { provMap[p.code] = p; });
+
+    function fmtCad(n) {
+      var sign = n < 0 ? '−' : '';
+      return sign + 'C$' + Math.round(Math.abs(n)).toLocaleString('en-CA');
+    }
+    function fmtPct(n) {
+      return (n * 100).toFixed(2) + '%';
+    }
+
+    function bracketTax(taxableIncome, brackets) {
+      if (taxableIncome <= 0) return 0;
+      var tax = 0;
+      var prev = 0;
+      for (var i = 0; i < brackets.length; i++) {
+        var b = brackets[i];
+        var ceiling = b.upTo === null ? Infinity : b.upTo;
+        if (taxableIncome > prev) {
+          var slice = Math.min(taxableIncome, ceiling) - prev;
+          tax += slice * b.rate;
+          prev = ceiling;
+        } else {
+          break;
+        }
+      }
+      return tax;
+    }
+
+    /** Compute total federal + provincial tax for a given province, ordinary income, eligible cash dividends, and capital gains. */
+    function computeTotalTax(prov, ordinaryIncome, eligibleCashDiv, capitalGains) {
+      var taxableDiv = eligibleCashDiv * (1 + taxPayload.grossUp);
+      var taxableCapGain = capitalGains * taxPayload.capGainsInclusion;
+      var totalTaxable = Math.max(0, ordinaryIncome + taxableDiv + taxableCapGain);
+
+      // Federal
+      var fedGross = bracketTax(totalTaxable, taxPayload.federal.brackets);
+      var fedBpaCredit = taxPayload.federal.bpa * taxPayload.federal.brackets[0].rate;
+      var fedDtc = taxableDiv * taxPayload.fedDtc;
+      var fedBasic = Math.max(0, fedGross - fedBpaCredit - fedDtc);
+      var fedNet = prov.fedAbatement ? fedBasic * (1 - prov.fedAbatement) : fedBasic;
+
+      // Provincial
+      var provGross = bracketTax(totalTaxable, prov.brackets);
+      var provBpaCredit = prov.bpa * prov.brackets[0].rate;
+      var provDtc = taxableDiv * prov.eligibleDtcRate;
+      var provBasic = Math.max(0, provGross - provBpaCredit - provDtc);
+      var provSurtax = 0;
+      if (prov.surtax) {
+        if (provBasic > prov.surtax.threshold1) {
+          provSurtax += (provBasic - prov.surtax.threshold1) * prov.surtax.rate1;
+        }
+        if (provBasic > prov.surtax.threshold2) {
+          provSurtax += (provBasic - prov.surtax.threshold2) * prov.surtax.rate2;
+        }
+      }
+      var provNet = provBasic + provSurtax;
+
+      return {
+        totalTaxable: totalTaxable,
+        taxableDiv: taxableDiv,
+        fedGross: fedGross,
+        fedDtc: fedDtc,
+        fedNet: fedNet,
+        provGross: provGross,
+        provDtc: provDtc,
+        provSurtax: provSurtax,
+        provNet: provNet,
+        totalTax: fedNet + provNet,
+      };
+    }
+
+    function analyzeScenario(prov, otherIncome, cashDiv) {
+      var base = computeTotalTax(prov, otherIncome, 0, 0);
+      var withDiv = computeTotalTax(prov, otherIncome, cashDiv, 0);
+      var withInt = computeTotalTax(prov, otherIncome + cashDiv, 0, 0);
+      var withCap = computeTotalTax(prov, otherIncome, 0, cashDiv);
+
+      var divTax = withDiv.totalTax - base.totalTax;
+      var intTax = withInt.totalTax - base.totalTax;
+      var capTax = withCap.totalTax - base.totalTax;
+
+      // Marginal rates on the next $100 on top of current total income
+      var step = 100;
+      var mDiv = (computeTotalTax(prov, otherIncome, cashDiv + step, 0).totalTax - withDiv.totalTax) / step;
+      var mInt = (computeTotalTax(prov, otherIncome + step, cashDiv, 0).totalTax - withDiv.totalTax) / step;
+      var mCap = (computeTotalTax(prov, otherIncome, cashDiv, step).totalTax - withDiv.totalTax) / step;
+
+      return {
+        base: base,
+        withDiv: withDiv,
+        divTax: divTax,
+        intTax: intTax,
+        capTax: capTax,
+        effDivRate: cashDiv > 0 ? divTax / cashDiv : mDiv,
+        effIntRate: cashDiv > 0 ? intTax / cashDiv : mInt,
+        effCapRate: cashDiv > 0 ? capTax / cashDiv : mCap,
+        mDiv: mDiv,
+        mInt: mInt,
+        mCap: mCap,
+      };
+    }
+
+    var lastSummaryText = '';
+
+    function render() {
+      var code = provSel.value;
+      var prov = provMap[code] || taxPayload.provinces[0];
+      var otherInc = Math.max(0, Number(incInput.value) || 0);
+      var cashDiv = Math.max(0, Number(divInput.value) || 0);
+      var r = analyzeScenario(prov, otherInc, cashDiv);
+
+      document.getElementById('dtc-out-net-tax').textContent = fmtCad(r.divTax);
+      document.getElementById('dtc-out-eff-rate').textContent =
+        'Effective rate on cash dividends: ' + fmtPct(r.effDivRate);
+      document.getElementById('dtc-out-kept').textContent = fmtCad(cashDiv - r.divTax);
+      var saved = r.intTax - r.divTax;
+      document.getElementById('dtc-out-savings').textContent =
+        'Saves ' + fmtCad(saved) + ' vs. same income in interest / US dividends';
+
+      document.getElementById('dtc-out-marginal').textContent = fmtPct(r.mDiv);
+      document.getElementById('dtc-out-marginal-note').textContent =
+        'vs. ' + fmtPct(r.mCap) + ' cap gains · ' + fmtPct(r.mInt) + ' interest';
+
+      // Equivalent interest yield to match a 4.0% eligible dividend
+      var eqYield = r.mInt < 0.99 ? 4.0 * ((1 - r.mDiv) / (1 - r.mInt)) : 4.0;
+      document.getElementById('dtc-out-gic-equiv').textContent = eqYield.toFixed(2) + '%';
+
+      // OAS alert
+      var oasEl = document.getElementById('dtc-oas-alert');
+      if (r.withDiv.totalTaxable > taxPayload.oasThreshold && cashDiv > 0) {
+        oasEl.classList.remove('hidden');
+        document.getElementById('dtc-oas-income').textContent = fmtCad(r.withDiv.totalTaxable);
+      } else {
+        oasEl.classList.add('hidden');
+      }
+
+      // SVG horizontal comparison chart
+      var rows = [
+        { label: 'Eligible Canadian Dividends', kept: cashDiv - r.divTax, tax: r.divTax, rate: r.effDivRate, color: '#0d9488' },
+        { label: 'Capital Gains (50% incl.)', kept: cashDiv - r.capTax, tax: r.capTax, rate: r.effCapRate, color: '#0284c7' },
+        { label: 'Interest / US Dividends', kept: cashDiv - r.intTax, tax: r.intTax, rate: r.effIntRate, color: '#64748b' },
+      ];
+      var maxVal = Math.max(cashDiv, 1);
+      var svgRows = rows.map(function (row, i) {
+        var y = 18 + i * 54;
+        var barW = Math.max(4, Math.min(340, (Math.max(0, row.kept) / maxVal) * 340));
+        return (
+          '<text x="0" y="' + y + '" font-size="12" font-weight="600" fill="#0f172a" font-family="system-ui, sans-serif">' +
+          row.label +
+          '</text>' +
+          '<text x="520" y="' + y + '" font-size="11.5" font-weight="600" fill="#475569" text-anchor="end" font-family="ui-monospace, monospace">' +
+          'Kept ' + fmtCad(row.kept) + ' (' + fmtPct(row.rate) + ' eff. tax)' +
+          '</text>' +
+          '<rect x="0" y="' + (y + 8) + '" width="520" height="16" rx="4" fill="#f1f5f9" />' +
+          '<rect x="0" y="' + (y + 8) + '" width="' + ((barW / 340) * 520).toFixed(1) + '" height="16" rx="4" fill="' + row.color + '" />'
+        );
+      }).join('');
+      document.getElementById('dtc-chart').innerHTML =
+        '<svg viewBox="0 0 520 176" class="w-full h-auto" role="img" aria-label="Comparison of after-tax cash kept by income type">' +
+        svgRows +
+        '</svg>';
+
+      // Breakdown table
+      var grossUpAmt = cashDiv * taxPayload.grossUp;
+      var taxableDiv = cashDiv + grossUpAmt;
+      var incFedBefore = (r.withDiv.fedGross - r.base.fedGross) * (prov.fedAbatement ? (1 - prov.fedAbatement) : 1);
+      var fedDtcEff = r.withDiv.fedDtc * (prov.fedAbatement ? (1 - prov.fedAbatement) : 1);
+      var incFedNet = r.withDiv.fedNet - r.base.fedNet;
+      var incProvBefore = r.withDiv.provGross - r.base.provGross;
+      var incProvNet = r.withDiv.provNet - r.base.provNet;
+
+      var lines = [
+        ['Cash eligible dividends received', fmtCad(cashDiv), 'T5 Box 24 (actual dividend paid)'],
+        ['Plus 38% eligible gross-up', fmtCad(grossUpAmt), '38% × cash dividends'],
+        ['Taxable amount of eligible dividends', fmtCad(taxableDiv), 'T5 Box 25 (added to Line 23400 net income)'],
+        ['Incremental federal tax before DTC', fmtCad(incFedBefore), prov.fedAbatement ? 'Net of 16.5% Quebec abatement' : '2026 federal brackets'],
+        ['Less federal eligible DTC (15.0198%)', fmtCad(-fedDtcEff), '15.0198% × taxable dividend' + (prov.fedAbatement ? ' (abated)' : '')],
+        ['Net incremental federal tax', fmtCad(incFedNet), 'Cannot reduce total federal tax below $0'],
+        ['Incremental ' + prov.name + ' tax before DTC', fmtCad(incProvBefore), '2026 ' + prov.name + ' brackets'],
+        ['Less ' + prov.name + ' eligible DTC (' + (prov.eligibleDtcRate * 100).toFixed(2) + '%)', fmtCad(-r.withDiv.provDtc), (prov.eligibleDtcRate * 100).toFixed(2) + '% × taxable dividend'],
+        ['Net incremental ' + prov.name + ' tax' + (prov.surtax ? ' (incl. surtax)' : ''), fmtCad(incProvNet), prov.surtax ? 'Includes Ontario 20% / 36% surtax effect' : 'Cannot reduce provincial tax below $0'],
+        ['Total incremental tax on dividends', fmtCad(r.divTax), 'Effective rate: ' + fmtPct(r.effDivRate)],
+      ];
+
+      document.getElementById('dtc-breakdown-body').innerHTML = lines.map(function (row, idx) {
+        var bold = idx === lines.length - 1 || idx === 2;
+        return (
+          '<tr class="' + (bold ? 'bg-accent-soft/30 font-semibold text-ink' : '') + '">' +
+          '<td class="px-3 py-2 font-sans text-ink">' + row[0] + '</td>' +
+          '<td class="px-3 py-2 text-right">' + row[1] + '</td>' +
+          '<td class="px-3 py-2 font-sans text-xs text-ink-muted">' + row[2] + '</td>' +
+          '</tr>'
+        );
+      }).join('');
+
+      // Provincial comparison table
+      document.getElementById('dtc-prov-body').innerHTML = taxPayload.provinces.map(function (p) {
+        var pr = analyzeScenario(p, otherInc, cashDiv);
+        var active = p.code === prov.code;
+        return (
+          '<tr class="' + (active ? 'bg-accent-soft/40 font-semibold' : 'hover:bg-surface-soft') + '">' +
+          '<td class="px-3 py-2 text-ink">' + p.name + (active ? ' ★' : '') + '</td>' +
+          '<td class="px-3 py-2 text-right font-mono text-xs">' + (p.eligibleDtcRate * 100).toFixed(2) + '%</td>' +
+          '<td class="px-3 py-2 text-right font-mono">' + fmtCad(pr.divTax) + '</td>' +
+          '<td class="px-3 py-2 text-right font-mono">' + fmtPct(pr.effDivRate) + '</td>' +
+          '<td class="px-3 py-2 text-right font-mono">' + fmtPct(pr.mDiv) + '</td>' +
+          '<td class="px-3 py-2 text-right font-mono text-accent-dark">' + fmtCad(pr.intTax - pr.divTax) + '</td>' +
+          '</tr>'
+        );
+      }).join('');
+
+      lastSummaryText =
+        'Canadian Eligible Dividend Tax Estimate (' + prov.name + ', 2026)\n' +
+        'Other Income: ' + fmtCad(otherInc) + ' | Eligible Dividends: ' + fmtCad(cashDiv) + '\n' +
+        'Net Dividend Tax: ' + fmtCad(r.divTax) + ' (' + fmtPct(r.effDivRate) + ' eff. / ' + fmtPct(r.mDiv) + ' marginal)\n' +
+        'After-Tax Cash Kept: ' + fmtCad(cashDiv - r.divTax) + ' (saves ' + fmtCad(saved) + ' vs. interest)\n' +
+        'Source: https://stocksummarizer.com/tools/canadian-dividend-tax-calculator/';
+    }
+
+    incInput.addEventListener('input', function () {
+      incRange.value = String(Math.min(300000, Math.max(0, Number(incInput.value) || 0)));
+      render();
+    });
+    incRange.addEventListener('input', function () {
+      incInput.value = incRange.value;
+      render();
+    });
+    divInput.addEventListener('input', function () {
+      divRange.value = String(Math.min(100000, Math.max(0, Number(divInput.value) || 0)));
+      render();
+    });
+    divRange.addEventListener('input', function () {
+      divInput.value = divRange.value;
+      render();
+    });
+    provSel.addEventListener('change', render);
+
+    document.querySelectorAll('[data-dtc-preset]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        incInput.value = btn.getAttribute('data-inc');
+        incRange.value = String(Math.min(300000, Number(incInput.value)));
+        divInput.value = btn.getAttribute('data-div');
+        divRange.value = String(Math.min(100000, Number(divInput.value)));
+        render();
+      });
+    });
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        provSel.value = 'ON';
+        incInput.value = '90000';
+        incRange.value = '90000';
+        divInput.value = '10000';
+        divRange.value = '10000';
+        render();
+      });
+    }
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        if (!navigator.clipboard) return;
+        navigator.clipboard.writeText(lastSummaryText).then(function () {
+          var prev = copyBtn.textContent;
+          copyBtn.textContent = 'Copied!';
+          setTimeout(function () { copyBtn.textContent = prev; }, 1600);
+        });
+      });
+    }
+
+    render();
+  })();
+</script>

@@ -4,6 +4,7 @@ description: "How to value Canadian bank stocks: price-to-book, ROE, the justifi
 category: "valuation"
 role: "Hub"
 pubDate: 2026-10-29
+updatedDate: 2026-12-07
 image: "/images/investing/valuing-canadian-banks-pb-roe.jpg"
 imageAlt: "CIBC Square sign and logo on a glass wall in downtown Toronto"
 imageCredit: "CIBC Square, downtown Toronto, February 2023. Photo by Fabian Roudra Baroi, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -88,13 +89,29 @@ Canadian banks publish a supplementary financial information package each quarte
 4. Normalize P/E with a through-cycle PCL assumption.
 5. Write the bull / bear / watch in your [stock brief](/investing/analyze/stock-brief-template-bull-bear-watch/) — the [TD stock summary](/summaries/2026-09-23-td-toronto-dominion/) is an example to critique.
 
+## Live Big Six P/B, Forward P/E & Dividend Snapshot
+
+Here is how Canada's Big Six and EQB line up on the November 30, 2026 TSX screener (`tsx-2026-12-01.csv`):
+
+| Bank (Ticker) | P/B | Trailing P/E | Fwd P/E | Indicated Yield |
+|:--|--:|--:|--:|--:|
+| [Royal Bank (RY)](/stocks/tsx/ry/) | 2.78× | 16.9× | 15.6× | 2.62% |
+| [National Bank (NA)](/stocks/tsx/na/) | 2.46× | 16.8× | 14.5× | 2.62% |
+| [TD Bank (TD)](/stocks/tsx/td/) | 2.38× | 17.8× | 15.2× | 2.66% |
+| [CIBC (CM)](/stocks/tsx/cm/) | 2.29× | 14.3× | 13.7× | 2.87% |
+| [BMO (BMO)](/stocks/tsx/bmo/) | 2.01× | 18.5× | 14.1× | 3.01% |
+| [Scotiabank (BNS)](/stocks/tsx/bns/) | 1.86× | 15.8× | 13.2× | 3.77% |
+| [EQB (EQB)](/stocks/tsx/eqb/) | 1.35× | — | 10.6× | 2.14% |
+
+Compare any two banks side by side ([RY vs TD](/compare/ry-vs-td/), [BNS vs BMO](/compare/bns-vs-bmo/), [CM vs NA](/compare/cm-vs-na/)), test market-implied growth in our [Reverse DCF & Fair Value Calculator](/tools/reverse-dcf-fair-value-calculator/), or model long-term dividend compounding in our [Canadian Bank DRIP Calculator](/tools/canadian-bank-drip-calculator/).
+
 ## Insurers and other financials
 
 Life insurers (see [insurers](/sectors/insurers/)) are also valued mainly on P/B, ROE and core EPS, with LICAT capital ratios in place of CET1. Diversified financials and asset managers often suit P/E or fee-based metrics better.
 
 ## Go deeper
 
-Bank valuation will be a full chapter in the future **Valuation Without Fake Precision** ebook. The free guide above is complete.
+Download our free 2-page [Canadian Bank & Dividend Earnings Checklist PDF](/ebooks/#bank-checklist), browse the weekly [Banks Peer Tables](/peer-tables/banks/), or run a valuation cross-check in our [Reverse DCF Calculator](/tools/reverse-dcf-fair-value-calculator/).
 
 ## Media credits
 

@@ -1,0 +1,185 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import Byline from '../../components/Byline.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
+import FeaturedImage from '../../components/FeaturedImage.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import { getAllTsxStocks, tickerToSlug } from '../../lib/tsx-stocks';
+import { FEATURED_H, FEATURED_W } from '../../lib/featured-image';
+import { articleLd, breadcrumbLd, faqLd, fmtLong, resolveDates } from '../../lib/seo';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('earnings', ({ data }) => !data.draft);
+  return entries.map((entry) => ({
+    params: { id: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const allStocks = await getAllTsxStocks();
+const stock = allStocks.find((s) => s.ticker === entry.data.ticker.toUpperCase());
+
+const url = `/earnings/${entry.id}/`;
+const tickerHubUrl = `/stocks/tsx/${tickerToSlug(entry.data.ticker)}/`;
+const dates = resolveDates({
+  id: entry.id,
+  filePath: entry.filePath,
+  pub: entry.data.publishedAt ?? entry.data.pubDate,
+  updated: entry.data.updatedDate,
+});
+
+const metaTitle = entry.data.seoTitle ?? entry.data.title;
+const metaDescription = entry.data.seoDescription ?? entry.data.description;
+const schemaHeadline = entry.data.discoverHeadline ?? entry.data.seoTitle ?? entry.data.title;
+const stageLabel = entry.data.stage === 'preview' ? 'Pre-Earnings Preview' : 'Actuals Updated';
+---
+
+<Layout
+  title={metaTitle}
+  description={metaDescription}
+  ogType="article"
+  canonicalPath={url}
+  image={entry.data.image}
+  imageAlt={entry.data.imageAlt}
+  imageWidth={entry.data.image ? FEATURED_W : undefined}
+  imageHeight={entry.data.image ? FEATURED_H : undefined}
+>
+  <JsonLd
+    slot="head"
+    data={[
+      articleLd({
+        url,
+        headline: schemaHeadline,
+        description: metaDescription,
+        image: entry.data.image,
+        ...dates,
+        section: 'TSX Earnings',
+        type: 'NewsArticle',
+      }),
+      breadcrumbLd([
+        { name: 'Home', url: '/' },
+        { name: 'TSX Earnings This Week', url: '/earnings/tsx-this-week/' },
+        { name: `${entry.data.ticker} ${entry.data.quarter}`, url },
+      ]),
+      faqLd(entry.body),
+    ]}
+  />
+
+  <article class="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+    <nav class="text-sm text-ink-muted" aria-label="Breadcrumb">
+      <a href="/earnings/tsx-this-week/" class="no-underline hover:text-accent-dark">TSX Earnings This Week</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <a href={tickerHubUrl} class="no-underline hover:text-accent-dark">{entry.data.ticker} Hub</a>
+    </nav>
+
+    <header class="mt-4 border-b border-border pb-8">
+      <div class="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wide">
+        <span class="rounded-full bg-accent-soft px-2.5 py-0.5 text-accent-dark">{stageLabel}</span>
+        <span class="rounded-full bg-surface-soft px-2.5 py-0.5 text-ink">{entry.data.verdict}</span>
+        <span class="text-ink-muted">{entry.data.market}: {entry.data.ticker} · {entry.data.quarter}</span>
+        <span class="text-ink-muted">· Reported {fmtLong(entry.data.reportDate)} ({entry.data.reportTiming})</span>
+      </div>
+
+      <h1 class="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">
+        {entry.data.discoverHeadline ?? entry.data.title}
+      </h1>
+      <p class="mt-3 text-lg text-ink-muted">{entry.data.description}</p>
+
+      <Byline published={dates.published} updated={dates.updated} />
+      <ShareBar title={schemaHeadline} path={url} ticker={entry.data.ticker} />
+
+      {entry.data.image && (
+        <figure class="mt-6 overflow-hidden rounded-xl border border-border bg-surface-soft shadow-sm">
+          <FeaturedImage
+            image={entry.data.image}
+            alt={entry.data.imageAlt ?? `${entry.data.company} (${entry.data.ticker}) ${entry.data.quarter} earnings thumbnail`}
+            sizes="(min-width: 768px) 720px, calc(100vw - 2rem)"
+            hero
+          />
+        </figure>
+      )}
+
+      <!-- Earnings-day scorecard strip -->
+      <dl class="mt-6 grid gap-3 rounded-xl border border-border bg-surface-soft p-4 text-sm sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <dt class="text-xs text-ink-muted">Actual EPS</dt>
+          <dd class="mt-1 font-mono font-bold text-ink">{entry.data.actualEps ?? 'Pending'}</dd>
+          {entry.data.consensusEps && <dd class="text-xs text-ink-muted">Est: {entry.data.consensusEps}</dd>}
+        </div>
+        <div>
+          <dt class="text-xs text-ink-muted">Revenue</dt>
+          <dd class="mt-1 font-mono font-bold text-ink">{entry.data.actualRevenue ?? 'Pending'}</dd>
+          {entry.data.consensusRevenue && entry.data.consensusRevenue !== 'n/a' && (
+            <dd class="text-xs text-ink-muted">Est: {entry.data.consensusRevenue}</dd>
+          )}
+        </div>
+        <div>
+          <dt class="text-xs text-ink-muted">Dividend Action</dt>
+          <dd class="mt-1 font-semibold text-accent-dark">{entry.data.dividendAction ?? 'Unchanged / TBD'}</dd>
+        </div>
+        <div>
+          <dt class="text-xs text-ink-muted">Stock Reaction</dt>
+          <dd class="mt-1 font-semibold text-ink">{entry.data.stockReaction ?? 'Pre-release'}</dd>
+        </div>
+      </dl>
+
+      <div class="mt-4 flex flex-wrap gap-3 text-xs font-semibold">
+        <a href={tickerHubUrl} class="rounded-lg border border-accent/40 bg-accent-soft/40 px-3 py-1.5 text-accent-dark no-underline hover:bg-accent-soft">
+          {entry.data.ticker} Canonical Stock Hub →
+        </a>
+        {entry.data.relatedBriefId && (
+          <a href={`/summaries/${entry.data.relatedBriefId}/`} class="rounded-lg border border-border bg-surface px-3 py-1.5 text-ink no-underline hover:border-accent/50">
+            Read Full Deep-Dive Brief →
+          </a>
+        )}
+        <a href="/earnings/tsx-this-week/" class="rounded-lg border border-border bg-surface px-3 py-1.5 text-ink no-underline hover:border-accent/50">
+          All TSX Earnings This Week →
+        </a>
+      </div>
+    </header>
+
+    <div class="prose-brief mt-8">
+      <Content />
+    </div>
+
+    {stock && (
+      <section class="mt-10 rounded-xl border border-border bg-surface-soft p-5" aria-labelledby="valuation-context-heading">
+        <h2 id="valuation-context-heading" class="font-display text-xl font-semibold">
+          {stock.company} ({stock.ticker}) Screener Valuation Context
+        </h2>
+        <p class="mt-1 text-xs text-ink-muted">
+          Snapshot from StockSummarizer’s weekly TSX screener ({fmtLong(stock.asOfDate)} close · CAD).
+        </p>
+        <dl class="mt-4 grid grid-cols-2 gap-3 text-sm sm:grid-cols-4">
+          <div><dt class="text-xs text-ink-muted">Screener Price</dt><dd class="font-mono font-semibold text-ink">{stock.price ?? '—'}</dd></div>
+          <div><dt class="text-xs text-ink-muted">Trailing / Fwd P/E</dt><dd class="font-mono font-semibold text-ink">{stock.pe ?? '—'}x / {stock.fwdPe ?? '—'}x</dd></div>
+          <div><dt class="text-xs text-ink-muted">Indicated Yield</dt><dd class="font-mono font-semibold text-accent-dark">{stock.yieldPct ?? '—'}</dd></div>
+          <div><dt class="text-xs text-ink-muted">1Y Target (Upside)</dt><dd class="font-mono font-semibold text-ink">{stock.target1y ?? '—'} ({stock.upsidePct ?? '—'})</dd></div>
+        </dl>
+        <div class="mt-4 flex flex-wrap gap-3 text-xs font-semibold">
+          <a href={tickerHubUrl}>Full {stock.ticker} peer table &amp; briefs →</a>
+          <a href="/tools/canadian-bank-drip-calculator/">Model DRIP income →</a>
+          <a href="/tools/reverse-dcf-fair-value-calculator/">Check Reverse DCF →</a>
+        </div>
+      </section>
+    )}
+
+    <NewsletterSignup
+      variant="inline"
+      source="earnings-tracker"
+      heading={`Get rapid TSX earnings updates like ${entry.data.ticker}`}
+      subheading="Free 4:30 PM ET market wraps plus earnings-day scorecards for Canadian DIY investors."
+    />
+
+    <AuthorBox />
+
+    <p class="mt-6 text-xs text-ink-muted">
+      Educational coverage only — not investment advice. Verify all figures against official SEDAR+ filings and press releases.
+    </p>
+  </article>
+</Layout>

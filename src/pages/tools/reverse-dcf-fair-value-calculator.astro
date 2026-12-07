@@ -1,0 +1,546 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import { getAllTsxStocks } from '../../lib/tsx-stocks';
+import { breadcrumbLd, fmtLong, webAppLd } from '../../lib/seo';
+
+const allStocks = await getAllTsxStocks();
+const presetTickers = ['RY', 'TD', 'NA', 'ENB', 'CNQ', 'CNR', 'FTS', 'ATD', 'DOL', 'CSU', 'SHOP', 'T'];
+
+interface DcfPreset {
+  ticker: string;
+  company: string;
+  slug: string;
+  price: number;
+  eps: number | null;
+  fcf: number | null;
+  pe: number | null;
+  fwdPe: number | null;
+  pfcf: number | null;
+  sectorName: string;
+}
+
+const presets: DcfPreset[] = presetTickers
+  .map((tk) => allStocks.find((s) => s.ticker === tk))
+  .filter((s): s is NonNullable<typeof s> => Boolean(s && s.priceNum && s.priceNum > 0))
+  .map((s) => {
+    const price = Number(s.priceNum!.toFixed(2));
+    const eps = s.peNum && s.peNum > 0 ? Number((price / s.peNum).toFixed(2)) : null;
+    const fcf = s.pfcfNum && s.pfcfNum > 0 ? Number((price / s.pfcfNum).toFixed(2)) : null;
+    return {
+      ticker: s.ticker,
+      company: s.company,
+      slug: s.slug,
+      price,
+      eps,
+      fcf,
+      pe: s.peNum ? Number(s.peNum.toFixed(1)) : null,
+      fwdPe: s.fwdPeNum ? Number(s.fwdPeNum.toFixed(1)) : null,
+      pfcf: s.pfcfNum ? Number(s.pfcfNum.toFixed(1)) : null,
+      sectorName: s.sectorName,
+    };
+  });
+
+const defaultPreset = presets.find((p) => p.ticker === 'CNR') ?? presets[0];
+const asOfDate = allStocks[0]?.asOfDate ?? new Date('2026-11-30T12:00:00Z');
+
+const pagePath = '/tools/reverse-dcf-fair-value-calculator/';
+const title = 'Reverse DCF & Fair Value Multiples Calculator';
+const description =
+  'Solve for the exact growth rate priced into any TSX stock with our Reverse DCF calculator, check intrinsic value & margin of safety, and view a 5×5 sensitivity matrix.';
+
+const faqs = [
+  {
+    q: 'What is a Reverse DCF and why do value investors prefer it?',
+    a: 'A standard Discounted Cash Flow (DCF) asks you to guess a company’s future growth rate to compute a target price — small assumption changes swing the answer wildly. A Reverse DCF flips the equation: it takes today’s observable share price and solves for the exact annual cash-flow or EPS growth rate the market is already pricing in, so you only have to ask whether that hurdle looks realistic.',
+  },
+  {
+    q: 'Should I use Free Cash Flow per Share or EPS for TSX stocks?',
+    a: 'Use Free Cash Flow (FCF) per share for capital-light industrial, consumer, railway, and software businesses (such as CNR, ATD, DOL, or CSU). For Canadian banks and insurers (RY, TD, NA, MFC), free cash flow is distorted by lending and deposit flows — use normalized EPS or check Price-to-Book vs. ROE instead.',
+  },
+  {
+    q: 'What discount rate and terminal growth rate make sense for Canadian stocks?',
+    a: 'Many DIY investors use a 9%–11% required annual return (discount rate) for large-cap TSX equities and a 2.5%–3.5% perpetual terminal growth rate (roughly in line with long-run nominal GDP growth). Terminal growth should always stay well below your discount rate.',
+  },
+  {
+    q: 'How are the pre-loaded TSX stock presets calculated?',
+    a: `Share prices, trailing P/E, and P/FCF ratios come directly from StockSummarizer’s weekly TSX screener (${fmtLong(asOfDate)} close). Implied trailing EPS (Price ÷ P/E) and implied trailing FCF/share (Price ÷ P/FCF) are derived mechanically from those screener multiples; always check recent filings for one-time items or cyclical swings.`,
+  },
+];
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<Layout title={title} description={description} canonicalPath={pagePath}>
+  <JsonLd
+    slot="head"
+    data={[
+      webAppLd({
+        name: title,
+        description,
+        url: pagePath,
+        featureList: [
+          'Bisection Reverse DCF solver finding exact market-implied growth rate',
+          'Pre-loaded TSX leader presets from weekly StockSummarizer screener',
+          'Intrinsic value, exit-multiple fair value, and margin of safety',
+          'Interactive 5×5 Discount Rate × Growth Rate valuation sensitivity matrix',
+          'SVG Fair Value Gauge comparing current price against Bear / Base / Bull range',
+        ],
+      }),
+      breadcrumbLd([
+        { name: 'Home', url: '/' },
+        { name: 'Tools', url: '/tools/' },
+        { name: 'Reverse DCF & Fair Value Calculator', url: pagePath },
+      ]),
+      faqJsonLd,
+    ]}
+  />
+
+  <div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+    <nav class="text-sm text-ink-muted" aria-label="Breadcrumb">
+      <a href="/" class="no-underline hover:text-accent-dark">Home</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <a href="/tools/" class="no-underline hover:text-accent-dark">Tools</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <span>Reverse DCF &amp; Fair Value Calculator</span>
+    </nav>
+
+    <p class="mt-4 text-xs font-semibold uppercase tracking-wider text-accent-dark">Intrinsic Valuation &amp; Market-Implied Growth</p>
+    <h1 class="mt-2 font-display text-3xl font-bold leading-tight sm:text-4xl">
+      Reverse DCF &amp; Fair Value Multiples Calculator
+    </h1>
+    <p class="mt-3 max-w-3xl text-base leading-7 text-ink-muted">
+      Instead of guessing a price target out of thin air, work backward from today’s share price to see the exact
+      <strong>annual growth rate the market is pricing in</strong> — then cross-check against DCF intrinsic value, exit multiples, and a 5×5 sensitivity grid.
+    </p>
+
+    <ShareBar title="Reverse DCF & Fair Value Multiples Calculator for TSX Stocks" path={pagePath} />
+
+    <!-- Preset chips -->
+    {presets.length > 0 && (
+      <section class="mt-6" aria-label="Quick-load TSX stock preset">
+        <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">
+          Quick-load TSX leader ({fmtLong(asOfDate)} close) or enter any custom ticker below
+        </p>
+        <div class="mt-2 flex flex-wrap gap-2">
+          {presets.map((p) => (
+            <button
+              type="button"
+              data-dcf-preset={p.ticker}
+              class:list={[
+                'dcf-preset-btn cursor-pointer rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition',
+                p.ticker === defaultPreset?.ticker
+                  ? 'border-accent bg-accent text-white'
+                  : 'border-border bg-surface text-ink hover:border-accent/50 hover:text-accent-dark',
+              ]}
+            >
+              {p.ticker} · C${p.price.toFixed(0)}
+            </button>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <section class="mt-6 grid gap-6 lg:grid-cols-12" aria-label="Reverse DCF inputs and outputs">
+      <!-- Inputs -->
+      <div class="rounded-2xl border border-border bg-surface p-6 shadow-sm lg:col-span-5">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <h2 id="dcf-active-name" class="font-display text-xl font-semibold">
+              {defaultPreset ? `${defaultPreset.company} (${defaultPreset.ticker})` : 'Custom TSX Stock'}
+            </h2>
+            <p id="dcf-active-meta" class="text-xs text-ink-muted">
+              {defaultPreset ? `${defaultPreset.sectorName} · Implied EPS/FCF from screener` : 'Enter per-share cash flow or EPS'}
+            </p>
+          </div>
+          {defaultPreset && (
+            <a id="dcf-hub-link" href={`/stocks/tsx/${defaultPreset.slug}/`} class="text-xs font-semibold text-accent-dark no-underline hover:underline">
+              {defaultPreset.ticker} Hub →
+            </a>
+          )}
+        </div>
+
+        <div class="mt-5 space-y-4">
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="dcf-price" class="block text-xs font-semibold text-ink">Current Share Price (C$)</label>
+              <input id="dcf-price" type="number" min="0.5" max="10000" step="0.5" value={defaultPreset?.price ?? 140} class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+            <div>
+              <label for="dcf-cf" class="block text-xs font-semibold text-ink">Base FCF or EPS / Share (C$)</label>
+              <input id="dcf-cf" type="number" min="0.1" max="1000" step="0.1" value={defaultPreset?.eps ?? defaultPreset?.fcf ?? 7.5} class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 text-xs">
+            <span class="text-ink-muted">Switch metric:</span>
+            <button type="button" id="dcf-use-eps" class="cursor-pointer rounded border border-border bg-surface-soft px-2 py-0.5 font-medium text-ink hover:border-accent">Use Implied EPS</button>
+            <button type="button" id="dcf-use-fcf" class="cursor-pointer rounded border border-border bg-surface-soft px-2 py-0.5 font-medium text-ink hover:border-accent">Use Implied FCF</button>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="dcf-discount" class="block text-xs font-semibold text-ink">Discount Rate / WACC (%)</label>
+              <input id="dcf-discount" type="number" min="5" max="20" step="0.5" value="10" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+            <div>
+              <label for="dcf-terminal" class="block text-xs font-semibold text-ink">Terminal Growth (%)</label>
+              <input id="dcf-terminal" type="number" min="0" max="6" step="0.25" value="3.0" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="dcf-growth" class="block text-xs font-semibold text-ink">Your Expected Growth (%/yr)</label>
+              <input id="dcf-growth" type="number" min="-10" max="40" step="0.5" value="8.0" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+            <div>
+              <label for="dcf-years" class="block text-xs font-semibold text-ink">Forecast Period</label>
+              <select id="dcf-years" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm">
+                <option value="5">5 years</option>
+                <option value="10" selected>10 years</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between text-xs font-semibold text-ink">
+              <label for="dcf-exit-mult">Target Exit Multiple (Year-End P/E or P/FCF)</label>
+              <span id="dcf-mult-label" class="font-mono text-accent-dark">18×</span>
+            </div>
+            <input id="dcf-exit-mult" type="range" min="6" max="40" step="1" value="18" class="mt-1.5 w-full accent-accent" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Outputs -->
+      <div class="space-y-5 lg:col-span-7">
+        <div class="rounded-2xl border border-accent/40 bg-accent-soft/30 p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <p class="text-xs font-semibold uppercase tracking-wider text-accent-dark">Reverse DCF Verdict — Market-Implied Growth</p>
+            <span id="dcf-hurdle-badge" class="rounded-full bg-surface px-2.5 py-0.5 text-xs font-bold text-ink">—</span>
+          </div>
+          <p id="dcf-implied-growth" class="mt-1 font-mono text-3xl font-bold text-ink">—</p>
+          <p id="dcf-implied-note" class="mt-1.5 text-sm leading-6 text-ink-muted">—</p>
+        </div>
+
+        <div class="grid gap-3 sm:grid-cols-3">
+          <div class="rounded-xl border border-border bg-surface p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">DCF Fair Value</p>
+            <p id="dcf-out-intrinsic" class="mt-1 font-mono text-2xl font-bold text-ink">—</p>
+            <p id="dcf-out-mos" class="mt-1 text-xs font-semibold">—</p>
+          </div>
+          <div class="rounded-xl border border-border bg-surface p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Exit-Multiple Value</p>
+            <p id="dcf-out-mult-val" class="mt-1 font-mono text-2xl font-bold text-ink">—</p>
+            <p id="dcf-out-curr-mult" class="mt-1 text-xs text-ink-muted">Current multiple: —</p>
+          </div>
+          <div class="rounded-xl border border-border bg-surface p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Blended Fair Value</p>
+            <p id="dcf-out-blended" class="mt-1 font-mono text-2xl font-bold text-accent-dark">—</p>
+            <p class="mt-1 text-xs text-ink-muted">50% DCF · 50% Exit Multiple</p>
+          </div>
+        </div>
+
+        <!-- SVG Fair Value Range Gauge -->
+        <div class="rounded-2xl border border-border bg-surface p-5 shadow-sm">
+          <h2 class="font-display text-lg font-semibold">Valuation Range vs. Current Price</h2>
+          <p class="mt-1 text-xs text-ink-muted">
+            Bear case (−2% growth, +1% discount rate), Base case (your inputs), and Bull case (+2% growth, −1% discount rate).
+          </p>
+          <div id="dcf-gauge" class="mt-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5x5 Sensitivity Matrix -->
+    <section class="mt-10 rounded-2xl border border-border bg-surface p-6 shadow-sm" aria-labelledby="dcf-matrix-heading">
+      <h2 id="dcf-matrix-heading" class="font-display text-2xl font-semibold">5×5 Fair Value Sensitivity Matrix (C$ / Share)</h2>
+      <p class="mt-1 text-sm text-ink-muted">
+        Discount rate across the columns vs. annual cash-flow/EPS growth down the rows. Cells shaded <span class="rounded bg-accent-soft px-1.5 py-0.5 font-semibold text-accent-dark">teal</span> indicate fair value above today’s share price.
+      </p>
+      <div class="mt-4 overflow-x-auto">
+        <table class="min-w-full border-collapse text-sm">
+          <thead id="dcf-matrix-head"></thead>
+          <tbody id="dcf-matrix-body" class="divide-y divide-border font-mono"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Related screens & guides -->
+    <section class="mt-10 grid gap-4 sm:grid-cols-3" aria-label="Related valuation pages">
+      <a href="/screens/cheapest-tsx-stocks-by-pe/" class="rounded-xl border border-border bg-surface p-4 no-underline hover:border-accent/50">
+        <p class="text-xs font-semibold uppercase tracking-wide text-accent-dark">TSX Screen</p>
+        <p class="mt-1 font-semibold text-ink">Cheapest TSX Stocks by P/E</p>
+        <p class="mt-1 text-xs text-ink-muted">Find low-multiple Canadian leaders to test in this calculator.</p>
+      </a>
+      <a href="/investing/valuation/valuing-canadian-banks-pb-roe/" class="rounded-xl border border-border bg-surface p-4 no-underline hover:border-accent/50">
+        <p class="text-xs font-semibold uppercase tracking-wide text-accent-dark">Bank Guide</p>
+        <p class="mt-1 font-semibold text-ink">Valuing Canadian Banks: P/B &amp; ROE</p>
+        <p class="mt-1 text-xs text-ink-muted">Why P/B vs. ROE beats standard FCF models for banks.</p>
+      </a>
+      <a href="/investing/analyze/free-cash-flow-analysis/" class="rounded-xl border border-border bg-surface p-4 no-underline hover:border-accent/50">
+        <p class="text-xs font-semibold uppercase tracking-wide text-accent-dark">Analysis Guide</p>
+        <p class="mt-1 font-semibold text-ink">Free Cash Flow Analysis for DIY Investors</p>
+        <p class="mt-1 text-xs text-ink-muted">Spot maintenance vs. growth capex before plugging in FCF.</p>
+      </a>
+    </section>
+
+    <section class="mt-12" aria-labelledby="dcf-faq-heading">
+      <h2 id="dcf-faq-heading" class="font-display text-2xl font-semibold">Frequently Asked Questions</h2>
+      <div class="mt-4 space-y-4">
+        {faqs.map((f) => (
+          <details class="rounded-xl border border-border bg-surface p-4" open>
+            <summary class="cursor-pointer font-semibold text-ink">{f.q}</summary>
+            <p class="mt-2 text-sm leading-6 text-ink-muted">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <NewsletterSignup
+      variant="inline"
+      source="tool-reverse-dcf"
+      heading="Get plain-English TSX valuation briefs in your inbox"
+      subheading="Daily 4:30 PM ET market wraps plus weekly sector valuation & peer tables."
+    />
+
+    <p class="mt-8 text-xs leading-5 text-ink-muted">
+      Educational valuation model only — not investment advice or a price target. DCF outputs are highly sensitive to discount rate, terminal growth, and normalized cash flow assumptions. Verify financial statements on SEDAR+ before investing.
+    </p>
+  </div>
+</Layout>
+
+<script is:inline define:vars={{ presets }}>
+  (function () {
+    var priceEl = document.getElementById('dcf-price');
+    var cfEl = document.getElementById('dcf-cf');
+    var discEl = document.getElementById('dcf-discount');
+    var termEl = document.getElementById('dcf-terminal');
+    var growthEl = document.getElementById('dcf-growth');
+    var yearsEl = document.getElementById('dcf-years');
+    var multEl = document.getElementById('dcf-exit-mult');
+    var multLabel = document.getElementById('dcf-mult-label');
+    var nameEl = document.getElementById('dcf-active-name');
+    var metaEl = document.getElementById('dcf-active-meta');
+    var hubLinkEl = document.getElementById('dcf-hub-link');
+    var useEpsBtn = document.getElementById('dcf-use-eps');
+    var useFcfBtn = document.getElementById('dcf-use-fcf');
+
+    if (!priceEl || !cfEl) return;
+
+    var presetMap = {};
+    presets.forEach(function (p) { presetMap[p.ticker] = p; });
+    var activePreset = presetMap['CNR'] || presets[0] || null;
+
+    function fmtCad(n) {
+      return 'C$' + n.toFixed(2);
+    }
+
+    /** Two-stage Gordon Growth DCF per share. */
+    function dcfValue(cf0, g, r, gTerm, yrs) {
+      if (cf0 <= 0) return 0;
+      var effR = Math.max(r, gTerm + 0.01);
+      var pv = 0;
+      var cf = cf0;
+      for (var t = 1; t <= yrs; t++) {
+        cf *= (1 + g);
+        pv += cf / Math.pow(1 + effR, t);
+      }
+      var tv = (cf * (1 + gTerm)) / (effR - gTerm);
+      pv += tv / Math.pow(1 + effR, yrs);
+      return pv;
+    }
+
+    /** Exit-multiple DCF: PV of intermediate cash flows + PV of (final CF * exitMult). */
+    function exitMultValue(cf0, g, r, exitMult, yrs) {
+      if (cf0 <= 0) return 0;
+      var pv = 0;
+      var cf = cf0;
+      for (var t = 1; t <= yrs; t++) {
+        cf *= (1 + g);
+        pv += cf / Math.pow(1 + r, t);
+      }
+      pv += (cf * exitMult) / Math.pow(1 + r, yrs);
+      return pv;
+    }
+
+    /** Bisection solver for implied growth rate g where dcfValue(cf0, g, r, gTerm, yrs) == price. */
+    function solveImpliedGrowth(targetPrice, cf0, r, gTerm, yrs) {
+      var lo = -0.35;
+      var hi = 0.75;
+      for (var i = 0; i < 60; i++) {
+        var mid = (lo + hi) / 2;
+        var val = dcfValue(cf0, mid, r, gTerm, yrs);
+        if (val < targetPrice) lo = mid;
+        else hi = mid;
+      }
+      return (lo + hi) / 2;
+    }
+
+    function selectPreset(ticker) {
+      var p = presetMap[ticker];
+      if (!p) return;
+      activePreset = p;
+      priceEl.value = p.price.toFixed(2);
+      var preferred = p.eps || p.fcf || (p.price / 15);
+      cfEl.value = preferred.toFixed(2);
+      var baseMult = p.fwdPe || p.pe || 18;
+      multEl.value = String(Math.max(6, Math.min(40, Math.round(baseMult))));
+      nameEl.textContent = p.company + ' (' + p.ticker + ')';
+      metaEl.textContent = p.sectorName +
+        (p.pe ? ' · P/E ' + p.pe + 'x' : '') +
+        (p.fwdPe ? ' · Fwd P/E ' + p.fwdPe + 'x' : '') +
+        (p.pfcf ? ' · P/FCF ' + p.pfcf + 'x' : '');
+      if (hubLinkEl) {
+        hubLinkEl.href = '/stocks/tsx/' + p.slug + '/';
+        hubLinkEl.textContent = p.ticker + ' Hub →';
+      }
+      document.querySelectorAll('.dcf-preset-btn').forEach(function (btn) {
+        var on = btn.getAttribute('data-dcf-preset') === ticker;
+        btn.className = 'dcf-preset-btn cursor-pointer rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ' +
+          (on ? 'border-accent bg-accent text-white' : 'border-border bg-surface text-ink hover:border-accent/50 hover:text-accent-dark');
+      });
+      render();
+    }
+
+    function render() {
+      var price = Math.max(0.1, Number(priceEl.value) || 100);
+      var cf0 = Math.max(0.05, Number(cfEl.value) || 5);
+      var r = Math.max(0.04, Math.min(0.25, (Number(discEl.value) || 10) / 100));
+      var gTerm = Math.max(0, Math.min(r - 0.01, (Number(termEl.value) || 3) / 100));
+      var gUser = (Number(growthEl.value) || 8) / 100;
+      var yrs = Number(yearsEl.value) || 10;
+      var exitMult = Number(multEl.value) || 18;
+
+      multLabel.textContent = exitMult + '×';
+
+      var impliedG = solveImpliedGrowth(price, cf0, r, gTerm, yrs);
+      var intrinsic = dcfValue(cf0, gUser, r, gTerm, yrs);
+      var multVal = exitMultValue(cf0, gUser, r, exitMult, yrs);
+      var blended = (intrinsic + multVal) / 2;
+      var mos = ((intrinsic - price) / price) * 100;
+      var currMult = price / cf0;
+
+      document.getElementById('dcf-implied-growth').textContent = (impliedG * 100).toFixed(1) + '% / year';
+      var badge = document.getElementById('dcf-hurdle-badge');
+      var hurdleText = '';
+      if (impliedG <= 0.05) {
+        badge.textContent = 'Low / Conservative Hurdle';
+        badge.className = 'rounded-full bg-accent px-2.5 py-0.5 text-xs font-bold text-white';
+        hurdleText = 'At ' + fmtCad(price) + ', the market only prices in ' + (impliedG * 100).toFixed(1) + '% annual growth for ' + yrs + ' years at a ' + (r * 100).toFixed(1) + '% required return — a modest bar if fundamentals hold.';
+      } else if (impliedG <= 0.12) {
+        badge.textContent = 'Balanced / Mid-Cycle Hurdle';
+        badge.className = 'rounded-full bg-sky-100 px-2.5 py-0.5 text-xs font-bold text-sky-900';
+        hurdleText = 'The market expects steady ' + (impliedG * 100).toFixed(1) + '% annual compounding over ' + yrs + ' years. Check whether revenue expansion and buybacks can realistically clear that pace.';
+      } else {
+        badge.textContent = 'High / Demanding Hurdle';
+        badge.className = 'rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-bold text-amber-950';
+        hurdleText = 'Clearing ' + (impliedG * 100).toFixed(1) + '% annual growth for ' + yrs + ' years leaves a thin margin of safety if growth slows or multiples compress.';
+      }
+      document.getElementById('dcf-implied-note').textContent = hurdleText;
+
+      document.getElementById('dcf-out-intrinsic').textContent = fmtCad(intrinsic);
+      var mosEl = document.getElementById('dcf-out-mos');
+      mosEl.textContent = (mos >= 0 ? '+' : '') + mos.toFixed(1) + '% vs. current price';
+      mosEl.className = 'mt-1 text-xs font-semibold ' + (mos >= 0 ? 'text-accent-dark' : 'text-red-600');
+
+      document.getElementById('dcf-out-mult-val').textContent = fmtCad(multVal);
+      document.getElementById('dcf-out-curr-mult').textContent = 'Current multiple: ' + currMult.toFixed(1) + '×';
+      document.getElementById('dcf-out-blended').textContent = fmtCad(blended);
+
+      // Bear / Base / Bull SVG Gauge
+      var bear = dcfValue(cf0, gUser - 0.02, r + 0.01, gTerm, yrs);
+      var base = intrinsic;
+      var bull = dcfValue(cf0, gUser + 0.02, Math.max(gTerm + 0.015, r - 0.01), gTerm, yrs);
+      var maxScale = Math.max(bull, price, base) * 1.15;
+      var W = 520;
+      function px(v) { return 24 + (Math.max(0, v) / maxScale) * (W - 48); }
+
+      document.getElementById('dcf-gauge').innerHTML =
+        '<svg viewBox="0 0 ' + W + ' 96" class="w-full h-auto" role="img" aria-label="Bear, base, and bull fair value range compared with current share price">' +
+        '<rect x="24" y="42" width="' + (W - 48) + '" height="10" rx="5" fill="#e2e8f0" />' +
+        '<rect x="' + px(bear).toFixed(1) + '" y="42" width="' + Math.max(6, px(bull) - px(bear)).toFixed(1) + '" height="10" rx="5" fill="#99f6e4" />' +
+        '<circle cx="' + px(bear).toFixed(1) + '" cy="47" r="5" fill="#64748b" />' +
+        '<text x="' + px(bear).toFixed(1) + '" y="74" font-size="10.5" fill="#475569" text-anchor="middle" font-family="ui-monospace, monospace">Bear ' + fmtCad(bear) + '</text>' +
+        '<circle cx="' + px(base).toFixed(1) + '" cy="47" r="6" fill="#0d9488" />' +
+        '<text x="' + px(base).toFixed(1) + '" y="90" font-size="11" font-weight="700" fill="#0f766e" text-anchor="middle" font-family="ui-monospace, monospace">Base ' + fmtCad(base) + '</text>' +
+        '<circle cx="' + px(bull).toFixed(1) + '" cy="47" r="5" fill="#0284c7" />' +
+        '<text x="' + px(bull).toFixed(1) + '" y="74" font-size="10.5" fill="#0369a1" text-anchor="middle" font-family="ui-monospace, monospace">Bull ' + fmtCad(bull) + '</text>' +
+        '<line x1="' + px(price).toFixed(1) + '" y1="22" x2="' + px(price).toFixed(1) + '" y2="58" stroke="#0f172a" stroke-width="2.5" />' +
+        '<text x="' + px(price).toFixed(1) + '" y="16" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="ui-monospace, monospace">Now ' + fmtCad(price) + '</text>' +
+        '</svg>';
+
+      // 5x5 Sensitivity Matrix
+      var rSteps = [-0.02, -0.01, 0, 0.01, 0.02].map(function (d) { return Math.max(gTerm + 0.015, r + d); });
+      var gSteps = [-0.04, -0.02, 0, 0.02, 0.04].map(function (d) { return gUser + d; });
+
+      document.getElementById('dcf-matrix-head').innerHTML =
+        '<tr class="border-b border-border bg-ink text-xs uppercase tracking-wide text-white">' +
+        '<th class="px-3 py-2 text-left">Growth ↓ / WACC →</th>' +
+        rSteps.map(function (rv, idx) {
+          return '<th class="px-3 py-2 text-right">' + (rv * 100).toFixed(1) + '%' + (idx === 2 ? ' ★' : '') + '</th>';
+        }).join('') +
+        '</tr>';
+
+      document.getElementById('dcf-matrix-body').innerHTML = gSteps.map(function (gv, rIdx) {
+        return (
+          '<tr>' +
+          '<td class="px-3 py-2 font-sans font-semibold text-ink">' + (gv * 100).toFixed(1) + '%' + (rIdx === 2 ? ' ★' : '') + '</td>' +
+          rSteps.map(function (rv, cIdx) {
+            var v = dcfValue(cf0, gv, rv, gTerm, yrs);
+            var under = v >= price;
+            var center = rIdx === 2 && cIdx === 2;
+            var cls = center
+              ? 'bg-accent text-white font-bold'
+              : under
+                ? 'bg-accent-soft/45 text-accent-dark font-semibold'
+                : 'text-ink-muted';
+            return '<td class="px-3 py-2 text-right ' + cls + '">' + fmtCad(v) + '</td>';
+          }).join('') +
+          '</tr>'
+        );
+      }).join('');
+    }
+
+    document.querySelectorAll('.dcf-preset-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        selectPreset(btn.getAttribute('data-dcf-preset'));
+      });
+    });
+
+    if (useEpsBtn) {
+      useEpsBtn.addEventListener('click', function () {
+        if (activePreset && activePreset.eps) {
+          cfEl.value = activePreset.eps.toFixed(2);
+          render();
+        }
+      });
+    }
+    if (useFcfBtn) {
+      useFcfBtn.addEventListener('click', function () {
+        if (activePreset && activePreset.fcf) {
+          cfEl.value = activePreset.fcf.toFixed(2);
+          render();
+        }
+      });
+    }
+
+    [priceEl, cfEl, discEl, termEl, growthEl, yearsEl, multEl].forEach(function (el) {
+      el.addEventListener('input', render);
+      el.addEventListener('change', render);
+    });
+
+    render();
+  })();
+</script>

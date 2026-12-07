@@ -1,0 +1,566 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import { breadcrumbLd, webAppLd } from '../../lib/seo';
+
+const pagePath = '/tools/tfsa-vs-rrsp-vs-fhsa-calculator/';
+const title = 'TFSA vs. RRSP vs. FHSA Stock & Dividend Calculator';
+const description =
+  'Compare TFSA, RRSP, FHSA, and taxable stock & dividend growth in Canada — factoring the 15% US dividend withholding tax, Canada–US tax treaty, and tax refund reinvestment.';
+
+const faqs = [
+  {
+    q: 'How does the 15% US dividend withholding tax work in a TFSA vs. RRSP vs. FHSA?',
+    a: 'Under Article XXI of the Canada–US Tax Treaty, US-listed stocks and US-listed ETFs (such as VOO, SCHD, or AAPL) held directly in an RRSP are exempt from the 15% US dividend withholding tax. Neither a TFSA nor an FHSA qualifies for this treaty exemption, so US-listed stocks held in a TFSA or FHSA lose 15% of every US dividend permanently.',
+  },
+  {
+    q: 'What if I buy a Canadian-listed ETF that holds US stocks (like VFV or XEQT) inside my RRSP?',
+    a: 'When a Canadian-domiciled ETF holds US equities (or a US ETF wrapper), the IRS deducts 15% Level-1 withholding tax before dividends reach the Canadian fund — and that tax cannot be recovered inside an RRSP, TFSA, or FHSA. Only holding US-listed securities directly inside an RRSP avoids the 15% drag.',
+  },
+  {
+    q: 'Why does the FHSA often beat both the TFSA and RRSP for first-time home buyers?',
+    a: 'The FHSA combines both tax benefits: contributions are tax-deductible like an RRSP (generating an immediate refund you can reinvest), and qualifying withdrawals for a first home are 100% tax-free like a TFSA. Even if you never buy a home, you can transfer the FHSA balance tax-deferred into your RRSP without using RRSP room.',
+  },
+  {
+    q: 'When does a TFSA beat an RRSP for Canadian stocks?',
+    a: 'If you reinvest your RRSP tax refund, an RRSP outperforms a TFSA when your marginal tax rate at withdrawal is lower than when you contributed, and ties when rates are identical (assuming no US withholding tax difference). A TFSA generally wins when you expect a higher tax rate in retirement, want penalty-free withdrawal flexibility, or do not reinvest the RRSP refund.',
+  },
+];
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<Layout title={title} description={description} canonicalPath={pagePath}>
+  <JsonLd
+    slot="head"
+    data={[
+      webAppLd({
+        name: title,
+        description,
+        url: pagePath,
+        featureList: [
+          '4-way after-tax wealth comparison: TFSA vs. RRSP vs. FHSA vs. Non-Registered',
+          'Models 15% US dividend withholding tax and RRSP Canada–US treaty exemption',
+          'Supports Canadian stocks, US-listed stocks/ETFs, and Canadian-wrapped US ETFs',
+          'Models RRSP/FHSA tax refund reinvestment and qualifying vs. RRSP-transfer FHSA exits',
+          'Interactive multi-line SVG compounding chart and milestone breakdown',
+        ],
+      }),
+      breadcrumbLd([
+        { name: 'Home', url: '/' },
+        { name: 'Tools', url: '/tools/' },
+        { name: 'TFSA vs. RRSP vs. FHSA Calculator', url: pagePath },
+      ]),
+      faqJsonLd,
+    ]}
+  />
+
+  <div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+    <nav class="text-sm text-ink-muted" aria-label="Breadcrumb">
+      <a href="/" class="no-underline hover:text-accent-dark">Home</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <a href="/tools/" class="no-underline hover:text-accent-dark">Tools</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <span>TFSA vs. RRSP vs. FHSA Calculator</span>
+    </nav>
+
+    <p class="mt-4 text-xs font-semibold uppercase tracking-wider text-accent-dark">Canadian Account Location &amp; 15% US Withholding Tax</p>
+    <h1 class="mt-2 font-display text-3xl font-bold leading-tight sm:text-4xl">
+      TFSA vs. RRSP vs. FHSA Stock &amp; Dividend Growth Calculator
+    </h1>
+    <p class="mt-3 max-w-3xl text-base leading-7 text-ink-muted">
+      Compare long-term after-tax wealth across Canada’s three registered accounts and a taxable account — including the exact dollar drag from the
+      <strong>15% US dividend withholding tax</strong>, tax-refund reinvestment, and withdrawal tax rates.
+    </p>
+
+    <ShareBar title="TFSA vs. RRSP vs. FHSA Calculator (with 15% US Withholding Tax)" path={pagePath} />
+
+    <section class="mt-8 grid gap-6 lg:grid-cols-12" aria-label="Account comparison calculator">
+      <!-- Inputs -->
+      <div class="rounded-2xl border border-border bg-surface p-6 shadow-sm lg:col-span-5">
+        <div class="flex items-center justify-between">
+          <h2 class="font-display text-xl font-semibold">Portfolio &amp; Tax Inputs</h2>
+          <button
+            type="button"
+            id="acct-reset"
+            class="cursor-pointer rounded-md border border-border px-2.5 py-1 text-xs font-medium text-ink-muted hover:bg-surface-soft hover:text-ink"
+          >
+            Reset
+          </button>
+        </div>
+
+        <div class="mt-4 space-y-4">
+          <div>
+            <label for="acct-holding" class="block text-sm font-semibold text-ink">Investment Holding Type</label>
+            <select
+              id="acct-holding"
+              class="mt-1.5 w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm text-ink focus:border-accent focus:outline-none"
+            >
+              <option value="us-direct" selected>US-Listed Stock / ETF (e.g. VOO, SCHD, AAPL) — 0% WHT in RRSP</option>
+              <option value="ca-stock">Canadian Eligible Dividend Stock (e.g. RY, ENB, FTS) — 0% WHT</option>
+              <option value="ca-wrapped-us">Canadian-Listed ETF of US Stocks (e.g. VFV, XEQT) — 15% WHT in all reg.</option>
+            </select>
+            <p id="acct-wht-note" class="mt-1.5 text-xs leading-5 text-ink-muted"></p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="acct-initial" class="block text-xs font-semibold text-ink">Initial Contribution (C$)</label>
+              <input id="acct-initial" type="number" min="0" max="500000" step="1000" value="8000" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+            <div>
+              <label for="acct-annual" class="block text-xs font-semibold text-ink">Annual Contribution (C$)</label>
+              <input id="acct-annual" type="number" min="0" max="100000" step="500" value="7000" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between text-xs font-semibold text-ink">
+              <label for="acct-years">Time Horizon</label>
+              <span id="acct-years-label" class="font-mono text-accent-dark">20 years</span>
+            </div>
+            <input id="acct-years" type="range" min="3" max="35" step="1" value="20" class="mt-1.5 w-full accent-accent" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="acct-growth" class="block text-xs font-semibold text-ink">Price Growth (%/yr)</label>
+              <input id="acct-growth" type="number" min="0" max="20" step="0.25" value="5.5" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+            <div>
+              <label for="acct-yield" class="block text-xs font-semibold text-ink">Dividend Yield (%/yr)</label>
+              <input id="acct-yield" type="number" min="0" max="15" step="0.1" value="3.0" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="acct-tax-now" class="block text-xs font-semibold text-ink">Current Marginal Tax (%)</label>
+              <input id="acct-tax-now" type="number" min="0" max="55" step="1" value="38" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+            <div>
+              <label for="acct-tax-ret" class="block text-xs font-semibold text-ink">Withdrawal Tax Rate (%)</label>
+              <input id="acct-tax-ret" type="number" min="0" max="55" step="1" value="28" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 font-mono text-sm" />
+            </div>
+          </div>
+
+          <div>
+            <label for="acct-refund" class="block text-xs font-semibold text-ink">RRSP / FHSA Tax Refund Handling</label>
+            <select id="acct-refund" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm">
+              <option value="reinvest" selected>Reinvest tax refund (apples-to-apples pre-tax budget)</option>
+              <option value="spend">Do not reinvest tax refund (equal out-of-pocket cash)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="acct-fhsa-mode" class="block text-xs font-semibold text-ink">FHSA Exit Assumption (max $40k lifetime cap)</label>
+            <select id="acct-fhsa-mode" class="mt-1 w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm">
+              <option value="home" selected>Qualifying First-Home Purchase (0% withdrawal tax)</option>
+              <option value="rrsp">Transfer to RRSP at Year 15 (taxed at withdrawal rate)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Outputs -->
+      <div class="space-y-5 lg:col-span-7">
+        <div id="acct-winner-banner" class="rounded-2xl border border-accent/40 bg-accent-soft/35 p-5">
+          <p class="text-xs font-semibold uppercase tracking-wider text-accent-dark">Best Account for Your Inputs</p>
+          <p id="acct-winner-title" class="mt-1 font-display text-2xl font-bold text-ink">—</p>
+          <p id="acct-winner-body" class="mt-1.5 text-sm leading-6 text-ink-muted">—</p>
+        </div>
+
+        <div id="acct-cards" class="grid gap-3 sm:grid-cols-2"></div>
+
+        <!-- SVG Trajectory Chart -->
+        <div class="rounded-2xl border border-border bg-surface p-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="font-display text-lg font-semibold">After-Tax Wealth Trajectory</h2>
+            <div class="flex flex-wrap gap-3 text-[11px] font-semibold">
+              <span class="inline-flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-full bg-[#0d9488]"></span>FHSA</span>
+              <span class="inline-flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-full bg-[#0284c7]"></span>RRSP</span>
+              <span class="inline-flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-full bg-[#7c3aed]"></span>TFSA</span>
+              <span class="inline-flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-full bg-[#64748b]"></span>Taxable</span>
+            </div>
+          </div>
+          <div id="acct-chart" class="mt-3"></div>
+          <p class="mt-2 text-[11px] text-ink-muted">
+            Note: FHSA contributions are capped at the CRA lifetime limit of C$40,000 (C$8,000/yr); any surplus annual contribution above the FHSA cap is modeled as overflowing into a TFSA so all accounts reflect the same total savings budget.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Milestone Table -->
+    <section class="mt-10 rounded-2xl border border-border bg-surface p-6 shadow-sm" aria-labelledby="acct-table-heading">
+      <h2 id="acct-table-heading" class="font-display text-2xl font-semibold">After-Tax Wealth Milestones &amp; US Withholding Drag</h2>
+      <div class="mt-4 overflow-x-auto">
+        <table class="min-w-full border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-border bg-ink text-left text-xs uppercase tracking-wide text-white">
+              <th class="px-3 py-2.5">Account</th>
+              <th class="px-3 py-2.5 text-right">Pre-Tax Value</th>
+              <th class="px-3 py-2.5 text-right">Est. US WHT Drag</th>
+              <th class="px-3 py-2.5 text-right">Withdrawal / Cap-Gains Tax</th>
+              <th class="px-3 py-2.5 text-right">Net After-Tax Wealth</th>
+            </tr>
+          </thead>
+          <tbody id="acct-summary-body" class="divide-y divide-border"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Account Location Cheat Sheet -->
+    <section class="mt-10 rounded-2xl border border-border bg-surface-soft p-6" aria-labelledby="cheat-heading">
+      <h2 id="cheat-heading" class="font-display text-xl font-semibold">Canadian Dividend &amp; US Withholding Tax Quick Reference</h2>
+      <div class="mt-4 overflow-x-auto">
+        <table class="min-w-full border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="border-b border-border text-left text-ink-muted">
+              <th class="py-2 pr-4">Asset Type</th>
+              <th class="py-2 pr-4">TFSA</th>
+              <th class="py-2 pr-4">RRSP</th>
+              <th class="py-2 pr-4">FHSA</th>
+              <th class="py-2">Non-Registered</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border text-ink">
+            <tr>
+              <td class="py-2.5 pr-4 font-semibold">Canadian Eligible Stocks (RY, ENB, FTS)</td>
+              <td class="py-2.5 pr-4">0% tax</td>
+              <td class="py-2.5 pr-4">Tax-deferred; taxed on withdrawal</td>
+              <td class="py-2.5 pr-4">Deductible + 0% on home withdrawal</td>
+              <td class="py-2.5">Eligible Dividend Tax Credit (T5)</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 pr-4 font-semibold">US-Listed Stocks/ETFs (VOO, SCHD, AAPL)</td>
+              <td class="py-2.5 pr-4 text-amber-800 font-medium">15% US WHT (lost)</td>
+              <td class="py-2.5 pr-4 text-accent-dark font-semibold">0% US WHT (Treaty exempt)</td>
+              <td class="py-2.5 pr-4 text-amber-800 font-medium">15% US WHT (lost)</td>
+              <td class="py-2.5">15% WHT (recoverable via FTC)</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 pr-4 font-semibold">Canadian ETF of US Stocks (VFV, XEQT)</td>
+              <td class="py-2.5 pr-4 text-amber-800">15% L1 US WHT (lost)</td>
+              <td class="py-2.5 pr-4 text-amber-800">15% L1 US WHT (lost)</td>
+              <td class="py-2.5 pr-4 text-amber-800">15% L1 US WHT (lost)</td>
+              <td class="py-2.5">15% WHT (recoverable if direct)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4 text-xs text-ink-muted">
+        Deep-dive guides: <a href="/investing/accounts/canada-us-tax-treaty-diy-stock-holders/">Canada–US Tax Treaty for DIY Stock Holders</a> ·{' '}
+        <a href="/investing/accounts/fhsa-for-stock-investors-horizon-matching/">FHSA Horizon Matching</a> ·{' '}
+        <a href="/investing/accounts/account-location-canadian-dividend-stocks/">Account Location for Canadian Dividend Stocks</a>.
+      </p>
+    </section>
+
+    <section class="mt-12" aria-labelledby="acct-faq-heading">
+      <h2 id="acct-faq-heading" class="font-display text-2xl font-semibold">Frequently Asked Questions</h2>
+      <div class="mt-4 space-y-4">
+        {faqs.map((f) => (
+          <details class="rounded-xl border border-border bg-surface p-4" open>
+            <summary class="cursor-pointer font-semibold text-ink">{f.q}</summary>
+            <p class="mt-2 text-sm leading-6 text-ink-muted">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <NewsletterSignup
+      variant="inline"
+      source="tool-tfsa-rrsp-fhsa"
+      heading="Smarter Canadian DIY investing — free every weekday"
+      subheading="TSX close recaps, Big Six earnings, and practical Canadian tax & valuation guides."
+    />
+
+    <p class="mt-8 text-xs leading-5 text-ink-muted">
+      Educational illustration only — not tax or investment advice. Assumes steady annual compounding, 50% capital gains inclusion in non-registered accounts, and constant tax rates over the horizon. Check CRA contribution limits and rules before contributing.
+    </p>
+  </div>
+</Layout>
+
+<script is:inline>
+  (function () {
+    var holdingEl = document.getElementById('acct-holding');
+    var initialEl = document.getElementById('acct-initial');
+    var annualEl = document.getElementById('acct-annual');
+    var yearsEl = document.getElementById('acct-years');
+    var yearsLabel = document.getElementById('acct-years-label');
+    var growthEl = document.getElementById('acct-growth');
+    var yieldEl = document.getElementById('acct-yield');
+    var taxNowEl = document.getElementById('acct-tax-now');
+    var taxRetEl = document.getElementById('acct-tax-ret');
+    var refundEl = document.getElementById('acct-refund');
+    var fhsaModeEl = document.getElementById('acct-fhsa-mode');
+    var resetBtn = document.getElementById('acct-reset');
+
+    if (!holdingEl || !yearsEl) return;
+
+    var WHT_NOTES = {
+      'us-direct': 'US-listed stock/ETF: 0% US dividend withholding tax inside RRSP (Treaty Article XXI), 15% unrecoverable US WHT inside TFSA and FHSA.',
+      'ca-stock': 'Canadian eligible dividend stock: 0% US withholding tax across all accounts; eligible dividend tax credit reduces non-registered dividend drag.',
+      'ca-wrapped-us': 'Canadian-wrapped US ETF (e.g. VFV, XEQT): 15% Level-1 US withholding tax applies inside TFSA, RRSP, and FHSA alike.',
+    };
+
+    function fmtCad(n) {
+      return 'C$' + Math.round(n).toLocaleString('en-CA');
+    }
+
+    function simulate() {
+      var holding = holdingEl.value;
+      var initial = Math.max(0, Number(initialEl.value) || 0);
+      var annual = Math.max(0, Number(annualEl.value) || 0);
+      var years = Math.max(1, Math.min(40, Number(yearsEl.value) || 20));
+      var g = (Number(growthEl.value) || 0) / 100;
+      var yld = (Number(yieldEl.value) || 0) / 100;
+      var tNow = Math.max(0, Math.min(0.55, (Number(taxNowEl.value) || 0) / 100));
+      var tRet = Math.max(0, Math.min(0.55, (Number(taxRetEl.value) || 0) / 100));
+      var reinvestRefund = refundEl.value === 'reinvest';
+      var fhsaHome = fhsaModeEl.value === 'home';
+
+      yearsLabel.textContent = years + ' years';
+      document.getElementById('acct-wht-note').textContent = WHT_NOTES[holding] || '';
+
+      // Withholding tax rates on dividends per account
+      var whtTfsa = holding === 'ca-stock' ? 0 : 0.15;
+      var whtRrsp = holding === 'ca-wrapped-us' ? 0.15 : 0;
+      var whtFhsa = holding === 'ca-stock' ? 0 : 0.15;
+
+      // Effective annual dividend tax rate in Non-Registered account
+      // Canadian eligible dividends have roughly ~45% lower tax rate than marginal ordinary rate (after 38% gross-up & DTC).
+      var nonRegDivTax = holding === 'ca-stock' ? Math.max(0, tNow * 0.55 - 0.04) : tNow;
+
+      // Pre-tax gross-up multiplier when RRSP/FHSA tax refund is reinvested
+      var grossUp = reinvestRefund && tNow < 0.99 ? 1 / (1 - tNow) : 1;
+
+      // Track balances year by year
+      var tfsa = initial;
+      var rrsp = initial * grossUp;
+      // FHSA respects $40,000 lifetime contribution cap; overflow goes into TFSA companion sleeve
+      var fhsaContributed = Math.min(40000, initial * grossUp);
+      var fhsa = fhsaContributed;
+      var fhsaOverflow = Math.max(0, initial - fhsaContributed / grossUp);
+      var nonReg = initial;
+      var nonRegAcb = initial;
+
+      var whtLossTfsa = 0;
+      var whtLossRrsp = 0;
+      var whtLossFhsa = 0;
+
+      // Also track no-WHT benchmark to measure exact compounded WHT drag
+      var tfsaNoWht = initial;
+      var rrspNoWht = initial * grossUp;
+      var fhsaNoWht = fhsaContributed;
+      var fhsaOverflowNoWht = fhsaOverflow;
+
+      var series = { tfsa: [tfsa], rrsp: [rrsp * (1 - tRet)], fhsa: [fhsa * (fhsaHome ? 1 : (1 - tRet)) + fhsaOverflow], nonReg: [nonReg] };
+
+      for (var yr = 1; yr <= years; yr++) {
+        // Growth + reinvested net dividends
+        var tfsaNetYield = yld * (1 - whtTfsa);
+        var rrspNetYield = yld * (1 - whtRrsp);
+        var fhsaNetYield = yld * (1 - whtFhsa);
+        var nonRegNetYield = yld * (1 - nonRegDivTax);
+
+        tfsa = tfsa * (1 + g + tfsaNetYield) + annual;
+        tfsaNoWht = tfsaNoWht * (1 + g + yld) + annual;
+
+        rrsp = rrsp * (1 + g + rrspNetYield) + annual * grossUp;
+        rrspNoWht = rrspNoWht * (1 + g + yld) + annual * grossUp;
+
+        // FHSA cap ($8k/yr max, $40k lifetime)
+        var roomLeft = Math.max(0, 40000 - fhsaContributed);
+        var desiredPreTax = annual * grossUp;
+        var intoFhsa = Math.min(8000, roomLeft, desiredPreTax);
+        fhsaContributed += intoFhsa;
+        var afterTaxUsed = intoFhsa / grossUp;
+        var surplusAfterTax = Math.max(0, annual - afterTaxUsed);
+
+        fhsa = fhsa * (1 + g + fhsaNetYield) + intoFhsa;
+        fhsaNoWht = fhsaNoWht * (1 + g + yld) + intoFhsa;
+        fhsaOverflow = fhsaOverflow * (1 + g + tfsaNetYield) + surplusAfterTax;
+        fhsaOverflowNoWht = fhsaOverflowNoWht * (1 + g + yld) + surplusAfterTax;
+
+        var nonRegDivNet = nonReg * nonRegNetYield;
+        nonReg = nonReg * (1 + g) + nonRegDivNet + annual;
+        nonRegAcb += nonRegDivNet + annual;
+
+        // After-tax liquidation value at end of year yr
+        var rrspAfterTax = rrsp * (1 - tRet);
+        var fhsaAfterTax = fhsa * (fhsaHome ? 1 : (1 - tRet)) + fhsaOverflow;
+        var unrealGain = Math.max(0, nonReg - nonRegAcb);
+        var nonRegAfterTax = nonReg - unrealGain * 0.5 * tRet;
+
+        series.tfsa.push(tfsa);
+        series.rrsp.push(rrspAfterTax);
+        series.fhsa.push(fhsaAfterTax);
+        series.nonReg.push(nonRegAfterTax);
+      }
+
+      whtLossTfsa = Math.max(0, tfsaNoWht - tfsa);
+      whtLossRrsp = Math.max(0, (rrspNoWht - rrsp) * (1 - tRet));
+      whtLossFhsa = Math.max(0, (fhsaNoWht - fhsa) * (fhsaHome ? 1 : (1 - tRet)) + (fhsaOverflowNoWht - fhsaOverflow));
+
+      var finalUnrealGain = Math.max(0, nonReg - nonRegAcb);
+      var nonRegExitTax = finalUnrealGain * 0.5 * tRet;
+      var rrspExitTax = rrsp * tRet;
+      var fhsaExitTax = fhsaHome ? 0 : fhsa * tRet;
+
+      var accounts = [
+        {
+          key: 'fhsa',
+          name: 'FHSA' + (fhsaOverflow > 1 ? ' + TFSA overflow' : ''),
+          color: '#0d9488',
+          preTax: fhsa + fhsaOverflow,
+          whtDrag: whtLossFhsa,
+          exitTax: fhsaExitTax,
+          net: series.fhsa[years],
+          note: fhsaHome ? 'Tax deduction + 0% home withdrawal' : 'Deductible; transferred to RRSP',
+        },
+        {
+          key: 'rrsp',
+          name: 'RRSP',
+          color: '#0284c7',
+          preTax: rrsp,
+          whtDrag: whtLossRrsp,
+          exitTax: rrspExitTax,
+          net: series.rrsp[years],
+          note: holding === 'us-direct' ? '0% US WHT (Treaty exempt)' : 'Tax-deferred; taxed at ' + Math.round(tRet * 100) + '%',
+        },
+        {
+          key: 'tfsa',
+          name: 'TFSA',
+          color: '#7c3aed',
+          preTax: tfsa,
+          whtDrag: whtLossTfsa,
+          exitTax: 0,
+          net: series.tfsa[years],
+          note: holding === 'ca-stock' ? '100% tax-free growth & exit' : '0% Canadian tax; 15% US WHT drag',
+        },
+        {
+          key: 'nonReg',
+          name: 'Non-Registered (Taxable)',
+          color: '#64748b',
+          preTax: nonReg,
+          whtDrag: 0,
+          exitTax: nonRegExitTax,
+          net: series.nonReg[years],
+          note: holding === 'ca-stock' ? 'Eligible DTC + 50% cap gains' : 'Foreign dividends taxed + 50% cap gains',
+        },
+      ];
+
+      var sorted = accounts.slice().sort(function (a, b) { return b.net - a.net; });
+      var winner = sorted[0];
+      var runnerUp = sorted[1];
+      var lead = winner.net - runnerUp.net;
+
+      document.getElementById('acct-winner-title').textContent = winner.name + ' wins at ' + fmtCad(winner.net);
+      var why = 'Outperforms ' + runnerUp.name + ' by ' + fmtCad(lead) + ' after tax over ' + years + ' years.';
+      if (holding === 'us-direct' && whtLossTfsa > 100) {
+        why += ' The 15% US dividend withholding tax alone costs the TFSA ' + fmtCad(whtLossTfsa) + ' in compounded wealth compared to an exempt RRSP.';
+      }
+      document.getElementById('acct-winner-body').textContent = why;
+
+      document.getElementById('acct-cards').innerHTML = accounts.map(function (a) {
+        var isWin = a.key === winner.key;
+        return (
+          '<div class="rounded-xl border p-4 ' + (isWin ? 'border-accent bg-accent-soft/25' : 'border-border bg-surface') + '">' +
+          '<div class="flex items-center justify-between gap-2">' +
+          '<span class="text-xs font-bold uppercase tracking-wide" style="color:' + a.color + '">' + a.name + '</span>' +
+          (isWin ? '<span class="rounded-full bg-accent px-2 py-0.5 text-[10px] font-bold uppercase text-white">Winner</span>' : '') +
+          '</div>' +
+          '<p class="mt-1 font-mono text-2xl font-bold text-ink">' + fmtCad(a.net) + '</p>' +
+          '<p class="mt-1 text-xs text-ink-muted">' + a.note + '</p>' +
+          (a.whtDrag > 10 ? '<p class="mt-1 text-[11px] font-medium text-amber-800">US WHT drag: −' + fmtCad(a.whtDrag) + '</p>' : '') +
+          '</div>'
+        );
+      }).join('');
+
+      document.getElementById('acct-summary-body').innerHTML = sorted.map(function (a, idx) {
+        return (
+          '<tr class="' + (idx === 0 ? 'bg-accent-soft/30 font-semibold' : '') + '">' +
+          '<td class="px-3 py-2.5 text-ink">' + a.name + '</td>' +
+          '<td class="px-3 py-2.5 text-right font-mono">' + fmtCad(a.preTax) + '</td>' +
+          '<td class="px-3 py-2.5 text-right font-mono text-amber-800">' + (a.whtDrag > 1 ? '−' + fmtCad(a.whtDrag) : 'C$0') + '</td>' +
+          '<td class="px-3 py-2.5 text-right font-mono text-ink-muted">' + (a.exitTax > 1 ? '−' + fmtCad(a.exitTax) : 'C$0') + '</td>' +
+          '<td class="px-3 py-2.5 text-right font-mono font-bold text-ink">' + fmtCad(a.net) + '</td>' +
+          '</tr>'
+        );
+      }).join('');
+
+      // SVG Multi-line chart
+      var W = 560, H = 220, padL = 62, padR = 16, padT = 16, padB = 30;
+      var maxY = Math.max(series.fhsa[years], series.rrsp[years], series.tfsa[years], series.nonReg[years], 1000);
+      var plotW = W - padL - padR;
+      var plotH = H - padT - padB;
+
+      function sx(yr) { return padL + (yr / years) * plotW; }
+      function sy(val) { return padT + plotH - (val / maxY) * plotH; }
+
+      function pathFor(arr) {
+        return arr.map(function (v, i) {
+          return (i === 0 ? 'M' : 'L') + sx(i).toFixed(1) + ',' + sy(v).toFixed(1);
+        }).join(' ');
+      }
+
+      var grid = '';
+      for (var step = 0; step <= 4; step++) {
+        var gv = (maxY * step) / 4;
+        var gy = sy(gv);
+        var lbl = gv >= 1000000 ? '$' + (gv / 1000000).toFixed(1) + 'M' : '$' + Math.round(gv / 1000) + 'k';
+        grid += '<line x1="' + padL + '" y1="' + gy.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + gy.toFixed(1) + '" stroke="#e2e8f0" />';
+        grid += '<text x="' + (padL - 8) + '" y="' + (gy + 4).toFixed(1) + '" font-size="10" fill="#475569" text-anchor="end" font-family="ui-monospace, monospace">' + lbl + '</text>';
+      }
+
+      var xTicks = [0, Math.round(years / 2), years];
+      xTicks.forEach(function (t) {
+        grid += '<text x="' + sx(t).toFixed(1) + '" y="' + (H - 8) + '" font-size="10.5" fill="#475569" text-anchor="middle" font-family="system-ui, sans-serif">Yr ' + t + '</text>';
+      });
+
+      var linesSvg =
+        '<path d="' + pathFor(series.nonReg) + '" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3" />' +
+        '<path d="' + pathFor(series.tfsa) + '" fill="none" stroke="#7c3aed" stroke-width="2.5" />' +
+        '<path d="' + pathFor(series.rrsp) + '" fill="none" stroke="#0284c7" stroke-width="2.5" />' +
+        '<path d="' + pathFor(series.fhsa) + '" fill="none" stroke="#0d9488" stroke-width="3" />';
+
+      document.getElementById('acct-chart').innerHTML =
+        '<svg viewBox="0 0 ' + W + ' ' + H + '" class="w-full h-auto" role="img" aria-label="After-tax wealth growth comparison across TFSA, RRSP, FHSA, and taxable accounts">' +
+        grid + linesSvg + '</svg>';
+    }
+
+    [holdingEl, initialEl, annualEl, yearsEl, growthEl, yieldEl, taxNowEl, taxRetEl, refundEl, fhsaModeEl].forEach(function (el) {
+      el.addEventListener('input', simulate);
+      el.addEventListener('change', simulate);
+    });
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        holdingEl.value = 'us-direct';
+        initialEl.value = '8000';
+        annualEl.value = '7000';
+        yearsEl.value = '20';
+        growthEl.value = '5.5';
+        yieldEl.value = '3.0';
+        taxNowEl.value = '38';
+        taxRetEl.value = '28';
+        refundEl.value = 'reinvest';
+        fhsaModeEl.value = 'home';
+        simulate();
+      });
+    }
+
+    simulate();
+  })();
+</script>

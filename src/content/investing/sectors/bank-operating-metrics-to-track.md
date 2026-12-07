@@ -4,6 +4,7 @@ description: "The bank metrics that matter each quarter: net interest margin, ef
 category: "sectors"
 role: "Spoke"
 pubDate: 2026-10-31
+updatedDate: 2026-12-07
 image: "/images/investing/bank-operating-metrics-to-track.jpg"
 imageAlt: "A TD Canada Trust ATM vestibule glowing green between brick pillars at street level in Toronto"
 imageCredit: "TD Canada Trust ATM, Toronto, November 2021. Photo by PiggyBank Canada, CC BY 2.0, via Wikimedia Commons. Cropped and resized."
@@ -88,19 +89,34 @@ Regulatory minimums and buffers are set by OSFI and can change; check the bank's
 4. Read the credit section of the MD&A for performing vs impaired provisions.
 5. Update your [stock brief](/investing/analyze/stock-brief-template-bull-bear-watch/) and compare with peers ([peer comparison](/investing/analyze/compare-two-tsx-peers/)).
 
+## Real Big Six examples: Q4 FY2026 PCL, CET1, ROE & dividend actions
+
+Here is how those exact metrics showed up across Canada's Big Six during December 2–4, 2026 Q4 earnings week (from StockSummarizer's published Q4 bank coverage and our November 30, 2026 TSX screener):
+
+| Bank (Ticker) | Q4 FY2026 PCL | Q4 Adj. ROE | CET1 Ratio | Q4 Dividend Action | Screener P/B |
+|:--|:--|:--|:--|:--|--:|
+| [National Bank (NA)](/stocks/tsx/na/) | C$240M | 16.1% | 13.2% | Raised +8% to C$1.43 | 2.46× |
+| [CIBC (CM)](/stocks/tsx/cm/) | C$625M | 15.9% | 13.2% | Raised +19% to C$1.27 | 2.29× |
+| [Scotiabank (BNS)](/stocks/tsx/bns/) | C$991M | 13.4% | 12.7% | Held flat at C$1.14 | 1.86× |
+| [BMO (BMO)](/stocks/tsx/bmo/) | C$718M | 13.2% | 13.0% | Raised +3.5% to C$1.77 | 2.01× |
+
+Notice the link straight through the table: higher-ROE, higher-CET1 lenders (**NA** at 16.1% ROE and **CM** at 15.9% ROE) delivered stronger dividend increases and commanded higher price-to-book multiples than **BNS** (13.4% ROE, 12.7% CET1, flat dividend).
+
 ## Linking metrics to valuation
 
 ROE and capital drive bank valuation. A bank sustaining a higher ROE with a solid CET1 cushion generally earns a higher price-to-book — the method is in [valuation for banks: P/B, ROE](/investing/valuation/valuing-canadian-banks-pb-roe/).
 
-## Related reading
+## Related reading & interactive tools
 
-- Living data: [Canadian banks sector deep dive](/sectors/banks/)
+- Live data: [Canadian banks sector deep dive](/sectors/banks/) · [Big Six peer tables](/peer-tables/banks/) · [TSX Earnings Scoreboard](/earnings/tsx-this-week/)
+- Interactive tool: [Canadian Bank DRIP & Dividend Income Calculator](/tools/canadian-bank-drip-calculator/)
+- Free PDF: [The Canadian Bank & Dividend Earnings Checklist](/ebooks/#bank-checklist)
 - [How to read quarterly earnings for TSX companies](/investing/analyze/how-to-read-quarterly-earnings-tsx/)
 - [Payout ratio explained](/investing/dividends/payout-ratio-explained-canadian-companies/)
 
 ## Go deeper
 
-A printable bank-metrics tracker is planned for the **Stock Research Playbook** ebook. Everything you need to run the check is above.
+Download our free 2-page printable [Canadian Bank & Dividend Earnings Checklist PDF](/ebooks/#bank-checklist) or model Big Six dividend compounding in our [Canadian Bank DRIP Calculator](/tools/canadian-bank-drip-calculator/).
 
 ## Media credits
 

@@ -4,6 +4,7 @@ import { INVESTING_CATEGORIES, splitInvestingId } from '../lib/investing-categor
 import { getAllTsxStocks } from '../lib/tsx-stocks';
 import { getAllComparisons } from '../lib/comparisons';
 import { getAllScreens } from '../lib/screens';
+import { TOOL_CATALOG } from '../lib/ca-tax-2026';
 import { truncateAtWord } from '../lib/seo';
 
 export interface SearchItem {
@@ -19,11 +20,12 @@ export interface SearchItem {
 const iso = (d: Date) => d.toISOString().slice(0, 10);
 
 export const GET: APIRoute = async () => {
-  const [briefs, sectors, wraps, investing, tsxStocks, comparisons, screens] = await Promise.all([
+  const [briefs, sectors, wraps, investing, earningsEntries, tsxStocks, comparisons, screens] = await Promise.all([
     getCollection('briefs', ({ data }) => !data.draft),
     getCollection('sectors', ({ data }) => !data.draft),
     getCollection('marketWrap', ({ data }) => !data.draft),
     getCollection('investing', ({ data }) => !data.draft),
+    getCollection('earnings', ({ data }) => !data.draft),
     getAllTsxStocks(),
     getAllComparisons(),
     getAllScreens(),
@@ -32,6 +34,41 @@ export const GET: APIRoute = async () => {
   const catNames = Object.fromEntries(INVESTING_CATEGORIES.map((c) => [c.slug, c.name]));
 
   const items: SearchItem[] = [
+    // Interactive Canadian investing calculators (/tools/)
+    {
+      t: 'data',
+      c: 'Interactive Calculators',
+      h: 'Canadian Investing Calculators & TSX Tools Hub',
+      d: 'Dividend Tax Credit, TFSA vs RRSP vs FHSA, Big Six Bank DRIP, and Reverse DCF.',
+      u: '/tools/',
+    },
+    ...TOOL_CATALOG.map((tool) => ({
+      t: 'data' as const,
+      c: `Calculator · ${tool.badge}`,
+      h: tool.title,
+      d: truncateAtWord(tool.summary, 105),
+      u: tool.href,
+    })),
+    // TSX Earnings calendar & rapid trackers (/earnings/)
+    {
+      t: 'market-wrap',
+      c: 'TSX Earnings Calendar',
+      h: 'TSX Earnings Calendar & Scoreboard — This Week',
+      d: 'Big Six Q4 2026 actuals vs. estimates, dividend actions, and Bank of Canada catalysts.',
+      u: '/earnings/tsx-this-week/',
+      dt: '2026-12-07',
+    },
+    ...earningsEntries
+      .sort((a, b) => b.data.reportDate.valueOf() - a.data.reportDate.valueOf())
+      .map((e) => ({
+        t: 'stock' as const,
+        k: e.data.ticker.toUpperCase(),
+        c: `${e.data.company} · ${e.data.quarter} Earnings (${e.data.verdict})`,
+        h: e.data.discoverHeadline ?? e.data.title,
+        d: truncateAtWord(e.data.description, 100),
+        u: `/earnings/${e.id}/`,
+        dt: iso(e.data.updatedDate ?? e.data.reportDate),
+      })),
     // Canonical TSX ticker hubs (prioritized first for ticker searches)
     ...tsxStocks.map((s) => ({
       t: 'stock' as const,

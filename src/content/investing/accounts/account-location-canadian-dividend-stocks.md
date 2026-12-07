@@ -4,6 +4,7 @@ description: "Where Canadian dividend stocks belong across a TFSA, RRSP and taxa
 category: "accounts"
 role: "Spoke"
 pubDate: 2026-11-02
+updatedDate: 2026-12-07
 image: "/images/investing/account-location-canadian-dividend-stocks.jpg"
 imageAlt: "Three Canada Post community mailboxes with numbered compartments standing on a concrete pad beside a lawn"
 imageCredit: "Canada Post community mailboxes at the Newcastle Library, Ontario, October 2025. Photo by Dillan Payne, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -76,12 +77,15 @@ The RRSP isn't "wrong" for Canadian dividends — it simply wastes the dividend 
 | Ignoring the grossed-up income | Can affect benefits and clawbacks | Model net income, not just cash dividends |
 | Choosing stocks by tax efficiency | Tax is a tie-breaker, not a thesis | Start from the investment case; see [why yield alone is a terrible screen](/investing/dividends/why-yield-alone-is-a-terrible-screen/) |
 
-## Go deeper
+## Go deeper & run your own numbers
 
-A household "income type by account" sheet is planned for the **Dividend Safety** ebook. If you're opening a taxable account alongside a TFSA or RRSP, see [how to compare Canadian discount brokers](/investing/brokers-tools/compare-canadian-discount-brokers/).
+Plug your province, salary, and TSX eligible dividends into our free [Canadian Eligible Dividend Tax Credit Calculator](/tools/canadian-dividend-tax-calculator/) to see your exact 2026 net tax, equivalent GIC yield, and OAS gross-up threshold — or compare registered wrappers in our [TFSA vs. RRSP vs. FHSA Calculator](/tools/tfsa-vs-rrsp-vs-fhsa-calculator/). If you're opening a taxable account alongside a TFSA or RRSP, see [how to compare Canadian discount brokers](/investing/brokers-tools/compare-canadian-discount-brokers/).
 
-## Related reading
+## Related reading & tools
 
+- Interactive tool: [Canadian Eligible Dividend Tax Credit Calculator (2026)](/tools/canadian-dividend-tax-calculator/)
+- Interactive tool: [TFSA vs. RRSP vs. FHSA Stock & Dividend Growth Calculator](/tools/tfsa-vs-rrsp-vs-fhsa-calculator/)
+- Weekly list: [Highest-Dividend TSX Stocks Screen](/screens/highest-dividend-tsx-stocks/)
 - [Core-satellite portfolio design for Canadian accounts](/investing/accounts/core-satellite-canadian-accounts/)
 - [Withholding tax on US dividends: TFSA vs RRSP vs taxable](/investing/dividends/us-dividend-withholding-tax-tfsa-rrsp-taxable/)
 - [Account location for US dividend stocks](/investing/accounts/account-location-us-dividend-stocks/)

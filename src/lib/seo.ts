@@ -284,6 +284,39 @@ export function peerTableDatasetLd(o: {
   };
 }
 
+export function webAppLd(o: {
+  name: string;
+  description: string;
+  url: string;
+  featureList?: string[];
+}) {
+  const fullUrl = new URL(o.url, SITE).toString();
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: o.name,
+    description: formatMetaDescription(o.description),
+    url: fullUrl,
+    applicationCategory: 'FinanceApplication',
+    operatingSystem: 'Any',
+    browserRequirements: 'Requires JavaScript',
+    inLanguage: 'en-CA',
+    isAccessibleForFree: true,
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'CAD',
+    },
+    publisher: {
+      '@type': 'Organization',
+      '@id': `${SITE}/#organization`,
+      name: 'StockSummarizer',
+      url: SITE,
+    },
+    ...(o.featureList?.length ? { featureList: o.featureList } : {}),
+  };
+}
+
 export function articleLd(o: {
   url: string;
   headline: string;

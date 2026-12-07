@@ -136,22 +136,21 @@ TSX-only limits English search volume to ~5–10% of retail investor demand. Exp
 ## 5. P3 — Content Pruning, Interactive Tools & Earnings/Discover Engine
 
 ### 5.1 Audit & Prune the 373 `/investing/` Guides
-- [ ] Export 90-day Google Search Console impressions/clicks for all `/investing/` URLs (especially the 121 `Valuation & multiples` and 90 `How to analyze stocks` pages).
-- [ ] **Consolidate cannibalized articles** (301 redirect overlapping thin topics into comprehensive pillar guides).
-- [ ] **Re-angle surviving guides for Canadian + ticker-specific intent** (where Investopedia is generic): e.g., *"How to Read Canadian Bank PCL Ratios (With Big Six Examples)"*, *"FHSA vs. TFSA for Canadian Dividend Stocks"*.
+- [ ] Export 90-day Google Search Console impressions/clicks for all `/investing/` URLs (`Pages.csv`) and run `python3 tools/audit_investing_guides.py --gsc-csv Pages.csv` (baseline automated cannibalization & Canadian-intent audit already generated in `docs/investing-content-audit.md` across all 360 guides).
+- [ ] **Consolidate cannibalized articles** (301 redirect overlapping thin topics into comprehensive pillar guides via `public/.htaccess` once GSC traffic confirms winners).
+- [x] **Re-angle flagship surviving guides for Canadian + ticker-specific intent** (upgraded `bank-operating-metrics-to-track`, `fhsa-for-stock-investors-horizon-matching`, `account-location-canadian-dividend-stocks`, and `valuing-canadian-banks-pb-roe` with verified Big Six Q4 FY2026 / TSX screener tables and interactive calculator CTAs).
 
 ### 5.2 Build Link-Magnet Interactive Calculators (`/tools/`)
 Tools earn passive backlinks, high dwell time, and repeat visits:
-- [ ] **Canadian Eligible Dividend Tax Credit Calculator** (by province & income bracket)
-- [ ] **TFSA vs. RRSP vs. FHSA Stock & Dividend Growth Calculator** (factoring US 15% withholding tax)
-- [ ] **Canadian Bank DRIP & Dividend Income Calculator** (pre-loaded with live RY/TD/BNS/BMO/CM/NA yields)
-- [ ] **Reverse DCF / Fair Value Multiples Calculator**
+- [x] **Canadian Eligible Dividend Tax Credit Calculator** (`/tools/canadian-dividend-tax-calculator/` — all 13 provinces/territories, 2026 brackets, 38% gross-up, Ontario surtax, Quebec abatement, OAS watch, vs. capital gains & interest)
+- [x] **TFSA vs. RRSP vs. FHSA Stock & Dividend Growth Calculator** (`/tools/tfsa-vs-rrsp-vs-fhsa-calculator/` — factoring 15% US withholding tax & RRSP Canada–US treaty exemption)
+- [x] **Canadian Bank DRIP & Dividend Income Calculator** (`/tools/canadian-bank-drip-calculator/` — pre-loaded with live RY/TD/BNS/BMO/CM/NA/EQB screener yields)
+- [x] **Reverse DCF / Fair Value Multiples Calculator** (`/tools/reverse-dcf-fair-value-calculator/` — bisection implied-growth solver, TSX presets, 5×5 sensitivity matrix)
 
 ### 5.3 Earnings-Day Spike & Google Discover Workflow
-- [ ] Create an **Earnings Calendar Hub (`/earnings/tsx-this-week/`)** tracking upcoming major TSX (and later US) reporters.
-- [ ] **Pre-publish preview pages 3–5 days before earnings** (capturing rising search volume for `"[Company] Q4 earnings expectations"`).
-- [ ] **Update the exact same URL within 30–60 minutes of the press release** with actuals vs. estimates, dividend changes, and guidance.
-- [ ] Pair with a custom `1280×720` high-contrast chart thumbnail + crisp curiosity-led headline (≤65 chars) + `NewsArticle` schema to trigger **Google Discover** distribution.
+- [x] Create an **Earnings Calendar Hub (`/earnings/tsx-this-week/`)** tracking verified TSX earnings actuals vs. estimates, dividend actions, and upcoming macro catalysts (plus `/earnings/` directory).
+- [x] **Pre-publish preview pages 3–5 days before earnings** & **update the exact same URL within 30–60 minutes of the press release** (built `earnings` Astro collection at `/earnings/[id]/` with `stage: preview | actuals` single-URL lifecycle + `docs/earnings-preview-template.md` SOP + 5 live Q4 FY2026 trackers).
+- [x] Pair with `1280×720` high-contrast thumbnails + crisp curiosity-led `discoverHeadline` (≤65 chars) + `NewsArticle` schema + `max-image-preview:large` to trigger **Google Discover** distribution.
 
 ---
 

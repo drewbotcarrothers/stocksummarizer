@@ -125,4 +125,47 @@ const investing = defineCollection({
   }),
 });
 
-export const collections = { briefs, sectors, marketWrap, investing };
+/**
+ * TSX Earnings Previews & Rapid Earnings-Day Actuals at /earnings/<id>/.
+ * Single-URL lifecycle: pre-publish with stage="preview" 3–5 days before release,
+ * then flip to stage="actuals" on the exact same URL within 30–60 minutes of the
+ * press release with actuals vs. estimates, dividend action, and NewsArticle schema.
+ */
+const earnings = defineCollection({
+  loader: glob({ base: './src/content/earnings', pattern: '**/*.{md,mdx}' }),
+  schema: z.object({
+    title: z.string(),
+    /** Optional compact SERP title (<=60 chars). */
+    seoTitle: z.string().optional(),
+    /** Crisp curiosity-led Google Discover headline (<=65 chars). */
+    discoverHeadline: z.string().max(65).optional(),
+    description: z.string(),
+    seoDescription: z.string().optional(),
+    ticker: z.string(),
+    company: z.string(),
+    market: z.string().default('TSX'),
+    sector: z.string(),
+    quarter: z.string(),
+    stage: z.enum(['preview', 'actuals']).default('preview'),
+    reportDate: z.coerce.date(),
+    reportTiming: z.enum(['BMO', 'AMC', 'Intraday', 'TBD']).default('BMO'),
+    pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
+    publishedAt: z.coerce.date().optional(),
+    verdict: z.enum(['Preview', 'Beat', 'Miss', 'Mixed', 'In-line']).default('Preview'),
+    consensusEps: z.string().optional(),
+    actualEps: z.string().optional(),
+    consensusRevenue: z.string().optional(),
+    actualRevenue: z.string().optional(),
+    dividendAction: z.string().optional(),
+    stockReaction: z.string().optional(),
+    relatedBriefId: z.string().optional(),
+    // 1280x720 high-contrast thumbnail for Google Discover (max-image-preview:large)
+    image: z.string().startsWith('/images/').optional(),
+    imageAlt: z.string().optional(),
+    draft: z.boolean().default(false),
+    author: z.string().default('Andrew'),
+  }),
+});
+
+export const collections = { briefs, sectors, marketWrap, investing, earnings };

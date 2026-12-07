@@ -1,0 +1,332 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
+import {
+  CALENDAR_UPDATED,
+  CALENDAR_WEEK_LABEL,
+  getEarningsCalendarRows,
+  UPCOMING_CATALYSTS,
+} from '../../lib/earnings-calendar';
+import { getEarningsRows, DATASET_PATH, DATASET_CSV } from '../../lib/earnings-q3-2026';
+import { breadcrumbLd, collectionPageLd, fmtLong, peerTableDatasetLd } from '../../lib/seo';
+
+const [rows, q3Rows] = await Promise.all([getEarningsCalendarRows(), getEarningsRows()]);
+const previews = rows.filter((r) => r.stage === 'preview');
+const actuals = rows.filter((r) => r.stage === 'actuals');
+const sectors = Array.from(new Set(rows.map((r) => r.sector))).sort();
+
+const pagePath = '/earnings/tsx-this-week/';
+const title = 'TSX Earnings Calendar & Scoreboard (This Week)';
+const description =
+  'TSX earnings calendar, Big Six Canadian bank Q4 2026 actuals vs. estimates, dividend actions, and upcoming Bank of Canada & Fed catalysts — updated weekly.';
+
+const fmtShort = (ymd: string) =>
+  new Date(`${ymd}T12:00:00Z`).toLocaleDateString('en-CA', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+
+const faqs = [
+  {
+    q: 'How does StockSummarizer cover major TSX earnings releases?',
+    a: 'For major TSX reporters, we publish a pre-earnings preview 3–5 days ahead of the release outlining valuation multiples, consensus expectations, and key line items to watch, then update the exact same URL on earnings morning with actuals vs. estimates, dividend changes, and stock reaction.',
+  },
+  {
+    q: 'Which Canadian Big Six banks raised their dividends in Q4 FY2026?',
+    a: 'Five of the Big Six raised their quarterly dividends during December 2–4, 2026 earnings week: CIBC led with a +19% hike to C$1.27, National Bank raised +8% to C$1.43, Royal Bank raised +7%, TD raised ~3.6%, and BMO raised +3.5% (+6¢) to C$1.77. Scotiabank held its quarterly dividend flat at C$1.14.',
+  },
+  {
+    q: 'What is the biggest catalyst on the TSX calendar for the week of December 7, 2026?',
+    a: 'Wednesday, December 9 features interest rate decisions from both the Bank of Canada (9:45 AM ET) and the US Federal Reserve (2:00 PM ET). Following Canada’s November jobs rebound, markets priced roughly 95% odds of a 25 bps Bank of Canada hike to 2.75%, putting Canadian banks, REITs, utilities, and telecoms in focus.',
+  },
+];
+
+const collectionLd = collectionPageLd({
+  name: 'TSX Earnings Calendar & Weekly Scoreboard',
+  description,
+  url: pagePath,
+  order: 'descending',
+  items: rows
+    .filter((r) => r.trackerUrl || r.briefUrl)
+    .map((r) => ({
+      name: `${r.company} (${r.ticker}) ${r.quarter} Earnings`,
+      url: r.trackerUrl ?? r.briefUrl!,
+    })),
+});
+
+const datasetLd = peerTableDatasetLd({
+  name: 'TSX Q4 2026 Earnings Scoreboard & Weekly Calendar',
+  description,
+  url: pagePath,
+  dateModified: CALENDAR_UPDATED,
+  tableTitles: ['Q4 2026 TSX Earnings Actuals vs. Consensus', 'Big Six Canadian Bank Dividend Actions', 'Weekly TSX Macro Catalysts'],
+});
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+function verdictBadgeClass(v: string) {
+  if (v === 'Beat') return 'bg-accent-soft text-accent-dark';
+  if (v === 'Miss') return 'bg-red-100 text-red-800';
+  if (v === 'In-line' || v === 'Mixed') return 'bg-amber-100 text-amber-900';
+  return 'bg-sky-100 text-sky-900';
+}
+---
+
+<Layout title={title} description={description} canonicalPath={pagePath}>
+  <JsonLd
+    slot="head"
+    data={[
+      collectionLd,
+      datasetLd,
+      breadcrumbLd([
+        { name: 'Home', url: '/' },
+        { name: 'Earnings Hub', url: '/earnings/' },
+        { name: 'TSX This Week', url: pagePath },
+      ]),
+      faqJsonLd,
+    ]}
+  />
+
+  <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <nav class="text-sm text-ink-muted" aria-label="Breadcrumb">
+      <a href="/" class="no-underline hover:text-accent-dark">Home</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <a href="/earnings/" class="no-underline hover:text-accent-dark">Earnings</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <span>TSX This Week</span>
+    </nav>
+
+    <div class="mt-4 flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider">
+      <span class="rounded-full bg-accent-soft px-3 py-0.5 text-accent-dark">{CALENDAR_WEEK_LABEL}</span>
+      <span class="text-ink-muted">Updated {fmtLong(CALENDAR_UPDATED)}</span>
+    </div>
+
+    <h1 class="mt-2 font-display text-3xl font-bold leading-tight sm:text-4xl">
+      TSX Earnings Calendar &amp; Scoreboard — This Week
+    </h1>
+    <p class="mt-3 max-w-3xl text-base leading-7 text-ink-muted">
+      Track confirmed Canadian earnings releases, rapid earnings-day actuals vs. consensus, dividend changes, and macro catalysts shaping the S&amp;P/TSX Composite. Every number below comes strictly from issuer releases and StockSummarizer’s published coverage.
+    </p>
+
+    <ShareBar title="TSX Earnings Calendar & Big Six Q4 2026 Scoreboard" path={pagePath} />
+
+    <!-- Upcoming This Week Macro & Market Catalysts -->
+    <section class="mt-8" aria-labelledby="catalysts-heading">
+      <div class="flex flex-wrap items-end justify-between gap-2">
+        <div>
+          <h2 id="catalysts-heading" class="font-display text-2xl font-semibold">Key TSX Catalysts This Week ({CALENDAR_WEEK_LABEL})</h2>
+          <p class="mt-1 text-sm text-ink-muted">Post–bank-earnings week pivots to central bank rate decisions and tariff/tech follow-through.</p>
+        </div>
+        <a href="/market-wrap/" class="text-sm font-semibold text-accent-dark no-underline hover:underline">Daily Market Wraps →</a>
+      </div>
+      <div class="mt-4 grid gap-4 md:grid-cols-3">
+        {UPCOMING_CATALYSTS.map((c) => (
+          <article class="flex flex-col rounded-xl border border-border bg-surface p-5 shadow-sm">
+            <span class="text-xs font-bold uppercase tracking-wide text-accent-dark">{c.label}</span>
+            <h3 class="mt-1.5 font-display text-lg font-semibold leading-snug text-ink">{c.title}</h3>
+            <p class="mt-2 flex-1 text-xs leading-5 text-ink-muted">{c.detail}</p>
+            <div class="mt-3 flex flex-wrap gap-1.5">
+              {c.sectorsAffected.map((sec) => (
+                <span class="rounded-full bg-surface-soft px-2 py-0.5 text-[11px] font-medium text-ink-muted">{sec}</span>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <!-- Upcoming Previews Pipeline -->
+    <section class="mt-10 rounded-2xl border border-border bg-surface-soft p-6" aria-labelledby="previews-heading">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 id="previews-heading" class="font-display text-xl font-semibold">Upcoming Confirmed TSX Earnings Previews</h2>
+          <p class="mt-1 text-sm text-ink-muted">
+            We publish previews 3–5 days before confirmed major TSX reporting dates and update the exact same URL within 60 minutes of the release.
+          </p>
+        </div>
+        <span class="rounded-full border border-border bg-surface px-3 py-1 text-xs font-semibold text-ink-muted">
+          {previews.length} active preview{previews.length === 1 ? '' : 's'}
+        </span>
+      </div>
+      {previews.length > 0 ? (
+        <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+          {previews.map((p) => (
+            <li class="rounded-xl border border-border bg-surface p-4">
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <span class="font-bold text-accent-dark">{p.ticker} · {p.quarter}</span>
+                <span class="font-mono text-ink-muted">{fmtShort(p.reportDate)} ({p.timing})</span>
+              </div>
+              <p class="mt-1 font-semibold text-ink">{p.company}</p>
+              <p class="mt-1 text-xs text-ink-muted">Consensus EPS: {p.consensusEps}</p>
+              {p.trackerUrl && (
+                <a href={p.trackerUrl} class="mt-2 inline-block text-xs font-semibold text-accent-dark">Read preview →</a>
+              )}
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="mt-3 rounded-xl border border-border bg-surface p-4 text-sm text-ink-muted">
+          Canada’s Big Six bank Q4 FY2026 reporting cycle wrapped up on December 4 (all six actuals are in the scoreboard below). Next major TSX quarterly preview cycle begins as issuers confirm Q1 2027 / Q4 calendar-year dates on SEDAR+ — we never publish unconfirmed or estimated earnings dates.
+        </p>
+      )}
+    </section>
+
+    <!-- Recent Verified TSX Earnings Scoreboard -->
+    <section class="mt-10" aria-labelledby="scoreboard-heading">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 id="scoreboard-heading" class="font-display text-2xl font-semibold">Recent TSX Earnings Scoreboard (Nov 30 – Dec 4, 2026)</h2>
+          <p class="mt-1 text-sm text-ink-muted">
+            Complete Big Six Canadian bank Q4 sweep plus recent TSX reporters — actuals vs. consensus, dividend actions, and session reactions.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <select id="earn-sector-filter" aria-label="Filter by sector" class="rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-medium text-ink">
+            <option value="all">All sectors</option>
+            {sectors.map((s) => <option value={s}>{s}</option>)}
+          </select>
+          <select id="earn-verdict-filter" aria-label="Filter by verdict" class="rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-medium text-ink">
+            <option value="all">All verdicts</option>
+            <option value="Beat">Beat</option>
+            <option value="In-line">In-line</option>
+            <option value="Miss">Miss</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="mt-4 overflow-x-auto rounded-xl border border-border bg-surface shadow-sm">
+        <table id="earn-scoreboard-table" class="min-w-full border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-border bg-ink text-left text-xs uppercase tracking-wide text-white">
+              <th class="px-3 py-2.5">Date</th>
+              <th class="px-3 py-2.5">Company</th>
+              <th class="px-3 py-2.5">Quarter</th>
+              <th class="px-3 py-2.5">Verdict</th>
+              <th class="px-3 py-2.5">Actual vs. Consensus</th>
+              <th class="px-3 py-2.5">Dividend Action</th>
+              <th class="px-3 py-2.5">Stock Reaction</th>
+              <th class="px-3 py-2.5">Coverage</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border">
+            {actuals.map((r) => (
+              <tr
+                data-sector={r.sector}
+                data-verdict={r.verdict}
+                class="align-top transition hover:bg-surface-soft"
+              >
+                <td class="px-3 py-3 font-mono text-xs whitespace-nowrap text-ink-muted">
+                  {fmtShort(r.reportDate)}<span class="block text-[10px]">{r.timing}</span>
+                </td>
+                <td class="px-3 py-3">
+                  <a href={`/stocks/tsx/${r.tickerSlug}/`} class="font-bold text-ink no-underline hover:text-accent-dark">
+                    {r.ticker}
+                  </a>
+                  <span class="block text-xs text-ink-muted">{r.company}</span>
+                </td>
+                <td class="px-3 py-3 text-xs whitespace-nowrap text-ink-muted">
+                  {r.quarter}<span class="block text-[11px]">{r.sector}</span>
+                </td>
+                <td class="px-3 py-3 whitespace-nowrap">
+                  <span class:list={['rounded-full px-2.5 py-0.5 text-xs font-bold', verdictBadgeClass(r.verdict)]}>
+                    {r.verdict}
+                  </span>
+                </td>
+                <td class="px-3 py-3 text-xs">
+                  <span class="font-semibold text-ink">{r.actualEps}</span>
+                  <span class="block text-ink-muted">Est: {r.consensusEps}</span>
+                </td>
+                <td class="px-3 py-3 text-xs font-medium text-ink">{r.dividendAction}</td>
+                <td class="px-3 py-3 text-xs text-ink-muted">{r.stockReaction}</td>
+                <td class="px-3 py-3 text-xs whitespace-nowrap">
+                  {r.trackerUrl ? (
+                    <div class="flex flex-col gap-1">
+                      <a href={r.trackerUrl} class="font-semibold text-accent-dark">Earnings tracker →</a>
+                      {r.briefUrl && <a href={r.briefUrl} class="text-ink-muted hover:text-accent-dark">Full brief</a>}
+                    </div>
+                  ) : r.briefUrl ? (
+                    <a href={r.briefUrl} class="font-semibold text-accent-dark">{r.sourceLabel} →</a>
+                  ) : (
+                    <span class="text-ink-muted">—</span>
+                  )}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Companion Datasets & Tools -->
+    <section class="mt-10 grid gap-4 md:grid-cols-3" aria-label="Companion earnings resources">
+      <a href={DATASET_PATH} class="rounded-xl border border-border bg-surface p-5 no-underline transition hover:border-accent/50 hover:shadow-sm">
+        <p class="text-xs font-semibold uppercase tracking-wide text-accent-dark">Historical Dataset · {q3Rows.length} Issuers</p>
+        <h3 class="mt-1 font-display text-lg font-semibold text-ink">Q3 2026 TSX Earnings CSV</h3>
+        <p class="mt-1 text-xs leading-5 text-ink-muted">Full sortable table + free UTF-8 CSV download covering Oct 22 – Nov 26 results.</p>
+      </a>
+      <a href="/tools/canadian-bank-drip-calculator/" class="rounded-xl border border-border bg-surface p-5 no-underline transition hover:border-accent/50 hover:shadow-sm">
+        <p class="text-xs font-semibold uppercase tracking-wide text-accent-dark">Interactive Tool</p>
+        <h3 class="mt-1 font-display text-lg font-semibold text-ink">Canadian Bank DRIP Calculator</h3>
+        <p class="mt-1 text-xs leading-5 text-ink-muted">Model how Big Six dividend hikes compound over 10–25 years with DRIP ON vs. OFF.</p>
+      </a>
+      <a href="/ebooks/#bank-checklist" class="rounded-xl border border-accent/30 bg-accent-soft/25 p-5 no-underline transition hover:border-accent hover:shadow-sm">
+        <p class="text-xs font-semibold uppercase tracking-wide text-accent-dark">Free 2-Page PDF</p>
+        <h3 class="mt-1 font-display text-lg font-semibold text-ink">Bank &amp; Dividend Earnings Checklist</h3>
+        <p class="mt-1 text-xs leading-5 text-ink-muted">10-point release-day scorecard for PCLs, CET1, NIM, ROE vs. P/B, and payout safety.</p>
+      </a>
+    </section>
+
+    <!-- FAQ -->
+    <section class="mt-12" aria-labelledby="earn-faq-heading">
+      <h2 id="earn-faq-heading" class="font-display text-2xl font-semibold">Frequently Asked Questions</h2>
+      <div class="mt-4 space-y-4">
+        {faqs.map((f) => (
+          <details class="rounded-xl border border-border bg-surface p-4" open>
+            <summary class="cursor-pointer font-semibold text-ink">{f.q}</summary>
+            <p class="mt-2 text-sm leading-6 text-ink-muted">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <NewsletterSignup
+      variant="inline"
+      source="earnings-hub"
+      heading="Get TSX earnings scorecards & 4:30 PM ET close recaps"
+      subheading="Free daily Canadian market wrap plus instant plain-English earnings summaries — never paywalled."
+    />
+
+    <p class="mt-8 text-xs leading-5 text-ink-muted">
+      Educational content only — not financial advice. All figures come from published issuer releases and StockSummarizer’s dated briefs and market wraps; check SEDAR+ filings before making investment decisions. Direct Q3 CSV: <a href={DATASET_CSV} download>q3-2026-earnings.csv</a>.
+    </p>
+  </div>
+</Layout>
+
+<script is:inline>
+  (function () {
+    var secSel = document.getElementById('earn-sector-filter');
+    var verSel = document.getElementById('earn-verdict-filter');
+    var table = document.getElementById('earn-scoreboard-table');
+    if (!secSel || !verSel || !table) return;
+
+    function filter() {
+      var s = secSel.value;
+      var v = verSel.value;
+      table.querySelectorAll('tbody tr').forEach(function (tr) {
+        var matchS = s === 'all' || tr.getAttribute('data-sector') === s;
+        var matchV = v === 'all' || tr.getAttribute('data-verdict') === v;
+        tr.style.display = matchS && matchV ? '' : 'none';
+      });
+    }
+
+    secSel.addEventListener('change', filter);
+    verSel.addEventListener('change', filter);
+  })();
+</script>
