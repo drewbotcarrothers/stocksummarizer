@@ -1,14 +1,14 @@
 ---
 title: "Canadian pipeline stocks: Enbridge, TC Energy and Pembina on yield, valuation and Pacific Link"
-description: "How Canadian pipeline and midstream stocks look on the November 30, 2026 close: Enbridge, TC Energy, Pembina, Keyera, South Bow, Gibson and AltaGas on yield, valuation, dividends and analyst targets."
+description: "How Canadian pipeline and midstream stocks look on the December 4, 2026 close: Enbridge, TC Energy, Pembina, Keyera, South Bow, Gibson and AltaGas on yield, valuation, dividends and analyst targets."
 sector: "Midstream & pipelines"
-thesis: "Canadian midstream stocks rose with energy’s late-week recovery — the peer median gained about 3.7% between the November 20 and November 30 closes, against about +5.3% for the TSX — and the one-year median is still about +27% versus about +11% for the index; Pembina trades slightly above its December 1 consensus, Keyera shows about 33% implied upside, and South Bow still has no CAD target (the NYSE consensus is US$32.71 from 16 analysts)."
+thesis: "Canadian pipeline stocks rose with the TSX and ahead of it — the peer median gained about 2.7% between the November 30 and December 4 closes against about +1.5% for the Composite — after Enbridge’s December 2 dividend raise to C$4.00 and 2027 guidance; the one-month median is about +3.0% and the one-year median about +27% versus about +13% for the index, and Pembina trades above its CAD consensus while Keyera shows about 31% implied upside."
 pubDate: 2026-10-27
-updatedDate: 2026-12-01
-screenerDate: 2026-12-01
-screenerCloseDate: 2026-11-30
-screenerFile: "tsx-2026-12-01.csv"
-screenerRows: 2605
+updatedDate: 2026-12-08
+screenerDate: 2026-12-07
+screenerCloseDate: 2026-12-04
+screenerFile: "tsx-2026-12-07.csv"
+screenerRows: 2584
 image: "/images/sectors/midstream-pipelines.jpg"
 imageAlt: "Construction of a large-diameter pipeline in a forested right-of-way in Alberta, with pipe sections and heavy equipment"
 imageCredit: "Pipeline construction in Alberta. Photo by Jason Woodhead, CC BY 2.0, via Wikimedia Commons. Cropped and resized."
@@ -22,20 +22,22 @@ Seven liquid Canadian midstream names — Enbridge, TC Energy, Pembina, AltaGas,
 
 | Metric | Peer set (7) | vs TSX (approx.) |
 |:--|--:|--:|
-| Combined market cap | ~CA$338.1B | — |
-| Median trailing P/E | 24.6x | — |
-| Median forward P/E | 21.6x | — |
-| Median indicated yield | 4.12% | — |
-| Median 1M price return | −1.1% | TSX −1.9% |
-| Median 1Y price return | +27.4% | TSX +11.4% |
+| Combined market cap | ~CA$346.8B | — |
+| Median trailing P/E | 25.6x | — |
+| Median forward P/E | 22.4x | — |
+| Median indicated yield | 4.05% | — |
+| Median 1M price return | +3.0% | TSX −2.4% |
+| Median 1Y price return | +26.8% | TSX +12.6% |
 
-*Screener as of the November 30, 2026 close (CAD; merge `tsx-2026-12-01.csv`, 2,605 rows, exported December 1, 2026). Peer set: ENB, TRP, PPL, ALA, KEY, SOBO, GEI. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the November 30 close (one month from October 30, 2026; one year from November 28, 2025), from daily index closes.*
+*Screener as of the December 4, 2026 close (CAD; merge `tsx-2026-12-07.csv`, 2,584 rows, exported December 7, 2026). Peer set: ENB, TRP, PPL, ALA, KEY, SOBO, GEI. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the December 4 close (one month from November 4, 2026; one year from December 4, 2025), from daily index closes.*
 
-**December 1, 2026 refresh.** Between the November 23 and December 1 screener files (November 20 and November 30 closes) the median peer price moved **+3.7%**, against **+5.3%** for the S&P/TSX Composite. Best: Keyera (+9.3%) and South Bow (+6.4%). Weakest: AltaGas (+1.3%) and TC Energy (+3.3%). The snapshot and every peer table below are on the December 1 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
+**December 8, 2026 refresh.** Between the December 1 and December 7 screener files (November 30 and December 4 closes) the median peer price moved **+2.7%**, against **+1.5%** for the S&P/TSX Composite. Best: South Bow (+4.3%) and TC Energy (+3.8%). Weakest: AltaGas (+0.1%) and Keyera (+1.5%). The snapshot and every peer table below are on the December 7 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
 
 These are not producer multiples. The median trailing P/E is about **26x** and the median forward P/E is still about **23x**. Investors pay that because the cash distribution is the product: the median indicated yield is about **4.2%**, and several trailing payout ratios sit above **100%** of accounting earnings. Enbridge and South Bow yield about **5.8%**. AltaGas, the utility-and-midstream hybrid, yields about **2.4%** and is the income laggard in the set.
 
 ## What is driving Canadian pipeline stocks: Pacific Link, Enbridge’s equity and the gas buildout
+
+**December 8, 2026 update.** Pipelines held up while crude swung. US crude settled up 4.9% at US$86.41 on December 1 on renewed attacks on shipping near the Strait of Hormuz, with energy up 1% and Enbridge up about 1.0%; on December 2 energy rose 1% again and Enbridge gained 1.1% to $69.36 after it raised its annualized dividend 3.1% to C$4.00 (effective March 1, 2027) and guided 2027 adjusted EBITDA to C$21.2 billion–C$22.0 billion and distributable cash flow to C$5.90–C$6.30 a share, reaffirming its 2026 guidance. Crude then slid on US inventory builds and record output (about US$84.72 in the afternoon of December 3), the capped energy index fell 0.49% on December 3 and 0.79% on December 4, and the group still finished the week higher. Between the November 30 and December 4 closes the peer median price moved **+2.7%** (South Bow +4.3%, TC Energy +3.8%, Pembina +3.3%; AltaGas +0.1% and Keyera +1.5% were the softest). On the December 8 MarketBeat re-pull Enbridge’s CAD consensus was C$77.58 from 13 analysts (C$77.63 on December 1), South Bow’s NYSE consensus was unchanged at US$32.71 but now from 13 analysts (16 on December 1) against a US$35.39 NYSE price shown on the page, and Pembina trades about 4% above its CAD consensus.
 
 **December 1, 2026 update.** Pipelines followed the oil tape more than the index bounce. Energy fell 1.5% on November 23 as the January crude contract dropped US$3.24 to US$80.17 a barrel. Oil then firmed on Middle East supply headlines: the contract rose to US$82.05 on November 24 and US$83.68 on November 25 after a claimed Houthi attack on Saudi Arabia’s largest refinery, and energy gained 0.7%, 1% and then 1.9% through November 26, when US crude was quoted around US$84.72 with Wall Street shut. On November 27 energy still rose 0.4% even as US crude settled 0.7% lower at US$83.08, and on November 30 energy added 1.2% even though oil settled 0.8% lower at US$82.40: Enbridge rose about 1.6%. Between the November 23 and December 1 screener files the peer median price moved **+3.7%** (Keyera +9.3%, South Bow +6.4%; AltaGas +1.3% and TC Energy +3.3% were the softest). South Bow’s NYSE consensus on the December 1 MarketBeat re-pull is US$32.71 from 16 analysts (it was US$32.67 from 15 on November 23), against a November 30 NYSE close of US$33.87; it is still not converted or averaged with the CAD targets. Pembina trades slightly above its CAD consensus.
 
@@ -67,6 +69,8 @@ These are not producer multiples. The median trailing P/E is about **26x** and t
 
 ## Which Canadian pipeline stocks are leading and lagging
 
+**On the December 7 file (December 4 close):** over one month the leaders are **TC Energy (+7.9%)** and **Pembina (+6.9%)** and the laggards are **Gibson Energy (−0.4%)** and **Enbridge (+1.2%)**; over one year the leaders are **Pembina (+35.8%)** and **South Bow (+33.2%)** and the laggards are **Enbridge (+3.8%)** and **Keyera (+22.6%)**. The S&P/TSX Composite was about −2.4% over the month and +12.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
+
 **On the December 1 file (November 30 close):** over one month the leaders are **TC Energy (+1.8%)** and **Pembina (−0.2%)** and the laggards are **South Bow (−3.8%)** and **Gibson Energy (−3.7%)**; over one year the leaders are **Pembina (+32.7%)** and **AltaGas (+31.7%)** and the laggards are **Enbridge (+0.7%)** and **TC Energy (+21.1%)**. The S&P/TSX Composite was about −1.9% over the month and +11.4% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
 
 **On the November 23 file (November 20 close):** over one month the leaders are **TC Energy (+2.4%)** and **AltaGas (−1.2%)** and the laggards are **Keyera (−9.2%)** and **Gibson Energy (−6.2%)**; over one year the leaders are **Pembina (+26.6%)** and **Gibson Energy (+25.1%)** and the laggards are **Enbridge (−3.9%)** and **Keyera (+14.2%)**. The S&P/TSX Composite was about −8.1% over the month and +11.0% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
@@ -83,14 +87,14 @@ Peer set: **Enbridge (ENB), TC Energy (TRP), Pembina (PPL), AltaGas (ALA), Keyer
 
 | Company (Ticker) | Price | Market cap | Revenue (LTM) | Net income (LTM) |
 |:--|--:|--:|--:|--:|
-| Enbridge (ENB) | $67.97 | $151.5B | $89.7B | $6.7B |
-| TC Energy (TRP) | $92.00 | $95.9B | $16.3B | $4.0B |
-| Pembina (PPL) | $71.38 | $41.5B | $8.2B | $2.1B |
-| AltaGas (ALA) | $55.93 | $17.5B | $14.7B | $631M |
-| Keyera (KEY) | $54.76 | $16.1B | $8.2B | $208M |
-| South Bow (SOBO) | $48.43 | $10.1B | $2.3B | $647M |
-| Gibson Energy (GEI) | $32.73 | $5.6B | $13.6B | $200M |
-| *Average* | — | $48.3B | $21.9B | $2.1B |
+| Enbridge (ENB) | $69.22 | $154.3B | $89.7B | $6.7B |
+| TC Energy (TRP) | $95.47 | $99.5B | $16.3B | $4.0B |
+| Pembina (PPL) | $73.75 | $42.9B | $8.2B | $2.1B |
+| AltaGas (ALA) | $56.00 | $17.5B | $14.7B | $631M |
+| Keyera (KEY) | $55.60 | $16.3B | $8.2B | $208M |
+| South Bow (SOBO) | $50.51 | $10.5B | $2.3B | $647M |
+| Gibson Energy (GEI) | $33.62 | $5.8B | $13.6B | $200M |
+| *Average* | — | $49.5B | $21.9B | $2.1B |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row.*
 
@@ -100,14 +104,14 @@ Enbridge is almost half the combined market cap. TC Energy is the gas-and-power 
 
 | Company (Ticker) | 1M | 3M | 6M | YTD | 1Y | 5Y | 10Y |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| Enbridge (ENB) | −1.8% | −3.2% | −13.3% | +3.4% | +0.7% | +41% | +18% |
-| **TC Energy (TRP)** | **+1.8%** | +4.5% | −2.7% | +21.6% | +21.1% | +52% | +51% |
-| **Pembina (PPL)** | −0.2% | +5.0% | +5.5% | +36.7% | **+32.7%** | +88% | +82% |
-| AltaGas (ALA) | −0.5% | +3.9% | +3.5% | +32.6% | +31.7% | +126% | +72% |
-| Keyera (KEY) | −1.1% | −9.6% | −5.4% | +24.6% | +24.0% | +93% | +44% |
-| South Bow (SOBO) | −3.8% | −8.4% | −5.0% | +28.2% | +27.4% | +73% | +73% |
-| Gibson Energy (GEI) | −3.7% | +3.7% | +11.9% | +29.7% | +29.8% | +40% | +83% |
-| *Average* | −1.3% | −0.6% | −0.8% | +25.3% | +23.9% | +73% | +60% |
+| Enbridge (ENB) | +1.2% | −0.4% | −12.4% | +5.3% | +3.8% | +44% | +25% |
+| **TC Energy (TRP)** | **+7.9%** | +10.2% | +0.0% | +26.2% | +26.7% | +62% | +62% |
+| **Pembina (PPL)** | +6.9% | +10.3% | +8.2% | +41.3% | **+35.8%** | +92% | +87% |
+| AltaGas (ALA) | +1.5% | +7.1% | +0.8% | +32.8% | +30.2% | +129% | +72% |
+| Keyera (KEY) | +3.0% | −2.3% | −2.8% | +26.5% | +22.6% | +99% | +45% |
+| South Bow (SOBO) | +3.8% | −1.9% | −2.6% | +33.7% | +33.2% | +80% | +80% |
+| Gibson Energy (GEI) | −0.4% | +6.7% | +14.4% | +33.3% | +26.8% | +48% | +84% |
+| *Average* | +3.4% | +4.2% | +0.8% | +28.4% | +25.6% | +79% | +65% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
@@ -125,14 +129,14 @@ Three months are still red for everyone except Gibson. The sector rallied over s
 
 | Company (Ticker) | P/E | Fwd P/E | PEG | P/S | P/B | P/FCF |
 |:--|--:|--:|--:|--:|--:|--:|
-| Enbridge (ENB) | 23.6 | 22.5 | 1.90 | 1.64 | 2.49 | 131.3 |
-| TC Energy (TRP) | 24.6 | 23.9 | 1.66 | 5.76 | 3.75 | 22.1 |
-| Pembina (PPL) | 21.4 | 21.6 | 1.11 | 4.96 | 2.69 | 19.6 |
-| AltaGas (ALA) | 28.2 | 24.1 | — | 1.18 | 1.90 | — |
-| Keyera (KEY) | 67.0 | 17.5 | — | 1.90 | 3.18 | — |
-| South Bow (SOBO) | 15.6 | 18.3 | 0.39 | 4.30 | 2.67 | 9.3 |
-| Gibson Energy (GEI) | 28.1 | 20.0 | 1.00 | 0.41 | 5.50 | 18.8 |
-| *Average* | 29.8 | 21.1 | 1.21 | 2.88 | 3.17 | 40.2 |
+| Enbridge (ENB) | 24.1 | 23.2 | 1.96 | 1.70 | 2.54 | 133.7 |
+| TC Energy (TRP) | 25.6 | 24.8 | 1.76 | 6.10 | 3.89 | 22.9 |
+| Pembina (PPL) | 22.1 | 22.4 | 1.17 | 5.21 | 2.77 | 20.2 |
+| AltaGas (ALA) | 28.2 | 24.6 | — | 1.21 | 1.90 | — |
+| Keyera (KEY) | 68.0 | 17.7 | — | 2.00 | 3.23 | — |
+| South Bow (SOBO) | 16.3 | 19.0 | 0.41 | 4.54 | 2.79 | 9.7 |
+| Gibson Energy (GEI) | 28.9 | 20.6 | 1.06 | 0.43 | 5.65 | 19.3 |
+| *Average* | 30.4 | 21.8 | 1.27 | 3.03 | 3.25 | 41.2 |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
@@ -142,14 +146,14 @@ Three months are still red for everyone except Gibson. The sector rallied over s
 
 | Company (Ticker) | Dividend / share | Yield (ind.) | Payout ratio |
 |:--|--:|--:|--:|
-| Enbridge (ENB) | $3.77 | 5.71% | 133.4% |
-| TC Energy (TRP) | $3.40 | 3.82% | 93.2% |
-| Pembina (PPL) | $2.82 | 4.12% | 86.6% |
+| Enbridge (ENB) | $3.77 | 5.78% | 133.4% |
+| TC Energy (TRP) | $3.40 | 3.68% | 93.2% |
+| Pembina (PPL) | $2.82 | 3.99% | 86.6% |
 | AltaGas (ALA) | $1.26 | 2.39% | 66.3% |
-| Keyera (KEY) | $2.12 | 4.11% | 267.0% |
-| South Bow (SOBO) | $2.78 | 5.89% | 90.4% |
-| Gibson Energy (GEI) | $1.72 | 5.50% | 152.0% |
-| *Average* | $2.55 | 4.50% | 127.0% |
+| Keyera (KEY) | $2.12 | 4.05% | 267.0% |
+| South Bow (SOBO) | $2.78 | 5.65% | 90.4% |
+| Gibson Energy (GEI) | $1.72 | 5.35% | 152.0% |
+| *Average* | $2.55 | 4.41% | 127.0% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
@@ -159,16 +163,18 @@ Yield is the point of the sector, and it is not evenly shared. **Enbridge (5.76%
 
 | Company (Ticker) | Rating | Price | Target 1Y | Upside | Analysts |
 |:--|:--|--:|--:|--:|--:|
-| Enbridge (ENB) | Buy | $67.97 | CA$77.63 | +14.2% | 13 |
-| TC Energy (TRP) | Buy | $92.00 | CA$96.71 | +5.1% | 15 |
-| Pembina (PPL) | Buy | $71.38 | CA$70.50 | −1.2% | 13 |
-| AltaGas (ALA) | Buy | $55.93 | CA$58.10 | +3.9% | 8 |
-| Keyera (KEY) | Buy | $54.76 | CA$73.07 | +33.4% | 14 |
-| South Bow (SOBO) | Neutral | $48.43 | — | — | — |
-| Gibson Energy (GEI) | Buy | $32.73 | CA$34.20 | +4.5% | 10 |
-| *Average* | — | — | CA$68.37 | +10.0% | — |
+| Enbridge (ENB) | Buy | $69.22 | CA$77.58 | +12.1% | 13 |
+| TC Energy (TRP) | Buy | $95.47 | CA$96.71 | +1.3% | 15 |
+| Pembina (PPL) | Buy | $73.75 | CA$70.50 | −4.4% | 13 |
+| AltaGas (ALA) | Buy | $56.00 | CA$58.10 | +3.8% | 8 |
+| Keyera (KEY) | Buy | $55.60 | CA$73.07 | +31.4% | 14 |
+| South Bow (SOBO) | Neutral | $50.51 | — | — | — |
+| Gibson Energy (GEI) | Buy | $33.62 | CA$34.20 | +1.7% | 10 |
+| *Average* | — | — | CA$68.36 | +7.6% | — |
 
-*Rating = screener analyst rating on the December 1, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 1, 2026; MarketBeat priced those pages at the November 30 close. Upside is that target versus the November 30 screener price. The dollar average mixes very different share prices; read the upside column.*
+*Rating = screener analyst rating on the December 7, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 8, 2026; MarketBeat priced those pages at the December 7, 2026 close. Upside is that target versus the December 4 screener price. The dollar average mixes very different share prices; read the upside column.*
+
+**December 8 target read.** Against the December 4 close, the widest implied upside to the MarketBeat consensus is **Keyera (+31.4%)** and **Enbridge (+12.1%)**; the narrowest is **Pembina (−4.4%)** and **TC Energy (+1.3%)**. Pembina trades above its average target. South Bow has no Canadian-dollar consensus in this table. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
 **December 1 target read.** Against the November 30 close, the widest implied upside to the MarketBeat consensus is **Keyera (+33.4%)** and **Enbridge (+14.2%)**; the narrowest is **Pembina (−1.2%)** and **AltaGas (+3.9%)**. Pembina trades above its average target. South Bow has no Canadian-dollar consensus in this table. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
@@ -186,6 +192,8 @@ Among the CAD targets, the Street still has room at **Enbridge (+15.2%)** and **
 
 ## Bull case for Canadian pipeline stocks
 
+**December 8 check.** Enbridge’s guidance points to roughly 5.5% EBITDA growth at the midpoint with a 32nd straight annual dividend raise, and the group’s one-month median swung from −1.1% to +3.0% while the TSX stayed negative over the month. Keyera’s implied upside to its CAD consensus is about 31% and Enbridge’s about 12%.
+
 **December 1 check.** Every name in the set rose, Keyera’s 9.3% bounce is the standout after last month’s lag, and the one-year median is still about +27% against +11.4% for the TSX. Keyera’s implied upside to the re-pulled consensus is about 33%, the widest CAD gap in the table.
 
 **November 23 check.** A 3.6% median drop in an 8.1% index week, with long yields falling, is the defensive income case at work. Enbridge and Keyera show the widest implied upside to the re-pulled CAD consensus, about 18% and 46%.
@@ -198,6 +206,8 @@ Among the CAD targets, the Street still has room at **Enbridge (+15.2%)** and **
 
 ## Bear case and risks for Canadian pipeline stocks
 
+**December 8 check.** Median trailing and forward multiples of about 25.6x and 22.4x leave little room if the Bank of Canada hikes on December 9 and yields rise again, and Pembina (about 4% above target) and South Bow (above its US consensus) are already priced past the Street’s average. Crude fell two sessions in a row on rising US stockpiles.
+
 **December 1 check.** Pembina already trades a little above its average CAD target, and South Bow’s US$32.71 NYSE consensus sits below the US$33.87 close, so two of the seven names are not “cheap to target.” November crude still finished the month sharply lower, and a December 9 hike is a headwind for a yield group even when oil bounces.
 
 **November 23 check.** Pembina (about 2%) and AltaGas (about 5%) sit close to their targets. If crude’s slide toward US$83 becomes a Western Canadian volume story, the more commodity-linked names give back their one-year lead first.
@@ -209,6 +219,8 @@ Among the CAD targets, the Street still has room at **Enbridge (+15.2%)** and **
 3. **Accounting payouts over 100% leave less room for a mistake.** Enbridge, Keyera and Gibson all distribute more than trailing earnings on this merge. If a project slips or a regulatory decision trims tolls, the yield the sector is priced for is the first thing that gets questioned.
 
 ## What to watch next for Canadian pipelines: Enbridge’s quarter, Pacific Link and targets
+
+**December 8 update to the watch list.** Crude after the December 3–4 inventory-driven slide. December 9: the Bank of Canada decision. Whether Enbridge’s 2027 guidance is followed by target changes, whether Keyera’s wide gap narrows on price or on a target change, and South Bow’s CAD target if MarketBeat publishes one.
 
 **December 1 update to the watch list.** Crude after the late-November bounce (US$82.40 on November 30, after a monthly drop of more than 20% for oil). December 9: the Bank of Canada decision. South Bow’s CAD target if MarketBeat publishes one, and whether Keyera’s wide gap narrows on price or on a target change.
 
@@ -233,7 +245,7 @@ Pembina, Keyera, South Bow, Gibson and AltaGas are not in the coverage log yet.
 
 ## Data notes: screener date, peer set and where the targets come from
 
-**December 1, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-01.csv` (2,605 rows; exported December 1, 2026, November 30 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 1, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the November 30 price. Rows for tickers missing from the December 1 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s November 30 close. The December 1 update paragraph uses the StockSummarizer TSX Market Wraps for November 23–30 and the briefs and releases listed under Sources, checked December 1, 2026. The TSX comparison column is the S&P/TSX Composite price return to the November 30 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
+**December 8, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-07.csv` (2,584 rows; exported December 7, 2026, December 4 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 8, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 4 price. Rows for tickers missing from the December 7 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 7, 2026 close. The December 8 update paragraph uses the StockSummarizer TSX Market Wraps for December 1–4 and the briefs and releases listed under Sources, checked December 8, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 4 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
 
 Table figures are TSX screener values from merge `tsx-2026-10-25.csv` (2,532 rows; October 25, 2026 close; CAD) unless labelled otherwise. Peer rule: liquid Canadian pipeline and midstream operators — ENB, TRP, PPL, KEY, SOBO, GEI, plus ALA as the utility-and-midstream hybrid. Excluded: oil and gas producers, royalties, drillers, oilfield services, engineering firms, Waste Connections, Tidewater Midstream (scale) and Rockpoint Gas Storage (gas-storage specialist). Average rows include all seven names and skip blank cells. South Bow’s identical 5-year and 10-year return is flagged under the performance table. Target 1Y is MarketBeat TSE consensus in **CAD**, pulled October 27, 2026 (analyst counts 8–15 on the six CAD targets). South Bow’s TSE page redirects to NYSE:SOBO, where the consensus is US$32.50 from 15 analysts; that USD figure is excluded from the table and the average. Screener ratings are in the analyst table. MarketBeat’s own labels are Moderate Buy on the CAD pages. Enbridge dates and the C$2.7 billion and C$3.0 billion figures are from the company’s 2026 news index. Pacific Link terms are from Pembina’s October 1, 2026 release and the Prime Minister’s October 1, 2026 release. The TC Energy sale figure is from the October 1 StockSummarizer brief. TSX Composite 1M/1Y are approximate public index price returns near October 26, 2026. Snapshot medians use the seven-name set.
 

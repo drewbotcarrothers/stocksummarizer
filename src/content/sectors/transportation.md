@@ -1,14 +1,14 @@
 ---
 title: "Canadian transportation stocks: CN’s quarter, Mullen’s spike, Waste Connections and targets"
-description: "CPKC, CN, Waste Connections, GFL, TFI, Exchange Income, Air Canada, Mullen and Cargojet on the November 30, 2026 close: returns, multiples and which targets are CAD."
+description: "CPKC, CN, Waste Connections, GFL, TFI, Exchange Income, Air Canada, Mullen and Cargojet on the December 4, 2026 close: returns, multiples and which targets are CAD."
 sector: "Transportation"
-thesis: "Canadian transportation stocks rose with the rebound — the median fresh row gained about 4.1% between the November 20 and November 30 closes, against about +5.3% for the TSX — and the one-year median is still about +32% versus about +11% for the index; Mullen led the week, Waste Connections and Mullen trade above their December 1 consensus, and GFL is still missing from the newest export and still has no CAD target."
+thesis: "Canadian transportation stocks rose with the index except for one sharp drop — the median of eight names in both screener files gained about 2.1% between the November 30 and December 4 closes against about +1.5% for the Composite, but Mullen Group fell 13.1% after its 2027 plan — leaving the one-month median near +4.8% and the one-year median near +32% versus about +13% for the index; Waste Connections still trades well above its single CAD target."
 pubDate: 2026-10-27
-updatedDate: 2026-12-01
-screenerDate: 2026-12-01
-screenerCloseDate: 2026-11-30
-screenerFile: "tsx-2026-12-01.csv"
-screenerRows: 2605
+updatedDate: 2026-12-08
+screenerDate: 2026-12-07
+screenerCloseDate: 2026-12-04
+screenerFile: "tsx-2026-12-07.csv"
+screenerRows: 2584
 image: "/images/sectors/transportation.jpg"
 imageAlt: "Three Canadian National locomotives leading a freight train through forest between Hinton and Jasper, Alberta"
 imageCredit: "CN freight train between Hinton and Jasper, Alberta. Photo by Kabelleger / David Gubler, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -22,20 +22,22 @@ Nine liquid names — CPKC, CN Rail, Waste Connections, GFL Environmental, TFI I
 
 | Metric | Peer set (9) | vs TSX (approx.) |
 |:--|--:|--:|
-| Combined market cap | ~CA$346.4B | — |
-| Median trailing P/E | 27.0x | — |
-| Median forward P/E | 22.9x | — |
-| Median indicated yield | 1.66% | — |
-| Median 1M price return | +6.3% | TSX −1.9% |
-| Median 1Y price return | +31.7% | TSX +11.4% |
+| Combined market cap | ~CA$349.4B | — |
+| Median trailing P/E | 26.8x | — |
+| Median forward P/E | 23.6x | — |
+| Median indicated yield | 1.62% | — |
+| Median 1M price return | +4.8% | TSX −2.4% |
+| Median 1Y price return | +32.4% | TSX +12.6% |
 
-*Screener as of the November 30, 2026 close (CAD; merge `tsx-2026-12-01.csv`, 2,605 rows, exported December 1, 2026). Peer set: CP, CNR, WCN, GFL, TFII, EIF, AC, MTL, CJT. Medians skip blank cells; P/E medians skip non-positive multiples. Not in the December 1 export, so their rows still carry the last screener values the page had for them: GFL. The TSX column is the S&P/TSX Composite price return to the November 30 close (one month from October 30, 2026; one year from November 28, 2025), from daily index closes.*
+*Screener as of the December 4, 2026 close (CAD; merge `tsx-2026-12-07.csv`, 2,584 rows, exported December 7, 2026). Peer set: CP, CNR, WCN, GFL, TFII, EIF, AC, MTL, CJT. Medians skip blank cells; P/E medians skip non-positive multiples. Not in the December 7 export, so their rows still carry the last screener values the page had for them: GFL. The TSX column is the S&P/TSX Composite price return to the December 4 close (one month from November 4, 2026; one year from December 4, 2025), from daily index closes.*
 
-**December 1, 2026 refresh.** Between the November 23 and December 1 screener files (November 20 and November 30 closes) the median peer price moved **+4.1%**, against **+5.3%** for the S&P/TSX Composite. Best: Mullen Group (+8.6%) and Exchange Income (+5.8%). Weakest: Air Canada (+1.0%) and Waste Connections (+1.7%). The snapshot and every peer table below are on the December 1 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
+**December 8, 2026 refresh.** Between the December 1 and December 7 screener files (November 30 and December 4 closes) the median peer price moved **+2.1%**, against **+1.5%** for the S&P/TSX Composite. Best: Exchange Income (+4.3%) and Cargojet (+4.0%). Weakest: Mullen Group (−13.1%) and Waste Connections (−2.1%). The snapshot and every peer table below are on the December 7 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
 
 CN at **22.2x** trailing earnings is the cheap railway. CPKC at **29.1x** is the expensive one. Waste Connections at **42.1x** trailing and **32.6x** forward is the premium the October 22 brief already flagged, now on a higher price. Air Canada at **0.25x** sales is the other end of the business mix: **CA$23.6 billion** of revenue and a **CA$5.3 billion** market cap.
 
 ## What is driving Canadian transportation stocks: a rail downgrade, a waste beat and a buyback price
+
+**December 8, 2026 update.** Rails and airlines carried the group. CN rose about 1.8% and CPKC about 1.6% on December 1 as the TSX gained 0.12% to 34,991.76. Mullen Group released its 2027 business plan on December 3, raising its dividend but setting earnings guidance below several analysts’ estimates, and fell 14.4% to $27.32 on December 4 on heavy volume after reaching a 52-week high earlier in the week; CIBC cut its target to C$32 from C$34 and TD Cowen to C$33 on December 7. Between the November 30 and December 4 closes the median price of the eight names in both files moved **+2.1%** (Exchange Income +4.3%, Cargojet +4.0%, Air Canada +3.6%; Mullen −13.1% and Waste Connections −2.1% were the declines). Cargojet’s one-month gain of about 22% remains the short-window standout, and Mullen’s one-year gain has narrowed to about 79%. GFL is still missing from the export and still has no Canadian-dollar consensus on its MarketBeat TSE page (the December 8 pull again found a Strong Buy label from two analysts and no CAD target). Mullen’s MarketBeat CAD consensus was C$30.11 from eight analysts on the December 8 pull (C$30.22 on December 1).
 
 **December 1, 2026 update.** The industrial and transportation tape followed the broader rebound rather than leading it. Industrials rose 0.9% on November 25, 0.6% on November 26 and 0.7% on November 27, as the Composite climbed to 34,839.87 for a 4.97% week and then to 34,950.81 on November 30. Between the November 23 and December 1 screener files the peer median price moved **+4.1%** (Mullen +8.6%, Exchange Income +5.8%, TFI International +5.8%; Air Canada +1.0% and Waste Connections +1.7% were the softest of the names in both files). Cargojet’s one-month gain of about 29.4% remains the short-window standout, and Mullen’s one-year gain is about 115%. GFL is still missing from the export and still has no Canadian-dollar consensus on its MarketBeat TSE page (the December 1 pull again found a Strong Buy label from two analysts and no CAD target).
 
@@ -69,6 +71,8 @@ CN at **22.2x** trailing earnings is the cheap railway. CPKC at **29.1x** is the
 
 ## Which Canadian transportation stocks are leading and lagging
 
+**On the December 7 file (December 4 close):** over one month the leaders are **Cargojet (+22.3%)** and **Exchange Income (+9.5%)** and the laggards are **Mullen Group (−7.3%)** and **Waste Connections (−2.4%)**; over one year the leaders are **Mullen Group (+78.6%)** and **Exchange Income (+60.7%)** and the laggards are **TFI International (+5.8%)** and **Waste Connections (+6.0%)**. The S&P/TSX Composite was about −2.4% over the month and +12.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. GFL is left out of this line because it is not in the December 7 export.
+
 **On the December 1 file (November 30 close):** over one month the leaders are **Cargojet (+29.4%)** and **Exchange Income (+8.5%)** and the laggards are **TFI International (−13.0%)** and **Waste Connections (+2.1%)**; over one year the leaders are **Mullen Group (+115.4%)** and **Exchange Income (+55.7%)** and the laggards are **Waste Connections (+5.8%)** and **TFI International (+8.9%)**. The S&P/TSX Composite was about −1.9% over the month and +11.4% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. GFL is left out of this line because it is not in the December 1 export.
 
 **On the November 23 file (November 20 close):** over one month the leaders are **Cargojet (+24.3%)** and **Waste Connections (+8.7%)** and the laggards are **TFI International (−19.4%)** and **Air Canada (−0.1%)**; over one year the leaders are **Mullen Group (+100.4%)** and **Exchange Income (+50.0%)** and the laggards are **Waste Connections (+5.3%)** and **TFI International (+8.7%)**. The S&P/TSX Composite was about −8.1% over the month and +11.0% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. GFL is left out of this line because it is not in the November 23 export.
@@ -85,18 +89,18 @@ Peer set: **CPKC (CP), CN Rail (CNR), Waste Connections (WCN), GFL Environmental
 
 | Company (Ticker) | Price | Market cap | Revenue (LTM) | Net income (LTM) |
 |:--|--:|--:|--:|--:|
-| CPKC (CP) | $133.45 | $116.0B | $16.0B | $3.9B |
-| CN Rail (CNR) | $181.24 | $108.7B | $18.4B | $4.9B |
-| Waste Connections (WCN) | $262.35 | $65.6B | $13.8B | $1.6B |
+| CPKC (CP) | $136.61 | $118.8B | $16.0B | $3.9B |
+| CN Rail (CNR) | $183.40 | $110.0B | $18.4B | $4.9B |
+| Waste Connections (WCN) | $256.94 | $64.3B | $13.8B | $1.6B |
 | GFL (GFL) | $63.75 | $27.8B | $7.0B | −$174M |
-| TFI International (TFII) | $133.99 | $11.0B | $11.6B | $496M |
-| Exchange Income (EIF) | $124.60 | $7.0B | $3.8B | $232M |
-| Air Canada (AC) | $21.89 | $5.5B | $24.8B | $305M |
-| Mullen Group (MTL) | $31.45 | $3.0B | $2.3B | $123M |
-| Cargojet (CJT) | $110.85 | $1.6B | $1.1B | $56.8M |
-| *Average* | — | $38.5B | $11.0B | $1.3B |
+| TFI International (TFII) | $136.43 | $11.2B | $11.6B | $496M |
+| Exchange Income (EIF) | $129.92 | $7.3B | $3.8B | $232M |
+| Air Canada (AC) | $22.68 | $5.7B | $24.8B | $305M |
+| Mullen Group (MTL) | $27.32 | $2.6B | $2.3B | $123M |
+| Cargojet (CJT) | $115.31 | $1.7B | $1.1B | $56.8M |
+| *Average* | — | $38.8B | $11.0B | $1.3B |
 
-*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 1 export, so their rows still carry the last screener values the page had for them: GFL.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 7 export, so their rows still carry the last screener values the page had for them: GFL.*
 
 CN earns more than CPKC (**CA$4.8 billion** against **CA$3.9 billion**) on more revenue, at a slightly smaller market cap. That is the valuation gap in the next table. TFI’s **CA$464 million** of profit on **CA$11.2 billion** of revenue is the trucking margin. Air Canada’s **CA$430 million** on **CA$23.6 billion** is the airline margin. Waste Connections earns **CA$1.6 billion** on **CA$13.8 billion** and is valued like a compounder. GFL, the other waste name, lost **CA$174 million**.
 
@@ -104,16 +108,16 @@ CN earns more than CPKC (**CA$4.8 billion** against **CA$3.9 billion**) on more 
 
 | Company (Ticker) | 1M | 3M | 6M | YTD | 1Y | 5Y | 10Y |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| CPKC (CP) | +7.8% | +4.0% | +7.2% | +31.4% | +31.7% | +47% | +234% |
-| CN Rail (CNR) | +2.5% | +4.9% | +8.4% | +33.5% | +35.7% | +11% | +103% |
-| Waste Connections (WCN) | +2.1% | +14.1% | +27.3% | +9.0% | +5.8% | +51% | +281% |
+| CPKC (CP) | +5.7% | +8.6% | +10.0% | +34.5% | +32.4% | +52% | +231% |
+| CN Rail (CNR) | +2.7% | +8.1% | +10.9% | +35.1% | +32.7% | +11% | +103% |
+| Waste Connections (WCN) | −2.4% | +12.0% | +19.3% | +6.8% | +6.0% | +48% | +280% |
 | GFL (GFL) | +7.9% | +16.4% | +15.4% | +6.6% | −1.0% | +25% | — |
-| TFI International (TFII) | −13.0% | −27.0% | −38.6% | −5.7% | +8.9% | +0% | +287% |
-| Exchange Income (EIF) | +8.5% | +4.7% | +1.7% | +52.0% | +55.7% | +193% | +194% |
-| Air Canada (AC) | +4.8% | −18.9% | +1.5% | +13.1% | +15.2% | +4% | +59% |
-| **Mullen Group (MTL)** | +6.3% | +22.4% | +43.0% | +99.8% | **+115.4%** | +168% | +74% |
-| **Cargojet (CJT)** | **+29.4%** | +31.9% | +30.7% | +32.1% | +36.4% | −35% | +117% |
-| *Average* | +6.3% | +5.8% | +10.7% | +30.2% | +33.8% | +52% | +168% |
+| TFI International (TFII) | −0.9% | −26.0% | −38.2% | −3.9% | +5.8% | +4% | +296% |
+| Exchange Income (EIF) | +9.5% | +9.5% | +5.6% | +58.5% | +60.7% | +212% | +217% |
+| Air Canada (AC) | +4.8% | −21.2% | +7.0% | +17.2% | +16.7% | +6% | +63% |
+| **Mullen Group (MTL)** | −7.3% | +9.1% | +21.6% | +73.6% | **+78.6%** | +136% | +49% |
+| **Cargojet (CJT)** | **+22.3%** | +43.7% | +39.9% | +37.5% | +42.1% | −32% | +135% |
+| *Average* | +4.7% | +6.7% | +10.2% | +29.5% | +30.4% | +51% | +172% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
@@ -123,16 +127,16 @@ CN’s five-year **+3%** against CPKC’s **+33%**, and CN’s ten-year **+97%**
 
 | Company (Ticker) | P/E | Fwd P/E | PEG | P/S | P/B | P/FCF |
 |:--|--:|--:|--:|--:|--:|--:|
-| CPKC (CP) | 30.7 | 23.6 | — | 7.34 | 2.54 | 40.0 |
-| CN Rail (CNR) | 22.8 | 20.6 | 2.83 | 5.93 | 4.96 | 28.6 |
-| Waste Connections (WCN) | 42.4 | 31.0 | 0.51 | 4.85 | 5.87 | 40.5 |
+| CPKC (CP) | 31.5 | 24.2 | — | 7.50 | 2.60 | 40.9 |
+| CN Rail (CNR) | 23.1 | 20.9 | 2.89 | 6.05 | 5.02 | 28.9 |
+| Waste Connections (WCN) | 41.5 | 30.3 | 0.49 | 4.64 | 5.74 | 39.6 |
 | GFL (GFL) | — | 78.7 | — | 3.29 | 3.13 | 57.6 |
-| TFI International (TFII) | 22.3 | 14.3 | 1.81 | 0.94 | 2.76 | 13.8 |
-| Exchange Income (EIF) | 30.7 | 24.1 | 0.54 | 1.83 | 3.72 | — |
-| Air Canada (AC) | 21.3 | — | — | 0.25 | 2.64 | 17.3 |
-| Mullen Group (MTL) | 24.7 | 19.9 | 1.14 | 1.31 | 2.52 | 19.0 |
-| Cargojet (CJT) | 29.3 | 22.2 | — | 1.49 | 2.20 | 30.6 |
-| *Average* | 28.0 | 29.3 | 1.37 | 3.03 | 3.37 | 30.9 |
+| TFI International (TFII) | 22.7 | 14.7 | 1.96 | 1.02 | 2.81 | 14.0 |
+| Exchange Income (EIF) | 32.0 | 25.2 | 0.58 | 1.98 | 3.88 | — |
+| Air Canada (AC) | 22.1 | — | — | 0.26 | 2.73 | 17.9 |
+| Mullen Group (MTL) | 21.4 | 17.4 | 1.16 | 1.33 | 2.19 | 16.5 |
+| Cargojet (CJT) | 30.5 | 23.1 | — | 1.58 | 2.29 | 31.9 |
+| *Average* | 28.1 | 29.3 | 1.42 | 3.07 | 3.38 | 30.9 |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
@@ -150,16 +154,16 @@ CN’s five-year **+3%** against CPKC’s **+33%**, and CN’s ten-year **+97%**
 
 | Company (Ticker) | Dividend / share | Yield (ind.) | Payout ratio |
 |:--|--:|--:|--:|
-| CPKC (CP) | $0.87 | 0.77% | 22.9% |
-| CN Rail (CNR) | $3.55 | 2.02% | 45.7% |
-| Waste Connections (WCN) | $1.82 | 0.69% | 31.3% |
+| CPKC (CP) | $0.87 | 0.76% | 22.9% |
+| CN Rail (CNR) | $3.55 | 2.00% | 45.7% |
+| Waste Connections (WCN) | $1.82 | 0.71% | 31.3% |
 | GFL (GFL) | $0.09 | 0.13% | — |
-| TFI International (TFII) | $2.53 | 1.93% | 43.7% |
-| Exchange Income (EIF) | $2.66 | 2.31% | 66.9% |
+| TFI International (TFII) | $2.53 | 1.90% | 43.7% |
+| Exchange Income (EIF) | $2.66 | 2.22% | 66.9% |
 | Air Canada (AC) | $0.00 | — | 0.0% |
-| Mullen Group (MTL) | $0.84 | 2.67% | 65.2% |
-| Cargojet (CJT) | $1.40 | 1.39% | 39.7% |
-| *Average* | $1.53 | 1.49% | 39.4% |
+| Mullen Group (MTL) | $0.84 | 3.07% | 65.2% |
+| Cargojet (CJT) | $1.40 | 1.34% | 39.7% |
+| *Average* | $1.53 | 1.51% | 39.4% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
@@ -169,18 +173,20 @@ Mullen’s **2.92%** and Exchange Income’s **2.56%** are the yields in this se
 
 | Company (Ticker) | Rating | Price | Target 1Y | Upside | Analysts |
 |:--|:--|--:|--:|--:|--:|
-| CPKC (CP) | Buy | $133.45 | CA$139.00 | +4.2% | 15 |
-| CN Rail (CNR) | Buy | $181.24 | CA$190.81 | +5.3% | 18 |
-| Waste Connections (WCN) | Strong buy | $262.35 | CA$200.00 | −23.8% | 3 |
+| CPKC (CP) | Buy | $136.61 | CA$139.00 | +1.7% | 15 |
+| CN Rail (CNR) | Buy | $183.40 | CA$190.81 | +4.0% | 18 |
+| Waste Connections (WCN) | Strong buy | $256.94 | CA$200.00 | −22.2% | 4 |
 | GFL (GFL) | Strong buy | $58.67 | — | — | 4 |
-| TFI International (TFII) | Buy | $133.99 | CA$179.40 | +33.9% | 4 |
-| Exchange Income (EIF) | Strong buy | $124.60 | CA$149.75 | +20.2% | 16 |
-| Air Canada (AC) | Buy | $21.89 | CA$30.31 | +38.5% | 11 |
-| Mullen Group (MTL) | Buy | $31.45 | CA$30.22 | −3.9% | 8 |
-| Cargojet (CJT) | Strong buy | $110.85 | CA$126.73 | +14.3% | 10 |
-| *Average* | — | — | CA$130.78 | +11.1% | — |
+| TFI International (TFII) | Buy | $136.43 | CA$179.40 | +31.5% | 4 |
+| Exchange Income (EIF) | Strong buy | $129.92 | CA$149.75 | +15.3% | 16 |
+| Air Canada (AC) | Buy | $22.68 | CA$30.31 | +33.6% | 11 |
+| Mullen Group (MTL) | Buy | $27.32 | CA$30.11 | +10.2% | 8 |
+| Cargojet (CJT) | Strong buy | $115.31 | CA$126.73 | +9.9% | 10 |
+| *Average* | — | — | CA$130.76 | +10.5% | — |
 
-*Rating = screener analyst rating on the December 1, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 1, 2026; MarketBeat priced those pages at the November 30 close. Upside is that target versus the November 30 screener price. GFL is not in the December 1 export, so Price and Upside on that row use MarketBeat’s November 30 close and the Rating is from the last file that carried it. The dollar average mixes very different share prices; read the upside column.*
+*Rating = screener analyst rating on the December 7, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 8, 2026; MarketBeat priced those pages at the December 7, 2026 close. Upside is that target versus the December 4 screener price. GFL is not in the December 7 export, so Price and Upside on that row use MarketBeat’s December 7, 2026 close and the Rating is from the last file that carried it. The dollar average mixes very different share prices; read the upside column.*
+
+**December 8 target read.** Against the December 4 close, the widest implied upside to the MarketBeat consensus is **Air Canada (+33.6%)** and **TFI International (+31.5%)**; the narrowest is **Waste Connections (−22.2%)** and **CPKC (+1.7%)**. Waste Connections trades above its average target. GFL has no Canadian-dollar consensus in this table. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
 **December 1 target read.** Against the November 30 close, the widest implied upside to the MarketBeat consensus is **Air Canada (+38.5%)** and **TFI International (+33.9%)**; the narrowest is **Waste Connections (−23.8%)** and **Mullen Group (−3.9%)**. Waste Connections and Mullen Group trade above their average targets. GFL has no Canadian-dollar consensus in this table. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
@@ -207,6 +213,8 @@ Mullen’s **2.92%** and Exchange Income’s **2.56%** are the yields in this se
 
 ## Bull case for Canadian transportation stocks
 
+**December 8 check.** The one-year median of about +32% is still well ahead of the Composite’s +12.6%, the one-month median is +4.8%, and Mullen’s drop leaves about 10% implied upside to the MarketBeat consensus, with Air Canada and TFI International showing about 34% and 32%.
+
 **December 1 check.** Every name in both screener files rose, the one-month median is about +6.3% against about −1.9% for the TSX, and the one-year median is about +32% against +11.4%. Air Canada still shows about 39% implied upside to its re-pulled consensus, and TFI about 34%.
 
 **November 23 check.** The rails fell less than the market, and the re-pulled CAD consensus implies about 8% to 9% upside for CPKC and CN. TFI, Air Canada and Exchange Income show the widest gaps, about 42%, 40% and 27%.
@@ -219,6 +227,8 @@ Mullen’s **2.92%** and Exchange Income’s **2.56%** are the yields in this se
 
 ## Bear case and risks for Canadian transportation stocks
 
+**December 8 check.** A group that rallied into year-end can re-price on one guide: Mullen’s 14% day shows how little guidance cushion a strong one-year run leaves. Waste Connections’ C$200.00 CAD-labelled consensus (four analysts, high and low both C$200) sits about 22% below its price, and Mullen’s consensus may move lower after the December 7 cuts.
+
 **December 1 check.** Waste Connections trades about 24% above its thin three-analyst CAD target, and Mullen is slightly above its average target, so two of the leaders are no longer “cheap to the Street.” GFL’s row is still stale and still has no CAD target. The group did not lead the daily sector tables — industrials were mid-pack behind materials and, late in the window, tech.
 
 **November 23 check.** Chiquita Canyon is a new operational and legal headline for Waste Connections, whose Toronto consensus (C$200.00 from 4 analysts on the November 23 pull) sits about 22% below the TSX price, and TFI is down about 19% over one month.
@@ -230,6 +240,8 @@ Mullen’s **2.92%** and Exchange Income’s **2.56%** are the yields in this se
 3. **Mullen’s chart and Air Canada’s buyback price can both be warnings.** A stock up **100%** in a year that spent one day above every fresh target can mean the quarter was good and the entry was late. A company that paid **C$29** for stock now at **$21** can mean the tender was the top of the range for a reason. TFI’s **−27%** three-month move is the cyclical version of the same doubt. Cargojet’s five-year **−58%** is the long version.
 
 ## What to watch next for Canadian transportation stocks: October 28, then CN
+
+**December 8 update to the watch list.** Whether Mullen’s consensus target resets after the December 7 cuts. GFL’s row, and a CAD target, once a screener export and a TSE MarketBeat page carry them. December 9: the Bank of Canada decision, which still matters for the rails’ volume outlook.
 
 **December 1 update to the watch list.** Whether Mullen stays above its average target after an 8.6% week. GFL’s row, and a CAD target, once a screener export and a TSE MarketBeat page carry them. December 9: the Bank of Canada decision, which still matters for the rails’ volume outlook.
 
@@ -256,7 +268,7 @@ CPKC, GFL, TFI, Exchange Income and Cargojet are not in the coverage log yet. Th
 
 ## Data notes: screener date, peer set and where the targets come from
 
-**December 1, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-01.csv` (2,605 rows; exported December 1, 2026, November 30 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 1, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the November 30 price. Rows for tickers missing from the December 1 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s November 30 close. The December 1 update paragraph uses the StockSummarizer TSX Market Wraps for November 23–30 and the briefs and releases listed under Sources, checked December 1, 2026. The TSX comparison column is the S&P/TSX Composite price return to the November 30 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
+**December 8, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-07.csv` (2,584 rows; exported December 7, 2026, December 4 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 8, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 4 price. Rows for tickers missing from the December 7 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 7, 2026 close. The December 8 update paragraph uses the StockSummarizer TSX Market Wraps for December 1–4 and the briefs and releases listed under Sources, checked December 8, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 4 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
 
 Prices are the October 23, 2026 TSX closes from Yahoo Finance chart history. Royal Bank’s close that day is **$281.77**, which matches the price printed from merge `tsx-2026-10-25.csv` on the banks page. The file itself is not in this checkout. Market cap, trailing P/E, P/S, P/B, P/FCF and PEG are TradingView Canada fields scaled by the October 23 close divided by the live close (the live close in this pull was the October 26 session). Revenue, net income, the annual DPS field and payout are the unscaled trailing fields. Yield is the live indicated-yield field scaled by the live close divided by the October 23 close. Forward P/E is October 23 price ÷ TradingView’s next-fiscal-year EPS consensus, pulled October 27, 2026. It is **not** the file’s forward-P/E cell. Performance is the exchange-close price return on the windows under the performance table, not the file’s Perf column. CN’s five-year figure here is that exchange-close series. Peer rule: liquid rails, trucking, waste, aviation and air cargo — CP, CNR, WCN, GFL, TFII, EIF, AC, MTL, plus CJT. Excluded: WTE, CHR, CDRs, and the engineering peer set from the October 22 brief. Average rows include all nine names and skip blank cells. The one-year average is dominated by Mullen. The forward-P/E average includes GFL’s 78.7x. The ten-year average includes TFI and excludes GFL. Target 1Y is MarketBeat’s Canadian-listing consensus in **CAD**, pulled October 27, 2026. The average uses only CPKC, CN, Exchange Income, Air Canada, Mullen and Cargojet, and it averages the one-decimal upsides in the table. Waste Connections (CA$200.00, 6 analysts, high and low both C$200) is excluded. GFL (4 ratings, no price target) and TFI (CA$179.40, 4 analysts) are excluded. US-listing MarketBeat consensuses pulled the same day and **not** converted or averaged: Waste Connections US$202.39 (19 analysts, NYSE), TFI US$167.94 (19, NYSE), GFL US$57.56 (14, NYSE). USD upside in the text uses the October 23 NYSE close. Ratings are the TradingView recommendation mark, not MarketBeat’s label. Waste Connections reports in US dollars; the table’s revenue and earnings are the CAD field. The October 21 Waste Connections figures and the October 22 Mullen figures are from the company results as written up in the StockSummarizer briefs and landed after, or on, the dates in those briefs. Mullen’s October 23 close is the day after the spike. TSX Composite returns are Yahoo Finance chart history for ^GSPTSE on the same windows.
 

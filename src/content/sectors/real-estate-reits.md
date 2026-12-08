@@ -1,14 +1,14 @@
 ---
 title: "Canadian REIT stocks: the rate decision, First Capital’s multiple, CAPREIT’s year and targets"
-description: "Choice, Chartwell, RioCan, Granite, First Capital, CAPREIT, SmartCentres, CT REIT, Dream Industrial, Boardwalk, Crombie and H&R on the November 30, 2026 close: yields, multiples and which targets are CAD."
+description: "Choice, Chartwell, RioCan, Granite, First Capital, CAPREIT, SmartCentres, CT REIT, Dream Industrial, Boardwalk, Crombie and H&R on the December 4, 2026 close: yields, multiples and which targets are CAD."
 sector: "Real estate / REITs"
-thesis: "Canadian REITs rose modestly through a window when rate-hike odds climbed — the peer median gained about 1.8% between the November 20 and November 30 closes, against about +5.3% for the TSX — leaving the one-month median near +2.8% and the one-year median near +6.6% versus about +11.4% for the index; CAPREIT led the week and still shows the widest implied upside, and Granite’s 3-for-1 unit split on November 24 means its MarketBeat target is left blank until the consensus is split-adjusted."
+thesis: "Canadian REITs edged up through a week of firm rate-hike odds — the peer median gained about 1.7% between the November 30 and December 4 closes, in line with the roughly +1.5% for the TSX — leaving the one-month median near +3.2% and the one-year median near +11% versus about +13% for the index; Chartwell led the week, CAPREIT still shows the widest implied upside (about 33%), and Granite’s MarketBeat target is now split-adjusted at C$34.33."
 pubDate: 2026-10-27
-updatedDate: 2026-12-01
-screenerDate: 2026-12-01
-screenerCloseDate: 2026-11-30
-screenerFile: "tsx-2026-12-01.csv"
-screenerRows: 2605
+updatedDate: 2026-12-08
+screenerDate: 2026-12-07
+screenerCloseDate: 2026-12-04
+screenerFile: "tsx-2026-12-07.csv"
+screenerRows: 2584
 image: "/images/sectors/real-estate-reits.jpg"
 imageAlt: "Apartment buildings beside the North Saskatchewan River at the end of Edmonton’s High Level Bridge, with autumn trees in the foreground"
 imageCredit: "Apartment buildings at the end of the High Level Bridge, Edmonton. Photo by Chris Woodrich, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -22,20 +22,22 @@ Twelve liquid names — Choice Properties, Chartwell, RioCan, Granite, First Cap
 
 | Metric | Peer set (12) | vs TSX (approx.) |
 |:--|--:|--:|
-| Combined market cap | ~CA$62.1B | — |
-| Median trailing P/E | 17.3x | — |
+| Combined market cap | ~CA$63.5B | — |
+| Median trailing P/E | 17.7x | — |
 | Median forward P/E | — | — |
-| Median indicated yield | 5.12% | — |
-| Median 1M price return | +2.8% | TSX −1.9% |
-| Median 1Y price return | +6.6% | TSX +11.4% |
+| Median indicated yield | 5.01% | — |
+| Median 1M price return | +3.2% | TSX −2.4% |
+| Median 1Y price return | +10.9% | TSX +12.6% |
 
-*Screener as of the November 30, 2026 close (CAD; merge `tsx-2026-12-01.csv`, 2,605 rows, exported December 1, 2026). Peer set: CHP.UN, CSH.UN, REI.UN, GRT.UN, FCR.UN, CAR.UN, SRU.UN, CRT.UN, DIR.UN, BEI.UN, CRR.UN, HR.UN. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the November 30 close (one month from October 30, 2026; one year from November 28, 2025), from daily index closes.*
+*Screener as of the December 4, 2026 close (CAD; merge `tsx-2026-12-07.csv`, 2,584 rows, exported December 7, 2026). Peer set: CHP.UN, CSH.UN, REI.UN, GRT.UN, FCR.UN, CAR.UN, SRU.UN, CRT.UN, DIR.UN, BEI.UN, CRR.UN, HR.UN. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the December 4 close (one month from November 4, 2026; one year from December 4, 2025), from daily index closes.*
 
-**December 1, 2026 refresh.** Between the November 23 and December 1 screener files (November 20 and November 30 closes) the median peer price moved **+1.8%**, against **+5.3%** for the S&P/TSX Composite. Best: CAPREIT (+4.8%) and RioCan (+3.3%). Weakest: Dream Industrial (+0.2%) and First Capital (+0.4%). The snapshot and every peer table below are on the December 1 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
+**December 8, 2026 refresh.** Between the December 1 and December 7 screener files (November 30 and December 4 closes) the median peer price moved **+1.7%**, against **+1.5%** for the S&P/TSX Composite. Best: Chartwell (+6.2%) and CT REIT (+3.0%). Weakest: First Capital (+0.2%) and Boardwalk (+0.4%). The snapshot and every peer table below are on the December 7 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
 
 Every name in the table pays a distribution. The indicated yield runs from Boardwalk at **2.77%** and Chartwell at **2.92%** to SmartCentres at **6.81%** and H&R at **6.12%**. The median is about **5.3%**. That is the income sector in this curated set. It is also the sector where trailing earnings and the cash distribution are different numbers. Under IFRS, Canadian REIT profit includes unrealized fair-value changes on investment property. A trailing profit larger than revenue, or a loss next to a distribution that is still being paid, is that accounting. The forward column and the yield are the usable comparisons. This note does not have a funds-from-operations field, and it does not invent one.
 
 ## What is driving Canadian REIT stocks: a rate decision, an occupancy update and a November stack
+
+**December 8, 2026 update.** REITs were not singled out in the December 1–4 market wraps, so the move is best read from the screener files: between the November 30 and December 4 closes the peer median price moved **+1.7%** (Chartwell +6.2%, CT REIT +3.0%, Granite +2.5%; First Capital +0.2%, Boardwalk +0.4% and H&R +0.8% were the softest). The Canadian 10-year yield touched 3.853% on December 3, its highest since November 16, then fell 7.2 basis points to 3.775% on December 4 after a 23,900-job gain and a 6.4% jobless rate, and markets put about a 95% chance on a quarter-point Bank of Canada hike to 2.75% on December 9. MarketBeat’s TSE page now shows a split-adjusted Granite consensus of C$34.33 from eight analysts (high C$36.00, low C$32.00), so Granite’s Target 1Y and Upside cells are filled again after being left blank on the December 1 file; the implied upside is about 11%. CAPREIT’s consensus is unchanged at C$42.10 and still shows the widest implied upside, about 33%. First Capital’s agreed acquisition by KingSett and Choice Properties still awaits Competition Act clearance, with closing expected in the fourth quarter of 2026 or the first quarter of 2027 as of the trust’s November 12 update, and its row trades about 2% below its consensus.
 
 **December 1, 2026 update.** REITs were a better place to hide on the first pullback than on the late-week rate-hike tape. Real estate was the best group on November 24, up 1.8% and led by apartment landlord CAPREIT, as the TSX slipped 0.35% and Governor Macklem pushed December-hike odds up to about 80%. The group added about 1% on November 25, then lagged by 0.1% on November 26 when rate-sensitive sectors faded. The Composite went on to close November 27 at 34,839.87, up 4.97% on the week, and November 30 at 34,950.81, with markets assigning about an 85% chance of a quarter-point hike to 2.75% on December 9. Granite completed a 3-for-1 unit split effective November 24 (Yahoo Finance records the split event; the November 20 close of $88.50 is $29.50 on a split-adjusted basis, and the November 30 close is $30.12, with market cap little changed at about $5.6 billion). MarketBeat’s CAD consensus is still C$103.00 from eight analysts, the same pre-split figure as on November 23, so this page leaves Granite’s Target 1Y and Upside cells blank rather than comparing a pre-split target with a post-split price. Between the November 23 and December 1 screener files the peer median price moved **+1.8%** on that split-adjusted basis (CAPREIT +4.8%, RioCan +3.3%, Chartwell +2.8%; Dream Industrial +0.2% and First Capital +0.4% were the softest). CAPREIT still shows the widest implied upside, about 35% to a C$42.10 consensus from four analysts.
 
@@ -69,6 +71,8 @@ Every name in the table pays a distribution. The indicated yield runs from Board
 
 ## Which Canadian REIT stocks are leading and lagging
 
+**On the December 7 file (December 4 close):** over one month the leaders are **Granite (+7.7%)** and **CT REIT (+7.7%)** and the laggards are **Boardwalk (−1.9%)** and **CAPREIT (0.0%)**; over one year the leaders are **First Capital (+25.2%)** and **RioCan (+22.3%)** and the laggards are **CAPREIT (−14.4%)** and **H&R (−5.6%)**. The S&P/TSX Composite was about −2.4% over the month and +12.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
+
 **On the December 1 file (November 30 close):** over one month the leaders are **Choice Properties (+7.7%)** and **Granite (+6.8%)** and the laggards are **Boardwalk (−0.7%)** and **Dream Industrial (−0.2%)**; over one year the leaders are **First Capital (+20.1%)** and **Granite (+17.5%)** and the laggards are **CAPREIT (−17.4%)** and **H&R (−8.2%)**. The S&P/TSX Composite was about −1.9% over the month and +11.4% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
 
 **On the November 23 file (November 20 close):** over one month the leaders are **Choice Properties (+4.3%)** and **Granite (+3.9%)** and the laggards are **CAPREIT (−6.1%)** and **H&R (−4.2%)**; over one year the leaders are **First Capital (+20.4%)** and **Granite (+16.1%)** and the laggards are **CAPREIT (−21.6%)** and **Boardwalk (−5.9%)**. The S&P/TSX Composite was about −8.1% over the month and +11.0% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
@@ -85,19 +89,19 @@ Peer set: **Choice Properties (CHP.UN), Chartwell (CSH.UN), RioCan (REI.UN), Gra
 
 | Company (Ticker) | Price | Market cap | Revenue (LTM) | Net income (LTM) |
 |:--|--:|--:|--:|--:|
-| Choice Properties (CHP.UN) | $15.93 | $11.5B | $1.4B | $572M |
-| Chartwell (CSH.UN) | $21.59 | $7.2B | $1.3B | $129M |
-| RioCan (REI.UN) | $22.00 | $6.4B | $1.3B | $495M |
-| Granite (GRT.UN) | $30.12 | $5.6B | $659M | $375M |
-| First Capital (FCR.UN) | $23.48 | $5.0B | $765M | $1.1B |
-| CAPREIT (CAR.UN) | $31.20 | $4.8B | $984M | −$332M |
-| SmartCentres (SRU.UN) | $28.07 | $4.8B | $931M | $157M |
-| CT REIT (CRT.UN) | $18.58 | $4.5B | $629M | $251M |
-| Dream Industrial (DIR.UN) | $12.76 | $3.6B | $528M | $188M |
-| Boardwalk (BEI.UN) | $61.60 | $3.0B | $649M | −$48.3M |
-| Crombie (CRR.UN) | $16.48 | $3.2B | $515M | −$58.5M |
-| H&R (HR.UN) | $9.50 | $2.5B | $730M | −$745M |
-| *Average* | — | $5.2B | $867M | $172M |
+| Choice Properties (CHP.UN) | $16.20 | $11.7B | $1.4B | $572M |
+| Chartwell (CSH.UN) | $22.92 | $7.6B | $1.3B | $129M |
+| RioCan (REI.UN) | $22.51 | $6.5B | $1.3B | $495M |
+| Granite (GRT.UN) | $30.87 | $5.7B | $659M | $375M |
+| First Capital (FCR.UN) | $23.52 | $5.0B | $765M | $1.1B |
+| CAPREIT (CAR.UN) | $31.76 | $4.9B | $984M | −$332M |
+| SmartCentres (SRU.UN) | $28.38 | $4.8B | $931M | $157M |
+| CT REIT (CRT.UN) | $19.13 | $4.6B | $629M | $251M |
+| Dream Industrial (DIR.UN) | $13.07 | $3.7B | $528M | $188M |
+| Boardwalk (BEI.UN) | $61.84 | $3.0B | $649M | −$48.3M |
+| Crombie (CRR.UN) | $16.67 | $3.3B | $515M | −$58.5M |
+| H&R (HR.UN) | $9.58 | $2.5B | $730M | −$745M |
+| *Average* | — | $5.3B | $867M | $172M |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row.*
 
@@ -107,19 +111,19 @@ Choice is the scale, at **CA$10.8 billion**, and it lost **CA$74 million**. H&R 
 
 | Company (Ticker) | 1M | 3M | 6M | YTD | 1Y | 5Y | 10Y |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| **Choice Properties (CHP.UN)** | **+7.7%** | +4.7% | −0.1% | +8.0% | +5.1% | +10% | +20% |
-| Chartwell (CSH.UN) | +4.5% | +5.2% | +6.0% | +8.0% | +5.6% | +89% | +46% |
-| RioCan (REI.UN) | +3.4% | +5.8% | −0.4% | +17.6% | +15.9% | −0% | −18% |
-| Granite (GRT.UN) | +6.8% | +3.0% | −3.6% | +10.9% | +17.5% | −11% | +105% |
-| **First Capital (FCR.UN)** | +2.5% | +3.3% | +0.6% | +23.7% | **+20.1%** | +28% | +16% |
-| CAPREIT (CAR.UN) | +0.1% | −4.0% | −8.7% | −15.2% | −17.4% | −47% | +1% |
-| SmartCentres (SRU.UN) | +3.0% | +2.5% | −3.0% | +8.9% | +7.9% | −9% | −11% |
-| CT REIT (CRT.UN) | +6.1% | +8.3% | +5.0% | +14.8% | +13.8% | +7% | +20% |
-| Dream Industrial (DIR.UN) | −0.2% | −6.0% | −8.2% | +1.6% | +2.2% | −24% | +65% |
-| Boardwalk (BEI.UN) | −0.7% | −1.5% | −3.1% | −4.2% | −3.0% | +12% | +40% |
-| Crombie (CRR.UN) | +2.2% | +1.2% | −2.6% | +7.8% | +7.6% | −6% | +19% |
-| H&R (HR.UN) | +0.3% | −4.0% | −8.8% | −6.9% | −8.2% | −41% | −56% |
-| *Average* | +3.0% | +1.5% | −2.2% | +6.2% | +5.6% | +1% | +21% |
+| Choice Properties (CHP.UN) | +7.3% | +6.5% | +2.1% | +9.8% | +10.4% | +12% | +24% |
+| Chartwell (CSH.UN) | +4.5% | +9.2% | +10.9% | +14.6% | +13.7% | +105% | +60% |
+| RioCan (REI.UN) | +4.8% | +8.8% | +2.1% | +20.3% | +22.3% | +5% | −15% |
+| **Granite (GRT.UN)** | **+7.7%** | +4.6% | −1.4% | +13.7% | +21.5% | −9% | +110% |
+| **First Capital (FCR.UN)** | +0.6% | +3.9% | +2.7% | +23.9% | **+25.2%** | +34% | +17% |
+| CAPREIT (CAR.UN) | 0.0% | −3.0% | −6.7% | −13.7% | −14.4% | −44% | +4% |
+| SmartCentres (SRU.UN) | +3.6% | +3.2% | −1.9% | +10.1% | +11.3% | −7% | −8% |
+| CT REIT (CRT.UN) | +7.7% | +11.5% | +8.1% | +18.2% | +19.3% | +14% | +28% |
+| Dream Industrial (DIR.UN) | +0.7% | −1.2% | −5.3% | +4.1% | +6.6% | −21% | +68% |
+| Boardwalk (BEI.UN) | −1.9% | −2.1% | −2.8% | −3.9% | −0.8% | +14% | +33% |
+| Crombie (CRR.UN) | +2.7% | +4.2% | −1.1% | +9.0% | +9.9% | −5% | +22% |
+| H&R (HR.UN) | +0.2% | −2.5% | −6.5% | −6.1% | −5.6% | −40% | −56% |
+| *Average* | +3.2% | +3.6% | +0.0% | +8.3% | +10.0% | +5% | +24% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
@@ -129,19 +133,19 @@ The three-month column is red for eleven of the twelve. First Capital, **+2.4%**
 
 | Company (Ticker) | P/E | Fwd P/E | PEG | P/S | P/B | P/FCF |
 |:--|--:|--:|--:|--:|--:|--:|
-| Choice Properties (CHP.UN) | 20.2 | — | — | 7.95 | 2.30 | 21.6 |
-| Chartwell (CSH.UN) | 55.1 | — | 0.17 | 5.64 | 3.67 | 52.1 |
-| RioCan (REI.UN) | 13.0 | — | 0.02 | 4.90 | 0.89 | 16.3 |
-| Granite (GRT.UN) | 14.8 | — | 0.49 | 8.64 | 0.96 | — |
+| Choice Properties (CHP.UN) | 20.5 | — | — | 8.01 | 2.34 | 21.9 |
+| Chartwell (CSH.UN) | 58.5 | — | 0.18 | 5.84 | 3.90 | 55.3 |
+| RioCan (REI.UN) | 13.3 | — | 0.02 | 4.98 | 0.91 | 16.6 |
+| Granite (GRT.UN) | 15.1 | — | 0.49 | 8.64 | 0.98 | — |
 | First Capital (FCR.UN) | 4.6 | — | 0.01 | 6.62 | 1.02 | 23.1 |
-| CAPREIT (CAR.UN) | — | — | — | 4.89 | 0.59 | 12.8 |
-| SmartCentres (SRU.UN) | 33.1 | — | — | 5.41 | 0.94 | 12.1 |
-| CT REIT (CRT.UN) | 10.7 | — | 0.52 | 5.88 | 0.99 | 9.1 |
-| Dream Industrial (DIR.UN) | 19.8 | — | — | 7.14 | 0.77 | 56.1 |
-| Boardwalk (BEI.UN) | — | — | — | 4.74 | 0.66 | 48.1 |
-| Crombie (CRR.UN) | — | — | — | 6.07 | 1.70 | 17.7 |
-| H&R (HR.UN) | — | — | −0.04 | 3.51 | 0.68 | 8.1 |
-| *Average* | 21.4 | — | 0.20 | 5.95 | 1.26 | 25.2 |
+| CAPREIT (CAR.UN) | — | — | — | 4.83 | 0.60 | 13.0 |
+| SmartCentres (SRU.UN) | 33.5 | — | — | 5.39 | 0.95 | 12.2 |
+| CT REIT (CRT.UN) | 11.0 | — | 0.53 | 5.94 | 1.02 | 9.4 |
+| Dream Industrial (DIR.UN) | 20.2 | — | — | 7.02 | 0.79 | 57.5 |
+| Boardwalk (BEI.UN) | — | — | — | 4.61 | 0.66 | 48.3 |
+| Crombie (CRR.UN) | — | — | — | 6.04 | 1.72 | 17.9 |
+| H&R (HR.UN) | — | — | −0.04 | 3.43 | 0.69 | 8.1 |
+| *Average* | 22.1 | — | 0.20 | 5.95 | 1.30 | 25.8 |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
@@ -159,19 +163,19 @@ The three-month column is red for eleven of the twelve. First Capital, **+2.4%**
 
 | Company (Ticker) | Dividend / share | Yield (ind.) | Payout ratio |
 |:--|--:|--:|--:|
-| Choice Properties (CHP.UN) | $0.77 | 4.90% | 98.2% |
-| Chartwell (CSH.UN) | $0.61 | 2.89% | 158.0% |
-| RioCan (REI.UN) | $1.15 | 5.26% | 68.3% |
-| Granite (GRT.UN) | $1.14 | 3.93% | 57.3% |
+| Choice Properties (CHP.UN) | $0.77 | 4.81% | 98.2% |
+| Chartwell (CSH.UN) | $0.61 | 2.72% | 158.0% |
+| RioCan (REI.UN) | $1.15 | 5.14% | 68.3% |
+| Granite (GRT.UN) | $1.14 | 3.83% | 57.3% |
 | First Capital (FCR.UN) | $0.89 | 3.88% | 17.8% |
-| CAPREIT (CAR.UN) | $1.55 | 4.97% | — |
-| SmartCentres (SRU.UN) | $1.85 | 6.59% | 209.9% |
-| CT REIT (CRT.UN) | $0.94 | 5.29% | 42.1% |
-| Dream Industrial (DIR.UN) | $0.70 | 5.62% | 108.5% |
-| Boardwalk (BEI.UN) | $1.59 | 2.92% | — |
-| Crombie (CRR.UN) | $0.89 | 5.52% | — |
-| H&R (HR.UN) | $0.60 | 6.32% | 0.0% |
-| *Average* | $1.06 | 4.84% | 84.5% |
+| CAPREIT (CAR.UN) | $1.55 | 4.88% | — |
+| SmartCentres (SRU.UN) | $1.85 | 6.52% | 209.9% |
+| CT REIT (CRT.UN) | $0.94 | 5.13% | 42.1% |
+| Dream Industrial (DIR.UN) | $0.70 | 5.49% | 108.5% |
+| Boardwalk (BEI.UN) | $1.59 | 2.91% | — |
+| Crombie (CRR.UN) | $0.89 | 5.46% | — |
+| H&R (HR.UN) | $0.60 | 6.26% | 0.0% |
+| *Average* | $1.06 | 4.75% | 84.5% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
@@ -181,21 +185,23 @@ SmartCentres at **6.81%** and H&R at **6.12%** are the yields above **6%**, and 
 
 | Company (Ticker) | Rating | Price | Target 1Y | Upside | Analysts |
 |:--|:--|--:|--:|--:|--:|
-| Choice Properties (CHP.UN) | Buy | $15.93 | CA$16.83 | +5.6% | 5 |
-| Chartwell (CSH.UN) | Strong buy | $21.59 | CA$26.15 | +21.1% | 10 |
-| RioCan (REI.UN) | Buy | $22.00 | CA$23.84 | +8.4% | 8 |
-| Granite (GRT.UN) | Strong buy | $30.12 | — | — | 8 |
-| First Capital (FCR.UN) | Neutral | $23.48 | CA$23.90 | +1.8% | 6 |
-| CAPREIT (CAR.UN) | Buy | $31.20 | CA$42.10 | +34.9% | 4 |
-| SmartCentres (SRU.UN) | Buy | $28.07 | CA$29.17 | +3.9% | 3 |
-| CT REIT (CRT.UN) | Neutral | $18.58 | CA$19.11 | +2.9% | 7 |
-| Dream Industrial (DIR.UN) | Strong buy | $12.76 | CA$15.50 | +21.5% | 8 |
-| Boardwalk (BEI.UN) | Buy | $61.60 | CA$77.48 | +25.8% | 10 |
-| Crombie (CRR.UN) | Buy | $16.48 | CA$18.44 | +11.9% | 4 |
-| H&R (HR.UN) | Buy | $9.50 | CA$11.25 | +18.4% | 6 |
-| *Average* | — | — | CA$27.62 | +14.2% | — |
+| Choice Properties (CHP.UN) | Buy | $16.20 | CA$16.83 | +3.9% | 5 |
+| Chartwell (CSH.UN) | Strong buy | $22.92 | CA$26.15 | +14.1% | 10 |
+| RioCan (REI.UN) | Buy | $22.51 | CA$23.84 | +5.9% | 8 |
+| Granite (GRT.UN) | Strong buy | $30.87 | CA$34.33 | +11.2% | 8 |
+| First Capital (FCR.UN) | Neutral | $23.52 | CA$23.90 | +1.6% | 6 |
+| CAPREIT (CAR.UN) | Buy | $31.76 | CA$42.10 | +32.6% | 4 |
+| SmartCentres (SRU.UN) | Buy | $28.38 | CA$29.17 | +2.8% | 3 |
+| CT REIT (CRT.UN) | Neutral | $19.13 | CA$19.11 | −0.1% | 7 |
+| Dream Industrial (DIR.UN) | Strong buy | $13.07 | CA$15.50 | +18.6% | 8 |
+| Boardwalk (BEI.UN) | Buy | $61.84 | CA$77.48 | +25.3% | 10 |
+| Crombie (CRR.UN) | Buy | $16.67 | CA$18.44 | +10.6% | 4 |
+| H&R (HR.UN) | Buy | $9.58 | CA$11.25 | +17.4% | 6 |
+| *Average* | — | — | CA$28.18 | +12.0% | — |
 
-*Rating = screener analyst rating on the December 1, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 1, 2026; MarketBeat priced those pages at the November 30 close. Upside is that target versus the November 30 screener price. The dollar average mixes very different share prices; read the upside column.*
+*Rating = screener analyst rating on the December 7, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 8, 2026; MarketBeat priced those pages at the December 7, 2026 close. Upside is that target versus the December 4 screener price. The dollar average mixes very different share prices; read the upside column.*
+
+**December 8 target read.** Against the December 4 close, the widest implied upside to the MarketBeat consensus is **CAPREIT (+32.6%)** and **Boardwalk (+25.3%)**; the narrowest is **CT REIT (−0.1%)** and **First Capital (+1.6%)**. CT REIT trades above its average target. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
 **December 1 target read.** Against the November 30 close, the widest implied upside to the MarketBeat consensus is **CAPREIT (+34.9%)** and **Boardwalk (+25.8%)**; the narrowest is **First Capital (+1.8%)** and **CT REIT (+2.9%)**. Every name with a CAD target trades below it. Granite has no Canadian-dollar consensus in this table. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
@@ -215,6 +221,8 @@ SmartCentres at **6.81%** and H&R at **6.12%** are the yields above **6%**, and 
 
 ## Bull case for Canadian REIT stocks
 
+**December 8 check.** The group is up in both the one-week and one-month windows (+3.2% median over the month against −2.4% for the TSX), the median yield is about 5.0%, and CAPREIT (about +33%), Boardwalk (about +25%), Dream Industrial (about +19%) and H&R (about +17%) still show the widest implied upside. Granite’s target is usable again at about +11%.
+
 **December 1 check.** Every name in the set rose, even as December hike odds moved to about 85%. The one-month median is about +2.8% against about −1.9% for the TSX, and First Capital remains the one-year leader at about +20%. CAPREIT’s 4.8% bounce starts to repair last month’s lag, with the widest CAD gap still attached to that row.
 
 **November 23 check.** Falling bond yields are the cleanest tailwind this group gets, and the median indicated yield is about 5.3%. CAPREIT, Boardwalk and Chartwell show the widest implied upside to the re-pulled CAD consensus, about 41%, 29% and 25%.
@@ -227,6 +235,8 @@ SmartCentres at **6.81%** and H&R at **6.12%** are the yields above **6%**, and 
 
 ## Bear case and risks for Canadian REIT stocks
 
+**December 8 check.** The one-year median of about +11% now trails the Composite’s +12.6%, a +1.7% week only matched the index, and a December 9 hike that is about 95% priced keeps the rate-sensitivity question open. First Capital is pinned near its deal terms and CT REIT already trades about at its average target.
+
 **December 1 check.** A 1.8% median against a 5.3% index bounce, and a one-year median still about +6.6% versus +11.4% for the TSX, is a rate-sensitive group that did not keep up once hike odds firmed. First Capital is already close to its average target (about 2% implied upside), and Granite’s Street target is unusable in the table until MarketBeat split-adjusts the C$103 consensus.
 
 **November 23 check.** A flat week in a falling market is relative strength, not a re-rating: the one-year median of about +4% still trails the TSX’s +11%, and the weak Canadian data that pulls yields down can also show up in rents and occupancy.
@@ -238,6 +248,8 @@ SmartCentres at **6.81%** and H&R at **6.12%** are the yields above **6%**, and 
 3. **The wide CAD gaps are the thin pages or the broken earnings.** CAPREIT’s **+41%** is three analysts and a negative forward EPS. Crombie’s **C$18** has no range. Choice’s **+13%** is four analysts on an **CA$11 billion** REIT. H&R’s **6%** yield sits on a **CA$571 million** trailing loss and a ten-year decline. A distribution that the payout column cannot cover is a distribution that can be reset.
 
 ## What to watch next for Canadian REIT stocks: October 28, then RioCan
+
+**December 8 update to the watch list.** December 9: the Bank of Canada decision. Competition Act clearance and a closing date for First Capital’s acquisition by KingSett and Choice. Whether CAPREIT’s wide gap narrows on price or on a target change, and whether Granite’s target is revised when it next reports.
 
 **December 1 update to the watch list.** December 4: the Labour Force Survey. December 9: the Bank of Canada decision, with roughly an 85% chance of a hike to 2.75% as of November 30. Granite’s MarketBeat CAD target once it reflects the November 24 3-for-1 split. Whether CAPREIT’s wide gap narrows on price or on a target change.
 
@@ -261,7 +273,7 @@ FirstService is property services, not a REIT. The October 24 brief left REITs o
 
 ## Data notes: screener date, peer set and where the targets come from
 
-**December 1, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-01.csv` (2,605 rows; exported December 1, 2026, November 30 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 1, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the November 30 price. Rows for tickers missing from the December 1 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s November 30 close. The December 1 update paragraph uses the StockSummarizer TSX Market Wraps for November 23–30 and the briefs and releases listed under Sources, checked December 1, 2026. The TSX comparison column is the S&P/TSX Composite price return to the November 30 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
+**December 8, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-07.csv` (2,584 rows; exported December 7, 2026, December 4 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 8, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 4 price. Rows for tickers missing from the December 7 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 7, 2026 close. The December 8 update paragraph uses the StockSummarizer TSX Market Wraps for December 1–4 and the briefs and releases listed under Sources, checked December 8, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 4 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
 
 Prices are the October 23, 2026 TSX closes from Yahoo Finance chart history, split-adjusted for the return windows and unadjusted for the price column. Royal Bank’s close that day is **$281.77**, which matches the price printed from merge `tsx-2026-10-25.csv` on the banks page. The file itself is not in this checkout. Market cap, trailing P/E, P/S, P/B, P/FCF and PEG are TradingView Canada fields scaled by the October 23 close divided by the live close (the live close in this pull was the October 26 session). Revenue, net income, the annual DPS field and payout are the unscaled trailing fields. Yield is the live indicated-yield field scaled by the live close divided by the October 23 close. Forward P/E is October 23 price ÷ TradingView’s next-fiscal-year EPS consensus, pulled October 27, 2026. It is **not** the file’s forward-P/E cell. Performance is the exchange-close price return on the windows under the performance table, not the file’s Perf column. Peer rule: liquid Canadian REITs in retail, industrial, multi-residential, retirement and diversified — CHP.UN, CSH.UN, REI.UN, GRT.UN, FCR.UN, CAR.UN, SRU.UN, CRT.UN, DIR.UN, BEI.UN, CRR.UN, HR.UN. Excluded: SMU.UN, IIP.UN and MI.UN (taken private), AP.UN (about CA$0.8 billion, office), PMZ.UN (about CA$2.9 billion, enclosed retail, left out so H&R keeps the twelfth seat), KMP.UN (about CA$2.1 billion). Average rows include all twelve names and skip blank cells. The trailing-P/E average includes Chartwell’s 797x. The forward-P/E average includes Chartwell’s 141.3x and excludes CAPREIT. The payout average is six names. Target 1Y is MarketBeat’s Canadian-listing consensus in **CAD**, pulled October 27, 2026. The average uses only the eight names with at least five analysts and a real range, and it averages the one-decimal upsides in the table. Choice (4), CAPREIT (3), SmartCentres (3) and Crombie (3, high and low both C$18.00) are excluded. Ratings are the TradingView recommendation mark, not MarketBeat’s label. TSX Composite returns are Yahoo Finance chart history for ^GSPTSE on the same windows.
 
