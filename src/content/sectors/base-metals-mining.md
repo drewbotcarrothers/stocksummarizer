@@ -1,14 +1,14 @@
 ---
 title: "Canadian base-metals stocks: the one-year copper run, October’s drop, valuation and targets"
-description: "Teck, First Quantum, Lundin Mining, Hudbay, Ivanhoe, Capstone and Ero Copper on the December 4, 2026 close: returns, multiples and Canadian-dollar targets."
+description: "Teck, First Quantum, Lundin Mining, Hudbay, Ivanhoe, Capstone and Ero Copper on the December 11, 2026 close: returns, multiples and Canadian-dollar targets."
 sector: "Base metals & mining"
-thesis: "Canadian base-metals stocks bounced unevenly — the median of the six names in both screener files rose about 2.0% between the November 30 and December 4 closes against about +1.5% for the Composite, with Lundin Mining +5.2%, Ero +3.7% and Hudbay +3.2% up while Ivanhoe fell 5.5% — leaving the one-month median near −16% and the one-year median near −9% versus about +13% for the index; Ero’s Tucumã mine remains suspended while the remediation plan is reviewed."
+thesis: "Canadian base-metals stocks were mixed in a down week — the median of the six names in both screener files moved about −0.5% between the December 4 and December 11 closes against about −2.1% for the Composite, with Ivanhoe +4.0% and First Quantum +1.1% up while Ero fell 7.9% and Hudbay 3.8% — leaving the one-month median near −16% and the one-year median near −18% versus about +10% for the index; COMEX copper ended December 11 near US$5.49 a pound, and Ero’s Tucumã mine has no restart date yet."
 pubDate: 2026-10-27
-updatedDate: 2026-12-08
-screenerDate: 2026-12-07
-screenerCloseDate: 2026-12-04
-screenerFile: "tsx-2026-12-07.csv"
-screenerRows: 2584
+updatedDate: 2026-12-14
+screenerDate: 2026-12-14
+screenerCloseDate: 2026-12-11
+screenerFile: "tsx-2026-12-14.csv"
+screenerRows: 2563
 image: "/images/sectors/base-metals-mining.jpg"
 imageAlt: "Highland Valley copper mine in British Columbia, an open pit beside a turquoise tailings pond with roads along the ridge"
 imageCredit: "Highland Valley Copper Mine, British Columbia, and its tailings dam. Photo by Alvestrand, CC BY-SA 3.0, via Wikimedia Commons. Cropped and resized."
@@ -22,20 +22,22 @@ Seven liquid names — Teck, First Quantum, Lundin Mining, Hudbay, Ivanhoe Mines
 
 | Metric | Peer set (7) | vs TSX (approx.) |
 |:--|--:|--:|
-| Combined market cap | ~CA$117.3B | — |
+| Combined market cap | ~CA$116.1B | — |
 | Median trailing P/E | 15.1x | — |
-| Median forward P/E | 12.5x | — |
-| Median indicated yield | 0.42% | — |
-| Median 1M price return | −16.4% | TSX −2.4% |
-| Median 1Y price return | −9.2% | TSX +12.6% |
+| Median forward P/E | 12.9x | — |
+| Median indicated yield | 0.43% | — |
+| Median 1M price return | −15.6% | TSX −4.7% |
+| Median 1Y price return | −17.9% | TSX +9.6% |
 
-*Screener as of the December 4, 2026 close (CAD; merge `tsx-2026-12-07.csv`, 2,584 rows, exported December 7, 2026). Peer set: TECK.B, FM, LUN, HBM, IVN, CS, ERO. Medians skip blank cells; P/E medians skip non-positive multiples. Not in the December 7 export, so their rows still carry the last screener values the page had for them: TECK.B. The TSX column is the S&P/TSX Composite price return to the December 4 close (one month from November 4, 2026; one year from December 4, 2025), from daily index closes.*
+*Screener as of the December 11, 2026 close (CAD; merge `tsx-2026-12-14.csv`, 2,563 rows, exported December 14, 2026). Peer set: TECK.B, FM, LUN, HBM, IVN, CS, ERO. Medians skip blank cells; P/E medians skip non-positive multiples. Not in the December 14 export, so their rows still carry the last screener values the page had for them: TECK.B. The TSX column is the S&P/TSX Composite price return to the December 11 close (one month from November 11, 2026; one year from December 11, 2025), from daily index closes.*
 
-**December 8, 2026 refresh.** Between the December 1 and December 7 screener files (November 30 and December 4 closes) the median peer price moved **+2.0%**, against **+1.5%** for the S&P/TSX Composite. Best: Lundin Mining (+5.2%) and Ero Copper (+3.7%). Weakest: Ivanhoe Mines (−5.5%) and First Quantum (−0.3%). The snapshot and every peer table below are on the December 7 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
+**December 14, 2026 refresh.** Between the December 7 and December 14 screener files (December 4 and December 11 closes) the median peer price moved **−0.5%**, against **−2.1%** for the S&P/TSX Composite. Best: Ivanhoe Mines (+4.0%) and First Quantum (+1.1%). Weakest: Ero Copper (−7.9%) and Hudbay (−3.8%). The snapshot and every peer table below are on the December 14 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
 
 Four names — Ero, Lundin Mining, Hudbay and Teck — are up **39% to 46%** over the year. Ivanhoe is down **37%**. First Quantum’s one-year price is up **12%** and its trailing profit is a **CA$112 million** loss. The income case is thin. Hudbay’s indicated yield is **0.13%**.
 
 ## What is driving Canadian base-metals stocks: a copper year, then a harder October
+
+**December 14, 2026 update.** Base metals rode the same rate swing as gold. First Quantum rose 3.64% to $28.44 on December 8, one of the best TSX 60 performers, and materials rose 2.83% on December 9 after the Bank of Canada’s hike to 2.75%. On December 10 the wider materials group fell more than 4% by late morning as silver and copper fell with gold after the Fed’s hawkish message, and the TSX lost 2.34%. COMEX copper ended December 11 at about US$5.49 a pound, down 0.3% on the day. Barrick’s Reko Diq copper-gold project in Pakistan was suspended after the December 5 attack. Between the December 4 and December 11 closes the median of the six names in both files moved **−0.5%** (Ivanhoe +4.0% and First Quantum +1.1% gained; Ero −7.9% and Hudbay −3.8% fell). Ero said on December 1 that it would file its Tucumã remediation plan with Pará’s environmental secretariat (SEMAS) by December 3 and restart only after SEMAS approves it, with no timeline for approval or restart. Teck is still missing from the export; MarketBeat priced it at C$77.64 on December 11, about 13% implied upside to its C$87.90 consensus. Targets barely moved on the December 14 re-pull (First Quantum C$46.95 from C$47.25; Capstone C$16.59 from C$16.64).
 
 **December 8, 2026 update.** Copper steadied and miners were mixed. Materials rose 1.4% on December 2 as gold and copper climbed (copper about +1.5% that day), and copper sat near US$5.67 a pound on December 4 after its November slump. Ero said on December 1 it expected to file the Tucumã remediation plan with Pará’s environment secretariat (SEMAS) by December 3, that mining and processing there remain suspended with no restart date until SEMAS completes its technical review, and that its Caraíba and Xavantina operations continue to run on their current mine plans; Ero rose 3.7% over the screener week. Between the November 30 and December 4 closes the median price of the six names in both files moved **+2.0%** (Lundin Mining +5.2%, Ero Copper +3.7%, Hudbay +3.2%; Ivanhoe −5.5% and First Quantum −0.3% were the declines). Teck is still missing from the export; MarketBeat priced it at C$79.54 at the December 7 close, with a C$87.90 consensus from eight analysts. On the December 8 re-pull First Quantum’s consensus rose to C$47.25, Ivanhoe’s fell to C$13.52 from nine analysts (C$13.77 from ten), and Ero’s count fell to 13 from 14.
 
@@ -69,6 +71,8 @@ Four names — Ero, Lundin Mining, Hudbay and Teck — are up **39% to 46%** ove
 
 ## Which Canadian base-metals stocks are leading and lagging
 
+**On the December 14 file (December 11 close):** over one month the leaders are **Lundin Mining (−12.1%)** and **Hudbay (−12.8%)** and the laggards are **Ero Copper (−30.3%)** and **Capstone (−16.4%)**; over one year the leaders are **Hudbay (+3.8%)** and **Lundin Mining (−6.1%)** and the laggards are **Ivanhoe Mines (−54.0%)** and **Capstone (−34.5%)**. The S&P/TSX Composite was about −4.7% over the month and +9.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. TECK.B is left out of this line because it is not in the December 14 export.
+
 **On the December 7 file (December 4 close):** over one month the leaders are **Hudbay (−10.2%)** and **Lundin Mining (−16.1%)** and the laggards are **Ero Copper (−27.6%)** and **Capstone (−21.5%)**; over one year the leaders are **Hudbay (+16.4%)** and **Lundin Mining (−2.0%)** and the laggards are **Ivanhoe Mines (−59.3%)** and **Capstone (−31.4%)**. The S&P/TSX Composite was about −2.4% over the month and +12.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. TECK.B is left out of this line because it is not in the December 7 export.
 
 **On the December 1 file (November 30 close):** over one month the leaders are **Hudbay (−12.7%)** and **First Quantum (−16.5%)** and the laggards are **Ivanhoe Mines (−25.7%)** and **Ero Copper (−25.6%)**; over one year the leaders are **Hudbay (+14.7%)** and **Lundin Mining (−4.5%)** and the laggards are **Ivanhoe Mines (−53.3%)** and **Capstone (−26.2%)**. The S&P/TSX Composite was about −1.9% over the month and +11.4% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. TECK.B is left out of this line because it is not in the December 1 export.
@@ -88,15 +92,15 @@ Peer set: **Teck Class B (TECK.B), First Quantum (FM), Lundin Mining (LUN), Hudb
 | Company (Ticker) | Price | Market cap | Revenue (LTM) | Net income (LTM) |
 |:--|--:|--:|--:|--:|
 | Teck (TECK.B) | $82.68 | $40.6B | $14.0B | $2.5B |
-| First Quantum (FM) | $27.47 | $22.9B | $9.0B | $244M |
-| Lundin Mining (LUN) | $25.96 | $22.2B | $6.0B | $2.2B |
-| Hudbay (HBM) | $27.93 | $12.4B | $4.1B | $839M |
-| Ivanhoe Mines (IVN) | $6.32 | $9.0B | $1.0B | $216M |
-| Capstone (CS) | $8.90 | $6.8B | $3.9B | $452M |
-| Ero Copper (ERO) | $31.97 | $3.3B | $1.7B | $543M |
-| *Average* | — | $16.8B | $5.7B | $998M |
+| First Quantum (FM) | $27.78 | $22.7B | $9.0B | $244M |
+| Lundin Mining (LUN) | $25.81 | $21.7B | $6.0B | $2.2B |
+| Hudbay (HBM) | $26.87 | $11.8B | $4.1B | $839M |
+| Ivanhoe Mines (IVN) | $6.57 | $9.3B | $1.0B | $216M |
+| Capstone (CS) | $8.87 | $6.8B | $3.9B | $452M |
+| Ero Copper (ERO) | $29.46 | $3.2B | $1.7B | $543M |
+| *Average* | — | $16.6B | $5.7B | $998M |
 
-*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 7 export, so their rows still carry the last screener values the page had for them: TECK.B.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 14 export, so their rows still carry the last screener values the page had for them: TECK.B.*
 
 Teck is the only name with **CA$14 billion** of trailing revenue, and it earned **CA$2.5 billion**. Lundin Mining earned **CA$2.1 billion** on **CA$5.9 billion** of revenue, a higher margin than Teck’s, at a smaller market cap. First Quantum’s **CA$7.9 billion** of revenue produced a loss. Ivanhoe’s market cap is almost the same as Hudbay’s, on about a quarter of the revenue. Ero is the small cap that earned **CA$430 million** and led the one-year tape.
 
@@ -105,13 +109,13 @@ Teck is the only name with **CA$14 billion** of trailing revenue, and it earned 
 | Company (Ticker) | 1M | 3M | 6M | YTD | 1Y | 5Y | 10Y |
 |:--|--:|--:|--:|--:|--:|--:|--:|
 | **Teck (TECK.B)** | −12.2% | −1.8% | −0.8% | +25.9% | **+39.2%** | +140% | +203% |
-| First Quantum (FM) | −16.4% | −38.2% | −37.9% | −27.0% | −17.2% | −1% | +87% |
-| Lundin Mining (LUN) | −16.1% | −26.4% | −36.7% | −13.7% | −2.0% | +148% | +282% |
-| **Hudbay (HBM)** | **−10.2%** | −25.6% | −29.5% | +0.0% | +16.4% | +222% | +218% |
-| Ivanhoe Mines (IVN) | −20.3% | −44.9% | −48.0% | −61.0% | −59.3% | −34% | +177% |
-| Capstone (CS) | −21.5% | −40.6% | −39.1% | −34.1% | −31.4% | +49% | +756% |
-| Ero Copper (ERO) | −27.6% | −33.1% | −22.3% | −19.1% | −9.2% | +68% | +550% |
-| *Average* | −17.8% | −30.1% | −30.6% | −18.4% | −9.1% | +85% | +325% |
+| First Quantum (FM) | −15.6% | −34.3% | −39.0% | −26.2% | −18.5% | −3% | +77% |
+| **Lundin Mining (LUN)** | **−12.1%** | −19.7% | −35.9% | −14.2% | −6.1% | +136% | +275% |
+| Hudbay (HBM) | −12.8% | −23.0% | −33.3% | −3.8% | +3.8% | +203% | +203% |
+| Ivanhoe Mines (IVN) | −16.4% | −46.4% | −47.1% | −59.4% | −54.0% | −34% | +127% |
+| Capstone (CS) | −16.4% | −35.7% | −42.0% | −34.3% | −34.5% | +56% | +562% |
+| Ero Copper (ERO) | −30.3% | −37.3% | −32.0% | −25.5% | −17.9% | +60% | +499% |
+| *Average* | −16.5% | −28.3% | −32.9% | −19.6% | −12.6% | +80% | +278% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
@@ -122,13 +126,13 @@ Ero is the only name up over three months (**+13.0%**) and over six months (**+1
 | Company (Ticker) | P/E | Fwd P/E | PEG | P/S | P/B | P/FCF |
 |:--|--:|--:|--:|--:|--:|--:|
 | Teck (TECK.B) | 16.2 | 13.1 | 0.01 | 2.84 | 1.49 | 25.2 |
-| First Quantum (FM) | 94.1 | 12.5 | 0.34 | 2.58 | 1.39 | — |
-| Lundin Mining (LUN) | 10.1 | 13.0 | 0.00 | 3.76 | 2.17 | 13.1 |
-| Hudbay (HBM) | 13.7 | 10.8 | 0.52 | 3.11 | 1.77 | 41.6 |
-| Ivanhoe Mines (IVN) | 41.8 | 17.6 | — | 9.34 | 1.05 | — |
-| Capstone (CS) | 15.1 | 8.5 | 3.28 | 1.83 | 1.30 | 44.4 |
-| Ero Copper (ERO) | 6.2 | 4.8 | 0.04 | 2.04 | 1.76 | 10.0 |
-| *Average* | 28.2 | 11.5 | 0.70 | 3.64 | 1.56 | 26.9 |
+| First Quantum (FM) | 95.2 | 13.2 | 0.34 | 2.52 | 1.41 | — |
+| Lundin Mining (LUN) | 10.1 | 12.9 | 0.00 | 3.61 | 2.16 | 13.1 |
+| Hudbay (HBM) | 13.1 | 10.4 | 0.49 | 2.92 | 1.70 | 40.0 |
+| Ivanhoe Mines (IVN) | 43.5 | 19.1 | — | 9.36 | 1.09 | — |
+| Capstone (CS) | 15.1 | 8.5 | 3.15 | 1.76 | 1.29 | 44.2 |
+| Ero Copper (ERO) | 5.7 | 4.2 | 0.03 | 1.89 | 1.63 | 9.2 |
+| *Average* | 28.4 | 11.6 | 0.67 | 3.56 | 1.54 | 26.3 |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
@@ -140,8 +144,8 @@ Ero is the only name up over three months (**+13.0%**) and over six months (**+1
 |:--|--:|--:|--:|
 | Teck (TECK.B) | $0.50 | 0.60% | 9.8% |
 | First Quantum (FM) | $0.00 | — | 0.0% |
-| Lundin Mining (LUN) | $0.17 | 0.42% | 4.3% |
-| Hudbay (HBM) | $0.02 | 0.14% | 1.9% |
+| Lundin Mining (LUN) | $0.17 | 0.43% | 4.3% |
+| Hudbay (HBM) | $0.02 | 0.15% | 1.9% |
 | Ivanhoe Mines (IVN) | $0.00 | — | 0.0% |
 | Capstone (CS) | $0.00 | — | 0.0% |
 | Ero Copper (ERO) | $0.00 | — | 0.0% |
@@ -155,16 +159,18 @@ Teck’s **0.60%** is the income line in this table, with a **9.8%** payout. Any
 
 | Company (Ticker) | Rating | Price | Target 1Y | Upside | Analysts |
 |:--|:--|--:|--:|--:|--:|
-| Teck (TECK.B) | Neutral | $79.54 | CA$87.90 | +10.5% | 8 |
-| First Quantum (FM) | Strong buy | $27.47 | CA$47.25 | +72.0% | 12 |
-| Lundin Mining (LUN) | Buy | $25.96 | CA$39.40 | +51.8% | 15 |
-| Hudbay (HBM) | Strong buy | $27.93 | CA$42.82 | +53.3% | 14 |
-| Ivanhoe Mines (IVN) | Buy | $6.32 | CA$13.52 | +113.9% | 9 |
-| Capstone (CS) | Buy | $8.90 | CA$16.64 | +87.0% | 11 |
-| Ero Copper (ERO) | Buy | $31.97 | CA$49.27 | +54.1% | 13 |
-| *Average* | — | — | CA$42.40 | +63.2% | — |
+| Teck (TECK.B) | Neutral | $77.64 | CA$87.90 | +13.2% | 8 |
+| First Quantum (FM) | Strong buy | $27.78 | CA$46.95 | +69.0% | 12 |
+| Lundin Mining (LUN) | Buy | $25.81 | CA$39.40 | +52.7% | 15 |
+| Hudbay (HBM) | Strong buy | $26.87 | CA$42.82 | +59.4% | 14 |
+| Ivanhoe Mines (IVN) | Buy | $6.57 | CA$13.52 | +105.8% | 9 |
+| Capstone (CS) | Strong buy | $8.87 | CA$16.59 | +87.0% | 11 |
+| Ero Copper (ERO) | Buy | $29.46 | CA$49.27 | +67.2% | 13 |
+| *Average* | — | — | CA$42.35 | +64.9% | — |
 
-*Rating = screener analyst rating on the December 7, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 8, 2026; MarketBeat priced those pages at the December 7, 2026 close. Upside is that target versus the December 4 screener price. TECK.B is not in the December 7 export, so Price and Upside on that row use MarketBeat’s December 7, 2026 close and the Rating is from the last file that carried it. The dollar average mixes very different share prices; read the upside column.*
+*Rating = screener analyst rating on the December 14, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 14, 2026; MarketBeat priced those pages at the December 11, 2026 close. Upside is that target versus the December 11 screener price. TECK.B is not in the December 14 export, so Price and Upside on that row use MarketBeat’s December 11 close and the Rating is from the last file that carried it. The dollar average mixes very different share prices; read the upside column.*
+
+**December 14 target read.** Against the December 11 close, the widest implied upside to the MarketBeat consensus is **Ivanhoe Mines (+105.8%)** and **Capstone (+87.0%)**; the narrowest is **Teck (+13.2%)** and **Lundin Mining (+52.7%)**. Every name with a CAD target trades below it. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
 **December 8 target read.** Against the December 4 close, the widest implied upside to the MarketBeat consensus is **Ivanhoe Mines (+113.9%)** and **Capstone (+87.0%)**; the narrowest is **Teck (+10.5%)** and **Lundin Mining (+51.8%)**. Every name with a CAD target trades below it. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
@@ -182,6 +188,8 @@ Teck’s **0.60%** is the income line in this table, with a **9.8%** payout. Any
 
 ## Bull case for Canadian base-metals stocks
 
+**December 14 check.** The group fell less than the TSX in a hawkish week, copper held near US$5.49, and implied upside to consensus is above 50% at every name except Teck.
+
 **December 8 check.** Four of six names rose over the week, the one-month median of about −16% (against −2.4% for the TSX) leaves a deep hole to climb out of, and implied upside to the December 8 consensus is about 52% to 87% on Lundin, Hudbay, Ero, First Quantum and Capstone.
 
 **December 1 check.** Six of the seven fresh rows rose between 5.5% and 16.7% as copper recovered, and implied upside to the re-pulled consensus is still wide: about 58% to 70% for Hudbay, Lundin, Ero and First Quantum, and about 92% and 106% for Capstone and Ivanhoe. The one-month median is still about −18%, so most of last month’s drawdown is intact.
@@ -196,6 +204,8 @@ Teck’s **0.60%** is the income line in this table, with a **9.8%** payout. Any
 
 ## Bear case and risks for Canadian base-metals stocks
 
+**December 14 check.** One-month (−16%) and one-year (−18%) medians are the weakest of the twelve sectors, Ero is about −30% over one month with Tucumã still shut, and a Fed still hiking is a headwind for metals priced in US dollars.
+
 **December 8 check.** The one-year median of about −9% sits 22 points behind the TSX, Ivanhoe is down about 59% over the year and about 20% over the month, and Tucumã’s restart depends on a regulator with no timetable. Very wide gaps to consensus mostly show how far prices fell, not that targets are safe.
 
 **December 1 check.** Ero barely moved (+0.3%) while peers rallied, which is the Tucumã halt showing up in the tape: the lower-cost mine behind almost half of 2026 copper guidance is shut, with no restart date in the November 26 release. First Quantum’s Kansanshi fatality on November 24 was a one-day hit that other copper names followed, a reminder that company-specific news still sets the group. Teck’s row remains stale.
@@ -209,6 +219,8 @@ Teck’s **0.60%** is the income line in this table, with a **9.8%** payout. Any
 3. **Teck and Ero do not have much Canadian-dollar room.** **+6.3%** and **+15.8%** are what is left after the year they had. A target that sat still while the stock fell is not the same thing as a target on a stock that has already arrived. The November calendar will show which one this is.
 
 ## What to watch next for Canadian base-metals stocks: October 28, then Ivanhoe’s week
+
+**December 14 update to the watch list.** SEMAS’s review of Ero’s Tucumã remediation plan and any restart date. The copper price after the December 10 drop. Whether Teck’s row appears in the next screener export.
 
 **December 8 update to the watch list.** SEMAS’s review of Ero’s Tucumã remediation plan and any restart date. The copper price after its November slump. December 9: the Bank of Canada decision. Whether Teck’s row appears in the next screener export.
 
@@ -236,12 +248,22 @@ The gold page covers Barrick and links the Barrick and Lundin Gold briefs. Those
 
 ## Data notes: screener date, peer set and where the targets come from
 
-**December 8, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-07.csv` (2,584 rows; exported December 7, 2026, December 4 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 8, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 4 price. Rows for tickers missing from the December 7 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 7, 2026 close. The December 8 update paragraph uses the StockSummarizer TSX Market Wraps for December 1–4 and the briefs and releases listed under Sources, checked December 8, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 4 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
+**December 14, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-14.csv` (2,563 rows; exported December 14, 2026, December 11 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 14, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 11 price. Rows for tickers missing from the December 14 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 11, 2026 close. The December 14 update paragraph uses the StockSummarizer TSX Market Wraps for December 8–11 (the December 8 wrap also recaps the December 7 session) and the briefs and releases listed under Sources, checked December 14, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 11 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
 
 Prices are the October 23, 2026 TSX closes from Yahoo Finance chart history. Royal Bank’s close that day is **$281.77**, which matches the price printed from merge `tsx-2026-10-25.csv` on the banks page. The file itself is not in this checkout. Market cap, trailing P/E, P/S, P/B, P/FCF and PEG are TradingView Canada fields scaled by the October 23 close divided by the live close (the live close in this pull was the October 26 session). Revenue, net income, the annual DPS field and payout are the unscaled trailing fields. Yield is the live indicated-yield field scaled by the live close divided by the October 23 close. Forward P/E is October 23 price ÷ TradingView’s next-fiscal-year EPS consensus, pulled October 27, 2026. It is **not** the file’s forward-P/E cell. Performance is the exchange-close price return on the windows under the performance table, not the file’s Perf column. Peer rule: liquid copper, zinc and bulk names — TECK.B, FM, LUN, HBM, IVN, CS, plus ERO as the closest liquid copper peer after Centerra was dropped. Excluded: TECK.A (illiquid class), CG (precious-metals filer), CCO (uranium), NTR (fertilizer), and the gold set. Average rows include all seven names and skip blank cells. The trailing-P/E average includes Ivanhoe’s 67.8x. The forward and free-cash-flow averages include First Quantum. The ten-year average is dominated by Capstone. Ero’s ten-year cell is blank. Target 1Y is MarketBeat’s Canadian-listing consensus in **CAD**, pulled October 27, 2026. All seven counts are at least eight, so all seven are in the average. The upside average is the average of the one-decimal upsides in the table. No US-listing target is in the average. Ratings are the TradingView recommendation mark, not MarketBeat’s label. Several companies report in US dollars; revenue and earnings are the CAD field. COMEX copper is the HG=F settlement. TSX Composite returns are Yahoo Finance chart history for ^GSPTSE on the same windows.
 
 ## Sources for the copper price, the calendar, targets and the screener
 
+- StockSummarizer TSX Market Wraps for December 8–11, 2026 (/market-wrap/2026-12-08-tsx/ to /market-wrap/2026-12-11-tsx/; the December 8 wrap also recaps the December 7 session), compiled from Reuters, The Canadian Press, TMX Money, Stockhouse, Baystreet.ca, Investing.com, Yahoo Finance, the Bank of Canada and the Federal Reserve: index closes (35,298.12 on December 7, then 35,425.11, 35,679.24, 34,845.65 and 34,711.97), the December 9 Bank of Canada hike to 2.75% and Fed hike to 4%–4.25%, crude settles, the December 10 Nscale funding scare, the December 11 oil slide, sector index and named-stock moves, the loonie and bond yields
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 14, 2026; MarketBeat priced the pages at the December 11, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): December 11, 2026 close 34,711.97 against November 11, 2026 (36,411.70) and December 11, 2025 (31,660.70), for the snapshot’s TSX column; the move versus the December 4, 2026 close of 35,458.83 (−2.11%) is the comparison between screener files
+- TSX screener merge `tsx-2026-12-14.csv` (StockSummarizer data pipeline; TradingView screener export of December 14, 2026, carrying the December 11, 2026 close; 2,563 rows)
+- Ero Copper news release, December 1, 2026 (Tucumã remediation plan to be filed with SEMAS on or before December 3; no approval or restart timeline); COMEX copper daily price, December 11, 2026 (US$5.49 a pound, Pyth Network data via Exa)
+- StockSummarizer TSX Market Wraps for December 1–4, 2026 (/market-wrap/2026-12-01-tsx/ to /market-wrap/2026-12-04-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Yahoo Finance, Statistics Canada and company releases: index closes (34,991.76, 35,408.14, 35,471.63 and 35,458.83), crude settles, sector and named-stock moves, bank fourth-quarter results and dividend raises, the Capital Power takeover, the November jobs report, bond yields and Bank of Canada hike odds
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 8, 2026; MarketBeat priced the pages at the December 7, 2026 close, except where a page carried an earlier date; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): December 4, 2026 close 35,458.83 against November 4, 2026 (36,341.40) and December 4, 2025 (31,477.60), for the snapshot’s TSX column; the move versus the November 30, 2026 close of 34,950.81 is the comparison between screener files
+- TSX screener merge `tsx-2026-12-07.csv` (StockSummarizer data pipeline; TradingView screener export of December 7, 2026, carrying the December 4, 2026 close; this is the catch-up refresh for the weekly run that was missed on December 7)
+- Ero Copper news release, December 1, 2026 (Tucumã remediation plan to be filed with SEMAS by December 3; Caraíba and Xavantina continue to operate); spot-copper reference from MetalCharts, December 4, 2026
 - StockSummarizer TSX Market Wraps for November 23–30, 2026 (/market-wrap/2026-11-23-tsx/ to /market-wrap/2026-11-30-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Investcom, Statistics Canada and bank media advisories: index closes and the 4.97% week to November 27 plus the November 30 close at 34,950.81, crude and gold settles, copper, sector and named-stock moves, Governor Macklem’s November 24 speech, December-hike odds, the 2.2% third-quarter GDP beat, bond yields and the Nvidia CEO and AI-hardware headlines
 - MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 1, 2026; MarketBeat priced the pages at the November 30, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
 - S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): November 30, 2026 close 34,950.81 against October 30, 2026 (35,620.00) and November 28, 2025 (31,382.80, the last session before November 30, 2025), for the snapshot’s TSX column; the move versus the November 20, 2026 close of 33,189.85 is the comparison between screener files

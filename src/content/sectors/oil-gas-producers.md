@@ -1,14 +1,14 @@
 ---
 title: "Canadian oil and gas stocks: oil-sands producers vs gas, valuation, dividends and analyst targets"
-description: "How Canadian oil and gas producer stocks look on the December 4, 2026 close: Canadian Natural, Suncor, Imperial, Cenovus, Tourmaline and peers on performance, valuation, dividends and analyst targets, with WTI and WCS."
+description: "How Canadian oil and gas producer stocks look on the December 11, 2026 close: Canadian Natural, Suncor, Imperial, Cenovus, Tourmaline and peers on performance, valuation, dividends and analyst targets, with WTI and WCS."
 sector: "Oil & gas producers"
-thesis: "Canadian oil and gas producers stalled after the late-November bounce — the peer median moved about +0.1% between the November 30 and December 4 closes, against about +1.5% for the TSX — as crude jumped on December 1 and then fell on US inventory builds; the one-year median is still near +39% versus about +13% for the index, Imperial and Athabasca trade above their December 8 consensus targets, and Strathcona and Whitecap show about 23% to 26% implied upside."
+thesis: "Canadian oil and gas producers fell hard as crude lost its war premium — the peer median dropped about 5.2% between the December 4 and December 11 closes, against about −2.1% for the TSX, after a more-than-6% oil slide on December 11 sent energy down 5.5% in a day; Strathcona (−9.0%) and Cenovus (−8.5%) were weakest, the one-month median is about −9.6% and the one-year median about +35% versus about +10% for the index, and Imperial is the only name above its December 14 consensus while Strathcona shows about 38% implied upside."
 pubDate: 2026-10-27
-updatedDate: 2026-12-08
-screenerDate: 2026-12-07
-screenerCloseDate: 2026-12-04
-screenerFile: "tsx-2026-12-07.csv"
-screenerRows: 2584
+updatedDate: 2026-12-14
+screenerDate: 2026-12-14
+screenerCloseDate: 2026-12-11
+screenerFile: "tsx-2026-12-14.csv"
+screenerRows: 2563
 image: "/images/sectors/oil-gas-producers.jpg"
 imageAlt: "Aerial view of the Syncrude Mildred Lake oil-sands mine in northeast Alberta, with tailings basins and yellow sulfur stockpiles"
 imageCredit: "Aerial view of Syncrude’s Mildred Lake oil-sands mine in northeast Alberta, including the tailings basin and sulfur stockpiles, with the Athabasca River in the background. Photo by Dicklyon, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -20,22 +20,24 @@ Ten liquid Canadian producers — Canadian Natural, Suncor, Imperial Oil, Cenovu
 
 ## Canadian oil and gas snapshot: market cap, P/E, yield and returns vs the TSX
 
-| Metric | Peer set (10) | vs TSX (approx.) |
+| Metric | Peer set (9) | vs TSX (approx.) |
 |:--|--:|--:|
-| Combined market cap | ~CA$474.5B | — |
-| Median trailing P/E | 13.2x | — |
-| Median forward P/E | 9.8x | — |
-| Median indicated yield | 3.35% | — |
-| Median 1M price return | −5.1% | TSX −2.4% |
-| Median 1Y price return | +39.3% | TSX +12.6% |
+| Combined market cap | ~CA$470.8B | — |
+| Median trailing P/E | 12.1x | — |
+| Median forward P/E | 8.8x | — |
+| Median indicated yield | 3.31% | — |
+| Median 1M price return | −9.6% | TSX −4.7% |
+| Median 1Y price return | +35.3% | TSX +9.6% |
 
-*Screener as of the December 4, 2026 close (CAD; merge `tsx-2026-12-07.csv`, 2,584 rows, exported December 7, 2026). Peer set: CNQ, SU, IMO, CVE, TOU, WCP, SCR, TVE, ATH, PEY. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the December 4 close (one month from November 4, 2026; one year from December 4, 2025), from daily index closes.*
+*Screener as of the December 11, 2026 close (CAD; merge `tsx-2026-12-14.csv`, 2,563 rows, exported December 14, 2026). Peer set: CNQ, SU, IMO, CVE, TOU, WCP, SCR, TVE, PEY. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the December 11 close (one month from November 11, 2026; one year from December 11, 2025), from daily index closes.*
 
-**December 8, 2026 refresh.** Between the December 1 and December 7 screener files (November 30 and December 4 closes) the median peer price moved **+0.1%**, against **+1.5%** for the S&P/TSX Composite. Best: Tamarack Valley (+4.7%) and Suncor (+2.5%). Weakest: Tourmaline (−3.4%) and Strathcona (−2.1%). The snapshot and every peer table below are on the December 7 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
+**December 14, 2026 refresh.** Between the December 7 and December 14 screener files (December 4 and December 11 closes) the median peer price moved **−5.2%**, against **−2.1%** for the S&P/TSX Composite. Held up best: Peyto (−1.3%) and Tourmaline (−2.3%). Weakest: Strathcona (−9.0%) and Cenovus (−8.5%). The snapshot and every peer table below are on the December 14 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
 
 Forward earnings are the cleaner multiple. The median forward P/E is about **11.4x**, and the average of the ten forward multiples is **11.4x** as well. Trailing earnings are not: Tamarack Valley’s **248x** on **CA$24.5 million** of trailing profit pulls the average trailing P/E to **44.6x**. Tourmaline, the large gas producer, is the other stretched trailing figure (**69.4x**) with a much more ordinary forward multiple (**12.8x**). The sector is cheap on next year’s earnings only if those earnings, which embed a strong oil tape, arrive.
 
 ## What is driving Canadian oil and gas stocks: the oil price, heavy differentials and Q3 dates
+
+**December 14, 2026 update.** Producers followed crude down. US oil fell 1.9% on December 7, then settled 0.9% higher at US$82.29 on December 8, and energy rose 0.80% (Imperial +0.94% to $175.72, Suncor +0.88% to $97.63, Canadian Natural +0.55% to $67.37) and another 1.14% on December 9 (Suncor $98.99, Canadian Natural $68.20, Cenovus $40.44) on worries about shipping attacks near the Strait of Hormuz. Energy slipped 1.24% in the December 10 selloff, although Tourmaline rose 1.20% to $63.47. On December 11 crude fell more than 6% to its lowest since August, near US$77 a barrel at the close of stock trading, after the US House narrowly backed a resolution to stop the US-Israeli war on Iran unless Congress authorizes it and Gadi Eisenkot replaced Benjamin Netanyahu as Israel’s prime minister; energy fell 5.50%, with Cenovus −6.99% to $36.87, Imperial −5.81% to $163.99, Canadian Natural −5.27% to $63.64, Suncor −5.25% to $92.33 and Whitecap −7.12% to $15.78. Between the December 4 and December 11 closes the peer median price moved **−5.2%** (Peyto −1.3% and Tourmaline −2.3% held up best; Strathcona −9.0% and Cenovus −8.5% were weakest). Athabasca Oil has left the peer tables: Cenovus closed its acquisition on December 3 (C$4.3 billion in cash plus 31.7 million Cenovus shares), Athabasca shares were set to be delisted by December 7, and the December 14 export no longer carries the ticker, so the tables now cover nine producers. On the December 14 MarketBeat re-pull Suncor’s consensus rose to C$108.39 from C$106.22; Imperial (about −2.7%) is the only name above its average target, and Strathcona (+38.2%), Tamarack Valley (+30.9%) and Whitecap (+29.9%) show the widest gaps.
 
 **December 8, 2026 update.** Producers followed a volatile crude tape. US crude settled up 4.9% at US$86.41 on December 1 on renewed attacks on shipping near the Strait of Hormuz after a month in which it fell more than 20%; Cenovus rose about 2.1%, Suncor 1.2% and Canadian Natural 0.6%. Crude added 0.7% to US$86.99 on December 2, then fell about 2.6% to roughly US$84.72 on December 3 on a build in US inventories and record output, with the capped energy index down 0.49%; Canadian Natural fell 1.22% to $67.19 and Suncor 0.22% to $96.81. On December 4 crude fell again on rising US crude and fuel stockpiles, energy lost 0.79%, Tourmaline fell 2.58% to $62.65 and Imperial 1.34% to $174.77. Between the November 30 and December 4 closes the peer median price moved **+0.1%** (Tamarack +4.7%, Suncor +2.5%, Cenovus +1.2%; Tourmaline −3.4%, Strathcona −2.1% and Peyto −1.0% were the weakest). On the December 8 MarketBeat re-pull Suncor’s CAD consensus rose to C$106.22 from 16 analysts (C$105.11 on December 1); Imperial (about 9% above its C$159.55 target) and Athabasca (about 4% above its C$11.22 target) trade above their averages.
 
@@ -69,6 +71,8 @@ Forward earnings are the cleaner multiple. The median forward P/E is about **11.
 
 ## Which Canadian oil and gas stocks are leading and lagging
 
+**On the December 14 file (December 11 close):** over one month the leaders are **Tamarack Valley (−1.3%)** and **Peyto (−3.9%)** and the laggards are **Strathcona (−15.1%)** and **Cenovus (−11.2%)**; over one year the leaders are **Tamarack Valley (+53.8%)** and **Cenovus (+51.9%)** and the laggards are **Strathcona (−24.5%)** and **Tourmaline (−3.5%)**. The S&P/TSX Composite was about −4.7% over the month and +9.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
+
 **On the December 7 file (December 4 close):** over one month the leaders are **Peyto (+0.7%)** and **Athabasca Oil (+0.1%)** and the laggards are **Canadian Natural (−9.1%)** and **Whitecap (−8.7%)**; over one year the leaders are **Cenovus (+58.0%)** and **Tamarack Valley (+54.4%)** and the laggards are **Strathcona (−17.8%)** and **Tourmaline (−3.4%)**. The S&P/TSX Composite was about −2.4% over the month and +12.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
 
 **On the December 1 file (November 30 close):** over one month the leaders are **Peyto (−2.4%)** and **Imperial Oil (−3.1%)** and the laggards are **Tamarack Valley (−16.8%)** and **Strathcona (−15.5%)**; over one year the leaders are **Cenovus (+60.7%)** and **Tamarack Valley (+57.0%)** and the laggards are **Strathcona (−13.3%)** and **Tourmaline (+3.5%)**. The S&P/TSX Composite was about −1.9% over the month and +11.4% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
@@ -83,23 +87,22 @@ The five-year average of **+278%** is not a typical stock. Athabasca’s five-ye
 
 ## Canadian producer peer comparison: size, performance, valuation, dividends and targets
 
-Peer set: **Canadian Natural (CNQ), Suncor (SU), Imperial Oil (IMO), Cenovus (CVE), Tourmaline (TOU), Whitecap (WCP), Strathcona (SCR), Tamarack Valley (TVE), Athabasca Oil (ATH) and Peyto (PEY)**. The cut is Canadian-asset producers above about **CA$5 billion** of market cap on this merge. Pipelines and midstream (Enbridge, TC Energy, Pembina, Keyera, South Bow, Gibson, AltaGas) are in the midstream note. Royalties — PrairieSky, Freehold, Topaz, Elemental Royalty — are not operators. International E&P listed in Toronto (Parex, Valeura, Meren, Tenaz) is a different basin and a different policy tape. Baytex is about **CA$5.4 billion**, larger than Peyto, and is left out because this merge has no trailing revenue, net income or trailing P/E for it. Drillers and service companies are out.
+Peer set: **Canadian Natural (CNQ), Suncor (SU), Imperial Oil (IMO), Cenovus (CVE), Tourmaline (TOU), Whitecap (WCP), Strathcona (SCR), Tamarack Valley (TVE), Athabasca Oil (ATH) and Peyto (PEY)**. *(December 14, 2026: Athabasca Oil was removed from the peer tables after Cenovus completed its acquisition on December 3 and the shares left the TSX; the tables now cover the other nine.)* The cut is Canadian-asset producers above about **CA$5 billion** of market cap on this merge. Pipelines and midstream (Enbridge, TC Energy, Pembina, Keyera, South Bow, Gibson, AltaGas) are in the midstream note. Royalties — PrairieSky, Freehold, Topaz, Elemental Royalty — are not operators. International E&P listed in Toronto (Parex, Valeura, Meren, Tenaz) is a different basin and a different policy tape. Baytex is about **CA$5.4 billion**, larger than Peyto, and is left out because this merge has no trailing revenue, net income or trailing P/E for it. Drillers and service companies are out.
 
 ### Canadian oil and gas overview: price, market cap, revenue and earnings
 
 | Company (Ticker) | Price | Market cap | Revenue (LTM) | Net income (LTM) |
 |:--|--:|--:|--:|--:|
-| Canadian Natural (CNQ) | $67.00 | $136.4B | $48.0B | $14.2B |
-| Suncor (SU) | $96.55 | $111.2B | $62.9B | $11.1B |
-| Imperial Oil (IMO) | $174.77 | $82.5B | $54.9B | $6.1B |
-| Cenovus (CVE) | $40.29 | $72.8B | $56.6B | $8.7B |
-| Tourmaline (TOU) | $62.65 | $24.3B | $5.8B | $828M |
-| Whitecap (WCP) | $16.65 | $20.2B | $7.8B | $1.5B |
-| Strathcona (SCR) | $35.46 | $7.6B | $4.4B | $571M |
-| Tamarack Valley (TVE) | $12.58 | $8.9B | $1.5B | $372M |
-| Athabasca Oil (ATH) | $11.68 | $5.6B | $1.4B | $237M |
-| Peyto (PEY) | $24.73 | $5.1B | $1.3B | $559M |
-| *Average* | — | $47.5B | $24.5B | $4.4B |
+| Canadian Natural (CNQ) | $63.64 | $136.7B | $48.0B | $14.2B |
+| Suncor (SU) | $92.33 | $112.2B | $62.9B | $11.1B |
+| Imperial Oil (IMO) | $163.99 | $82.2B | $54.9B | $6.1B |
+| Cenovus (CVE) | $36.87 | $72.9B | $56.6B | $8.7B |
+| Tourmaline (TOU) | $61.18 | $24.6B | $5.8B | $828M |
+| Whitecap (WCP) | $15.78 | $20.6B | $7.8B | $1.5B |
+| Strathcona (SCR) | $32.26 | $7.5B | $4.4B | $571M |
+| Tamarack Valley (TVE) | $11.80 | $8.9B | $1.5B | $372M |
+| Peyto (PEY) | $24.40 | $5.3B | $1.3B | $559M |
+| *Average* | — | $52.3B | $27.0B | $4.9B |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row.*
 
@@ -109,17 +112,16 @@ Four companies are the sector: Canadian Natural, Suncor, Imperial and Cenovus, t
 
 | Company (Ticker) | 1M | 3M | 6M | YTD | 1Y | 5Y | 10Y |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| Canadian Natural (CNQ) | −9.1% | −3.4% | +1.2% | +45.4% | +39.2% | +156% | +197% |
-| Suncor (SU) | −6.6% | +4.1% | +7.1% | +58.5% | +53.9% | +207% | +125% |
-| Imperial Oil (IMO) | −5.9% | −3.1% | −0.4% | +47.3% | +29.9% | +295% | +288% |
-| **Cenovus (CVE)** | −4.1% | −10.2% | −2.1% | +73.1% | **+58.0%** | +157% | +94% |
-| Tourmaline (TOU) | −4.4% | −0.6% | −4.1% | +1.8% | −3.4% | +54% | +66% |
-| Whitecap (WCP) | −8.7% | −7.0% | −2.9% | +44.8% | +39.4% | +140% | +38% |
-| Strathcona (SCR) | −6.0% | −17.5% | −26.0% | +25.5% | −17.8% | −32% | −56% |
-| Tamarack Valley (TVE) | −0.9% | −6.2% | −9.5% | +57.6% | +54.4% | +264% | +251% |
-| Athabasca Oil (ATH) | +0.1% | +9.2% | −2.7% | +66.9% | +48.8% | +865% | +723% |
-| **Peyto (PEY)** | **+0.7%** | −1.4% | −3.5% | +11.0% | +8.9% | +143% | −26% |
-| *Average* | −4.5% | −3.6% | −4.3% | +43.2% | +31.1% | +225% | +170% |
+| Canadian Natural (CNQ) | −9.8% | −10.2% | +5.2% | +38.1% | +40.6% | +142% | +184% |
+| Suncor (SU) | −7.3% | −5.0% | +12.8% | +51.6% | +50.9% | +197% | +114% |
+| Imperial Oil (IMO) | −10.1% | −10.4% | −1.4% | +38.2% | +29.0% | +270% | +242% |
+| Cenovus (CVE) | −11.2% | −21.2% | −1.2% | +58.4% | +51.9% | +136% | +74% |
+| Tourmaline (TOU) | −6.7% | −4.4% | +1.6% | −0.6% | −3.5% | +49% | +64% |
+| Whitecap (WCP) | −9.6% | −16.3% | −0.9% | +37.2% | +35.3% | +108% | +28% |
+| Strathcona (SCR) | −15.1% | −28.3% | −23.4% | +14.2% | −24.5% | −44% | −63% |
+| **Tamarack Valley (TVE)** | **−1.3%** | −12.6% | −5.7% | +47.9% | **+53.8%** | +224% | +235% |
+| Peyto (PEY) | −3.9% | −0.9% | +0.2% | +9.5% | +5.7% | +154% | −29% |
+| *Average* | −8.3% | −12.1% | −1.4% | +32.7% | +26.6% | +137% | +94% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
@@ -137,17 +139,16 @@ One-year and year-to-date are an oil tape. Three-month returns are still positiv
 
 | Company (Ticker) | P/E | Fwd P/E | PEG | P/S | P/B | P/FCF |
 |:--|--:|--:|--:|--:|--:|--:|
-| Canadian Natural (CNQ) | 9.9 | 10.3 | 0.09 | 2.90 | 2.92 | 10.6 |
-| Suncor (SU) | 10.2 | 8.2 | 0.09 | 1.79 | 2.25 | 8.9 |
-| Imperial Oil (IMO) | 13.9 | 9.3 | 0.23 | 1.55 | 3.37 | 13.3 |
-| Cenovus (CVE) | 8.6 | 6.8 | 0.05 | 1.31 | 2.07 | 6.9 |
-| Tourmaline (TOU) | 29.6 | 11.9 | — | 4.30 | 1.48 | 137.7 |
-| Whitecap (WCP) | 13.2 | 8.9 | 1.57 | 2.62 | 1.75 | 8.5 |
-| Strathcona (SCR) | 13.3 | 6.9 | — | 1.76 | 1.57 | 9.7 |
-| Tamarack Valley (TVE) | 16.4 | 12.0 | — | 3.99 | 3.15 | 10.9 |
-| Athabasca Oil (ATH) | 24.1 | 14.5 | — | 4.07 | 2.91 | 11.6 |
-| Peyto (PEY) | 9.2 | 13.0 | 0.20 | 4.14 | 1.65 | 11.6 |
-| *Average* | 14.8 | 10.2 | 0.37 | 2.84 | 2.31 | 23.0 |
+| Canadian Natural (CNQ) | 9.4 | 9.8 | 0.09 | 2.90 | 2.77 | 10.1 |
+| Suncor (SU) | 9.8 | 7.9 | 0.09 | 1.81 | 2.15 | 8.5 |
+| Imperial Oil (IMO) | 13.1 | 8.8 | 0.23 | 1.52 | 3.16 | 12.5 |
+| Cenovus (CVE) | 7.8 | 6.3 | 0.05 | 1.28 | 1.89 | 6.3 |
+| Tourmaline (TOU) | 28.9 | 11.9 | — | 4.24 | 1.45 | 134.5 |
+| Whitecap (WCP) | 12.5 | 8.5 | 1.59 | 2.65 | 1.65 | 8.1 |
+| Strathcona (SCR) | 12.1 | 6.3 | — | 1.68 | 1.43 | 8.8 |
+| Tamarack Valley (TVE) | 15.4 | 11.3 | — | 3.91 | 2.95 | 10.2 |
+| Peyto (PEY) | 9.1 | 12.8 | 0.21 | 4.18 | 1.62 | 11.5 |
+| *Average* | 13.1 | 9.3 | 0.37 | 2.69 | 2.12 | 23.4 |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
@@ -157,17 +158,16 @@ On trailing earnings, **Peyto (10.7x)**, **Strathcona (11.2x)**, **Cenovus (12.8
 
 | Company (Ticker) | Dividend / share | Yield (ind.) | Payout ratio |
 |:--|--:|--:|--:|
-| Canadian Natural (CNQ) | $2.35 | 3.73% | 36.1% |
-| Suncor (SU) | $2.31 | 2.73% | 25.4% |
-| Imperial Oil (IMO) | $2.88 | 1.99% | 26.6% |
-| Cenovus (CVE) | $0.78 | 2.18% | 17.8% |
-| Tourmaline (TOU) | $2.00 | 3.35% | 93.8% |
-| Whitecap (WCP) | $0.73 | 4.38% | 57.4% |
-| Strathcona (SCR) | $1.20 | 3.44% | 45.7% |
-| Tamarack Valley (TVE) | $0.15 | 1.91% | 21.8% |
-| Athabasca Oil (ATH) | $0.00 | — | 0.0% |
-| Peyto (PEY) | $1.32 | 6.31% | 50.2% |
-| *Average* | $1.37 | 3.34% | 37.5% |
+| Canadian Natural (CNQ) | $2.35 | 3.72% | 36.1% |
+| Suncor (SU) | $2.31 | 2.71% | 25.4% |
+| Imperial Oil (IMO) | $2.88 | 2.00% | 26.6% |
+| Cenovus (CVE) | $0.78 | 2.22% | 17.8% |
+| Tourmaline (TOU) | $2.00 | 3.31% | 93.8% |
+| Whitecap (WCP) | $0.73 | 4.36% | 57.4% |
+| Strathcona (SCR) | $1.20 | 3.51% | 45.7% |
+| Tamarack Valley (TVE) | $0.15 | 1.90% | 21.8% |
+| Peyto (PEY) | $1.32 | 6.12% | 50.2% |
+| *Average* | $1.52 | 3.32% | 41.6% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
@@ -177,19 +177,20 @@ On trailing earnings, **Peyto (10.7x)**, **Strathcona (11.2x)**, **Cenovus (12.8
 
 | Company (Ticker) | Rating | Price | Target 1Y | Upside | Analysts |
 |:--|:--|--:|--:|--:|--:|
-| Canadian Natural (CNQ) | Buy | $67.00 | CA$70.00 | +4.5% | 12 |
-| Suncor (SU) | Buy | $96.55 | CA$106.22 | +10.0% | 16 |
-| Imperial Oil (IMO) | Sell | $174.77 | CA$159.55 | −8.7% | 10 |
-| Cenovus (CVE) | Strong buy | $40.29 | CA$47.13 | +17.0% | 15 |
-| Tourmaline (TOU) | Buy | $62.65 | CA$70.80 | +13.0% | 8 |
-| Whitecap (WCP) | Strong buy | $16.65 | CA$20.50 | +23.1% | 12 |
-| Strathcona (SCR) | Buy | $35.46 | CA$44.57 | +25.7% | 6 |
-| Tamarack Valley (TVE) | Strong buy | $12.58 | CA$15.45 | +22.8% | 11 |
-| Athabasca Oil (ATH) | Neutral | $11.68 | CA$11.22 | −3.9% | 7 |
-| Peyto (PEY) | Buy | $24.73 | CA$28.00 | +13.2% | 7 |
-| *Average* | — | — | CA$57.34 | +11.7% | — |
+| Canadian Natural (CNQ) | Buy | $63.64 | CA$70.00 | +10.0% | 12 |
+| Suncor (SU) | Buy | $92.33 | CA$108.39 | +17.4% | 16 |
+| Imperial Oil (IMO) | Sell | $163.99 | CA$159.55 | −2.7% | 10 |
+| Cenovus (CVE) | Strong buy | $36.87 | CA$47.13 | +27.8% | 15 |
+| Tourmaline (TOU) | Buy | $61.18 | CA$70.80 | +15.7% | 8 |
+| Whitecap (WCP) | Strong buy | $15.78 | CA$20.50 | +29.9% | 12 |
+| Strathcona (SCR) | Buy | $32.26 | CA$44.57 | +38.2% | 6 |
+| Tamarack Valley (TVE) | Strong buy | $11.80 | CA$15.45 | +30.9% | 11 |
+| Peyto (PEY) | Buy | $24.40 | CA$28.00 | +14.8% | 7 |
+| *Average* | — | — | CA$62.71 | +20.2% | — |
 
-*Rating = screener analyst rating on the December 7, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 8, 2026; MarketBeat priced those pages at the December 7, 2026 close. Upside is that target versus the December 4 screener price. The dollar average mixes very different share prices; read the upside column.*
+*Rating = screener analyst rating on the December 14, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 14, 2026; MarketBeat priced those pages at the December 11, 2026 close. Upside is that target versus the December 11 screener price. The dollar average mixes very different share prices; read the upside column.*
+
+**December 14 target read.** Against the December 11 close, the widest implied upside to the MarketBeat consensus is **Strathcona (+38.2%)** and **Tamarack Valley (+30.9%)**; the narrowest is **Imperial Oil (−2.7%)** and **Canadian Natural (+10.0%)**. Imperial Oil trades above its average target. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
 **December 8 target read.** Against the December 4 close, the widest implied upside to the MarketBeat consensus is **Strathcona (+25.7%)** and **Whitecap (+23.1%)**; the narrowest is **Imperial Oil (−8.7%)** and **Athabasca Oil (−3.9%)**. Imperial Oil and Athabasca Oil trade above their average targets. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
@@ -209,6 +210,8 @@ The average upside is about **−2.8%**. That is the sector message. **Imperial 
 
 ## Bull case for Canadian oil and gas stocks
 
+**December 14 check.** The one-year median of about +35% is still far ahead of the TSX, Suncor’s consensus rose on the re-pull after its December 2 guidance, which included C$12 billion of 2027 share repurchases, and every name except Imperial now trades below its consensus. The December 11 drop priced in “the possibility of peace, not peace itself,” in one analyst’s words to Reuters, while attacks on ships near the Strait of Hormuz have continued.
+
 **December 8 check.** The one-month median improved to −5.1% from −12.6% on the December 1 file, and the one-year median of about +39% is still far ahead of the Composite’s +12.6%. Implied upside to the re-pulled consensus is about 23% on Whitecap and 26% on Strathcona, and about 17% on Cenovus, with yields at about 3.4% at the median.
 
 **December 1 check.** Nine of ten names rose, Canadian Natural and Imperial led, and the one-year median is still about +43% against +11.4% for the TSX. Tamarack, Whitecap and Strathcona show 23% to 29% implied upside to the re-pulled consensus if the oil bounce holds.
@@ -223,6 +226,8 @@ The average upside is about **−2.8%**. That is the sector message. **Imperial 
 
 ## Bear case and risks for Canadian oil and gas stocks
 
+**December 14 check.** Crude fell to its lowest since August on December 11 and the war premium can keep leaking out if the de-escalation holds. The one-month median is about −9.6%, Strathcona is about −15% over the month, and wider upside numbers here come from falling prices.
+
 **December 8 check.** A flat median against a TSX up about 1.5% shows producers did not follow the index, and crude fell two sessions running after its December 1 jump. Imperial and Athabasca trade above their average targets, and the group’s one-month median is still negative.
 
 **December 1 check.** A 2.9% median against a 5.3% index bounce, and a one-month median still around −13%, is a group that has not made back the November crude slide. Imperial and Athabasca already trade above target, and Strathcona’s 4.9% drop is the leftover from November 23, when it led the index lower as oil fell.
@@ -236,6 +241,8 @@ The average upside is about **−2.8%**. That is the sector message. **Imperial 
 3. **Trailing earnings at the smaller names are not the bull case.** Tamarack at **248x** trailing earnings and Tourmaline at **69x**, with payout ratios above **200%**, will look expensive the moment the forward estimates come down. Athabasca’s five-year chart (**+970%**) is a recovery from a low base, not a base rate.
 
 ## What to watch next for Canadian oil and gas: quarters, Pathways and the WCS discount
+
+**December 14 update to the watch list.** Whether crude steadies after its second straight weekly drop, and any follow-through on the House Iran resolution. Weekly US inventory data. Whether Imperial stays above its average target, and whether Strathcona’s, Tamarack’s and Whitecap’s wide gaps narrow on price or on target cuts.
 
 **December 8 update to the watch list.** Weekly US inventory data and the crude tape after the December 3–4 slide. December 9: the Bank of Canada decision. Whether Imperial and Athabasca stay above their average targets, and whether Strathcona’s and Whitecap’s wide gaps narrow on price or on a target change.
 
@@ -263,12 +270,22 @@ Imperial, Tourmaline, Whitecap, Strathcona, Tamarack, Athabasca and Peyto are no
 
 ## Data notes: screener date, peer set and where the targets come from
 
-**December 8, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-07.csv` (2,584 rows; exported December 7, 2026, December 4 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 8, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 4 price. Rows for tickers missing from the December 7 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 7, 2026 close. The December 8 update paragraph uses the StockSummarizer TSX Market Wraps for December 1–4 and the briefs and releases listed under Sources, checked December 8, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 4 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
+**December 14, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-14.csv` (2,563 rows; exported December 14, 2026, December 11 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 14, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 11 price. Rows for tickers missing from the December 14 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 11, 2026 close. The December 14 update paragraph uses the StockSummarizer TSX Market Wraps for December 8–11 (the December 8 wrap also recaps the December 7 session) and the briefs and releases listed under Sources, checked December 14, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 11 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
 
 Table figures are TSX screener values from merge `tsx-2026-10-25.csv` (2,532 rows; October 25, 2026 close; CAD) unless labelled otherwise. Peer rule: liquid Canadian-asset oil and gas producers above about CA$5 billion — CNQ, SU, IMO, CVE, TOU, WCP, SCR, TVE, ATH, PEY. Excluded: pipelines and midstream, royalty companies (PSK, FRU, TPZ and Elemental Royalty), international E&P (Parex, Valeura, Meren, Tenaz), drillers and service companies. Baytex (about CA$5.4 billion) is larger than Peyto and is excluded because this merge has no trailing revenue, net income or trailing P/E for it. Average rows include all ten names and skip blank cells. Athabasca’s blank indicated yield is excluded from the yield average. The trailing P/E average includes Tamarack’s 248.1x; the snapshot uses the median. Target 1Y is MarketBeat TSE consensus in **CAD**, pulled October 27, 2026 (analyst counts 6–15; all at least 6). Screener ratings are in the analyst table. MarketBeat’s own labels on those pages include Reduce for Imperial Oil and Athabasca Oil, Hold for Tourmaline, and Buy for Cenovus, Whitecap and Tamarack, with Moderate Buy on the other names. WTI, WCS and synthetic crude are Oil Sands Magazine’s October 23, 2026 weekly close, in US dollars per barrel. Imperial’s and Suncor’s reporting dates are from company advisories dated October 20, 2026. Canadian Natural’s November 5 date and the Pathways November 15 date are as stated in the October 18 and October 4 StockSummarizer briefs. TSX Composite 1M/1Y are approximate public index price returns near October 26, 2026. Snapshot medians use the ten-name set except where a cell is blank.
 
 ## Sources for oil prices, reporting dates, targets and the TSX screener
 
+- StockSummarizer TSX Market Wraps for December 8–11, 2026 (/market-wrap/2026-12-08-tsx/ to /market-wrap/2026-12-11-tsx/; the December 8 wrap also recaps the December 7 session), compiled from Reuters, The Canadian Press, TMX Money, Stockhouse, Baystreet.ca, Investing.com, Yahoo Finance, the Bank of Canada and the Federal Reserve: index closes (35,298.12 on December 7, then 35,425.11, 35,679.24, 34,845.65 and 34,711.97), the December 9 Bank of Canada hike to 2.75% and Fed hike to 4%–4.25%, crude settles, the December 10 Nscale funding scare, the December 11 oil slide, sector index and named-stock moves, the loonie and bond yields
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 14, 2026; MarketBeat priced the pages at the December 11, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): December 11, 2026 close 34,711.97 against November 11, 2026 (36,411.70) and December 11, 2025 (31,660.70), for the snapshot’s TSX column; the move versus the December 4, 2026 close of 35,458.83 (−2.11%) is the comparison between screener files
+- TSX screener merge `tsx-2026-12-14.csv` (StockSummarizer data pipeline; TradingView screener export of December 14, 2026, carrying the December 11, 2026 close; 2,563 rows)
+- Cenovus Energy and Athabasca Oil news releases, December 3, 2026 (closing of Cenovus’s acquisition of Athabasca); World Oil, December 4, 2026 (C$4.3 billion in cash and 31.7 million Cenovus shares); Channel 7 Media, December 7, 2026 (Athabasca shares expected to be delisted from the TSX by the close on December 7)
+- Suncor Energy news release, December 2, 2026 (2027 guidance including C$12 billion of share repurchases)
+- StockSummarizer TSX Market Wraps for December 1–4, 2026 (/market-wrap/2026-12-01-tsx/ to /market-wrap/2026-12-04-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Yahoo Finance, Statistics Canada and company releases: index closes (34,991.76, 35,408.14, 35,471.63 and 35,458.83), crude settles, sector and named-stock moves, bank fourth-quarter results and dividend raises, the Capital Power takeover, the November jobs report, bond yields and Bank of Canada hike odds
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 8, 2026; MarketBeat priced the pages at the December 7, 2026 close, except where a page carried an earlier date; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): December 4, 2026 close 35,458.83 against November 4, 2026 (36,341.40) and December 4, 2025 (31,477.60), for the snapshot’s TSX column; the move versus the November 30, 2026 close of 34,950.81 is the comparison between screener files
+- TSX screener merge `tsx-2026-12-07.csv` (StockSummarizer data pipeline; TradingView screener export of December 7, 2026, carrying the December 4, 2026 close; this is the catch-up refresh for the weekly run that was missed on December 7)
 - StockSummarizer TSX Market Wraps for November 23–30, 2026 (/market-wrap/2026-11-23-tsx/ to /market-wrap/2026-11-30-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Investcom, Statistics Canada and bank media advisories: index closes and the 4.97% week to November 27 plus the November 30 close at 34,950.81, crude and gold settles, copper, sector and named-stock moves, Governor Macklem’s November 24 speech, December-hike odds, the 2.2% third-quarter GDP beat, bond yields and the Nvidia CEO and AI-hardware headlines
 - MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 1, 2026; MarketBeat priced the pages at the November 30, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
 - S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): November 30, 2026 close 34,950.81 against October 30, 2026 (35,620.00) and November 28, 2025 (31,382.80, the last session before November 30, 2025), for the snapshot’s TSX column; the move versus the November 20, 2026 close of 33,189.85 is the comparison between screener files
