@@ -1,14 +1,14 @@
 ---
 title: "Canadian retail stocks: Aritzia’s plan, Dollarama’s multiple, Metro’s year and which targets are CAD"
-description: "Loblaw, Couche-Tard, Dollarama, Restaurant Brands, Weston, Metro, Aritzia, Empire, Canadian Tire, North West, Pet Valu and Canada Goose on the December 4, 2026 close: returns, multiples and which targets are CAD."
+description: "Loblaw, Couche-Tard, Dollarama, Restaurant Brands, Weston, Metro, Aritzia, Empire, Canadian Tire, North West, Pet Valu and Canada Goose on the December 11, 2026 close: returns, multiples and which targets are CAD."
 sector: "Retail & consumer"
-thesis: "Canadian retail stocks were mixed in a week the TSX rose — the median of ten names in both screener files moved about +0.7% between the November 30 and December 4 closes against about +1.5% for the Composite — as Aritzia gave back 7.1% after its November run and Pet Valu gained 4.8%; the one-year median is near +16% versus about +13% for the index, Dollarama (reporting December 10) and Canadian Tire trade at or above their consensus targets, and Restaurant Brands’ four-analyst target remains well below its price."
+thesis: "Canadian retail stocks were flat in a down week for the TSX — the median of the ten names in both screener files moved about 0.0% between the December 4 and December 11 closes against about −2.1% for the Composite — as North West jumped 8.8% on third-quarter sales and Empire fell 6.6% after pulling its annual forecasts, while Dollarama raised its Canadian guidance; the one-year median is near +16% versus about +10% for the index, and Restaurant Brands’ four-analyst target remains well below its price."
 pubDate: 2026-10-27
-updatedDate: 2026-12-08
-screenerDate: 2026-12-07
-screenerCloseDate: 2026-12-04
-screenerFile: "tsx-2026-12-07.csv"
-screenerRows: 2584
+updatedDate: 2026-12-14
+screenerDate: 2026-12-14
+screenerCloseDate: 2026-12-11
+screenerFile: "tsx-2026-12-14.csv"
+screenerRows: 2563
 image: "/images/sectors/retail-consumer.jpg"
 imageAlt: "A Dollarama storefront on Yonge Street in Toronto, red sign above the entrance and sale posters in the windows"
 imageCredit: "Dollarama at 730 Yonge Street, Toronto, May 22, 2026. Photo by Dillan Payne, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -22,20 +22,22 @@ Twelve liquid names — Loblaw, Couche-Tard, Dollarama, Restaurant Brands, Georg
 
 | Metric | Peer set (12) | vs TSX (approx.) |
 |:--|--:|--:|
-| Combined market cap | ~CA$376.1B | — |
-| Median trailing P/E | 24.0x | — |
+| Combined market cap | ~CA$373.0B | — |
+| Median trailing P/E | 23.6x | — |
 | Median forward P/E | 18.3x | — |
-| Median indicated yield | 1.86% | — |
-| Median 1M price return | +2.3% | TSX −2.4% |
-| Median 1Y price return | +16.0% | TSX +12.6% |
+| Median indicated yield | 1.97% | — |
+| Median 1M price return | +2.9% | TSX −4.7% |
+| Median 1Y price return | +15.7% | TSX +9.6% |
 
-*Screener as of the December 4, 2026 close (CAD; merge `tsx-2026-12-07.csv`, 2,584 rows, exported December 7, 2026). Peer set: L, ATD, DOL, QSR, WN, MRU, ATZ, EMP.A, CTC.A, NWC, PET, GOOS. Medians skip blank cells; P/E medians skip non-positive multiples. Not in the December 7 export, so their rows still carry the last screener values the page had for them: QSR, CTC.A. The TSX column is the S&P/TSX Composite price return to the December 4 close (one month from November 4, 2026; one year from December 4, 2025), from daily index closes.*
+*Screener as of the December 11, 2026 close (CAD; merge `tsx-2026-12-14.csv`, 2,563 rows, exported December 14, 2026). Peer set: L, ATD, DOL, QSR, WN, MRU, ATZ, EMP.A, CTC.A, NWC, PET, GOOS. Medians skip blank cells; P/E medians skip non-positive multiples. Not in the December 14 export, so their rows still carry the last screener values the page had for them: QSR, CTC.A. The TSX column is the S&P/TSX Composite price return to the December 11 close (one month from November 11, 2026; one year from December 11, 2025), from daily index closes.*
 
-**December 8, 2026 refresh.** Between the December 1 and December 7 screener files (November 30 and December 4 closes) the median peer price moved **+0.7%**, against **+1.5%** for the S&P/TSX Composite. Best: Pet Valu (+4.8%) and Dollarama (+1.2%). Weakest: Aritzia (−7.1%) and Canada Goose (−2.6%). The snapshot and every peer table below are on the December 7 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
+**December 14, 2026 refresh.** Between the December 7 and December 14 screener files (December 4 and December 11 closes) the median peer price moved **+0.0%**, against **−2.1%** for the S&P/TSX Composite. Best: North West (+8.8%) and Pet Valu (+3.8%). Weakest: Empire (−6.6%) and Canada Goose (−4.3%). The snapshot and every peer table below are on the December 14 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
 
 This is not an income sector. The median yield of the payers is **1.72%**. Dollarama yields **0.22%**. Loblaw yields **0.86%** on a post-split share. Canadian Tire at **3.51%** and Restaurant Brands at **3.41%** are the coupons. Trailing P/E runs from Pet Valu at **13.8x** to Empire at **51.7x**. Empire’s forward multiple is **14.1x**, so the trailing figure is depressed earnings, not the operating multiple. Dollarama at **41.6x** trailing and **40.3x** forward is the premium. The median trailing multiple of **22.5x** is the middle of a set that includes both.
 
 ## What is driving Canadian retail stocks: a five-year plan, a discount beat and a grocer’s strike
+
+**December 14, 2026 update.** Results drove the week. Defensive retailers slipped on December 8 (Loblaw −1.52% to $70.69, Dollarama −1.32% to $221.77) while Aritzia rose 3.71% to $153.15. North West Co. jumped 15.81% to $66.01 on December 9, the top gainer in the index, after third-quarter sales rose 6.4% to C$674.8 million against forecasts of C$660.3 million (MarketWatch, citing FactSet), with same-store sales up 6.4%. On December 10 Dollarama reported third-quarter sales up 6.7% to C$2,037.6 million, Canadian comparable-store sales up 4.6% and diluted EPS up 10.3% to C$1.29, and raised its annual Canadian guidance; the stock rose 1.43% to $226.57 after touching a 52-week high of $232.89. The same day Empire reported EPS of C$0.70 on sales up 2.1% to C$8,165 million, but food same-store sales fell 0.5% and it pulled its financial forecasts for the year (The Globe and Mail). Consumer stocks held up again on December 11, when Couche-Tard rose 2.81% to $85.59. Between the December 4 and December 11 closes the median of the ten names in both files moved **+0.0%** (North West +8.8% and Pet Valu +3.8% led; Empire −6.6% and Canada Goose −4.3% lagged). On the December 14 MarketBeat re-pull Dollarama’s consensus rose to C$233.75 from C$223.78 (16 analysts), North West’s to C$64.80 from C$62.75 and Empire’s fell to C$50.50 from C$53.56. Restaurant Brands and Canadian Tire are again missing from the export; on MarketBeat’s December 11 closes, Restaurant Brands (C$114.77) is well above its C$81.00 four-analyst average (about −29% implied upside) and Canadian Tire (C$217.92) slightly above its C$215.90 average (about −0.9%).
 
 **December 8, 2026 update.** Aritzia was again the outlier. The stock fell 5.0% to $156.47 on December 3 in a risk-off session with no company news, and a further 2.9% to $151.94 on December 4, after rising 6.3% to $163.50 on November 30; it is a high-beta name, and its next quarterly results are not due until early January. Couche-Tard rose 2.14% to $85.08 on December 4 as consumer staples were among the morning leaders. Between the November 30 and December 4 closes the median price of the ten names in both files moved **+0.7%** (Pet Valu +4.8%, Dollarama +1.2%, North West +1.1%; Aritzia −7.1%, Canada Goose −2.6% and Empire −2.4% were the weakest). Restaurant Brands and Canadian Tire are still missing from the export; MarketBeat priced them at C$114.30 and C$226.86 at the December 7 close. Both trade above their CAD consensus (Restaurant Brands’ four-analyst target is still C$81.00; Canadian Tire is about 5% above a C$215.90 target from nine analysts). Dollarama’s consensus rose to C$223.78 from 14 analysts, and it trades about at that average. Dollarama reports third-quarter results on December 10 at 7:00 a.m. ET.
 
@@ -69,6 +71,8 @@ This is not an income sector. The median yield of the payers is **1.72%**. Dolla
 
 ## Which Canadian retail stocks are leading and lagging
 
+**On the December 14 file (December 11 close):** over one month the leaders are **North West (+8.3%)** and **George Weston (+7.3%)** and the laggards are **Empire (−13.0%)** and **Canada Goose (−10.9%)**; over one year the leaders are **Aritzia (+34.6%)** and **North West (+30.8%)** and the laggards are **Canada Goose (−41.5%)** and **Pet Valu (−15.8%)**. The S&P/TSX Composite was about −4.7% over the month and +9.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. QSR, CTC.A are left out of this line because they are not in the December 14 export.
+
 **On the December 7 file (December 4 close):** over one month the leaders are **Pet Valu (+9.8%)** and **George Weston (+7.9%)** and the laggards are **Canada Goose (−6.4%)** and **Empire (−3.9%)**; over one year the leaders are **Aritzia (+37.5%)** and **George Weston (+24.9%)** and the laggards are **Canada Goose (−42.5%)** and **Pet Valu (−17.1%)**. The S&P/TSX Composite was about −2.4% over the month and +12.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. QSR, CTC.A are left out of this line because they are not in the December 7 export.
 
 **On the December 1 file (November 30 close):** over one month the leaders are **Pet Valu (+12.1%)** and **George Weston (+9.3%)** and the laggards are **Empire (−1.9%)** and **Metro (−0.6%)**; over one year the leaders are **Aritzia (+46.0%)** and **George Weston (+21.8%)** and the laggards are **Canada Goose (−40.6%)** and **Pet Valu (−21.9%)**. The S&P/TSX Composite was about −1.9% over the month and +11.4% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. QSR, CTC.A are left out of this line because they are not in the December 1 export.
@@ -87,21 +91,21 @@ Peer set: **Loblaw (L), Couche-Tard (ATD), Dollarama (DOL), Restaurant Brands (Q
 
 | Company (Ticker) | Price | Market cap | Revenue (LTM) | Net income (LTM) |
 |:--|--:|--:|--:|--:|
-| Loblaw (L) | $71.27 | $82.0B | $65.1B | $3.2B |
-| Couche-Tard (ATD) | $85.08 | $78.1B | $118.8B | $4.4B |
-| Dollarama (DOL) | $224.24 | $60.2B | $7.9B | $1.4B |
+| Loblaw (L) | $70.68 | $81.1B | $65.1B | $3.2B |
+| Couche-Tard (ATD) | $85.59 | $76.4B | $118.8B | $4.4B |
+| Dollarama (DOL) | $222.97 | $60.8B | $8.0B | $1.4B |
 | Restaurant Brands (QSR) | $105.58 | $48.0B | $13.8B | $1.8B |
-| George Weston (WN) | $118.37 | $44.1B | $65.7B | $1.8B |
-| Metro (MRU) | $95.63 | $19.8B | $22.5B | $884M |
-| Aritzia (ATZ) | $151.94 | $17.2B | $4.3B | $592M |
-| Empire (EMP.A) | $47.94 | $10.7B | $32.2B | $219M |
+| George Weston (WN) | $119.73 | $44.1B | $65.7B | $1.8B |
+| Metro (MRU) | $94.56 | $19.4B | $22.5B | $884M |
+| Aritzia (ATZ) | $153.65 | $16.9B | $4.3B | $592M |
+| Empire (EMP.A) | $44.76 | $9.8B | $32.3B | $216M |
 | Canadian Tire (CTC.A) | $204.59 | $10.7B | $16.5B | $679M |
-| North West (NWC) | $57.94 | $2.8B | $2.6B | $142M |
-| Pet Valu (PET) | $23.33 | $1.5B | $1.2B | $101M |
-| Canada Goose (GOOS) | $11.05 | $1.0B | $1.5B | $45.5M |
-| *Average* | — | $31.3B | $29.4B | $1.3B |
+| North West (NWC) | $63.03 | $3.1B | $2.7B | $143M |
+| Pet Valu (PET) | $24.22 | $1.6B | $1.2B | $101M |
+| Canada Goose (GOOS) | $10.58 | $970M | $1.5B | $45.5M |
+| *Average* | — | $31.1B | $29.4B | $1.3B |
 
-*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 7 export, so their rows still carry the last screener values the page had for them: QSR, CTC.A.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 14 export, so their rows still carry the last screener values the page had for them: QSR, CTC.A.*
 
 Couche-Tard’s **CA$112 billion** of revenue is fuel. The profit is **CA$4.4 billion**, the largest in the set, on a **CA$76.5 billion** market cap that is just under Loblaw’s **CA$79.0 billion**. Dollarama earns **CA$1.4 billion** on **CA$7.9 billion** of sales and is valued at **CA$55.7 billion**. That is the margin the multiple is paying for. Empire earns **CA$219 million** on **CA$32.2 billion** of sales. Aritzia earns **CA$592 million** on **CA$4.3 billion**. Canadian Tire earns **CA$679 million** on **CA$16.5 billion** and is valued at **CA$10.7 billion**, which is why it is the book-value name in the next table. As of March 16, 2026, Weston beneficially owned about **52.6%** of Loblaw. Weston’s annual information form for the year ended December 31, 2025 also had Weston at about **61.7%** of Choice Properties. Choice is on the [REIT page](/sectors/real-estate-reits/), not in this market-cap sum.
 
@@ -109,19 +113,19 @@ Couche-Tard’s **CA$112 billion** of revenue is fuel. The profit is **CA$4.4 bi
 
 | Company (Ticker) | 1M | 3M | 6M | YTD | 1Y | 5Y | 10Y |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| Loblaw (L) | +2.0% | +14.0% | +12.3% | +15.0% | +16.6% | +192% | +415% |
-| Couche-Tard (ATD) | +2.7% | +3.6% | +5.5% | +13.1% | +16.0% | +77% | +180% |
-| Dollarama (DOL) | +5.5% | +27.3% | +27.5% | +9.0% | +13.3% | +302% | +556% |
+| Loblaw (L) | +2.0% | +14.9% | +9.7% | +14.0% | +15.4% | +186% | +398% |
+| Couche-Tard (ATD) | +3.7% | +5.6% | +1.2% | +13.8% | +18.3% | +73% | +169% |
+| Dollarama (DOL) | +1.1% | +32.8% | +17.4% | +8.3% | +12.6% | +282% | +571% |
 | Restaurant Brands (QSR) | +4.4% | +4.6% | −3.4% | +15.2% | +16.0% | +64% | +130% |
-| George Weston (WN) | +7.9% | +17.3% | +18.7% | +25.4% | +24.9% | +156% | +219% |
-| Metro (MRU) | −3.2% | +6.7% | +7.6% | −3.3% | −2.9% | +53% | +137% |
-| **Aritzia (ATZ)** | −0.3% | +20.6% | −4.6% | +28.6% | **+37.5%** | +203% | +768% |
-| Empire (EMP.A) | −3.9% | +0.5% | −0.4% | +0.3% | −4.2% | +28% | +160% |
-| Canadian Tire (CTC.A) | +8.9% | +6.4% | +9.8% | +21.5% | +22.1% | +37% | +118% |
-| North West (NWC) | +1.2% | +18.1% | +11.0% | +18.7% | +16.8% | +70% | +128% |
-| **Pet Valu (PET)** | **+9.8%** | +24.1% | +25.4% | −16.6% | −17.1% | −29% | −3% |
-| Canada Goose (GOOS) | −6.4% | −1.3% | −18.5% | −38.6% | −42.5% | −78% | −54% |
-| *Average* | +2.4% | +11.8% | +7.6% | +7.4% | +8.0% | +90% | +230% |
+| George Weston (WN) | +7.3% | +20.2% | +16.3% | +26.8% | +26.7% | +157% | +216% |
+| Metro (MRU) | −4.1% | +6.5% | +2.0% | −4.4% | −4.4% | +50% | +133% |
+| **Aritzia (ATZ)** | −1.3% | +25.7% | −11.4% | +30.1% | **+34.6%** | +201% | +791% |
+| Empire (EMP.A) | −13.0% | −2.3% | −9.6% | −6.4% | −3.8% | +19% | +137% |
+| **Canadian Tire (CTC.A)** | **+8.9%** | +6.4% | +9.8% | +21.5% | +22.1% | +37% | +118% |
+| North West (NWC) | +8.3% | +21.9% | +27.4% | +29.2% | +30.8% | +77% | +144% |
+| Pet Valu (PET) | +6.1% | +34.9% | +29.5% | −13.4% | −15.8% | −28% | +1% |
+| Canada Goose (GOOS) | −10.9% | −3.1% | −25.3% | −41.2% | −41.5% | −78% | −56% |
+| *Average* | +1.0% | +14.0% | +5.3% | +7.8% | +9.3% | +87% | +229% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
@@ -131,19 +135,19 @@ Dollarama’s five-year **+275%** and ten-year **+525%** are the long compound, 
 
 | Company (Ticker) | P/E | Fwd P/E | PEG | P/S | P/B | P/FCF |
 |:--|--:|--:|--:|--:|--:|--:|
-| Loblaw (L) | 26.1 | 26.7 | — | 1.27 | 7.09 | 16.7 |
-| Couche-Tard (ATD) | 18.0 | 18.8 | 0.76 | 0.64 | 3.27 | 16.2 |
-| Dollarama (DOL) | 45.0 | 41.9 | 4.23 | 7.66 | 40.87 | 40.9 |
+| Loblaw (L) | 25.9 | 26.5 | — | 1.26 | 7.03 | 16.6 |
+| Couche-Tard (ATD) | 18.1 | 19.0 | 0.76 | 0.64 | 3.29 | 16.3 |
+| Dollarama (DOL) | 43.7 | 40.1 | 5.13 | 7.62 | 39.13 | 39.2 |
 | Restaurant Brands (QSR) | 22.0 | 18.6 | 0.79 | 3.61 | 8.73 | 22.4 |
-| George Weston (WN) | 25.1 | 22.7 | — | 0.67 | 9.67 | 10.1 |
-| Metro (MRU) | 23.0 | 18.1 | — | 0.88 | 2.89 | 19.1 |
-| Aritzia (ATZ) | 30.6 | 26.5 | 0.29 | 4.28 | 11.60 | 27.1 |
-| Empire (EMP.A) | 49.1 | 13.4 | — | 0.33 | 2.10 | 8.2 |
+| George Weston (WN) | 25.4 | 23.0 | — | 0.68 | 9.78 | 10.3 |
+| Metro (MRU) | 22.7 | 17.9 | — | 0.87 | 2.86 | 18.9 |
+| Aritzia (ATZ) | 31.0 | 26.8 | 0.28 | 4.09 | 11.73 | 27.4 |
+| Empire (EMP.A) | 45.3 | 12.7 | — | 0.30 | 1.92 | 7.0 |
 | Canadian Tire (CTC.A) | 16.0 | 14.4 | — | 0.65 | 1.78 | 17.8 |
-| North West (NWC) | 19.8 | 16.8 | 7.54 | 1.07 | 3.29 | 21.5 |
-| Pet Valu (PET) | 15.8 | 13.6 | 2.29 | 1.29 | 16.81 | 10.3 |
-| Canada Goose (GOOS) | 25.5 | 12.4 | 0.36 | 0.71 | 2.32 | 9.9 |
-| *Average* | 26.3 | 20.3 | 2.32 | 1.92 | 9.20 | 18.4 |
+| North West (NWC) | 21.4 | 17.9 | 149.22 | 1.17 | 3.49 | 18.2 |
+| Pet Valu (PET) | 16.4 | 14.1 | 2.34 | 1.31 | 17.45 | 10.7 |
+| Canada Goose (GOOS) | 24.4 | 11.9 | 0.33 | 0.65 | 2.22 | 9.5 |
+| *Average* | 26.0 | 20.2 | 22.69 | 1.90 | 9.12 | 17.9 |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
@@ -161,19 +165,19 @@ Dollarama’s five-year **+275%** and ten-year **+525%** are the long compound, 
 
 | Company (Ticker) | Dividend / share | Yield (ind.) | Payout ratio |
 |:--|--:|--:|--:|
-| Loblaw (L) | $0.55 | 0.87% | 21.5% |
-| Couche-Tard (ATD) | $0.84 | 1.10% | 18.6% |
-| Dollarama (DOL) | $0.42 | 0.21% | 9.0% |
+| Loblaw (L) | $0.55 | 0.88% | 21.5% |
+| Couche-Tard (ATD) | $0.84 | 1.13% | 18.6% |
+| Dollarama (DOL) | $0.42 | 0.21% | 9.1% |
 | Restaurant Brands (QSR) | $3.41 | 3.41% | 75.1% |
 | George Weston (WN) | $1.17 | 1.09% | 26.0% |
-| Metro (MRU) | $1.63 | 1.70% | 39.0% |
+| Metro (MRU) | $1.63 | 1.74% | 39.0% |
 | Aritzia (ATZ) | $0.00 | — | 0.0% |
-| Empire (EMP.A) | $0.88 | 2.02% | 92.0% |
+| Empire (EMP.A) | $0.88 | 2.20% | 93.3% |
 | Canadian Tire (CTC.A) | $7.13 | 3.51% | 56.0% |
-| North West (NWC) | $1.62 | 2.90% | 55.1% |
-| Pet Valu (PET) | $0.49 | 2.23% | 35.2% |
+| North West (NWC) | $1.62 | 2.61% | 55.0% |
+| Pet Valu (PET) | $0.49 | 2.21% | 35.2% |
 | Canada Goose (GOOS) | $0.00 | — | 0.0% |
-| *Average* | $1.51 | 1.91% | 35.6% |
+| *Average* | $1.51 | 1.90% | 35.7% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
@@ -183,21 +187,23 @@ Empire’s **92%** payout is the coverage on the depressed trailing profit, the 
 
 | Company (Ticker) | Rating | Price | Target 1Y | Upside | Analysts |
 |:--|:--|--:|--:|--:|--:|
-| Loblaw (L) | Buy | $71.27 | CA$76.40 | +7.2% | 10 |
-| Couche-Tard (ATD) | Buy | $85.08 | CA$100.87 | +18.6% | 12 |
-| Dollarama (DOL) | Buy | $224.24 | CA$223.78 | −0.2% | 14 |
-| Restaurant Brands (QSR) | Buy | $114.30 | CA$81.00 | −29.1% | 4 |
-| George Weston (WN) | Buy | $118.37 | CA$121.67 | +2.8% | 6 |
-| Metro (MRU) | Neutral | $95.63 | CA$107.22 | +12.1% | 9 |
-| Aritzia (ATZ) | Strong buy | $151.94 | CA$182.44 | +20.1% | 19 |
-| Empire (EMP.A) | Neutral | $47.94 | CA$53.56 | +11.7% | 9 |
-| Canadian Tire (CTC.A) | Neutral | $226.86 | CA$215.90 | −4.8% | 9 |
-| North West (NWC) | Strong buy | $57.94 | CA$62.75 | +8.3% | 5 |
-| Pet Valu (PET) | Strong buy | $23.33 | CA$26.65 | +14.2% | 10 |
-| Canada Goose (GOOS) | Neutral | $11.05 | CA$12.50 | +13.1% | 2 |
-| *Average* | — | — | CA$105.39 | +6.2% | — |
+| Loblaw (L) | Buy | $70.68 | CA$76.40 | +8.1% | 10 |
+| Couche-Tard (ATD) | Buy | $85.59 | CA$100.87 | +17.9% | 12 |
+| Dollarama (DOL) | Buy | $222.97 | CA$233.75 | +4.8% | 16 |
+| Restaurant Brands (QSR) | Buy | $114.77 | CA$81.00 | −29.4% | 4 |
+| George Weston (WN) | Buy | $119.73 | CA$121.67 | +1.6% | 6 |
+| Metro (MRU) | Neutral | $94.56 | CA$107.22 | +13.4% | 9 |
+| Aritzia (ATZ) | Strong buy | $153.65 | CA$182.44 | +18.7% | 17 |
+| Empire (EMP.A) | Neutral | $44.76 | CA$50.50 | +12.8% | 8 |
+| Canadian Tire (CTC.A) | Neutral | $217.92 | CA$215.90 | −0.9% | 9 |
+| North West (NWC) | Buy | $63.03 | CA$64.80 | +2.8% | 6 |
+| Pet Valu (PET) | Strong buy | $24.22 | CA$26.65 | +10.0% | 10 |
+| Canada Goose (GOOS) | Neutral | $10.58 | CA$12.50 | +18.1% | 2 |
+| *Average* | — | — | CA$106.14 | +6.5% | — |
 
-*Rating = screener analyst rating on the December 7, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 8, 2026; MarketBeat priced those pages at the December 7, 2026 close. Upside is that target versus the December 4 screener price. QSR, CTC.A are not in the December 7 export, so Price and Upside on those rows use MarketBeat’s December 7, 2026 close and the Rating is from the last file that carried them. The dollar average mixes very different share prices; read the upside column.*
+*Rating = screener analyst rating on the December 14, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 14, 2026; MarketBeat priced those pages at the December 11, 2026 close. Upside is that target versus the December 11 screener price. QSR, CTC.A are not in the December 14 export, so Price and Upside on those rows use MarketBeat’s December 11 close and the Rating is from the last file that carried them. The dollar average mixes very different share prices; read the upside column.*
+
+**December 14 target read.** Against the December 11 close, the widest implied upside to the MarketBeat consensus is **Aritzia (+18.7%)** and **Canada Goose (+18.1%)**; the narrowest is **Restaurant Brands (−29.4%)** and **Canadian Tire (−0.9%)**. Restaurant Brands and Canadian Tire trade above their average targets. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
 **December 8 target read.** Against the December 4 close, the widest implied upside to the MarketBeat consensus is **Aritzia (+20.1%)** and **Couche-Tard (+18.6%)**; the narrowest is **Restaurant Brands (−29.1%)** and **Canadian Tire (−4.8%)**. Restaurant Brands, Canadian Tire and Dollarama trade above their average targets. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
@@ -225,6 +231,8 @@ Empire’s **92%** payout is the coverage on the depressed trailing profit, the 
 
 ## Bull case for Canadian retail stocks
 
+**December 14 check.** Dollarama beat on comps and raised its Canadian guidance, North West’s sales beat sent it up about 16% in a day, and the group finished flat in a week the index fell 2.1%. Consensus targets moved up at Dollarama and North West after results.
+
 **December 8 check.** The one-year median of about +16% beats the Composite’s +12.6%, and consensus targets rose at Dollarama (C$223.78), Loblaw (C$76.40), Couche-Tard (C$100.87), Aritzia (C$182.44) and North West (C$62.75) on the December 8 re-pull. After Aritzia’s two-day drop, implied upside there is about 20%, and Couche-Tard shows about 19%.
 
 **December 1 check.** Aritzia’s 20.3% bounce dominates the week and still leaves about 11% implied upside to a C$181.00 consensus from 18 analysts, the deepest book in the table. Couche-Tard, George Weston and Dollarama all finished higher, and the one-month median is about +4.2% against about −1.9% for the TSX.
@@ -239,6 +247,8 @@ Empire’s **92%** payout is the coverage on the depressed trailing profit, the 
 
 ## Bear case and risks for Canadian retail stocks
 
+**December 14 check.** Empire’s negative food same-store sales and withdrawn forecasts show the grocery price fight is not over, and Dollarama’s management said on its call that consumers remain under pressure going into a fourth quarter more sensitive to discretionary spending. Canada Goose is about −41% over one year.
+
 **December 8 check.** A +0.7% median against a +1.5% index week and Aritzia’s −7.1% show how quickly the group’s highest-multiple name re-prices on a risk-off day. Dollarama, Canadian Tire and Restaurant Brands trade at or above their average targets going into Dollarama’s December 10 report.
 
 **December 1 check.** Empire, Metro and Loblaw all fell over the window, and staples led the TSX lower on November 27 and November 30, so the median hides a grocer drawdown. Dollarama, Canadian Tire and Restaurant Brands trade above their average CAD targets, and Restaurant Brands’ C$81.00 target from only four analysts sits far below MarketBeat’s C$109.04 close — a thin, wide gap to read with care, not as a mechanical short signal.
@@ -252,6 +262,8 @@ Empire’s **92%** payout is the coverage on the depressed trailing profit, the 
 3. **Dollarama is priced for the guide it just raised, and two specialty names are down for a reason until the quarter says otherwise.** A **4%** gap to a twelve-analyst target, at **40x** forward earnings, needs the **4.0% to 4.5%** Canadian comparable-sales range to hold. Pet Valu’s **−44%** year and Canada Goose’s **−40%** year are not a screen glitch. Empire’s **92%** payout is the depressed trailing profit, not a generous policy. Metro’s food same-store sales were negative in the quarter that is still the latest one on the record.
 
 ## What to watch next for Canadian retail stocks: the Aritzia reaction, then October 29
+
+**December 14 update to the watch list.** Aritzia’s next report in early January. Loblaw and Metro into the holiday quarter after Empire’s soft comps. Restaurant Brands’ and Canadian Tire’s rows once a screener export carries them again.
 
 **December 8 update to the watch list.** December 10: Dollarama’s third-quarter results (7:00 a.m. ET). December 9: the Bank of Canada decision. Whether Aritzia stabilizes after the December 3–4 drop ahead of its early-January report. Restaurant Brands’ and Canadian Tire’s rows once a screener export carries them again, and whether MarketBeat’s four-analyst Restaurant Brands target is revised.
 
@@ -279,12 +291,22 @@ Dollarama, Loblaw, Metro, Empire, Canadian Tire, Restaurant Brands, Weston, Nort
 
 ## Data notes: screener date, peer set and where the targets come from
 
-**December 8, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-07.csv` (2,584 rows; exported December 7, 2026, December 4 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 8, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 4 price. Rows for tickers missing from the December 7 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 7, 2026 close. The December 8 update paragraph uses the StockSummarizer TSX Market Wraps for December 1–4 and the briefs and releases listed under Sources, checked December 8, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 4 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
+**December 14, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-14.csv` (2,563 rows; exported December 14, 2026, December 11 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 14, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 11 price. Rows for tickers missing from the December 14 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 11, 2026 close. The December 14 update paragraph uses the StockSummarizer TSX Market Wraps for December 8–11 (the December 8 wrap also recaps the December 7 session) and the briefs and releases listed under Sources, checked December 14, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 11 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
 
 Prices are the October 23, 2026 TSX closes from Yahoo Finance chart history, split-adjusted for the return windows and unadjusted for the price column. Royal Bank’s close that day is **$281.77**, which matches the price printed from merge `tsx-2026-10-25.csv` on the banks page. The file itself is not in this checkout. Market cap, trailing P/E, P/S, P/B, P/FCF and PEG are TradingView Canada fields scaled by the October 23 close divided by the live close (the live close in this pull was the October 26 session). Revenue, net income, the annual DPS field and payout are the unscaled trailing fields. Yield is the live indicated-yield field scaled by the live close divided by the October 23 close. Forward P/E is October 23 price ÷ TradingView’s next-fiscal-year EPS consensus, pulled October 27, 2026. It is **not** the file’s forward-P/E cell. Performance is the exchange-close price return on the windows under the performance table, not the file’s Perf column. Loblaw’s returns are split-adjusted for the four-for-one split effective August 18, 2025. Peer rule: liquid Canadian storefront retail, plus Restaurant Brands — L, ATD, DOL, QSR, WN, MRU, ATZ, EMP.A, CTC.A, NWC, PET, GOOS. Excluded: NFI (bus manufacturer, about CA$3 billion), GIL, SAP, PBH, MFI and DOO (manufacturers and food processors), MTY (about CA$0.7 billion), LNF (thin volume), ROOT (microcap), CTC voting shares (about 300 shares a day), RCH (distribution). Average rows include all twelve names and skip blank cells. The price-to-book average includes Dollarama’s 37.81x. The one-year average is pulled down by Pet Valu and Canada Goose. The ten-year average excludes those two. Target 1Y is MarketBeat’s Canadian-listing consensus in **CAD**, pulled October 27, 2026. The average uses only the nine names with at least five analysts and a real range, and it averages the one-decimal upsides in the table. Restaurant Brands (CA$84.00, 3 analysts, high and low both C$84) is excluded. North West (4) and Canada Goose (2) are excluded. US-listing MarketBeat consensuses pulled the same day and **not** converted or averaged: Restaurant Brands US$83.52 (25 analysts, NYSE), Canada Goose US$11.78 (9, NYSE). USD upside in the text uses the October 23 NYSE close. Ratings are the TradingView recommendation mark, not MarketBeat’s label. Couche-Tard reports in US dollars; the table’s revenue and earnings are the CAD field. TSX Composite returns are Yahoo Finance chart history for ^GSPTSE on the same windows.
 
 ## Sources for the quarters, the plan, targets and the screener
 
+- StockSummarizer TSX Market Wraps for December 8–11, 2026 (/market-wrap/2026-12-08-tsx/ to /market-wrap/2026-12-11-tsx/; the December 8 wrap also recaps the December 7 session), compiled from Reuters, The Canadian Press, TMX Money, Stockhouse, Baystreet.ca, Investing.com, Yahoo Finance, the Bank of Canada and the Federal Reserve: index closes (35,298.12 on December 7, then 35,425.11, 35,679.24, 34,845.65 and 34,711.97), the December 9 Bank of Canada hike to 2.75% and Fed hike to 4%–4.25%, crude settles, the December 10 Nscale funding scare, the December 11 oil slide, sector index and named-stock moves, the loonie and bond yields
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 14, 2026; MarketBeat priced the pages at the December 11, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): December 11, 2026 close 34,711.97 against November 11, 2026 (36,411.70) and December 11, 2025 (31,660.70), for the snapshot’s TSX column; the move versus the December 4, 2026 close of 35,458.83 (−2.11%) is the comparison between screener files
+- TSX screener merge `tsx-2026-12-14.csv` (StockSummarizer data pipeline; TradingView screener export of December 14, 2026, carrying the December 11, 2026 close; 2,563 rows)
+- Dollarama news release, December 10, 2026 (fiscal 2027 third-quarter results); Dollarama Q3 fiscal 2027 earnings call transcript (StockAnalysis, December 10, 2026); Empire Company news release, December 10, 2026 (fiscal 2027 second-quarter results) and The Globe and Mail, December 10, 2026 (“Empire reports flat sales, pulls financial forecasts for the year”); MarketWatch, December 9, 2026 (North West third-quarter sales versus FactSet consensus)
+- StockSummarizer TSX Market Wraps for December 1–4, 2026 (/market-wrap/2026-12-01-tsx/ to /market-wrap/2026-12-04-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Yahoo Finance, Statistics Canada and company releases: index closes (34,991.76, 35,408.14, 35,471.63 and 35,458.83), crude settles, sector and named-stock moves, bank fourth-quarter results and dividend raises, the Capital Power takeover, the November jobs report, bond yields and Bank of Canada hike odds
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 8, 2026; MarketBeat priced the pages at the December 7, 2026 close, except where a page carried an earlier date; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): December 4, 2026 close 35,458.83 against November 4, 2026 (36,341.40) and December 4, 2025 (31,477.60), for the snapshot’s TSX column; the move versus the November 30, 2026 close of 34,950.81 is the comparison between screener files
+- TSX screener merge `tsx-2026-12-07.csv` (StockSummarizer data pipeline; TradingView screener export of December 7, 2026, carrying the December 4, 2026 close; this is the catch-up refresh for the weekly run that was missed on December 7)
+- Dollarama news release, November 9, 2026 (third-quarter fiscal 2027 results on December 10, 2026 at 7:00 a.m. ET); Aritzia daily closes from Fund Library, December 3–4, 2026
 - StockSummarizer TSX Market Wraps for November 23–30, 2026 (/market-wrap/2026-11-23-tsx/ to /market-wrap/2026-11-30-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Investcom, Statistics Canada and bank media advisories: index closes and the 4.97% week to November 27 plus the November 30 close at 34,950.81, crude and gold settles, copper, sector and named-stock moves, Governor Macklem’s November 24 speech, December-hike odds, the 2.2% third-quarter GDP beat, bond yields and the Nvidia CEO and AI-hardware headlines
 - MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 1, 2026; MarketBeat priced the pages at the November 30, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
 - S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): November 30, 2026 close 34,950.81 against October 30, 2026 (35,620.00) and November 28, 2025 (31,382.80, the last session before November 30, 2025), for the snapshot’s TSX column; the move versus the November 20, 2026 close of 33,189.85 is the comparison between screener files

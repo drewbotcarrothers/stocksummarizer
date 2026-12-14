@@ -1,15 +1,15 @@
 ---
 title: "Canadian bank stocks: Big Six & EQB valuation, dividends and analyst targets"
 seoTitle: "Canadian Bank Stocks: Big Six Valuation & Dividends"
-description: "Canadian bank stocks on the December 4, 2026 close: Big Six plus EQB on valuation, dividends, returns and analyst targets, plus Bank of Canada watches."
+description: "Canadian bank stocks on the December 11, 2026 close: Big Six plus EQB on valuation, dividends, returns and analyst targets, plus Bank of Canada watches."
 sector: "Banks"
-thesis: "Canadian bank stocks ended fourth-quarter earnings week roughly flat — the peer median rose about 0.3% between the November 30 and December 4 closes, against about +1.5% for the Composite — as BMO, CIBC and National Bank rose on results and dividend raises while TD (−3.3%) and Scotiabank (−1.4%) lagged; the one-year median is near +28% versus about +13% for the index, implied upside to the December 8 MarketBeat consensus runs from about 6.5% (National Bank) to 18% (EQB), and the December 9 Bank of Canada decision is next."
+thesis: "Canadian bank stocks lagged a weak TSX in the week of the Bank of Canada’s hike to 2.75% — the peer median fell about 3.8% between the December 4 and December 11 closes against about −2.1% for the Composite, with BMO and EQB down about 5.5% and National Bank (−0.2%) the only name close to flat — leaving the one-month median near −12% and the one-year median near +16% versus about +10% for the index; implied upside to the December 14 MarketBeat consensus runs from about 6.7% (National Bank) to 23% (EQB)."
 pubDate: 2026-10-27
-updatedDate: 2026-12-08
-screenerDate: 2026-12-07
-screenerCloseDate: 2026-12-04
-screenerFile: "tsx-2026-12-07.csv"
-screenerRows: 2584
+updatedDate: 2026-12-14
+screenerDate: 2026-12-14
+screenerCloseDate: 2026-12-11
+screenerFile: "tsx-2026-12-14.csv"
+screenerRows: 2563
 image: "/images/sectors/banks.jpg"
 imageAlt: "Night view of Toronto’s financial district in August 2017, including First Canadian Place and Scotia Plaza"
 imageCredit: "Toronto financial district, August 2017, including First Canadian Place and Scotia Plaza. Photo by Arild Vågen, CC BY-SA 4.0, via Wikimedia Commons. Cropped and resized."
@@ -17,26 +17,28 @@ draft: false
 author: "Andrew"
 ---
 
-The Big Six — Royal Bank, TD, BMO, Scotiabank, CIBC and National Bank — plus challenger EQB make up about **CA$1.16 trillion** of liquid market value on the December 4, 2026 close (`tsx-2026-12-07.csv`). Over the past year the peer median is up **+28.3%**, more than double the S&P/TSX Composite’s **+12.6%** one-year price return. The past month was weaker: the peer median slipped **−6.6%** while the Composite eased **−2.4%**. Setup for this living note: strong trailing one-year performance, mid-cycle multiples (**16.5x** median trailing P/E, **13.8x** forward), a split fourth-quarter report card, and implied upside to December 8 consensus targets ranging from **+6.5%** (National Bank) to **+17.9%** (EQB).
+The Big Six — Royal Bank, TD, BMO, Scotiabank, CIBC and National Bank — plus challenger EQB make up about **CA$1.13 trillion** of liquid market value on the December 11, 2026 close (`tsx-2026-12-14.csv`). Over the past year the peer median is up **+16.3%**, ahead of the S&P/TSX Composite’s **+9.6%** one-year price return. The past month was much weaker: the peer median fell **−11.7%** while the Composite eased **−4.7%**. Setup for this living note: a one-year lead that has narrowed fast, mid-cycle multiples (**16.2x** median trailing P/E, **13.0x** forward), a Bank of Canada that says it is in neutral while the Fed keeps hiking, and implied upside to December 14 consensus targets ranging from **+6.7%** (National Bank) to **+23.3%** (EQB).
 
 ## Canadian bank snapshot: market cap, P/E, yield and returns vs the TSX
 
 | Metric | Peer set (7) | vs TSX (approx.) |
 |:--|--:|--:|
-| Combined market cap | ~CA$1.16T | — |
-| Median trailing P/E | 16.5x | — |
-| Median forward P/E | 13.8x | — |
-| Median indicated yield | 2.81% | — |
-| Median 1M price return | −6.6% | TSX −2.4% |
-| Median 1Y price return | +28.3% | TSX +12.6% |
+| Combined market cap | ~CA$1.13T | — |
+| Median trailing P/E | 16.2x | — |
+| Median forward P/E | 13.0x | — |
+| Median indicated yield | 2.89% | — |
+| Median 1M price return | −11.7% | TSX −4.7% |
+| Median 1Y price return | +16.3% | TSX +9.6% |
 
-*Screener as of the December 4, 2026 close (CAD; merge `tsx-2026-12-07.csv`, 2,584 rows, exported December 7, 2026). Peer set: RY, TD, BMO, BNS, CM, NA, EQB. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the December 4 close (one month from November 4, 2026; one year from December 4, 2025), from daily index closes.*
+*Screener as of the December 11, 2026 close (CAD; merge `tsx-2026-12-14.csv`, 2,563 rows, exported December 14, 2026). Peer set: RY, TD, BMO, BNS, CM, NA, EQB. Medians skip blank cells; P/E medians skip non-positive multiples. The TSX column is the S&P/TSX Composite price return to the December 11 close (one month from November 11, 2026; one year from December 11, 2025), from daily index closes.*
 
-**December 8, 2026 refresh.** Between the December 1 and December 7 screener files (November 30 and December 4 closes) the median peer price moved **+0.3%**, against **+1.5%** for the S&P/TSX Composite. Best: CIBC (+4.6%) and National Bank (+2.7%). Weakest: TD Bank (−3.3%) and Scotiabank (−1.4%). The snapshot and every peer table below are on the December 7 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
+**December 14, 2026 refresh.** Between the December 7 and December 14 screener files (December 4 and December 11 closes) the median peer price moved **−3.8%**, against **−2.1%** for the S&P/TSX Composite. Held up best: National Bank (−0.2%) and TD Bank (−2.5%). Weakest: EQB (−5.5%) and Bank of Montreal (−5.5%). The snapshot and every peer table below are on the December 14 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
 
 Valuation looks mid-cycle, not panic-cheap: trailing P/E in the mid-to-high teens, forward P/E in the low-to-mid teens, yields mid-2% to high-3%. Scotiabank still screens as the income name; CIBC is the cheapest Big Six name on trailing earnings.
 
 ## What is driving Canadian bank stocks: Q3 earnings, buybacks and the Bank of Canada
+
+**December 14, 2026 update.** Banks led on December 8 and then gave it back. Financials rose 0.90% on December 8 ahead of the rate decisions, with TD up 1.47% to $161.51, CIBC up 0.88% to $156.78, Scotiabank up 0.83% to $119.19 and Royal Bank up 0.71% to $269.97. On December 9 the Bank of Canada raised its policy rate a quarter point to **2.75%** and dropped October’s line that more hikes could be needed (Governor Macklem: “neutral is a good place to be”); banks lagged a rising TSX, with financials down 0.52% (CIBC −1.36%, National Bank −0.92%, Scotiabank −0.87%, Royal Bank −0.80%, BMO −0.62%). The Federal Reserve hiked the same afternoon to 4% to 4.25% and pointed to at least two more increases in 2027. On December 10, when the hawkish Fed message and an AI-funding scare sent the TSX down 2.34%, financials fell 2.19% (CIBC −2.69%, BMO −2.52%, Royal Bank −2.40%, TD −0.92%), and on December 11 BMO fell another 2.10% to $215.95 and TD 2.07% to $156.12 while Royal Bank edged up 0.37%, with traders putting better than a 71% chance on another Fed hike in January. Between the December 4 and December 11 closes the peer median moved **−3.8%**, against **−2.1%** for the Composite (34,711.97 on December 11): National Bank (−0.2%) and TD (−2.5%) held up best; EQB and BMO (both −5.5%) were weakest. On the December 14 MarketBeat re-pull the bank consensus targets barely moved from December 8 (Royal Bank C$299.65, TD C$180.93, National Bank C$220.35); EQB’s slipped to C$135.82 from C$137.50, so the wider upside on most rows comes from lower prices, not higher targets.
 
 **December 8, 2026 update.** All six big banks reported fiscal fourth-quarter results between December 2 and December 4, and the verdict was mixed. Financials fell 0.8% on December 1 ahead of the reports, then rose 1.3% on December 2 as Bank of Montreal and Scotiabank posted higher profits with lower loan-loss provisions than expected. BMO jumped 4.06% to $231.91 on adjusted EPS of C$3.74 (versus C$3.73 expected), provisions of C$718 million and a 3.5% dividend raise to C$1.77; Scotiabank slipped 0.44% to $119.67 on EPS of C$2.16 (versus C$2.19 expected), a revenue miss and an unchanged dividend. On December 3 Royal Bank (adjusted EPS C$4.13, one cent short, with about C$100 million of severance costs) and TD (C$2.44 versus C$2.46 expected, on softer wealth results) both missed, their first misses since the second quarter of 2025 and the fourth quarter of 2024; TD fell 3.88% to $160.49 and Royal Bank 0.23% to $267.53, while CIBC rose 3.67% to $155.43 on EPS of C$2.58 (versus C$2.52), provisions below forecast and a 19% dividend raise to C$1.27; the capped financials index closed 0.23% lower. National Bank closed the season on December 4 with net income up 19% to C$1.256 billion, adjusted EPS up 17% to C$3.29, a dividend raise to C$1.43 and a new 2029 plan (18.5% return-on-equity target, about 12% yearly EPS growth); it rose 2.41% to $206.93 and Royal Bank added 0.73% to $269.48, while BMO and Scotiabank gave back 0.73% and 0.63%, and financials were 0.18% lower on the day. Between the November 30 and December 4 closes the peer median moved **+0.3%**, against **+1.5%** for the Composite (35,458.83 on December 4, up from 34,950.81): CIBC +4.6% and National Bank +2.7% led; TD −3.3% and Scotiabank −1.4% lagged. Consensus targets edged up after results on the December 8 MarketBeat re-pull (TD C$180.93 from C$174.12; Royal Bank C$299.65 from C$297.92; National Bank C$220.35 from C$217.67), with EQB (C$137.50 from C$138.90) the one decliner. Canada added 23,900 jobs in November on December 4 and the jobless rate fell to 6.4%, and markets put about a 95% chance on a quarter-point Bank of Canada hike to 2.75% on December 9. One data note: EQB’s trailing P/E reads 145.4x because its trailing net income turned positive at C$45.5 million after a small loss on the December 1 file, which lifts the valuation table’s average trailing P/E to 34.6x, so the median (16.5x) is the better read; the screener also left EQB’s dividend per share blank on the December 7 file, so that cell and its payout ratio show a dash.
 
@@ -70,6 +72,8 @@ Valuation looks mid-cycle, not panic-cheap: trailing P/E in the mid-to-high teen
 
 ## Which Canadian banks are leading and lagging
 
+**On the December 14 file (December 11 close):** over one month the leaders are **National Bank (−4.9%)** and **Royal Bank (−9.4%)** and the laggards are **EQB (−15.6%)** and **Scotiabank (−13.5%)**; over one year the leaders are **TD Bank (+23.4%)** and **National Bank (+19.5%)** and the laggards are **EQB (+11.8%)** and **Scotiabank (+14.0%)**. The S&P/TSX Composite was about −4.7% over the month and +9.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
+
 **On the December 7 file (December 4 close):** over one month the leaders are **National Bank (−4.3%)** and **CIBC (−5.9%)** and the laggards are **Scotiabank (−10.2%)** and **TD Bank (−9.7%)**; over one year the leaders are **TD Bank (+36.1%)** and **CIBC (+29.2%)** and the laggards are **Scotiabank (+21.5%)** and **National Bank (+21.7%)**. The S&P/TSX Composite was about −2.4% over the month and +12.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures.
 
 **On the December 1 file (November 30 close):** over one month the leaders are **EQB (−1.7%)** and **National Bank (−4.9%)** and the laggards are **CIBC (−10.0%)** and **Scotiabank (−9.1%)**; over one year the leaders are **TD Bank (+41.6%)** and **EQB (+35.2%)** and the laggards are **National Bank (+19.8%)** and **CIBC (+23.9%)**. The S&P/TSX Composite was −1.9% over the month and +11.4% over the year to the same close.
@@ -94,14 +98,14 @@ Peer set for this living post: **Royal Bank (RY), TD Bank (TD), Bank of Montreal
 
 | Company (Ticker) | Price | Market cap | Revenue (LTM) | Net income (LTM) |
 |:--|--:|--:|--:|--:|
-| Royal Bank (RY) | $269.48 | $370.9B | $143.3B | $23.1B |
-| TD Bank (TD) | $160.19 | $260.0B | $112.8B | $17.1B |
-| Bank of Montreal (BMO) | $228.61 | $157.8B | $78.1B | $9.4B |
-| Scotiabank (BNS) | $119.18 | $144.2B | $70.4B | $10.5B |
-| CIBC (CM) | $155.69 | $140.2B | $63.1B | $10.3B |
-| National Bank (NA) | $206.93 | $80.1B | $32.7B | $5.1B |
-| EQB (EQB) | $116.58 | $5.0B | $3.3B | $45.5M |
-| *Average* | — | $165.5B | $71.9B | $10.8B |
+| Royal Bank (RY) | $262.36 | $359.7B | $143.3B | $23.1B |
+| TD Bank (TD) | $156.12 | $258.8B | $112.8B | $17.1B |
+| Bank of Montreal (BMO) | $215.95 | $152.2B | $78.1B | $9.4B |
+| Scotiabank (BNS) | $114.60 | $140.2B | $70.4B | $10.5B |
+| CIBC (CM) | $148.56 | $135.5B | $63.1B | $10.3B |
+| National Bank (NA) | $206.47 | $80.2B | $32.7B | $5.1B |
+| EQB (EQB) | $110.11 | $4.8B | $3.3B | $45.5M |
+| *Average* | — | $161.6B | $71.9B | $10.8B |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row.*
 
@@ -111,14 +115,14 @@ RBC and TD are the scale poles. BMO, Scotiabank and CIBC cluster around CA$135�
 
 | Company (Ticker) | 1M | 3M | 6M | YTD | 1Y | 5Y | 10Y |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| Royal Bank (RY) | −6.7% | −7.9% | −0.2% | +14.6% | +22.4% | +110% | +209% |
-| **TD Bank (TD)** | −9.7% | −5.6% | +1.8% | +23.6% | **+36.1%** | +67% | +154% |
-| Bank of Montreal (BMO) | −6.6% | −6.2% | +0.3% | +27.8% | +28.5% | +65% | +158% |
-| Scotiabank (BNS) | −10.2% | −8.9% | +5.8% | +17.3% | +21.5% | +41% | +61% |
-| CIBC (CM) | −5.9% | −4.4% | +3.1% | +24.6% | +29.2% | +124% | +187% |
-| **National Bank (NA)** | **−4.3%** | −5.0% | +2.0% | +19.8% | +21.7% | +114% | +309% |
-| EQB (EQB) | −6.4% | −12.4% | −1.2% | +12.2% | +28.3% | +54% | +289% |
-| *Average* | −7.1% | −7.2% | +1.6% | +20.0% | +26.8% | +82% | +195% |
+| Royal Bank (RY) | −9.4% | −8.2% | −6.3% | +11.6% | +14.0% | +102% | +190% |
+| **TD Bank (TD)** | −11.7% | −6.5% | −5.3% | +20.5% | **+23.4%** | +64% | +138% |
+| Bank of Montreal (BMO) | −12.7% | −10.6% | −8.7% | +20.7% | +18.6% | +56% | +124% |
+| Scotiabank (BNS) | −13.5% | −11.5% | −3.3% | +12.8% | +14.0% | +33% | +50% |
+| CIBC (CM) | −10.4% | −6.1% | −7.1% | +18.9% | +16.3% | +109% | +167% |
+| **National Bank (NA)** | **−4.9%** | −2.2% | −2.4% | +19.5% | +19.5% | +114% | +278% |
+| EQB (EQB) | −15.6% | −15.3% | −8.3% | +6.0% | +11.8% | +54% | +254% |
+| *Average* | −11.2% | −8.6% | −5.9% | +15.7% | +16.8% | +76% | +172% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
@@ -128,14 +132,14 @@ One-year is the known story: a sector-wide re-rating with **TD (+41.6%)** in fro
 
 | Company (Ticker) | P/E | Fwd P/E | PEG | P/S | P/B | P/FCF |
 |:--|--:|--:|--:|--:|--:|--:|
-| Royal Bank (RY) | 16.7 | 15.2 | 1.10 | 5.06 | 2.77 | 8.0 |
-| TD Bank (TD) | 16.1 | 14.6 | — | 3.97 | 2.32 | 4.8 |
-| Bank of Montreal (BMO) | 18.0 | 13.8 | 1.66 | 4.16 | 2.04 | 14.0 |
-| Scotiabank (BNS) | 14.6 | 12.6 | 0.33 | 3.78 | 1.88 | 7.9 |
-| CIBC (CM) | 14.7 | 13.7 | 0.61 | 4.37 | 2.39 | 6.4 |
-| National Bank (NA) | 16.5 | 14.4 | 0.68 | 5.08 | 2.50 | 9.9 |
-| EQB (EQB) | 145.4 | 10.4 | — | 3.28 | 1.35 | 6.4 |
-| *Average* | 34.6 | 13.5 | 0.88 | 4.24 | 2.18 | 8.2 |
+| Royal Bank (RY) | 16.2 | 14.7 | 1.08 | 4.95 | 2.70 | 7.8 |
+| TD Bank (TD) | 15.7 | 14.2 | — | 3.95 | 2.26 | 4.7 |
+| Bank of Montreal (BMO) | 17.0 | 13.0 | 1.59 | 3.99 | 1.93 | 13.2 |
+| Scotiabank (BNS) | 14.1 | 12.1 | 0.32 | 3.65 | 1.80 | 7.6 |
+| CIBC (CM) | 14.0 | 13.0 | 0.59 | 4.23 | 2.28 | 6.1 |
+| National Bank (NA) | 16.5 | 14.3 | 0.69 | 5.20 | 2.50 | 9.9 |
+| EQB (EQB) | 137.3 | 10.1 | — | 3.07 | 1.27 | 6.1 |
+| *Average* | 33.0 | 13.1 | 0.85 | 4.15 | 2.11 | 7.9 |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
@@ -145,14 +149,14 @@ One-year is the known story: a sector-wide re-rating with **TD (+41.6%)** in fro
 
 | Company (Ticker) | Dividend / share | Yield (ind.) | Payout ratio |
 |:--|--:|--:|--:|
-| Royal Bank (RY) | $6.80 | 2.81% | 41.9% |
-| TD Bank (TD) | $4.40 | 2.80% | 44.1% |
-| Bank of Montreal (BMO) | $6.76 | 3.10% | 53.1% |
-| Scotiabank (BNS) | $4.48 | 3.83% | 54.8% |
-| CIBC (CM) | $4.28 | 3.26% | 40.0% |
-| National Bank (NA) | $5.12 | 2.55% | 40.4% |
-| EQB (EQB) | — | 2.23% | — |
-| *Average* | $5.31 | 2.94% | 45.7% |
+| Royal Bank (RY) | $6.80 | 2.89% | 41.9% |
+| TD Bank (TD) | $4.40 | 2.81% | 44.1% |
+| Bank of Montreal (BMO) | $6.76 | 3.21% | 53.1% |
+| Scotiabank (BNS) | $4.48 | 3.94% | 54.8% |
+| CIBC (CM) | $4.28 | 3.38% | 40.0% |
+| National Bank (NA) | $5.12 | 2.76% | 40.4% |
+| EQB (EQB) | $2.48 | 2.31% | 298.9% |
+| *Average* | $4.90 | 3.04% | 81.9% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
@@ -162,16 +166,18 @@ This is still a **total-return** sector more than a pure income sleeve. Scotiaba
 
 | Company (Ticker) | Rating | Price | Target 1Y | Upside | Analysts |
 |:--|:--|--:|--:|--:|--:|
-| Royal Bank (RY) | Buy | $269.48 | CA$299.65 | +11.2% | 12 |
-| TD Bank (TD) | Buy | $160.19 | CA$180.93 | +12.9% | 11 |
-| Bank of Montreal (BMO) | Neutral | $228.61 | CA$258.37 | +13.0% | 14 |
-| Scotiabank (BNS) | Buy | $119.18 | CA$130.18 | +9.2% | 12 |
-| CIBC (CM) | Buy | $155.69 | CA$169.00 | +8.5% | 12 |
-| National Bank (NA) | Neutral | $206.93 | CA$220.35 | +6.5% | 11 |
-| EQB (EQB) | Buy | $116.58 | CA$137.50 | +17.9% | 10 |
-| *Average* | — | — | CA$199.43 | +11.3% | — |
+| Royal Bank (RY) | Buy | $262.36 | CA$299.65 | +14.2% | 12 |
+| TD Bank (TD) | Buy | $156.12 | CA$180.93 | +15.9% | 12 |
+| Bank of Montreal (BMO) | Neutral | $215.95 | CA$258.37 | +19.6% | 14 |
+| Scotiabank (BNS) | Buy | $114.60 | CA$130.18 | +13.6% | 13 |
+| CIBC (CM) | Buy | $148.56 | CA$169.00 | +13.8% | 12 |
+| National Bank (NA) | Buy | $206.47 | CA$220.35 | +6.7% | 11 |
+| EQB (EQB) | Buy | $110.11 | CA$135.82 | +23.3% | 11 |
+| *Average* | — | — | CA$199.19 | +15.3% | — |
 
-*Rating = screener analyst rating on the December 7, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 8, 2026; MarketBeat priced those pages at the December 7, 2026 close. Upside is that target versus the December 4 screener price. The dollar average mixes very different share prices; read the upside column.*
+*Rating = screener analyst rating on the December 14, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 14, 2026; MarketBeat priced those pages at the December 11, 2026 close. Upside is that target versus the December 11 screener price. The dollar average mixes very different share prices; read the upside column.*
+
+**December 14 target read.** Against the December 11 close, the widest implied upside to the MarketBeat consensus is **EQB (+23.3%)** and **Bank of Montreal (+19.6%)**; the narrowest is **National Bank (+6.7%)** and **Scotiabank (+13.6%)**. Every name with a CAD target trades below it. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
 **December 8 target read.** Against the December 4 close, the widest implied upside to the MarketBeat consensus is **EQB (+17.9%)** and **Bank of Montreal (+13.0%)**; the narrowest is **National Bank (+6.5%)** and **CIBC (+8.5%)**. Every name with a CAD target trades below it. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
@@ -187,6 +193,8 @@ The **Big Six** share OSFI capital rules, national deposit franchises, and wealt
 
 ## Bull case for Canadian bank stocks
 
+**December 14 check.** The Bank of Canada signalled it may be done at 2.75%, and money markets moved to price one more increase in 2027 instead of two, which takes some pressure off funding costs and credit. Every bank trades below its CAD consensus, with implied upside of **+6.7%** to **+23.3%** on the December 11 close, and the one-year median of about +16% is still ahead of the Composite’s +9.6%.
+
 **December 8 check.** BMO and CIBC beat EPS estimates, National Bank grew adjusted EPS 17%, and three banks raised dividends (BMO to C$1.77, CIBC to C$1.27, National Bank to C$1.43). Implied upside to the re-pulled consensus is **+6.5%** to **+17.9%** on a December 4 price base, targets at TD, Royal Bank and National Bank moved up after results, and the one-year median of about +28% is still more than double the Composite’s +12.6%.
 
 **December 1 check.** The November 16–20 selloff still shows in the one-month median of −6.7%, against −1.9% for the TSX, so implied upside to the re-pulled consensus sits in a +5.1% (TD) to +18.2% (EQB) range rather than the late-October squeeze. The one-year median is still +24.9%, well ahead of the Composite’s +11.4% to the November 30 close, and the group entered Q4 results after a 2.2% GDP beat.
@@ -201,6 +209,8 @@ The **Big Six** share OSFI capital rules, national deposit franchises, and wealt
 
 ## Bear case and risks for Canadian bank stocks
 
+**December 14 check.** A −3.8% median week against −2.1% for the TSX, and a one-month median near −12% against −4.7%, says the group is now underperforming on the way down. The gap between a pausing Bank of Canada and a still-hiking Fed pushed the loonie to a 20-month low on December 10, and the higher upside numbers come from falling prices while targets stood still.
+
 **December 8 check.** Royal Bank and TD, the two largest banks, both missed, with capital-markets and wealth income slowing after a strong run, and TD is still about −9.7% over one month. The one-month median of −6.6% against −2.4% for the TSX says the group has not recovered its November drawdown, a median +0.3% week lagged an index up about 1.5%, and a hike to 2.75% on December 9 (about 95% priced) keeps the credit and capital-markets questions open.
 
 **December 1 check.** A +1.2% median against a +5.3% index bounce is beta that lagged, not a sector that led. A strong GDP print and about an 85% chance of a December 9 hike to 2.75% keep the rate and credit questions open into the fourth-quarter prints, and a miss can unwind the rebound as quickly as last month’s drop arrived.
@@ -214,6 +224,8 @@ The **Big Six** share OSFI capital rules, national deposit franchises, and wealt
 3. **U.S. and regulatory overhang.** TD’s remediation and U.S. returns, BMO’s U.S. profitability rebuild, and ongoing OSFI/U.S. supervisory attention are slower-burn risks that can cap multiples even when Canadian quarters look fine.
 
 ## What to watch next for Canadian banks: rates, Q4 earnings and Street targets
+
+**December 14 update to the watch list.** December 15: Governor Macklem speaks in Vancouver. January 27, 2027: the next Bank of Canada decision, where swaps showed about a 76% chance of a hold after the December 9 statement. US inflation and Fed pricing for January. Whether consensus targets start to fall toward the lower prices, or the prices recover toward unchanged targets.
 
 **December 8 update to the watch list.** December 9: the Bank of Canada decision, with markets assigning about a 95% chance of a quarter-point hike to 2.75% as of December 4; the Federal Reserve also decides that day. Whether TD’s and Royal Bank’s targets keep rising after the misses, or only the prices do. How National Bank’s new 2029 targets are received against a group that now trades on mid-teens trailing P/Es. The first-quarter reports in the new year are the next earnings test.
 
@@ -241,12 +253,21 @@ The **Big Six** share OSFI capital rules, national deposit franchises, and wealt
 
 ## Data notes: screener date, peer set and where the targets come from
 
-**December 8, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-07.csv` (2,584 rows; exported December 7, 2026, December 4 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 8, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 4 price. Rows for tickers missing from the December 7 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 7, 2026 close. The December 8 update paragraph uses the StockSummarizer TSX Market Wraps for December 1–4 and the briefs and releases listed under Sources, checked December 8, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 4 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
+**December 14, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-14.csv` (2,563 rows; exported December 14, 2026, December 11 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 14, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 11 price. Rows for tickers missing from the December 14 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 11, 2026 close. The December 14 update paragraph uses the StockSummarizer TSX Market Wraps for December 8–11 (the December 8 wrap also recaps the December 7 session) and the briefs and releases listed under Sources, checked December 14, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 11 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
 
 Table figures are TSX screener values from merge `tsx-2026-10-25.csv` (2,532 rows; October 25, 2026 close; CAD) unless labelled otherwise. Peer rule: liquid Canadian banks by ticker/name inside screener sector Finance — RY, TD, BMO, BNS, CM, NA, plus EQB as challenger. Excluded: insurers (MFC, SLF, GWO, IFC, …), REITs, asset managers, Laurentian (scale), and CWB (inside NA’s acquisition). Average rows include all seven names and skip blank cells. Target 1Y is MarketBeat TSE consensus in **CAD**, pulled October 27, 2026 (analyst counts 11–13; all ≥5). Screener ratings are shown in the Analyst table; MarketBeat’s own consensus labels (Moderate Buy / Hold) are noted in Sources. Q3 earnings figures are from company releases and the Globe and Mail sector roundup. TSX Composite 1M/1Y are approximate public index price returns near October 26, 2026. Snapshot medians use the seven-name set (trailing P/E median uses the six names with a trailing multiple).
 
 ## Sources for earnings, the Bank of Canada, targets and the TSX screener
 
+- StockSummarizer TSX Market Wraps for December 8–11, 2026 (/market-wrap/2026-12-08-tsx/ to /market-wrap/2026-12-11-tsx/; the December 8 wrap also recaps the December 7 session), compiled from Reuters, The Canadian Press, TMX Money, Stockhouse, Baystreet.ca, Investing.com, Yahoo Finance, the Bank of Canada and the Federal Reserve: index closes (35,298.12 on December 7, then 35,425.11, 35,679.24, 34,845.65 and 34,711.97), the December 9 Bank of Canada hike to 2.75% and Fed hike to 4%–4.25%, crude settles, the December 10 Nscale funding scare, the December 11 oil slide, sector index and named-stock moves, the loonie and bond yields
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 14, 2026; MarketBeat priced the pages at the December 11, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): December 11, 2026 close 34,711.97 against November 11, 2026 (36,411.70) and December 11, 2025 (31,660.70), for the snapshot’s TSX column; the move versus the December 4, 2026 close of 35,458.83 (−2.11%) is the comparison between screener files
+- TSX screener merge `tsx-2026-12-14.csv` (StockSummarizer data pipeline; TradingView screener export of December 14, 2026, carrying the December 11, 2026 close; 2,563 rows)
+- Bank of Canada rate announcement and press conference, December 9, 2026 (policy rate raised to 2.75%), as reported by Reuters and Bloomberg; Federal Reserve FOMC statement, December 9, 2026 (target range 4%–4.25%)
+- StockSummarizer TSX Market Wraps for December 1–4, 2026 (/market-wrap/2026-12-01-tsx/ to /market-wrap/2026-12-04-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Yahoo Finance, Statistics Canada and company releases: index closes (34,991.76, 35,408.14, 35,471.63 and 35,458.83), crude settles, sector and named-stock moves, bank fourth-quarter results and dividend raises, the Capital Power takeover, the November jobs report, bond yields and Bank of Canada hike odds
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 8, 2026; MarketBeat priced the pages at the December 7, 2026 close, except where a page carried an earlier date; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): December 4, 2026 close 35,458.83 against November 4, 2026 (36,341.40) and December 4, 2025 (31,477.60), for the snapshot’s TSX column; the move versus the November 30, 2026 close of 34,950.81 is the comparison between screener files
+- TSX screener merge `tsx-2026-12-07.csv` (StockSummarizer data pipeline; TradingView screener export of December 7, 2026, carrying the December 4, 2026 close; this is the catch-up refresh for the weekly run that was missed on December 7)
 - StockSummarizer TSX Market Wraps for November 23–30, 2026 (/market-wrap/2026-11-23-tsx/ to /market-wrap/2026-11-30-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Investcom, Statistics Canada and bank media advisories: index closes and the 4.97% week to November 27 plus the November 30 close at 34,950.81, crude and gold settles, copper, sector and named-stock moves, Governor Macklem’s November 24 speech, December-hike odds, the 2.2% third-quarter GDP beat, bond yields and the Nvidia CEO and AI-hardware headlines
 - MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 1, 2026; MarketBeat priced the pages at the November 30, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
 - S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): November 30, 2026 close 34,950.81 against October 30, 2026 (35,620.00) and November 28, 2025 (31,382.80, the last session before November 30, 2025), for the snapshot’s TSX column; the move versus the November 20, 2026 close of 33,189.85 is the comparison between screener files

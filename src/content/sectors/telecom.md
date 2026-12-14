@@ -1,14 +1,14 @@
 ---
 title: "Canadian telecom stocks: dividend resets, Quebecor’s run, valuation and analyst targets"
-description: "How BCE, TELUS, Rogers, Quebecor and Cogeco look after the dividend resets: December 4, 2026 close prices, yields, valuation and MarketBeat targets for TSX telecom investors."
+description: "How BCE, TELUS, Rogers, Quebecor and Cogeco look after the dividend resets: December 11, 2026 close prices, yields, valuation and MarketBeat targets for TSX telecom investors."
 sector: "Telecom"
-thesis: "Canadian telecom stocks slipped again while the TSX rose — the median of the three names in both screener files fell about 1.7% between the November 30 and December 4 closes against about +1.5% for the Composite — even though TELUS is still up about 18% over the month on Québecor’s takeover proposal; no deal has been agreed, Alberta’s government opposed it in a December 2 letter, and the Prime Minister said on December 3 it is far too soon for Ottawa to decide; implied upside to the December 8 consensus runs from about 12% (TELUS) to 23% (BCE)."
+thesis: "Canadian telecom stocks split again — the median of the three names in both screener files rose about 0.7% between the December 4 and December 11 closes against about −2.1% for the Composite, with Cogeco up 6.3% and BCE up 0.7% while TELUS fell 4.7% — as Industry Minister Joly said on December 10 that she has “yet to see a concrete deal” from Québecor; TELUS is still up about 17% over the month, and implied upside to the December 14 consensus runs from about 15% (Cogeco) to 23% (BCE)."
 pubDate: 2026-10-27
-updatedDate: 2026-12-08
-screenerDate: 2026-12-07
-screenerCloseDate: 2026-12-04
-screenerFile: "tsx-2026-12-07.csv"
-screenerRows: 2584
+updatedDate: 2026-12-14
+screenerDate: 2026-12-14
+screenerCloseDate: 2026-12-11
+screenerFile: "tsx-2026-12-14.csv"
+screenerRows: 2563
 image: "/images/sectors/telecom.jpg"
 imageAlt: "Bell office tower in downtown Montreal, a dark glass skyscraper with the Bell logo near the top against a blue sky"
 imageCredit: "Édifice Bell, 1050 Côte du Beaver Hall, Montréal. Photo by Jeangagnon, CC BY-SA 3.0, via Wikimedia Commons. Cropped and resized."
@@ -16,26 +16,28 @@ draft: false
 author: "Andrew"
 ---
 
-Five liquid Canadian names — BCE, Rogers, TELUS, Quebecor and Cogeco Communications — are about **CA$93.5 billion** of market value on the December 4, 2026 close (Rogers and Quebecor rows are still missing from the newest export, so that sum uses their last screener market caps). Over the past month the peer median is about **+2.8%**, against an S&P/TSX Composite at about **−2.4%**. Over one year the median is about **−16.0%**, against a Composite near **+12.6%**. TELUS is still up about **18.3%** over the month after Québecor’s November 16 proposal, which TELUS’s special committee is reviewing alongside other strategic alternatives, and about **−20.8%** over the year. Setup for this living note: a bid that has not been agreed, a provincial government on record against it, yields that only mean something after the dividend cuts, and two rows that are still carried from an earlier export.
+Five liquid Canadian names — BCE, Rogers, TELUS, Quebecor and Cogeco Communications — are about **CA$93.2 billion** of market value on the December 11, 2026 close (Rogers and Quebecor rows are still missing from the newest export, so that sum uses their last screener market caps). Over the past month the peer median is about **+2.8%**, against an S&P/TSX Composite at about **−4.7%**. Over one year the median is about **−13.6%**, against a Composite near **+9.6%**. TELUS is still up about **16.6%** over the month after Québecor’s November 16 proposal, which TELUS’s special committee is reviewing alongside other strategic alternatives, and about **−19.6%** over the year. Setup for this living note: a bid that has not been agreed, a federal minister who says there is no concrete deal yet, yields that only mean something after the dividend cuts, and two rows that are still carried from an earlier export.
 
 ## Canadian telecom snapshot: market cap, P/E, yield and returns vs the TSX
 
 | Metric | Peer set (5) | vs TSX (approx.) |
 |:--|--:|--:|
-| Combined market cap | ~CA$93.5B | — |
+| Combined market cap | ~CA$93.2B | — |
 | Median trailing P/E | 16.0x | — |
-| Median forward P/E | 12.0x | — |
-| Median indicated yield | 5.06% | — |
-| Median 1M price return | +2.8% | TSX −2.4% |
-| Median 1Y price return | −16.0% | TSX +12.6% |
+| Median forward P/E | 12.2x | — |
+| Median indicated yield | 5.23% | — |
+| Median 1M price return | +2.8% | TSX −4.7% |
+| Median 1Y price return | −13.6% | TSX +9.6% |
 
-*Screener as of the December 4, 2026 close (CAD; merge `tsx-2026-12-07.csv`, 2,584 rows, exported December 7, 2026). Peer set: BCE, RCI.B, T, QBR.B, CCA. Medians skip blank cells; P/E medians skip non-positive multiples. Not in the December 7 export, so their rows still carry the last screener values the page had for them: RCI.B, QBR.B. The TSX column is the S&P/TSX Composite price return to the December 4 close (one month from November 4, 2026; one year from December 4, 2025), from daily index closes.*
+*Screener as of the December 11, 2026 close (CAD; merge `tsx-2026-12-14.csv`, 2,563 rows, exported December 14, 2026). Peer set: BCE, RCI.B, T, QBR.B, CCA. Medians skip blank cells; P/E medians skip non-positive multiples. Not in the December 14 export, so their rows still carry the last screener values the page had for them: RCI.B, QBR.B. The TSX column is the S&P/TSX Composite price return to the December 11 close (one month from November 11, 2026; one year from December 11, 2025), from daily index closes.*
 
-**December 8, 2026 refresh.** Between the December 1 and December 7 screener files (November 30 and December 4 closes) the median peer price moved **−1.7%**, against **+1.5%** for the S&P/TSX Composite. Held up best: BCE (−1.0%). Weakest: Cogeco (−2.0%). The snapshot and every peer table below are on the December 7 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
+**December 14, 2026 refresh.** Between the December 7 and December 14 screener files (December 4 and December 11 closes) the median peer price moved **+0.7%**, against **−2.1%** for the S&P/TSX Composite. Best: Cogeco (+6.3%). Weakest: TELUS (−4.7%). The snapshot and every peer table below are on the December 14 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
 
 Indicated yields, using the post-reset dividends at BCE and TELUS and Cogeco’s current quarterly rate, run from Quebecor at **2.75%** to Cogeco at **7.31%**. The median is **6.08%**. That is an income sector again only if those new rates hold.
 
 ## What is driving Canadian telecom stocks: resets, MLSE, spectrum and a November cluster
+
+**December 14, 2026 update.** TELUS gave back some of its takeover premium. It slipped 1.17% to $14.39 on December 8 as defensive stocks lagged, and communication services fell only 0.27% in the December 10 selloff. On December 10 Industry Minister Mélanie Joly told reporters in Montreal that “I have yet to see a concrete deal,” that affordability and sovereignty are Ottawa’s priorities, and that regulators and the Competition Bureau would do their work if a formal offer were made (The Globe and Mail; Les Affaires). The Globe reported on December 12 that Québecor has given Ottawa and several provinces a list of more than a dozen themes, including job retention and satellite investment, on which it would make commitments, and that it could drop the proposal if key stakeholders will not engage. Between the December 4 and December 11 closes TELUS fell **−4.7%**, BCE rose **+0.7%** and Cogeco Communications **+6.3%**, a median of **+0.7%** for the three names in both files. Rogers and Québecor are still missing from the export; on MarketBeat’s pages they closed December 11 at C$52.19 and C$61.97. On the December 14 re-pull TELUS’s consensus eased to C$16.38 from C$16.57, and BCE (+22.5%) shows the widest implied upside and Cogeco (+15.2%) the narrowest.
 
 **December 8, 2026 update.** The takeover story moved from the boardroom to government. On December 2 Alberta published a letter to federal Industry Minister Mélanie Joly opposing a Québecor takeover of TELUS, urging Ottawa to preserve four national carriers and asking for a role in any review; Québecor replied that its proposal would strengthen Western Canada and that it would meet Alberta stakeholders the following week. On December 3 Prime Minister Mark Carney said it was far too soon for Ottawa to take a stance, pending independent Competition Bureau, CRTC and ISED reviews. TELUS has not accepted Québecor’s non-binding proposal. The stocks drifted: telecom was the only one of 12 groups to fall on December 2 (TELUS −0.7%), TELUS fell 3.45% to $14.28 and BCE 1.54% to $30.01 on December 3, and all three rebounded on December 4 (TELUS +3.85% to $14.83, Rogers +3.37% to $51.88, BCE +1.23% to $30.38). Between the November 30 and December 4 closes the median of the three names in both files moved **−1.7%** (Cogeco −2.0%, TELUS −1.7%, BCE −1.0%). Rogers and Québecor are still missing from the export; MarketBeat priced them at C$52.25 and C$61.47 at the December 7 close, with implied upside of about 16% to their CAD consensus (C$60.83 from 11 analysts and C$71.54 from 12).
 
@@ -69,6 +71,8 @@ Indicated yields, using the post-reset dividends at BCE and TELUS and Cogeco’s
 
 ## Which Canadian telecom stocks are leading and lagging
 
+**On the December 14 file (December 11 close):** over one month the leader is **TELUS (+16.6%)** and the laggard is **BCE (+0.3%)**; over one year the leader is **BCE (−5.5%)** and the laggard is **TELUS (−19.6%)**. The S&P/TSX Composite was about −4.7% over the month and +9.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. RCI.B, QBR.B are left out of this line because they are not in the December 14 export.
+
 **On the December 7 file (December 4 close):** over one month the leader is **TELUS (+18.3%)** and the laggard is **Cogeco (+1.2%)**; over one year the leader is **BCE (−6.1%)** and the laggard is **TELUS (−20.8%)**. The S&P/TSX Composite was about −2.4% over the month and +12.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. RCI.B, QBR.B are left out of this line because they are not in the December 7 export.
 
 **On the December 1 file (November 30 close):** over one month the leader is **TELUS (+23.7%)** and the laggard is **Cogeco (+4.3%)**; over one year the leader is **BCE (−6.2%)** and the laggard is **Cogeco (−18.4%)**. The S&P/TSX Composite was about −1.9% over the month and +11.4% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. RCI.B, QBR.B are left out of this line because they are not in the December 1 export.
@@ -87,14 +91,14 @@ Peer set: **BCE (BCE), Rogers (RCI.B), TELUS (T), Quebecor (QBR.B) and Cogeco Co
 
 | Company (Ticker) | Price | Market cap | Revenue (LTM) | Net income (LTM) |
 |:--|--:|--:|--:|--:|
-| BCE (BCE) | $30.38 | $28.3B | $24.9B | $2.5B |
+| BCE (BCE) | $30.59 | $28.6B | $24.9B | $2.5B |
 | Rogers (RCI.B) | $45.36 | $24.6B | $22.7B | $897M |
-| TELUS (T) | $14.83 | $23.6B | $20.2B | −$2.1B |
+| TELUS (T) | $14.13 | $22.8B | $20.2B | −$2.1B |
 | Quebecor (QBR.B) | $65.39 | $14.7B | $5.8B | $944M |
-| Cogeco (CCA) | $54.14 | $2.3B | $2.8B | −$1.1B |
-| *Average* | — | $18.7B | $15.3B | $241M |
+| Cogeco (CCA) | $57.53 | $2.4B | $2.8B | −$1.1B |
+| *Average* | — | $18.6B | $15.3B | $241M |
 
-*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 7 export, so their rows still carry the last screener values the page had for them: RCI.B, QBR.B.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 14 export, so their rows still carry the last screener values the page had for them: RCI.B, QBR.B.*
 
 BCE, Rogers and TELUS are the national revenue pool, each above **CA$20 billion** of trailing revenue. Quebecor earns about as much as Rogers (**CA$944 million** versus **CA$897 million**) on about a quarter of the revenue. That is the margin story behind the one-year chart. Cogeco is a **CA$2.3 billion** cable company next to them, liquid enough to matter for an income investor and too small to move the combined **CA$88 billion**.
 
@@ -102,12 +106,12 @@ BCE, Rogers and TELUS are the national revenue pool, each above **CA$20 billion*
 
 | Company (Ticker) | 1M | 3M | 6M | YTD | 1Y | 5Y | 10Y |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| BCE (BCE) | +5.3% | −7.3% | −9.4% | −7.2% | −6.1% | −54% | −47% |
+| BCE (BCE) | +0.3% | −6.1% | −9.0% | −6.6% | −5.5% | −54% | −47% |
 | Rogers (RCI.B) | −3.4% | −1.4% | −11.3% | −12.5% | −16.0% | −24% | −16% |
-| **TELUS (T)** | **+18.3%** | +10.8% | −13.1% | −18.2% | −20.8% | −50% | −29% |
+| **TELUS (T)** | **+16.6%** | +11.9% | −14.5% | −22.1% | −19.6% | −52% | −34% |
 | **Quebecor (QBR.B)** | +2.8% | −1.2% | +17.3% | +26.3% | **+48.3%** | +107% | +244% |
-| Cogeco (CCA) | +1.2% | −9.8% | −17.6% | −19.0% | −20.5% | −46% | −15% |
-| *Average* | +4.8% | −1.8% | −6.8% | −6.1% | −3.0% | −13% | +27% |
+| Cogeco (CCA) | +9.4% | +0.6% | −12.4% | −13.9% | −13.6% | −41% | −12% |
+| *Average* | +5.1% | +0.8% | −6.0% | −5.7% | −1.3% | −13% | +27% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
@@ -117,12 +121,12 @@ Five-year and ten-year returns say the same thing as the one-year, with more tim
 
 | Company (Ticker) | P/E | Fwd P/E | PEG | P/S | P/B | P/FCF |
 |:--|--:|--:|--:|--:|--:|--:|
-| BCE (BCE) | 11.8 | 12.0 | — | 1.12 | 1.35 | 11.2 |
+| BCE (BCE) | 11.9 | 12.2 | — | 1.15 | 1.36 | 11.3 |
 | Rogers (RCI.B) | 27.4 | 9.6 | — | 1.08 | 1.48 | 7.4 |
-| TELUS (T) | — | 20.4 | — | 1.13 | 1.75 | 11.5 |
+| TELUS (T) | — | 19.5 | — | 1.13 | 1.67 | 10.9 |
 | Quebecor (QBR.B) | 16.0 | 15.2 | 0.69 | 2.60 | 5.34 | 9.6 |
-| Cogeco (CCA) | — | 7.7 | — | 0.81 | 1.20 | 5.0 |
-| *Average* | 18.4 | 13.0 | 0.69 | 1.35 | 2.23 | 8.9 |
+| Cogeco (CCA) | — | 8.2 | — | 0.87 | 1.27 | 5.3 |
+| *Average* | 18.4 | 12.9 | 0.69 | 1.37 | 2.23 | 8.9 |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
@@ -140,12 +144,12 @@ Five-year and ten-year returns say the same thing as the one-year, with more tim
 
 | Company (Ticker) | Dividend / share | Yield (ind.) | Payout ratio |
 |:--|--:|--:|--:|
-| BCE (BCE) | $2.31 | 5.76% | 68.1% |
+| BCE (BCE) | $2.31 | 5.70% | 68.1% |
 | Rogers (RCI.B) | $2.00 | 4.41% | 120.4% |
-| TELUS (T) | $1.65 | 5.06% | — |
+| TELUS (T) | $1.65 | 5.23% | — |
 | Quebecor (QBR.B) | $1.40 | 2.75% | 36.1% |
-| Cogeco (CCA) | $3.95 | 7.44% | — |
-| *Average* | $2.26 | 5.08% | 74.9% |
+| Cogeco (CCA) | $3.95 | 6.98% | — |
+| *Average* | $2.26 | 5.02% | 74.9% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
@@ -155,14 +159,16 @@ Cogeco is the yield. TELUS and BCE are the reset yields, both just over **6%**, 
 
 | Company (Ticker) | Rating | Price | Target 1Y | Upside | Analysts |
 |:--|:--|--:|--:|--:|--:|
-| BCE (BCE) | Buy | $30.38 | CA$37.42 | +23.2% | 13 |
-| Rogers (RCI.B) | Buy | $52.25 | CA$60.83 | +16.4% | 11 |
-| TELUS (T) | Neutral | $14.83 | CA$16.57 | +11.7% | 14 |
-| Quebecor (QBR.B) | Buy | $61.47 | CA$71.54 | +16.4% | 12 |
-| Cogeco (CCA) | Buy | $54.14 | CA$66.25 | +22.4% | 10 |
-| *Average* | — | — | CA$50.52 | +18.0% | — |
+| BCE (BCE) | Buy | $30.59 | CA$37.46 | +22.5% | 12 |
+| Rogers (RCI.B) | Buy | $52.19 | CA$60.83 | +16.6% | 11 |
+| TELUS (T) | Neutral | $14.13 | CA$16.38 | +15.9% | 13 |
+| Quebecor (QBR.B) | Buy | $61.97 | CA$71.54 | +15.4% | 12 |
+| Cogeco (CCA) | Buy | $57.53 | CA$66.25 | +15.2% | 10 |
+| *Average* | — | — | CA$50.49 | +17.1% | — |
 
-*Rating = screener analyst rating on the December 7, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 8, 2026; MarketBeat priced those pages at the December 7, 2026 close. Upside is that target versus the December 4 screener price. RCI.B, QBR.B are not in the December 7 export, so Price and Upside on those rows use MarketBeat’s December 7, 2026 close and the Rating is from the last file that carried them. The dollar average mixes very different share prices; read the upside column.*
+*Rating = screener analyst rating on the December 14, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 14, 2026; MarketBeat priced those pages at the December 11, 2026 close. Upside is that target versus the December 11 screener price. RCI.B, QBR.B are not in the December 14 export, so Price and Upside on those rows use MarketBeat’s December 11 close and the Rating is from the last file that carried them. The dollar average mixes very different share prices; read the upside column.*
+
+**December 14 target read.** Against the December 11 close, the widest implied upside to the MarketBeat consensus is **BCE (+22.5%)** and **Rogers (+16.6%)**; the narrowest is **Cogeco (+15.2%)** and **Quebecor (+15.4%)**. Every name with a CAD target trades below it. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
 **December 8 target read.** Against the December 4 close, the widest implied upside to the MarketBeat consensus is **BCE (+23.2%)** and **Cogeco (+22.4%)**; the narrowest is **TELUS (+11.7%)** and **Quebecor (+16.4%)**. Every name with a CAD target trades below it. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
@@ -180,6 +186,8 @@ The Street still has about **30%** of gap at BCE, Rogers, TELUS and Cogeco, and 
 
 ## Bull case for Canadian telecom stocks
 
+**December 14 check.** BCE and Cogeco rose in a week the TSX fell 2.1%, every name trades 15% to 23% below its CAD consensus, and TELUS still holds most of its November gain while Québecor courts governments with commitments.
+
 **December 8 check.** The one-month median is about +2.8% against −2.4% for the TSX, almost entirely TELUS’s bid-window gain, and implied upside to the re-pulled consensus is about 12% on TELUS and 16% to 23% on Québecor, Rogers, Cogeco and BCE. Consensus targets rose at TELUS (C$16.57), Rogers (C$60.83) and Cogeco (C$66.25) on the December 8 pull.
 
 **December 1 check.** The one-month median is still about +4.3% against about −1.9% for the TSX, almost entirely TELUS’s bid-window gain of about 23.7%. Implied upside to the re-pulled consensus is about 9% on TELUS and 16% to 22% on Quebecor, Rogers, Cogeco and BCE, so the Street has not pulled targets down with this week’s tape.
@@ -194,6 +202,8 @@ The Street still has about **30%** of gap at BCE, Rogers, TELUS and Cogeco, and 
 
 ## Bear case and risks for Canadian telecom stocks
 
+**December 14 check.** Ottawa says there is no concrete deal to judge, Alberta is on record against it, and Québecor could walk away if stakeholders do not engage, which is the risk to TELUS’s one-month gain of about 17%. TELUS’s target slipped on the re-pull.
+
 **December 8 check.** The group again lagged an index up about 1.5%, and the bid now has a provincial opponent and a federal government that will not predetermine three regulatory reviews. The one-year median is still about −16% against +12.6% for the TSX, and Rogers and Québecor rows remain stale in the screener tables.
 
 **December 1 check.** This was the only sector peer set with a negative median over the window, and the November 23 meeting produced no reported outcome. The one-year median is still about −16% against +11.4% for the TSX. Rogers and Quebecor rows remain stale in the screener tables.
@@ -207,6 +217,8 @@ The Street still has about **30%** of gap at BCE, Rogers, TELUS and Cogeco, and 
 3. **Competition and spectrum are not finished.** Quebecor’s gain is someone else’s lost pricing. The October 9 spectrum move showed how fast a headline still hits the whole group, including a cable name the screener files elsewhere.
 
 ## What to watch next for Canadian telecom: Cogeco’s year-end, then November 5
+
+**December 14 update to the watch list.** Any TELUS special-committee decision, a formal Québecor offer or its withdrawal, and provincial responses to Québecor’s commitment list. Rogers’ and Québecor’s rows once a screener export carries them again.
 
 **December 8 update to the watch list.** Québecor’s meetings with Alberta stakeholders, and any TELUS special-committee decision, rejection or rival bid. December 9: the Bank of Canada decision. Rogers’ and Québecor’s rows once a screener export carries them again.
 
@@ -235,12 +247,22 @@ Quebecor is not in the coverage log yet. Those briefs use earlier screener files
 
 ## Data notes: screener date, peer set and where the targets come from
 
-**December 8, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-07.csv` (2,584 rows; exported December 7, 2026, December 4 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 8, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 4 price. Rows for tickers missing from the December 7 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 7, 2026 close. The December 8 update paragraph uses the StockSummarizer TSX Market Wraps for December 1–4 and the briefs and releases listed under Sources, checked December 8, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 4 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
+**December 14, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-14.csv` (2,563 rows; exported December 14, 2026, December 11 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 14, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 11 price. Rows for tickers missing from the December 14 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 11, 2026 close. The December 14 update paragraph uses the StockSummarizer TSX Market Wraps for December 8–11 (the December 8 wrap also recaps the December 7 session) and the briefs and releases listed under Sources, checked December 14, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 11 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
 
 Prices are the October 23, 2026 TSX closes (the close inside merge `tsx-2026-10-25.csv`; the file itself is not in this checkout). Market cap, revenue, net income, trailing P/E, P/S, P/B, P/FCF and the raw annual DPS field are reconstructed from TradingView Canada fields that reproduce that file on the published Royal Bank, Enbridge and October 26 Constellation rows, with market cap scaled back to the October 23 close. P/S can sit about 0.02 away from the file. Forward P/E is October 23 price ÷ TradingView’s next-fiscal-year EPS consensus, pulled October 27, 2026. It is **not** the file’s forward-P/E cell (Royal Bank: file 16.2, this method 17.2). Performance is the exchange-close price return on the windows under the performance table, not the file’s Perf column. Peer rule: liquid Canadian carriers — BCE, RCI.B, T, QBR.B, plus CCA. Excluded: RCI.A, QBR.A, preferreds, and Cogeco Inc. (CGO, about CA$450 million). Average rows include all five names and skip blank cells. Dividends: BCE uses the reset C$1.75 (the DPS field still shows C$2.31); TELUS uses the July 31 C$0.75 (the DPS field still shows about C$1.65); Cogeco uses C$3.95 from the current C$0.987 quarterly rate (the DPS field still shows C$3.69). Those three yields are the new dividend divided by the October 23 price. Target 1Y is MarketBeat TSE consensus in **CAD**, pulled October 27, 2026 (8–13 analysts). Upside is versus the October 23 price. Screener ratings are in the analyst table. TSX Composite 1M/1Y are approximate public index price returns near October 26, 2026. Snapshot medians use the five-name set; trailing P/E uses BCE, Rogers and Quebecor.
 
 ## Sources for the dividend resets, the November calls, targets and the screener
 
+- StockSummarizer TSX Market Wraps for December 8–11, 2026 (/market-wrap/2026-12-08-tsx/ to /market-wrap/2026-12-11-tsx/; the December 8 wrap also recaps the December 7 session), compiled from Reuters, The Canadian Press, TMX Money, Stockhouse, Baystreet.ca, Investing.com, Yahoo Finance, the Bank of Canada and the Federal Reserve: index closes (35,298.12 on December 7, then 35,425.11, 35,679.24, 34,845.65 and 34,711.97), the December 9 Bank of Canada hike to 2.75% and Fed hike to 4%–4.25%, crude settles, the December 10 Nscale funding scare, the December 11 oil slide, sector index and named-stock moves, the loonie and bond yields
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 14, 2026; MarketBeat priced the pages at the December 11, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): December 11, 2026 close 34,711.97 against November 11, 2026 (36,411.70) and December 11, 2025 (31,660.70), for the snapshot’s TSX column; the move versus the December 4, 2026 close of 35,458.83 (−2.11%) is the comparison between screener files
+- TSX screener merge `tsx-2026-12-14.csv` (StockSummarizer data pipeline; TradingView screener export of December 14, 2026, carrying the December 11, 2026 close; 2,563 rows)
+- The Globe and Mail, December 12, 2026 (“Inside Quebecor’s play for Telus, and Ottawa’s shifting telecom policy”: Minister Joly’s December 10 remarks and Québecor’s list of commitment themes); Les Affaires, December 10, 2026 (Joly declines to comment on a three-player market)
+- StockSummarizer TSX Market Wraps for December 1–4, 2026 (/market-wrap/2026-12-01-tsx/ to /market-wrap/2026-12-04-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Yahoo Finance, Statistics Canada and company releases: index closes (34,991.76, 35,408.14, 35,471.63 and 35,458.83), crude settles, sector and named-stock moves, bank fourth-quarter results and dividend raises, the Capital Power takeover, the November jobs report, bond yields and Bank of Canada hike odds
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 8, 2026; MarketBeat priced the pages at the December 7, 2026 close, except where a page carried an earlier date; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): December 4, 2026 close 35,458.83 against November 4, 2026 (36,341.40) and December 4, 2025 (31,477.60), for the snapshot’s TSX column; the move versus the November 30, 2026 close of 34,950.81 is the comparison between screener files
+- TSX screener merge `tsx-2026-12-07.csv` (StockSummarizer data pipeline; TradingView screener export of December 7, 2026, carrying the December 4, 2026 close; this is the catch-up refresh for the weekly run that was missed on December 7)
+- TELUS news release, November 16, 2026 (unsolicited, non-binding Québecor proposal; Special Committee review); The Globe and Mail, December 2, 2026 (Alberta’s letter to Minister Joly and Québecor’s reply); The Wire Report, December 3, 2026 (Prime Minister Carney: far too soon for a federal decision)
 - StockSummarizer TSX Market Wraps for November 23–30, 2026 (/market-wrap/2026-11-23-tsx/ to /market-wrap/2026-11-30-tsx/), compiled from Reuters, The Canadian Press, Baystreet.ca, Investing.com, Investcom, Statistics Canada and bank media advisories: index closes and the 4.97% week to November 27 plus the November 30 close at 34,950.81, crude and gold settles, copper, sector and named-stock moves, Governor Macklem’s November 24 speech, December-hike odds, the 2.2% third-quarter GDP beat, bond yields and the Nvidia CEO and AI-hardware headlines
 - MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 1, 2026; MarketBeat priced the pages at the November 30, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
 - S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): November 30, 2026 close 34,950.81 against October 30, 2026 (35,620.00) and November 28, 2025 (31,382.80, the last session before November 30, 2025), for the snapshot’s TSX column; the move versus the November 20, 2026 close of 33,189.85 is the comparison between screener files
