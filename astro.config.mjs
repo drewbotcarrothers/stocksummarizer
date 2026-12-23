@@ -74,6 +74,24 @@ function buildLastmod() {
 }
 const lastmod = buildLastmod();
 
+const ROBOTS_NOINDEX_RE = /<meta\s+name=["']robots["']\s+content=["'][^"']*\bnoindex\b/i;
+
+/** True when the built HTML for this sitemap URL emits a noindex robots meta tag. */
+function builtHtmlHasNoindex(pageUrl) {
+  const pathname = new URL(pageUrl).pathname.replace(/^\//, '');
+  const candidates = pathname.endsWith('.html')
+    ? [join(process.cwd(), 'dist', pathname)]
+    : [
+        join(process.cwd(), 'dist', pathname, 'index.html'),
+        join(process.cwd(), 'dist', `${pathname.replace(/\/$/, '')}.html`),
+      ];
+  for (const file of candidates) {
+    if (!existsSync(file)) continue;
+    return ROBOTS_NOINDEX_RE.test(readFileSync(file, 'utf8'));
+  }
+  return false;
+}
+
 // https://astro.build/config
 export default defineConfig({
   site: SITE,
@@ -86,7 +104,12 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
-      filter: (page) => !page.includes('/embed/') && !page.endsWith('/404/') && !page.endsWith('/404.html'),
+      // Keep noindex quality gates (thin-shell TSX hubs, /embed/, /404/) out of the XML sitemap.
+      filter: (page) =>
+        !page.includes('/embed/') &&
+        !page.endsWith('/404/') &&
+        !page.endsWith('/404.html') &&
+        !builtHtmlHasNoindex(page),
       serialize(item) {
         const lm = lastmod.get(item.url);
         if (lm) item.lastmod = lm;
