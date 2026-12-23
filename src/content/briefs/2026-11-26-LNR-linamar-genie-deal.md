@@ -28,7 +28,7 @@ Quick version: [60-second Short](https://youtube.com/shorts/_ek_KK2Zw_E)
 
 Linamar Corporation (TSX: LNR), the Guelph, Ontario manufacturer best known for auto parts, closed at **CA$90.83** on Wednesday, November 25, 2026. That is up **about 8% in two sessions**, from C$83.84 on November 23. The trigger: that Monday evening, Linamar agreed to buy **Genie**, the boom lift, scissor lift and telehandler business of Terex, for **US$1.4 billion in cash**, roughly C$2.0 billion.
 
-This is a large deal for Linamar. It is worth about 40% of the company's market value before the announcement, and it brings in a business with about US$2.3 billion of yearly sales. Yet before the jump the stock traded at only about **7.3x trailing earnings**, the second-lowest P/E in our peer group. Below we go through the deal, the third quarter behind it, and how Linamar compares with five other TSX manufacturers — Magna, BRP, Martinrea, ATS Corporation and NFI Group — on size, returns, valuation, dividends and analyst targets.
+This is a large deal for Linamar. It is worth about 40% of the company's market value before the announcement, and it brings in a business with about US$2.3 billion of yearly sales. Yet before the jump the stock traded at only about **7.3x trailing earnings**, the second-lowest P/E in our peer group. Below we go through the deal, the third quarter behind it, and how [Linamar](/stocks/tsx/lnr/) compares with five other TSX manufacturers — Magna, BRP, Martinrea, ATS Corporation and NFI Group — on size, returns, valuation, dividends and analyst targets.
 
 ## What happened: Linamar buys Genie from Terex (November 23)
 

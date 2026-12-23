@@ -344,7 +344,23 @@ const snapshotItems = [
               {stock.ticker} vs. {stock.sectorName} TSX Peers
             </h2>
             <p class="mt-1 text-sm text-ink-muted">
-              Side-by-side valuation, dividend yield, and 1-year returns across liquid Canadian {stock.sectorName.toLowerCase()} peers (as of {asOfLabel}).
+              {stock.ticker === 'ENB' && stock.sectorSlug === 'midstream-pipelines' ? (
+                <>
+                  Side-by-side valuation, dividend yield, and 1-year returns across liquid{' '}
+                  <a href="/sectors/midstream-pipelines/" class="font-semibold text-accent-dark no-underline hover:underline">Canadian midstream &amp; pipelines</a>
+                  {' '}peers (as of {asOfLabel}).
+                </>
+              ) : stock.ticker === 'CCA' && stock.sectorSlug === 'telecom' ? (
+                <>
+                  Side-by-side valuation, dividend yield, and 1-year returns across liquid{' '}
+                  <a href="/sectors/telecom/" class="font-semibold text-accent-dark no-underline hover:underline">Canadian telecom</a>
+                  {' '}peers (as of {asOfLabel}).
+                </>
+              ) : (
+                <>
+                  Side-by-side valuation, dividend yield, and 1-year returns across liquid Canadian {stock.sectorName.toLowerCase()} peers (as of {asOfLabel}).
+                </>
+              )}
             </p>
           </div>
           {stock.sectorSlug && (

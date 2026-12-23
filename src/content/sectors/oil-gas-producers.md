@@ -16,7 +16,7 @@ draft: false
 author: "Andrew"
 ---
 
-Ten liquid Canadian producers — Canadian Natural, Suncor, Imperial Oil, Cenovus, Tourmaline, Whitecap, Strathcona, Tamarack Valley, Athabasca Oil and Peyto — add up to about **CA$542.1 billion** of market value on the October 25, 2026 screener. Over the past year the peer median is up about **77%**, far ahead of the S&P/TSX Composite’s approximate **+18%**. The last month kept going: the peer median is up about **10.9%**, against a Composite that was roughly up about **1%**. Setup for this living note: a commodity tape that has already been paid for in the large oil-sands stocks, a gas producer that did not get the same ride, and reporting dates that start at the end of this week.
+Ten liquid Canadian producers — Canadian Natural, Suncor, Imperial Oil, Cenovus, Tourmaline, Whitecap, Strathcona, [Tamarack Valley](/stocks/tsx/tve/), Athabasca Oil and Peyto — add up to about **CA$542.1 billion** of market value on the October 25, 2026 screener. Over the past year the peer median is up about **77%**, far ahead of the S&P/TSX Composite’s approximate **+18%**. The last month kept going: the peer median is up about **10.9%**, against a Composite that was roughly up about **1%**. Setup for this living note: a commodity tape that has already been paid for in the large oil-sands stocks, a gas producer that did not get the same ride, and reporting dates that start at the end of this week.
 
 ## Canadian oil and gas snapshot: market cap, P/E, yield and returns vs the TSX
 

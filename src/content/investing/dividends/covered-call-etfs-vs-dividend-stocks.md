@@ -88,7 +88,7 @@ Some investors split it: a core of dividend stocks they research themselves and 
 
 ## Common mistakes
 
-- Comparing a covered call ETF's distribution yield with a stock's dividend yield as if they're the same thing.
+- Comparing a covered [call ETF's distribution yield](/investing/dividends/etf-distribution-yield-vs-stock-dividend-yield/) with a stock's dividend yield as if they're the same thing.
 - Ignoring NAV erosion behind a steady distribution.
 - Expecting covered calls to protect against big declines.
 - Overlooking that higher payouts in a taxable account may come with a different tax mix.
