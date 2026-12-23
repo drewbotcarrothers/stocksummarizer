@@ -1,5 +1,6 @@
 ---
 title: "Common Dividend Mistakes When Buying Canadian Consumer Staples"
+seoTitle: "Canadian Consumer Staples Dividend Mistakes"
 description: "Ten common dividend mistakes with Canadian staples stocks: thin margins, payout before rent, dismissing low yields, processors and fuel retailers, pharmacy risk and streaks. Educational."
 category: "dividends"
 role: "Spoke"

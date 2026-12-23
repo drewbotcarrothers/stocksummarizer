@@ -18,7 +18,7 @@ Educational only — not financial advice. Example numbers are **hypothetical**.
 
 ## Direct answer
 
-Start with the MD&A for context, then read the **auditor's report** (any qualification or going-concern language?), the **balance sheet** (debt and liquidity), the **income statement** (revenue and margin trend), the **cash flow statement** (does profit turn into cash?), and finally the **notes** that explain segments, debt maturities and accounting choices. Compare two years side by side — every statement shows the prior year for exactly that reason.
+Start with the MD&A for context, then read the **auditor's report** (any qualification or [going-concern language](/investing/analyze/read-auditor-opinions-going-concern-language/)?), the **balance sheet** (debt and liquidity), the **income statement** (revenue and margin trend), the **cash flow statement** (does profit turn into cash?), and finally the **notes** that explain segments, debt maturities and accounting choices. Compare two years side by side — every statement shows the prior year for exactly that reason.
 
 ## What's in a Canadian annual report
 

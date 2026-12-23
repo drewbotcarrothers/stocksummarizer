@@ -28,7 +28,7 @@ Quick version: [60-second Short](https://youtube.com/shorts/j6HjDODehOk)
 
 Enbridge (TSX: ENB), North America's largest pipeline company, closed at **CA$66.99** on September 24, 2026, after a slide of about **16%** over three months that leaves the stock roughly flat (**−2.7%**) over twelve months. In one September week, Enbridge announced a **US$2.55B** Tallgrass crude deal, a **US$600M** Permian tuck-in, a **C$3B** equity raise and a CEO succession. The new story is **a larger North American crude franchise**, funded partly with fresh shares.
 
-After the drawdown, the indicated yield prints near **5.8%**, the second-highest in its peer group. The question for a new buyer is whether that yield is fair pay for dilution and leverage. Below we go through the deals, the equity raise, and how Enbridge compares with TC Energy, Pembina, Keyera and South Bow on size, returns, valuation, dividends and analyst targets.
+After the drawdown, the indicated yield prints near **5.8%**, the second-highest in its peer group. The question for a new buyer is whether that yield is fair pay for dilution and leverage. Below we go through the deals, the equity raise, and how [Enbridge](/stocks/tsx/enb/) compares with TC Energy, Pembina, Keyera and South Bow on size, returns, valuation, dividends and analyst targets.
 
 ## What happened: Tallgrass, Salt Creek and a C$3B raise
 
