@@ -1,5 +1,6 @@
 ---
 title: "Common Dividend Mistakes When Buying Canadian Consumer Discretionary"
+seoTitle: "Canadian Consumer Discretionary Dividend Mistakes"
 description: "Ten common dividend mistakes with Canadian consumer discretionary stocks: trusting moderate payouts, boom-year baselines, operating leverage, rent, credit losses and deal risk. Educational."
 category: "dividends"
 role: "Spoke"

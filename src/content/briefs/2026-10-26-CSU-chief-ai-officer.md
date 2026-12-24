@@ -26,7 +26,7 @@ Quick version: [60-second Short](https://youtube.com/shorts/c6VFaRSPOBs)
 
 ## The short version: from AI loser to AI buyer?
 
-Constellation Software (TSX: CSU), the Toronto company that buys and runs hundreds of small vertical-market software businesses, closed at **CA$3,395.00** on Friday, October 23. On **October 21, 2026**, it named its **first Chief AI Officer**, and the stock rose about **5%** the next day. The shares are up about **22% over the last month**, but still down about **9% over the last year**, after fears that AI could replace older software hit the whole sector.
+[Constellation Software](/stocks/tsx/csu/) (TSX: CSU), the Toronto company that buys and runs hundreds of small vertical-market software businesses, closed at **CA$3,395.00** on Friday, October 23. On **October 21, 2026**, it named its **first Chief AI Officer**, and the stock rose about **5%** the next day. The shares are up about **22% over the last month**, but still down about **9% over the last year**, after fears that AI could replace older software hit the whole sector.
 
 The appointment is a signal more than an earnings event: Constellation wants to buy and build AI, not only defend against it. On trailing earnings the stock looks expensive at about **54x**, but that number is bent by acquisition amortization; on expected earnings for the next year it is closer to **19x**. The question for a new buyer is whether the AI story can lift Constellation's thin organic growth. Below we go through the new role, the quarter behind it, and how Constellation compares with Topicus, Thomson Reuters, CGI, Descartes and OpenText on size, returns, valuation, dividends and analyst targets.
 

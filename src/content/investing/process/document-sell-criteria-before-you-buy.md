@@ -105,7 +105,7 @@ In a taxable account, also note the tax side before selling — capital gains, [
 
 ## Go deeper
 
-A one-page "Thesis → Catalyst → Kill Criteria" card is planned for the **DIY Process** ebook. You can build your own today with the free [bull / bear / watch brief template](/investing/analyze/stock-brief-template-bull-bear-watch/).
+A one-page "[Thesis → Catalyst → Kill Criteria](/investing/frameworks/thesis-catalyst-kill-criteria-card/)" card is planned for the **DIY Process** ebook. You can build your own today with the free [bull / bear / watch brief template](/investing/analyze/stock-brief-template-bull-bear-watch/).
 
 ## Related reading
 

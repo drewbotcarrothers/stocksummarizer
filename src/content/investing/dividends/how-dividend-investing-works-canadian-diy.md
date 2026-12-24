@@ -18,7 +18,7 @@ For Canadians, the story is not just yield: **eligible dividend** tax treatment,
 
 ## Direct answer
 
-Treat dividend investing as **capital allocation literacy**: start with free-cash-flow coverage and payout sustainability, then compare after-tax outcomes by account type, and only then look at yield. Yield alone is a terrible screen.
+Treat dividend investing as **capital allocation literacy**: start with free-cash-flow coverage and payout sustainability, then compare after-tax outcomes by account type, and only then look at yield. Yield alone is a [terrible screen](/investing/dividends/why-yield-alone-is-a-terrible-screen/).
 
 ## The cash-flow chain
 

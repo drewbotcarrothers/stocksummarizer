@@ -12,7 +12,7 @@ author: "Andrew"
 monetization: "ebook"
 ---
 
-Researching a TSX stock from scratch means building a **repeatable folder of evidence**, not collecting hot takes. This framework is for Canadian DIY investors who will use SEDAR+, issuer IR, and a simple peer table before they size a position.
+Researching a [TSX stock](/stocks/tsx/) from scratch means building a **repeatable folder of evidence**, not collecting hot takes. This framework is for Canadian DIY investors who will use SEDAR+, issuer IR, and a simple peer table before they size a position.
 
 Educational only — not financial advice. Numbers and filings change; always verify on the issuer’s latest documents.
 
