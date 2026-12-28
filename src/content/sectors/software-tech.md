@@ -1,14 +1,14 @@
 ---
 title: "Canadian software and tech stocks: the one-month rebound, Celestica’s quarter, valuation and targets"
-description: "Shopify, Thomson Reuters, Constellation, Celestica, CGI, Descartes, OpenText, Topicus and Kinaxis on the December 11, 2026 close: returns, multiples and which targets are CAD."
+description: "Shopify, Thomson Reuters, Constellation, Celestica, CGI, Descartes, OpenText, Topicus and Kinaxis on the December 24, 2026 close: returns, multiples and which targets are CAD."
 sector: "Software & tech"
-thesis: "Canadian software and tech stocks whipsawed on AI news — the median of eight names in both screener files fell about 2.1% between the December 4 and December 11 closes against about −2.1% for the Composite, as an AI data-centre funding scare hit on December 10 and a chip rebound lifted Shopify 9.7% on December 11; Constellation (−5.8%) and OpenText (−5.7%) were weakest, the one-month median is near −7.6% and the one-year median near −10% versus about +10% for the index."
+thesis: "Canadian software and tech stocks were split by AI headlines — the median of eight names in both screener files rose about 0.8% between the December 11 and December 24 closes against about +2.2% for the Composite, as Celestica (+13.0%) jumped 13.4% on December 16 and then fell 7.2% on December 22 after Congress passed an AI chip export bill, while Topicus (−4.7%), Constellation (−4.4%) and Thomson Reuters (−3.2%) slid; the one-month median is near −1% and the one-year median near −15% versus about +11% for the index."
 pubDate: 2026-10-27
-updatedDate: 2026-12-14
-screenerDate: 2026-12-14
-screenerCloseDate: 2026-12-11
-screenerFile: "tsx-2026-12-14.csv"
-screenerRows: 2563
+updatedDate: 2026-12-28
+screenerDate: 2026-12-28
+screenerCloseDate: 2026-12-24
+screenerFile: "tsx-2026-12-28.csv"
+screenerRows: 2564
 image: "/images/sectors/software-tech.jpg"
 imageAlt: "The former Southam Press Building on Duncan Street in Toronto, a historic brick block beside the glass Thomson Reuters tower"
 imageCredit: "Former Southam Press Building, now part of the Thomson Reuters complex at 19 Duncan Street, Toronto. Photo by Can Pac Swire, Toronto, CC BY-SA 2.0, via Wikimedia Commons. Cropped and resized."
@@ -22,20 +22,22 @@ Nine liquid names — Shopify, Thomson Reuters, Constellation Software, Celestic
 
 | Metric | Peer set (9) | vs TSX (approx.) |
 |:--|--:|--:|
-| Combined market cap | ~CA$527.2B | — |
-| Median trailing P/E | 40.7x | — |
-| Median forward P/E | 18.7x | — |
-| Median indicated yield | 1.14% | — |
-| Median 1M price return | −7.6% | TSX −4.7% |
-| Median 1Y price return | −9.6% | TSX +9.6% |
+| Combined market cap | ~CA$526.0B | — |
+| Median trailing P/E | 40.9x | — |
+| Median forward P/E | 17.8x | — |
+| Median indicated yield | 1.28% | — |
+| Median 1M price return | −0.6% | TSX +4.4% |
+| Median 1Y price return | −14.6% | TSX +10.8% |
 
-*Screener as of the December 11, 2026 close (CAD; merge `tsx-2026-12-14.csv`, 2,563 rows, exported December 14, 2026). Peer set: SHOP, TRI, CSU, CLS, GIB.A, DSG, OTEX, TOI, KXS. Medians skip blank cells; P/E medians skip non-positive multiples. Not in the December 14 export, so their rows still carry the last screener values the page had for them: SHOP. The TSX column is the S&P/TSX Composite price return to the December 11 close (one month from November 11, 2026; one year from December 11, 2025), from daily index closes.*
+*Screener as of the December 24, 2026 close (CAD; merge `tsx-2026-12-28.csv`, 2,564 rows, exported December 28, 2026). Peer set: SHOP, TRI, CSU, CLS, GIB.A, DSG, OTEX, TOI, KXS. Medians skip blank cells; P/E medians skip non-positive multiples. Not in the December 28 export, so their rows still carry the last screener values the page had for them: SHOP. The TSX column is the S&P/TSX Composite price return to the December 24 close (one month from November 24, 2026; one year from December 24, 2025), from daily index closes.*
 
-**December 14, 2026 refresh.** Between the December 7 and December 14 screener files (December 4 and December 11 closes) the median peer price moved **−2.1%**, against **−2.1%** for the S&P/TSX Composite. Best: Descartes (+0.5%) and CGI (−0.2%). Weakest: Constellation (−5.8%) and OpenText (−5.7%). The snapshot and every peer table below are on the December 14 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
+**December 28, 2026 refresh.** Between the December 14 and December 28 screener files (December 11 and December 24 closes) the median peer price moved **+0.8%**, against **+2.2%** for the S&P/TSX Composite. Best: Celestica (+13.0%) and Kinaxis (+5.4%). Weakest: Topicus (−4.7%) and Constellation (−4.4%). The snapshot and every peer table below are on the December 28 file. Commentary paragraphs between the tables were written on the October 25 file and quote those figures unless they give a later date.
 
 This is not an income sector. Constellation yields **0.17%**. OpenText at **3.46%** is the income name, and it is also the worst one-year software stock in the set after Topicus. Trailing P/E runs from OpenText at **11.0x** to Shopify at **114.6x**. The median of **38.8x** is a growth multiple, not a bank multiple.
 
 ## What is driving Canadian software and tech stocks: AI headlines, a hardware print and a November stack
+
+**December 28, 2026 update.** Tech swung with AI sentiment. Thomson Reuters was down about 4% by midday on December 15, bringing its five-session losses to 9.2%. On December 16 Celestica rose 13.4% to $332.94; Kalkine tied the gain to rival Jabil raising its AI-related outlook. Tecsys agreed on December 15 to be bought by Haveli Investments for C$60.00 a share in cash. BlackBerry rose 8.68% to $18.40 on December 18 after fiscal third-quarter results and its third straight guidance raise. Information technology was the weakest major sector on December 22, down 1.7%, and Celestica had the steepest drop on the Composite, falling 7.2% to $324.94, after the U.S. House passed the Export Controls Modernization Act on December 21, a bill that would tighten restrictions on exports of advanced AI chips. Shopify bucked that decline with a 1.2% gain. Between the December 11 and December 24 closes the median of the eight names in both files moved **+0.8%**, against **+2.2%** for the Composite: Celestica (+13.0%) and Kinaxis (+5.4%) led; Topicus (−4.7%), Constellation (−4.4%) and Thomson Reuters (−3.2%) lagged. Shopify is still missing from the export; MarketBeat priced it at C$257.88 on December 24, about 20% above its C$206.00 consensus from three analysts. On the December 28 re-pull the tech consensus targets were unchanged.
 
 **December 14, 2026 update.** AI headlines set the tone. The Nasdaq fell 1.58% on December 7 and Celestica dropped steeply, then tech bounced on December 8 (Shopify +2.60% to $215.07, Descartes +2.51% to $130.92, OpenText +1.82% to $32.41, Celestica +1.30% to $272.73) and again on December 9, when technology rose 1.56% with US chipmakers and Celestica jumped 6.16% to $289.53 and Shopify 2.35% to $220.12. On December 10 Nscale, an Nvidia-backed data-centre company, said it had halted construction of a planned US$45-billion project in West Virginia while it works to secure funding, and tech fell 2.59%: Shopify −4.18% to $210.91, Constellation Software −2.86% to $2,982.16, and Celestica, up as high as $313.85 early, closed down 1.23% at $285.98. On December 11 tech led the TSX at +2.43% as US chip stocks rebounded, with Shopify up 9.74% to $231.45 and Celestica up 1.76% to $291.00, while Constellation fell another 1.17%. Between the December 4 and December 11 closes the median of the eight names in both files moved **−2.1%** (Descartes +0.5%, CGI −0.2% and Celestica −0.3% held up best; Constellation −5.8% and OpenText −5.7% were weakest). Shopify is still missing from the export; MarketBeat’s December 11 close of C$231.45 is above its three-analyst C$206.00 average (about −11% implied upside). On the December 14 re-pull Constellation’s consensus held at C$4,012.00 from 11 analysts.
 
@@ -71,6 +73,8 @@ This is not an income sector. Constellation yields **0.17%**. OpenText at **3.46
 
 ## Which Canadian software and tech stocks are leading and lagging
 
+**On the December 28 file (December 24 close):** over one month the leaders are **Celestica (+10.9%)** and **Kinaxis (+10.1%)** and the laggards are **Constellation (−9.9%)** and **Topicus (−7.9%)**; over one year the leaders are **Kinaxis (+42.1%)** and **Descartes (+3.7%)** and the laggards are **OpenText (−32.4%)** and **Topicus (−30.6%)**. The S&P/TSX Composite was about +4.4% over the month and +10.8% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. SHOP is left out of this line because it is not in the December 28 export.
+
 **On the December 14 file (December 11 close):** over one month the leaders are **CGI (+3.9%)** and **Kinaxis (+3.2%)** and the laggards are **Celestica (−21.1%)** and **Constellation (−15.7%)**; over one year the leaders are **Kinaxis (+36.1%)** and **Descartes (−0.8%)** and the laggards are **Celestica (−38.0%)** and **OpenText (−34.4%)**. The S&P/TSX Composite was about −4.7% over the month and +9.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. SHOP is left out of this line because it is not in the December 14 export.
 
 **On the December 7 file (December 4 close):** over one month the leaders are **Kinaxis (+25.8%)** and **CGI (+6.6%)** and the laggards are **Celestica (−16.6%)** and **OpenText (−13.0%)**; over one year the leaders are **Kinaxis (+39.4%)** and **Descartes (+0.9%)** and the laggards are **Celestica (−31.8%)** and **OpenText (−31.7%)**. The S&P/TSX Composite was about −2.4% over the month and +12.6% over the year to the same close. The paragraphs below were written on the October 25 file and keep those figures. SHOP is left out of this line because it is not in the December 7 export.
@@ -92,17 +96,17 @@ Peer set: **Shopify (SHOP), Thomson Reuters (TRI), Constellation Software (CSU),
 | Company (Ticker) | Price | Market cap | Revenue (LTM) | Net income (LTM) |
 |:--|--:|--:|--:|--:|
 | Shopify (SHOP) | $236.24 | $303.9B | $18.3B | $2.7B |
-| Thomson Reuters (TRI) | $151.19 | $66.5B | $10.9B | $2.2B |
-| Constellation (CSU) | $2,947.30 | $63.2B | $18.3B | $1.3B |
-| Celestica (CLS) | $291.00 | $36.1B | $25.3B | $1.7B |
-| CGI (GIB.A) | $121.57 | $25.2B | $16.6B | $1.8B |
-| Descartes (DSG) | $125.77 | $10.9B | $1.1B | $270M |
-| OpenText (OTEX) | $30.19 | $7.3B | $7.2B | $904M |
-| Topicus (TOI) | $91.99 | $7.6B | $2.8B | $230M |
-| Kinaxis (KXS) | $235.00 | $6.5B | $872M | $125M |
-| *Average* | — | $58.6B | $11.3B | $1.3B |
+| Thomson Reuters (TRI) | $146.40 | $63.5B | $10.9B | $2.2B |
+| Constellation (CSU) | $2,818.18 | $59.7B | $18.3B | $1.3B |
+| Celestica (CLS) | $328.88 | $41.5B | $25.3B | $1.7B |
+| CGI (GIB.A) | $122.90 | $25.1B | $16.6B | $1.8B |
+| Descartes (DSG) | $126.33 | $10.8B | $1.1B | $270M |
+| OpenText (OTEX) | $30.81 | $7.4B | $7.2B | $904M |
+| Topicus (TOI) | $87.70 | $7.4B | $2.8B | $230M |
+| Kinaxis (KXS) | $247.61 | $6.7B | $872M | $125M |
+| *Average* | — | $58.4B | $11.3B | $1.3B |
 
-*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 14 export, so their rows still carry the last screener values the page had for them: SHOP.*
+*Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · LTM = last 12 months. Average includes every row. Not in the December 28 export, so their rows still carry the last screener values the page had for them: SHOP.*
 
 Shopify is the index. Thomson Reuters and Constellation are the next tier, near **CA$72–75 billion**, with very different earnings: Thomson Reuters earned about **CA$2.3 billion** on **CA$10.8 billion** of revenue, Constellation about **CA$1.3 billion** on **CA$17.5 billion**. Celestica’s **CA$21.6 billion** of trailing revenue is the hardware scale, larger than Shopify’s revenue and a fraction of Shopify’s market cap. CGI is the Canadian-dollar IT-services name, **CA$23.5 billion**, with more trailing profit than Constellation (**CA$1.7 billion** versus **CA$1.3 billion**) at a third of the market cap. Topicus at **CA$58 million** of trailing profit is a spin-off, not a second Constellation.
 
@@ -111,15 +115,15 @@ Shopify is the index. Thomson Reuters and Constellation are the next tier, near 
 | Company (Ticker) | 1M | 3M | 6M | YTD | 1Y | 5Y | 10Y |
 |:--|--:|--:|--:|--:|--:|--:|--:|
 | **Shopify (SHOP)** | **+17.8%** | +49.7% | +38.7% | +5.4% | +1.2% | +34% | +3976% |
-| Thomson Reuters (TRI) | −3.1% | +8.8% | +34.0% | −16.8% | −16.8% | −5% | +125% |
-| Constellation (CSU) | −15.7% | +3.4% | +1.6% | −11.1% | −9.6% | +34% | +388% |
-| Celestica (CLS) | −21.1% | −35.5% | −47.9% | −29.1% | −38.0% | +2044% | +1719% |
-| CGI (GIB.A) | +3.9% | +23.4% | +32.5% | −4.1% | −2.1% | +11% | +91% |
-| Descartes (DSG) | −7.6% | +18.7% | +24.2% | +3.9% | −0.8% | +27% | +348% |
-| OpenText (OTEX) | −15.1% | −7.4% | −2.0% | −32.7% | −34.4% | −50% | −25% |
-| Topicus (TOI) | −8.0% | −3.1% | −10.4% | −28.1% | −23.4% | −13% | +39% |
-| **Kinaxis (KXS)** | +3.2% | +36.9% | +51.0% | +34.6% | **+36.1%** | +28% | +289% |
-| *Average* | −5.1% | +10.5% | +13.5% | −8.7% | −9.8% | +235% | +772% |
+| Thomson Reuters (TRI) | −0.6% | +3.2% | +26.1% | −19.4% | −19.4% | −6% | +115% |
+| Constellation (CSU) | −9.9% | −1.0% | +1.7% | −15.0% | −14.6% | +20% | +358% |
+| Celestica (CLS) | +10.9% | −38.8% | −34.2% | −19.9% | −20.9% | +2259% | +1950% |
+| CGI (GIB.A) | +5.8% | +27.7% | +39.6% | −3.1% | −3.8% | +10% | +94% |
+| Descartes (DSG) | −2.7% | +11.7% | +33.6% | +4.4% | +3.7% | +22% | +351% |
+| OpenText (OTEX) | −6.8% | −3.7% | +1.8% | −31.3% | −32.4% | −49% | −26% |
+| Topicus (TOI) | −7.9% | −0.1% | −4.5% | −31.5% | −30.6% | −24% | +33% |
+| **Kinaxis (KXS)** | +10.1% | +38.6% | +66.4% | +41.9% | **+42.1%** | +40% | +304% |
+| *Average* | +1.8% | +9.7% | +18.8% | −7.6% | −8.3% | +256% | +795% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD · price returns. Bold = leader on 1M and on 1Y. Average skips blanks.*
 
@@ -130,15 +134,15 @@ Year-to-date is the sober column. Kinaxis **+14.7%** and Descartes **+9.1%** lea
 | Company (Ticker) | P/E | Fwd P/E | PEG | P/S | P/B | P/FCF |
 |:--|--:|--:|--:|--:|--:|--:|
 | Shopify (SHOP) | 114.6 | 87.7 | — | 16.71 | 16.92 | 94.2 |
-| Thomson Reuters (TRI) | 30.5 | 23.9 | — | 6.09 | 4.11 | 22.4 |
-| Constellation (CSU) | 46.9 | 16.0 | 1.10 | 3.45 | 10.21 | 16.6 |
-| Celestica (CLS) | 19.8 | 11.4 | 0.27 | 1.38 | 4.16 | 46.8 |
-| CGI (GIB.A) | 14.2 | 12.4 | 0.85 | 1.53 | 2.38 | 10.6 |
-| Descartes (DSG) | 40.7 | 35.8 | 1.69 | 9.91 | 4.53 | 25.7 |
-| OpenText (OTEX) | 8.2 | 5.5 | 0.22 | 1.02 | 1.25 | 6.2 |
-| Topicus (TOI) | 52.0 | 18.7 | — | 4.16 | 8.32 | 16.7 |
-| Kinaxis (KXS) | 52.9 | 33.4 | 0.32 | 7.62 | 11.08 | 30.8 |
-| *Average* | 42.2 | 27.2 | 0.74 | 5.76 | 6.99 | 30.0 |
+| Thomson Reuters (TRI) | 29.5 | 23.1 | — | 5.75 | 3.98 | 21.7 |
+| Constellation (CSU) | 44.8 | 15.3 | 1.03 | 3.22 | 9.76 | 15.9 |
+| Celestica (CLS) | 22.4 | 12.8 | 0.31 | 1.57 | 4.70 | 52.9 |
+| CGI (GIB.A) | 14.3 | 12.5 | 0.84 | 1.50 | 2.40 | 10.7 |
+| Descartes (DSG) | 40.9 | 35.9 | 1.66 | 9.75 | 4.55 | 25.8 |
+| OpenText (OTEX) | 8.4 | 5.6 | 0.22 | 1.03 | 1.28 | 6.4 |
+| Topicus (TOI) | 49.6 | 17.8 | — | 4.02 | 7.93 | 16.0 |
+| Kinaxis (KXS) | 55.8 | 35.3 | 0.33 | 7.73 | 11.67 | 32.5 |
+| *Average* | 42.2 | 27.3 | 0.73 | 5.70 | 7.02 | 30.7 |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. Average skips blanks; one large multiple can dominate a column average, so read the medians in the snapshot.*
 
@@ -149,15 +153,15 @@ Year-to-date is the sober column. Kinaxis **+14.7%** and Descartes **+9.1%** lea
 | Company (Ticker) | Dividend / share | Yield (ind.) | Payout ratio |
 |:--|--:|--:|--:|
 | Shopify (SHOP) | — | — | — |
-| Thomson Reuters (TRI) | $3.34 | 1.71% | 71.3% |
-| Constellation (CSU) | $5.56 | 0.13% | 8.9% |
+| Thomson Reuters (TRI) | $3.34 | 2.00% | 71.3% |
+| Constellation (CSU) | $5.56 | 0.20% | 8.9% |
 | Celestica (CLS) | $0.00 | — | 0.0% |
-| CGI (GIB.A) | $0.69 | 0.56% | 8.0% |
+| CGI (GIB.A) | $0.69 | 0.57% | 8.0% |
 | Descartes (DSG) | $0.00 | — | 0.0% |
-| OpenText (OTEX) | $1.52 | 3.69% | 41.6% |
+| OpenText (OTEX) | $1.52 | 4.39% | 41.6% |
 | Topicus (TOI) | $0.00 | — | 0.0% |
 | Kinaxis (KXS) | $0.00 | — | 0.0% |
-| *Average* | $1.39 | 1.52% | 16.2% |
+| *Average* | $1.39 | 1.79% | 16.2% |
 
 *Source: TSX screener merge `tsx-2026-12-01.csv` (2,605 rows, December 1, 2026 file; November 30 close) · CAD. DPS is annual; yield is indicated. Payout is trailing; negative payouts show as — and are left out of the average.*
 
@@ -167,18 +171,20 @@ OpenText’s **3.46%** is the only yield an income investor would notice, with a
 
 | Company (Ticker) | Rating | Price | Target 1Y | Upside | Analysts |
 |:--|:--|--:|--:|--:|--:|
-| Shopify (SHOP) | Buy | $231.45 | CA$206.00 | −11.0% | 3 |
-| Thomson Reuters (TRI) | Buy | $151.19 | CA$168.00 | +11.1% | 9 |
-| Constellation (CSU) | Strong buy | $2,947.30 | CA$4,012.00 | +36.1% | 11 |
-| Celestica (CLS) | Strong buy | $291.00 | CA$430.00 | +47.8% | 8 |
-| CGI (GIB.A) | Buy | $121.57 | CA$128.85 | +6.0% | 12 |
-| Descartes (DSG) | Strong buy | $125.77 | — | — | — |
-| OpenText (OTEX) | Neutral | $30.19 | CA$27.50 | −8.9% | 2 |
-| Topicus (TOI) | Strong buy | $91.99 | CA$143.75 | +56.3% | 3 |
-| Kinaxis (KXS) | Strong buy | $235.00 | CA$210.56 | −10.4% | 8 |
-| *Average* | — | — | CA$665.83 | +15.9% | — |
+| Shopify (SHOP) | Buy | $257.88 | CA$206.00 | −20.1% | 3 |
+| Thomson Reuters (TRI) | Buy | $146.40 | CA$168.00 | +14.8% | 9 |
+| Constellation (CSU) | Strong buy | $2,818.18 | CA$4,012.00 | +42.4% | 11 |
+| Celestica (CLS) | Strong buy | $328.88 | CA$430.00 | +30.7% | 8 |
+| CGI (GIB.A) | Buy | $122.90 | CA$128.85 | +4.8% | 11 |
+| Descartes (DSG) | Buy | $126.33 | — | — | — |
+| OpenText (OTEX) | Neutral | $30.81 | CA$27.50 | −10.7% | 2 |
+| Topicus (TOI) | Strong buy | $87.70 | CA$143.75 | +63.9% | 3 |
+| Kinaxis (KXS) | Strong buy | $247.61 | CA$210.56 | −15.0% | 7 |
+| *Average* | — | — | CA$665.83 | +13.9% | — |
 
-*Rating = screener analyst rating on the December 14, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 14, 2026; MarketBeat priced those pages at the December 11, 2026 close. Upside is that target versus the December 11 screener price. SHOP is not in the December 14 export, so Price and Upside on that row use MarketBeat’s December 11 close and the Rating is from the last file that carried it. The dollar average mixes very different share prices; read the upside column.*
+*Rating = screener analyst rating on the December 28, 2026 file. Target 1Y and analyst counts are the MarketBeat TSE consensus figures (CAD) re-pulled December 28, 2026; MarketBeat priced those pages at the December 24, 2026 close. Upside is that target versus the December 24 screener price. SHOP is not in the December 28 export, so Price and Upside on that row use MarketBeat’s December 24 close and the Rating is from the last file that carried it. The dollar average mixes very different share prices; read the upside column.*
+
+**December 28 target read.** Against the December 24 close, the widest implied upside to the MarketBeat consensus is **Topicus (+63.9%)** and **Constellation (+42.4%)**; the narrowest is **Shopify (−20.1%)** and **Kinaxis (−15.0%)**. Shopify, Kinaxis and OpenText trade above their average targets. Descartes has no Canadian-dollar consensus in this table. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
 **December 14 target read.** Against the December 11 close, the widest implied upside to the MarketBeat consensus is **Topicus (+56.3%)** and **Celestica (+47.8%)**; the narrowest is **Shopify (−11.0%)** and **Kinaxis (−10.4%)**. Shopify, Kinaxis and OpenText trade above their average targets. Descartes has no Canadian-dollar consensus in this table. A falling price lifts upside mechanically, so read it next to the target count and the tape, not as a buy signal.
 
@@ -214,6 +220,8 @@ OpenText’s **3.46%** is the only yield an income investor would notice, with a
 
 ## Bull case for Canadian software and tech stocks
 
+**December 28 check.** Celestica gained 13.0% over the stretch even after its December 22 drop, Kinaxis rose 5.4%, and Constellation and Topicus still trade well below their December 28 consensus targets (about 42% and 64% implied upside).
+
 **December 14 check.** The December 11 rebound showed how fast AI-linked names recover when US chips bounce, and Topicus, Celestica and Constellation show 36% to 56% implied upside to their CAD consensus. Kinaxis and CGI are up over the month.
 
 **December 8 check.** Celestica still shows about 47% implied upside to its consensus and Topicus about 55%, the one-month median is near −2.9% against −2.4% for the TSX, and Kinaxis is up about 26% over the month. Descartes beat on adjusted EBITDA even as revenue came in slightly light.
@@ -230,6 +238,8 @@ OpenText’s **3.46%** is the only yield an income investor would notice, with a
 
 ## Bear case and risks for Canadian software and tech stocks
 
+**December 28 check.** The median rose only 0.8% against 2.2% for the TSX, the one-year median of −14.6% is far behind the index, and the AI chip export bill is a new risk for hardware names tied to AI spending.
+
 **December 14 check.** The Nscale halt fed worries that the AI data-centre build-out, which drives Celestica’s demand, is getting harder to finance; Celestica is about −21% over one month. Shopify, Kinaxis and OpenText already trade above their average targets.
 
 **December 8 check.** The group’s one-year median is about −4% while the TSX is up about 13%, Celestica is down about 32% over a year and was the TSX’s big decliner on December 4, and OpenText and Kinaxis trade above their average CAD targets. The AI-linked tape can reverse in a session.
@@ -245,6 +255,8 @@ OpenText’s **3.46%** is the only yield an income investor would notice, with a
 3. **US targets and thin CAD pages will mislead anyone who averages them.** Descartes has no TSE price target. Shopify’s four-analyst **CA$198** and OpenText’s two-analyst **CA$27.50** are not the 49-analyst and 13-analyst US pages. Celestica’s NYSE target is a different panel from the nine-analyst CAD target. Mix those and the upside is fiction.
 
 ## What to watch next for Canadian software and tech: November 3, then Constellation’s week
+
+**December 28 update to the watch list.** Whether President Trump signs the Export Controls Modernization Act. Celestica after its December swings. Shopify’s row once a screener export carries it again. The January 1 tariff deadline.
 
 **December 14 update to the watch list.** December 17: BlackBerry’s fiscal third-quarter results after the close. Further news on Nscale’s financing and other AI data-centre projects. Shopify’s row once a screener export carries it again.
 
@@ -275,12 +287,18 @@ CGI, Descartes, OpenText, Topicus and Kinaxis are not in the coverage log yet. T
 
 ## Data notes: screener date, peer set and where the targets come from
 
-**December 14, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-14.csv` (2,563 rows; exported December 14, 2026, December 11 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 14, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 11 price. Rows for tickers missing from the December 14 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 11, 2026 close. The December 14 update paragraph uses the StockSummarizer TSX Market Wraps for December 8–11 (the December 8 wrap also recaps the December 7 session) and the briefs and releases listed under Sources, checked December 14, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 11 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
+**December 28, 2026 refresh.** The snapshot strip and every peer table now come straight from merge `tsx-2026-12-28.csv` (2,564 rows; exported December 28, 2026, December 24 close): prices, market caps, LTM revenue and net income, returns, multiples, dividends and screener ratings. Average rows skip blanks. Analyst targets were re-pulled in bulk on December 28, 2026: Target 1Y and analyst counts are the MarketBeat TSE consensus figures from that day, and upside compares them with the December 24 price. Rows for tickers missing from the December 28 export keep the last screener values this page had for them and are named under the snapshot; in the analyst table those rows use MarketBeat’s December 24 close. The December 28 update paragraph uses the daily TSX close reports and market coverage for December 14–24 listed under Sources (no StockSummarizer Market Wrap was published after December 11) and the briefs and releases listed there, checked December 28, 2026. The TSX comparison column is the S&P/TSX Composite price return to the December 24 close from daily index closes. The method notes below describe the October 27 build and still apply to the commentary written on it.
 
 Prices for Constellation (**$3,395.00**), Thomson Reuters (**$172.41**), CGI (**$114.81**), Descartes (**$131.57**), OpenText (**$39.14**) and Topicus (**$96.48**) are the October 23, 2026 closes printed from merge `tsx-2026-10-25.csv` in the October 26 Constellation brief. Shopify, Celestica and Kinaxis prices are the same October 23 TSX close from the exchange history. The file itself is not in this checkout. Market cap, revenue, net income, trailing P/E, P/S, P/B, P/FCF, PEG, DPS, yield and payout are the TradingView Canada fields that reproduce that file on those published rows, with market cap scaled to the October 23 close. Rounding on this page is the sector-page convention (P/E to one decimal), so Constellation’s P/E reads 54.3 rather than the brief’s 54.29, and net income reads $1.3 billion rather than $1.33 billion. P/S can sit about 0.02 away (Constellation 4.12 here, 4.13 in the brief). Forward P/E is October 23 price ÷ TradingView’s next-fiscal-year EPS consensus, pulled October 27, 2026. It is **not** the file’s forward-P/E cell; the brief’s file figures are listed under the valuation table. Performance for the six brief names, other than year-to-date, is the screener field from that brief. Year-to-date for every name, and all windows for Shopify, Celestica and Kinaxis, are exchange-close price returns. Topicus’s ten-year cell is blank because it has not traded for ten years. Peer rule: liquid compounders and the data-centre hardware name — SHOP, TRI, CSU, CLS, GIB.A, DSG, OTEX, KXS, plus TOI on TSXV. Excluded: Bitfarms, Hut 8, Lumine, BlackBerry, Lightspeed, Ritchie Bros., MDA Space, Bombardier. Average rows include all nine names and skip blank cells. The five- and ten-year averages are dominated by Celestica and Shopify. Target 1Y is MarketBeat’s Canadian-listing consensus in **CAD**, pulled October 27, 2026. The average uses only targets with at least five analysts (CSU, TRI, CLS, GIB.A, KXS). Shopify (CA$198, 4 analysts), OpenText (CA$27.50, 2) and Topicus (CA$143.75, 3) are excluded from the average. Descartes has no TSE consensus price target. US-listing MarketBeat consensuses pulled the same day and **not** converted: Shopify US$177.28 (49 analysts, Nasdaq), OpenText US$30.95 (13, Nasdaq), Descartes US$100.33 (15, Nasdaq), Celestica US$448.30 (25, NYSE), Thomson Reuters US$127.42 (17, Nasdaq). Screener ratings are in the analyst table. Several companies report in US dollars or euros; revenue and earnings are the CAD field that matched the October 26 brief, not a further FX adjustment. Celestica’s October 26 results are after the October 23 close and are not in the price. TSX Composite 1M/1Y are approximate public index price returns near October 26, 2026.
 
 ## Sources for the AI headlines, Celestica’s quarter, targets and the screener
 
+- Daily TSX close reports and market coverage for December 14–24, 2026 (no StockSummarizer TSX Market Wrap was published after December 11): Investing.com close reports for December 14 (−0.92%), December 17 (+0.84%), December 18 (+0.72%), December 21 (+0.51%), December 22 (−0.01%) and December 23 (+0.92%); Canada News Media close reports for December 15 (34,220.90, −0.50%), December 21 (34,956.56), December 22 (34,952.24) and December 24 (35,460.25, +0.53%, early close); AD HOC NEWS for December 16 (34,241.10, +0.06%) and December 23 (35,274.84; Bank of Canada minutes and roughly a 70% January hold odds; crude −3.6% to US$81.29); The Motley Fool Canada TSX Today reports for December 14, 15, 16, 17, 18 and 23; Baystreet.ca, December 17, 2026
+- MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 28, 2026; MarketBeat priced the pages at the December 24, 2026 close, except South Bow’s page, dated December 27; tickers missing from the screener export use that MarketBeat close in the analyst table)
+- S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): December 24, 2026 close 35,460.25 against November 24, 2026 (33,962.30) and December 24, 2025 (31,999.80), for the snapshot’s TSX column; the move versus the December 11, 2026 close of 34,711.97 (+2.16%) is the comparison between screener files
+- TSX screener merge `tsx-2026-12-28.csv` (StockSummarizer data pipeline; TradingView screener export of December 28, 2026, carrying the December 24, 2026 close; 2,564 rows)
+- Kalkine, December 24, 2026 (Celestica −7.2% on December 22 after the U.S. House passed the Export Controls Modernization Act on December 21; Celestica rose after rival Jabil raised its AI-related outlook on December 16); Canada News Media, December 22, 2026 (information technology −1.7%; Celestica −7.2% to $324.94)
+- Tecsys news release, December 15, 2026 (acquisition by Haveli Investments for C$60.00 per share in cash); BlackBerry results release, December 17, 2026, and Investing.com, December 18, 2026 (BlackBerry +8.68% to $18.40)
 - StockSummarizer TSX Market Wraps for December 8–11, 2026 (/market-wrap/2026-12-08-tsx/ to /market-wrap/2026-12-11-tsx/; the December 8 wrap also recaps the December 7 session), compiled from Reuters, The Canadian Press, TMX Money, Stockhouse, Baystreet.ca, Investing.com, Yahoo Finance, the Bank of Canada and the Federal Reserve: index closes (35,298.12 on December 7, then 35,425.11, 35,679.24, 34,845.65 and 34,711.97), the December 9 Bank of Canada hike to 2.75% and Fed hike to 4%–4.25%, crude settles, the December 10 Nscale funding scare, the December 11 oil slide, sector index and named-stock moves, the loonie and bond yields
 - MarketBeat TSE forecast pages for every ticker in the analyst table (consensus targets and analyst counts re-pulled December 14, 2026; MarketBeat priced the pages at the December 11, 2026 close; tickers missing from the screener export use that MarketBeat close in the analyst table)
 - S&P/TSX Composite daily closes (^GSPTSE via Yahoo Finance chart history): December 11, 2026 close 34,711.97 against November 11, 2026 (36,411.70) and December 11, 2025 (31,660.70), for the snapshot’s TSX column; the move versus the December 4, 2026 close of 35,458.83 (−2.11%) is the comparison between screener files
