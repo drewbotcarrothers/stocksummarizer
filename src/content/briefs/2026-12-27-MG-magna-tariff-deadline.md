@@ -30,6 +30,14 @@ Magna International (TSX: MG), one of the world's largest auto-parts suppliers, 
 
 At about **8.7x forward earnings**, below the 9.5x average of its TSX producer-manufacturing peers, the question for a new buyer is whether that discount already pays for the deadline risk. Below we go through the tariff threat and its status, Magna's third-quarter results and buyback, and how Magna compares with Linamar, Martinrea, BRP and NFI Group on size, returns, valuation, dividends and analyst targets.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/mg-2026-12-27-hook-640.webp 640w, /images/summaries/mg-2026-12-27-hook.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/mg-2026-12-27-hook.jpg" srcset="/images/summaries/mg-2026-12-27-hook-640.jpg 640w, /images/summaries/mg-2026-12-27-hook.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="Robotic arms and automated equipment working above car bodies on an automotive assembly line" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>An automated car factory, from the opening clip of the Magna video. Photo: Engin Altundağ, <a href="https://www.pexels.com/license/">Pexels License</a>, via Pexels.</figcaption>
+</figure>
+
 ## What happened: the January 1 tariff deadline
 
 The threat dates to **August 24, 2026**, when US President Donald Trump posted that US tariffs on Canadian vehicles would rise to 50%, effective January 1, 2027. A social-media post is not a signed order, and no executive order had been issued as of early Saturday, December 26. What applies today:
@@ -39,6 +47,14 @@ The threat dates to **August 24, 2026**, when US President Donald Trump posted t
 - negotiations that were still going over the Christmas period, with Prime Minister Mark Carney saying he would not sign a bad deal to beat a deadline.
 
 Three outcomes are possible on January 1: the higher rate takes effect through an order, the date is pushed back, or an agreement changes the rates. For suppliers and workers, the nearer risk is that a doubled rate would make Canadian-built vehicles and parts costlier for US buyers. Magna supplies automakers in North America, Europe and China, so its exposure is real but uneven.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/mg-2026-12-27-ambassador-bridge-640.webp 640w, /images/summaries/mg-2026-12-27-ambassador-bridge.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/mg-2026-12-27-ambassador-bridge.jpg" srcset="/images/summaries/mg-2026-12-27-ambassador-bridge-640.jpg 640w, /images/summaries/mg-2026-12-27-ambassador-bridge.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="The Ambassador Bridge suspension span over the Detroit River, seen from the water near Windsor, Ontario" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>The Ambassador Bridge between Windsor and Detroit, seen from the Detroit River. This photo is also the background of the video thumbnail. Photo: Chris Woodrich, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ambassador_Bridge_from_the_Detroit_River,_Windsor,_Ontario,_2025-07-27_03.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### The third quarter behind the cash story
 
@@ -57,6 +73,14 @@ At its November 11 investor day, Magna set targets through 2030, including adjus
 Magna designs and builds body, chassis, exterior, seating, powertrain and vision systems, and assembles complete vehicles for automakers. Its results depend on light-vehicle production in North America, Europe and China, and on the mix of programs it supplies.
 
 On the TSX screener, Magna sits in the **Producer manufacturing** sector. Linamar (LNR) and Martinrea (MRE) are the closest Canadian auto-parts peers. BRP (DOO) builds recreational vehicles and is exposed to consumer demand and tariffs on finished vehicles. NFI Group (NFI) builds buses. Smaller parts makers such as Exco Technologies were left out because they are far smaller and less liquid.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/mg-2026-12-27-ambassador-road-640.webp 640w, /images/summaries/mg-2026-12-27-ambassador-road.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/mg-2026-12-27-ambassador-road.jpg" srcset="/images/summaries/mg-2026-12-27-ambassador-road-640.jpg 640w, /images/summaries/mg-2026-12-27-ambassador-road.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A riverside road and path leading toward the Ambassador Bridge between Windsor and Detroit" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>The Ambassador Bridge from the Windsor riverfront. Photo: Barb Crawford, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ambassador_Bridge_Windsor_to_Detroit_(2270176822).jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### Overview table
 
@@ -151,12 +175,28 @@ The old narrative was Magna as a **cheap auto supplier recovering its margins**,
 
 A move from 25% to 50% would raise the cost of Canadian-built vehicles and parts for US buyers, which can reduce orders, shift production, or force suppliers and customers to renegotiate who pays. Tariff recoveries helped Magna's third-quarter margin, but recoveries lag and are negotiated. The open question is whether 8.7x forward earnings is enough of a discount if the higher rate actually takes effect, or whether a delay or deal removes the overhang.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/mg-2026-12-27-blue-water-bridge-640.webp 640w, /images/summaries/mg-2026-12-27-blue-water-bridge.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/mg-2026-12-27-blue-water-bridge.jpg" srcset="/images/summaries/mg-2026-12-27-blue-water-bridge-640.jpg 640w, /images/summaries/mg-2026-12-27-blue-water-bridge.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="The arched Blue Water Bridge spanning the St. Clair River at Sarnia, Ontario, under a cloudy sky" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>The Blue Water Bridge at Sarnia, Ontario. Photo: Chan khamp, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Blue_Water_Bridge_-_Sarnia.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
+
 ## Bull case
 
 1. **Low forward multiple.** At 8.65x forward earnings and 5.48x free cash flow, both below the peer averages, Magna does not need much good news to re-rate if the tariff hike is delayed or dropped.
 2. **Buybacks shrink the share count.** The new authorization covers up to 25.8 million shares, about 10% of the public float, and management intends to complete almost 26 million shares of repurchases over the next year.
 3. **Margin and growth targets.** Adjusted EBIT margin reached 6.8% in the third quarter, and Magna targets at least 15% annual adjusted EPS growth through 2030, with more than 90% of expected 2028 sales supported by existing and awarded programs.
 4. **Income support.** The 2.20% indicated yield is the highest among the dividend-paying peers.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/mg-2026-12-27-assembly-line-640.webp 640w, /images/summaries/mg-2026-12-27-assembly-line.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/mg-2026-12-27-assembly-line.jpg" srcset="/images/summaries/mg-2026-12-27-assembly-line-640.jpg 640w, /images/summaries/mg-2026-12-27-assembly-line.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="Car bodies moving along an assembly line in a car factory, with workers and equipment alongside" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A car factory assembly line. Photo: Marek Ślusarczyk (Tupungato), <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ## Bear case and risks
 
