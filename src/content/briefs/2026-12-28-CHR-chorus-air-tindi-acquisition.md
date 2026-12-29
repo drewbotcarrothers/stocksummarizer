@@ -30,6 +30,14 @@ Chorus Aviation (TSX: CHR), the Halifax company behind Jazz Aviation and a growi
 
 At about **6.6 times free cash flow**, versus a **22.8 times** peer average, the question is whether that discount still holds after the rally. Below we go through the deal, the November guidance raise, and the peer tables.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/chr-2026-12-28-hook-640.webp 640w, /images/summaries/chr-2026-12-28-hook.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/chr-2026-12-28-hook.jpg" srcset="/images/summaries/chr-2026-12-28-hook-640.jpg 640w, /images/summaries/chr-2026-12-28-hook.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A turboprop airliner on final approach to land over a snowy runway, seen from beside the runway approach lights" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A turboprop on approach, from the opening clip of the Chorus video. Photo: German Korb, <a href="https://www.pexels.com/license/">Pexels License</a>, via Pexels.</figcaption>
+</figure>
+
 ## What happened: the December 17 Air Tindi agreement
 
 On **December 17, 2026**, Chorus entered into an agreement to acquire Air Tindi, Discovery Mining Services (“DMS”) and aviation-related real estate in Yellowknife from Clairvest Group and Clairvest Equity Partners IV. The acquisition brings:
@@ -42,6 +50,14 @@ On **December 17, 2026**, Chorus entered into an agreement to acquire Air Tindi,
 The purchase price is payable at closing and is subject to customary adjustments, including net working capital. Closing is expected in the **first quarter of 2027**, subject to regulatory approval. Chorus said the deal will be funded with cash on hand, including net proceeds of its recently completed senior unsecured notes offering and drawings under its operating credit facility, and that it expects the acquisition to be **immediately accretive** to earnings and free cash flow and to meet its mid-teen return threshold. No new shares are being issued.
 
 The deal diversifies Chorus without issuing shares, but the cash leaves the balance sheet. Leverage was **1.4x** at September 30, 2026, down from 1.7x at the end of 2025, so the starting point is not stretched. A cash purchase funded partly by notes and credit-facility draws can still lift leverage after closing.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/chr-2026-12-28-yellowknife-terminal-640.webp 640w, /images/summaries/chr-2026-12-28-yellowknife-terminal.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/chr-2026-12-28-yellowknife-terminal.jpg" srcset="/images/summaries/chr-2026-12-28-yellowknife-terminal-640.jpg 640w, /images/summaries/chr-2026-12-28-yellowknife-terminal.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="The terminal and control tower at Yellowknife Airport, with a white SUV parked in front of the YELLOWKNIFE sign" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Yellowknife Airport terminal. The deal includes aviation-related real estate in Yellowknife. Photo: Gordon Leggett, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:2015-09-06_Terminal_at_Yellowknife_Airport_(YZF).jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### The November guidance raise behind the transformation
 
@@ -63,6 +79,14 @@ Adjusted EBITDA and free cash flow both declined year over year in that quarter.
 Chorus owns Jazz, which flies regional routes under the Air Canada Express brand, plus specialty businesses in contract flying, parts and maintenance. Air Tindi would add northern passenger, cargo, medical and charter flying, and DMS would add remote camp and logistics support.
 
 On the TSX screener, Chorus sits in the **Transportation** sector. Exchange Income (EIF) is the closest comparable, with regional and northern airlines. Air Canada (AC) is Jazz’s capacity-purchase customer. Cargojet (CJT) is the air-cargo operator. TFI International (TFII) is trucking and logistics, and CPKC (CP) is the largest same-sector benchmark. Microcaps were dropped, and a few smaller names were left out to keep six rows.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/chr-2026-12-28-jazz-q400-air-canada-express-640.webp 640w, /images/summaries/chr-2026-12-28-jazz-q400-air-canada-express.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/chr-2026-12-28-jazz-q400-air-canada-express.jpg" srcset="/images/summaries/chr-2026-12-28-jazz-q400-air-canada-express-640.jpg 640w, /images/summaries/chr-2026-12-28-jazz-q400-air-canada-express.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="An Air Canada Express Jazz Aviation Bombardier Dash 8 Q400 turboprop taxiing, with Air Canada jets parked behind it" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A Jazz Aviation Dash 8 Q400 in Air Canada Express colours. Jazz flies regional routes for Air Canada. Photo: BriYYZ, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Air_Canada_Express_(Jazz_Aviation)_Bombardier_Dash-8_Q400_C-GUJZ_(25061323112).jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### Overview table
 
@@ -166,6 +190,14 @@ The old narrative was Chorus as a **regional carrier tied closely to Air Canada*
 
 Air Tindi adds northern routes, including places where it is the only provider, plus mining logistics through DMS. The purchase uses cash rather than new shares. The open question is whether **6.6 times free cash flow** already reflects the integration work.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/chr-2026-12-28-yellowknife-airport-aircraft-640.webp 640w, /images/summaries/chr-2026-12-28-yellowknife-airport-aircraft.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/chr-2026-12-28-yellowknife-airport-aircraft.jpg" srcset="/images/summaries/chr-2026-12-28-yellowknife-airport-aircraft-640.jpg 640w, /images/summaries/chr-2026-12-28-yellowknife-airport-aircraft.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="View from an aircraft wing across the apron toward the Yellowknife Airport terminal and control tower, with a small white turboprop parked at the gate" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Yellowknife Airport, seen from an aircraft wing. This photo is also the background of the video thumbnail. Photo: Quintin Soloviev, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Yellowknife_Airport_(Quintin_Soloviev).jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
+
 ## Bull case
 
 1. **Cash-funded growth.** The $149 million purchase is expected to be immediately accretive to earnings and free cash flow, with no equity issued, and to meet a mid-teen return threshold.
@@ -173,6 +205,14 @@ Air Tindi adds northern routes, including places where it is the only provider, 
 3. **Specialty revenue scale.** Chorus expects 2027 revenue from parts sales, contract flying, maintenance and other work of **$265 million to $300 million**, about double 2025 levels.
 4. **Peer discount.** Trailing P/E of 16.5 times, forward P/E of 13.2 times and price to free cash flow of 6.6 times are all below the peer averages on this table.
 5. **Target raises.** Scotiabank and National Bank raised targets to C$46.50 and C$45 on December 21, above the C$40.06 consensus.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/chr-2026-12-28-jazz-dash8-landing-640.webp 640w, /images/summaries/chr-2026-12-28-jazz-dash8-landing.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/chr-2026-12-28-jazz-dash8-landing.jpg" srcset="/images/summaries/chr-2026-12-28-jazz-dash8-landing-640.jpg 640w, /images/summaries/chr-2026-12-28-jazz-dash8-landing.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A Jazz Aviation Dash 8 turboprop just above a snow-covered runway with its landing gear down, in front of a snowy, forested hillside" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A Jazz Dash 8 landing in winter. Photo: Shawn from Airdrie, Canada, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Jazz_Dash_8_in_the_flare_(379258089).jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ## Bear case and risks
 
