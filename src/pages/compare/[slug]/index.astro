@@ -4,30 +4,59 @@ import JsonLd from '../../../components/JsonLd.astro';
 import ShareBar from '../../../components/ShareBar.astro';
 import NewsletterSignup from '../../../components/NewsletterSignup.astro';
 import AuthorBox from '../../../components/AuthorBox.astro';
+import EtfComparisonView from '../../../components/EtfComparisonView.astro';
 import { getAllComparisons, type ComparisonPair } from '../../../lib/comparisons';
+import { getAllEtfComparisons, type EtfComparison } from '../../../lib/etf-comparisons';
 import { SITE, breadcrumbLd, fmtLong } from '../../../lib/seo';
 
+type ComparePageProps =
+  | { kind: 'stock'; pair: ComparisonPair }
+  | { kind: 'etf'; etf: EtfComparison };
+
 export async function getStaticPaths() {
-  const pairs = await getAllComparisons();
-  return pairs.map((pair) => ({
-    params: { slug: pair.slug },
-    props: { pair },
-  }));
+  const [pairs, etfs] = await Promise.all([getAllComparisons(), Promise.resolve(getAllEtfComparisons())]);
+  return [
+    ...pairs.map((pair) => ({
+      params: { slug: pair.slug },
+      props: { kind: 'stock' as const, pair },
+    })),
+    ...etfs.map((etf) => ({
+      params: { slug: etf.slug },
+      props: { kind: 'etf' as const, etf },
+    })),
+  ];
 }
 
-const { pair } = Astro.props as { pair: ComparisonPair };
-const { a, b } = pair;
-const allPairs = await getAllComparisons();
-const relatedPairs = allPairs
-  .filter((p) => p.slug !== pair.slug && (p.a.ticker === a.ticker || p.b.ticker === a.ticker || p.a.ticker === b.ticker || p.b.ticker === b.ticker))
-  .slice(0, 6);
+const props = Astro.props as ComparePageProps;
+const isEtf = props.kind === 'etf';
+const etf = isEtf ? props.etf : undefined;
+const pair = !isEtf ? props.pair : undefined;
 
-const pageUrl = `/compare/${pair.slug}/`;
-const asOfDate = a.asOfDate >= b.asOfDate ? a.asOfDate : b.asOfDate;
+const allPairs = !isEtf ? await getAllComparisons() : [];
+const a = pair?.a;
+const b = pair?.b;
+const relatedPairs =
+  pair && a && b
+    ? allPairs
+        .filter((p) => p.slug !== pair.slug && (p.a.ticker === a.ticker || p.b.ticker === a.ticker || p.a.ticker === b.ticker || p.b.ticker === b.ticker))
+        .slice(0, 6)
+    : [];
+
+const slug = isEtf ? etf!.slug : pair!.slug;
+const pageUrl = `/compare/${slug}/`;
+const asOfDate = isEtf
+  ? etf!.asOfDate
+  : a!.asOfDate >= b!.asOfDate
+    ? a!.asOfDate
+    : b!.asOfDate;
 const asOfLabel = fmtLong(asOfDate);
 
-const seoTitle = `${a.ticker} vs ${b.ticker}: Valuation, Dividend & Returns (TSX)`;
-const metaDescription = `Compare ${a.company} (${a.ticker}) vs ${b.company} (${b.ticker}) on TSX as of ${asOfLabel}: P/E (${a.pe ?? 'n/a'}x vs ${b.pe ?? 'n/a'}x), dividend yield (${a.yieldPct ?? 'n/a'} vs ${b.yieldPct ?? 'n/a'}), returns, and targets.`;
+const seoTitle = isEtf
+  ? `${etf!.a.ticker} vs ${etf!.b.ticker}: Fees, Holdings & Canada Tax`
+  : `${a!.ticker} vs ${b!.ticker}: Valuation, Dividend & Returns (TSX)`;
+const metaDescription = isEtf
+  ? `Compare ${etf!.a.ticker} (${etf!.a.mer} MER) vs ${etf!.b.ticker} (${etf!.b.mer} MER) for Canadian investors: fees, holdings, ${etf!.a.distributionFreq} vs ${etf!.b.distributionFreq} payouts, TFSA/RRSP/FHSA fit & US withholding tax.`
+  : `Compare ${a!.company} (${a!.ticker}) vs ${b!.company} (${b!.ticker}) on TSX as of ${asOfLabel}: P/E (${a!.pe ?? 'n/a'}x vs ${b!.pe ?? 'n/a'}x), dividend yield (${a!.yieldPct ?? 'n/a'} vs ${b!.yieldPct ?? 'n/a'}), returns, and targets.`;
 
 function lowerWins(va?: number, vb?: number): 'a' | 'b' | 'tie' {
   if (va === undefined || vb === undefined || va <= 0 || vb <= 0) return 'tie';
@@ -40,24 +69,27 @@ function higherWins(va?: number, vb?: number): 'a' | 'b' | 'tie' {
   return va > vb ? 'a' : 'b';
 }
 
-const fwdPeWin = lowerWins(a.fwdPeNum, b.fwdPeNum);
-const peWin = lowerWins(a.peNum, b.peNum);
-const yieldWin = higherWins(a.yieldNum, b.yieldNum);
-const r1yWin = higherWins(a.r1yNum, b.r1yNum);
-const upsideWin = higherWins(a.upsideNum, b.upsideNum);
+const fwdPeWin = lowerWins(a?.fwdPeNum, b?.fwdPeNum);
+const peWin = lowerWins(a?.peNum, b?.peNum);
+const yieldWin = higherWins(a?.yieldNum, b?.yieldNum);
+const r1yWin = higherWins(a?.r1yNum, b?.r1yNum);
+const upsideWin = higherWins(a?.upsideNum, b?.upsideNum);
 
 const winnerLabel = (w: 'a' | 'b' | 'tie', aVal?: string, bVal?: string) => {
-  if (w === 'a') return { ticker: a.ticker, company: a.company, detail: `${aVal ?? '—'} vs ${bVal ?? '—'}` };
-  if (w === 'b') return { ticker: b.ticker, company: b.company, detail: `${bVal ?? '—'} vs ${aVal ?? '—'}` };
+  if (w === 'a' && a) return { ticker: a.ticker, company: a.company, detail: `${aVal ?? '—'} vs ${bVal ?? '—'}` };
+  if (w === 'b' && b) return { ticker: b.ticker, company: b.company, detail: `${bVal ?? '—'} vs ${aVal ?? '—'}` };
   return { ticker: 'Even / n/a', company: 'Close or incomplete', detail: `${aVal ?? '—'} vs ${bVal ?? '—'}` };
 };
 
-const winnerCards = [
-  { label: 'Cheaper Forward P/E', ...winnerLabel(fwdPeWin, a.fwdPe ? `${a.fwdPe}x` : undefined, b.fwdPe ? `${b.fwdPe}x` : undefined) },
-  { label: 'Higher Dividend Yield', ...winnerLabel(yieldWin, a.yieldPct, b.yieldPct) },
-  { label: 'Stronger 1-Year Return', ...winnerLabel(r1yWin, a.r1y, b.r1y) },
-  { label: 'Wider Analyst Upside', ...winnerLabel(upsideWin, a.upsidePct, b.upsidePct) },
-];
+const winnerCards =
+  a && b
+    ? [
+        { label: 'Cheaper Forward P/E', ...winnerLabel(fwdPeWin, a.fwdPe ? `${a.fwdPe}x` : undefined, b.fwdPe ? `${b.fwdPe}x` : undefined) },
+        { label: 'Higher Dividend Yield', ...winnerLabel(yieldWin, a.yieldPct, b.yieldPct) },
+        { label: 'Stronger 1-Year Return', ...winnerLabel(r1yWin, a.r1y, b.r1y) },
+        { label: 'Wider Analyst Upside', ...winnerLabel(upsideWin, a.upsidePct, b.upsidePct) },
+      ]
+    : [];
 
 type RowDef = {
   label: string;
@@ -66,59 +98,63 @@ type RowDef = {
   edge?: 'a' | 'b' | 'tie';
 };
 
-const tableRows: RowDef[] = [
-  { label: 'Share Price (CAD)', va: a.price, vb: b.price },
-  { label: 'Market Cap', va: a.marketCap, vb: b.marketCap },
-  { label: 'Revenue (LTM)', va: a.revenue, vb: b.revenue },
-  { label: 'Net Income (LTM)', va: a.netIncome, vb: b.netIncome },
-  { label: 'Trailing P/E', va: a.pe ? `${a.pe}x` : undefined, vb: b.pe ? `${b.pe}x` : undefined, edge: peWin },
-  { label: 'Forward P/E', va: a.fwdPe ? `${a.fwdPe}x` : undefined, vb: b.fwdPe ? `${b.fwdPe}x` : undefined, edge: fwdPeWin },
-  { label: 'Price / Book', va: a.pb ? `${a.pb}x` : undefined, vb: b.pb ? `${b.pb}x` : undefined, edge: lowerWins(a.pbNum, b.pbNum) },
-  { label: 'Price / Sales', va: a.ps ? `${a.ps}x` : undefined, vb: b.ps ? `${b.ps}x` : undefined, edge: lowerWins(a.psNum, b.psNum) },
-  { label: 'Price / FCF', va: a.pfcf ? `${a.pfcf}x` : undefined, vb: b.pfcf ? `${b.pfcf}x` : undefined, edge: lowerWins(a.pfcfNum, b.pfcfNum) },
-  { label: 'Annual Dividend / Share', va: a.dps, vb: b.dps },
-  { label: 'Indicated Dividend Yield', va: a.yieldPct, vb: b.yieldPct, edge: yieldWin },
-  { label: 'Trailing Payout Ratio', va: a.payoutPct, vb: b.payoutPct, edge: lowerWins(a.payoutNum, b.payoutNum) },
-  { label: '1-Month Return', va: a.r1m, vb: b.r1m, edge: higherWins(a.r1mNum, b.r1mNum) },
-  { label: 'Year-to-Date Return', va: a.rYtd, vb: b.rYtd, edge: higherWins(a.rYtdNum, b.rYtdNum) },
-  { label: '1-Year Return', va: a.r1y, vb: b.r1y, edge: r1yWin },
-  { label: '5-Year Return', va: a.r5y, vb: b.r5y, edge: higherWins(a.r5yNum, b.r5yNum) },
-  { label: '10-Year Return', va: a.r10y, vb: b.r10y, edge: higherWins(a.r10yNum, b.r10yNum) },
-  { label: 'Screener Rating', va: a.rating, vb: b.rating },
-  { label: '1Y Consensus Target', va: a.target1y, vb: b.target1y },
-  { label: 'Implied Upside', va: a.upsidePct, vb: b.upsidePct, edge: upsideWin },
-  { label: 'Covering Analysts', va: a.analysts, vb: b.analysts },
-];
+const tableRows: RowDef[] =
+  a && b
+    ? [
+        { label: 'Share Price (CAD)', va: a.price, vb: b.price },
+        { label: 'Market Cap', va: a.marketCap, vb: b.marketCap },
+        { label: 'Revenue (LTM)', va: a.revenue, vb: b.revenue },
+        { label: 'Net Income (LTM)', va: a.netIncome, vb: b.netIncome },
+        { label: 'Trailing P/E', va: a.pe ? `${a.pe}x` : undefined, vb: b.pe ? `${b.pe}x` : undefined, edge: peWin },
+        { label: 'Forward P/E', va: a.fwdPe ? `${a.fwdPe}x` : undefined, vb: b.fwdPe ? `${b.fwdPe}x` : undefined, edge: fwdPeWin },
+        { label: 'Price / Book', va: a.pb ? `${a.pb}x` : undefined, vb: b.pb ? `${b.pb}x` : undefined, edge: lowerWins(a.pbNum, b.pbNum) },
+        { label: 'Price / Sales', va: a.ps ? `${a.ps}x` : undefined, vb: b.ps ? `${b.ps}x` : undefined, edge: lowerWins(a.psNum, b.psNum) },
+        { label: 'Price / FCF', va: a.pfcf ? `${a.pfcf}x` : undefined, vb: b.pfcf ? `${b.pfcf}x` : undefined, edge: lowerWins(a.pfcfNum, b.pfcfNum) },
+        { label: 'Annual Dividend / Share', va: a.dps, vb: b.dps },
+        { label: 'Indicated Dividend Yield', va: a.yieldPct, vb: b.yieldPct, edge: yieldWin },
+        { label: 'Trailing Payout Ratio', va: a.payoutPct, vb: b.payoutPct, edge: lowerWins(a.payoutNum, b.payoutNum) },
+        { label: '1-Month Return', va: a.r1m, vb: b.r1m, edge: higherWins(a.r1mNum, b.r1mNum) },
+        { label: 'Year-to-Date Return', va: a.rYtd, vb: b.rYtd, edge: higherWins(a.rYtdNum, b.rYtdNum) },
+        { label: '1-Year Return', va: a.r1y, vb: b.r1y, edge: r1yWin },
+        { label: '5-Year Return', va: a.r5y, vb: b.r5y, edge: higherWins(a.r5yNum, b.r5yNum) },
+        { label: '10-Year Return', va: a.r10y, vb: b.r10y, edge: higherWins(a.r10yNum, b.r10yNum) },
+        { label: 'Screener Rating', va: a.rating, vb: b.rating },
+        { label: '1Y Consensus Target', va: a.target1y, vb: b.target1y },
+        { label: 'Implied Upside', va: a.upsidePct, vb: b.upsidePct, edge: upsideWin },
+        { label: 'Covering Analysts', va: a.analysts, vb: b.analysts },
+      ]
+    : [];
 
-// Plain-English investor-fit summary derived directly from verified numbers
 const cheaperStock = fwdPeWin === 'a' ? a : fwdPeWin === 'b' ? b : peWin === 'a' ? a : peWin === 'b' ? b : undefined;
 const incomeStock = yieldWin === 'a' ? a : yieldWin === 'b' ? b : undefined;
 const momentumStock = r1yWin === 'a' ? a : r1yWin === 'b' ? b : undefined;
 
-const faqs = [
-  {
-    q: `Is ${a.ticker} or ${b.ticker} cheaper right now on the TSX?`,
-    a:
-      fwdPeWin === 'a'
-        ? `As of ${asOfLabel}, ${a.company} (${a.ticker}) trades cheaper on forward earnings at ${a.fwdPe}x forward P/E versus ${b.fwdPe}x for ${b.company} (${b.ticker}). On trailing P/E, ${a.ticker} is ${a.pe ? `${a.pe}x` : 'n/a'} vs ${b.pe ? `${b.pe}x` : 'n/a'} for ${b.ticker}.`
-        : fwdPeWin === 'b'
-          ? `As of ${asOfLabel}, ${b.company} (${b.ticker}) trades cheaper on forward earnings at ${b.fwdPe}x forward P/E versus ${a.fwdPe}x for ${a.company} (${a.ticker}). On trailing P/E, ${b.ticker} is ${b.pe ? `${b.pe}x` : 'n/a'} vs ${a.pe ? `${a.pe}x` : 'n/a'} for ${a.ticker}.`
-          : `As of ${asOfLabel}, ${a.ticker} trades at ${a.pe ? `${a.pe}x` : 'n/a'} trailing P/E (${a.fwdPe ? `${a.fwdPe}x` : 'n/a'} forward) versus ${b.pe ? `${b.pe}x` : 'n/a'} trailing (${b.fwdPe ? `${b.fwdPe}x` : 'n/a'} forward) for ${b.ticker}.`,
-  },
-  {
-    q: `Which pays a higher dividend: ${a.company} (${a.ticker}) or ${b.company} (${b.ticker})?`,
-    a:
-      yieldWin === 'a'
-        ? `${a.company} (${a.ticker}) offers the higher indicated dividend yield at ${a.yieldPct}${a.payoutPct ? ` (${a.payoutPct} payout)` : ''}, compared with ${b.yieldPct ?? 'n/a'}${b.payoutPct ? ` (${b.payoutPct} payout)` : ''} for ${b.company} (${b.ticker}) as of ${asOfLabel}.`
-        : yieldWin === 'b'
-          ? `${b.company} (${b.ticker}) offers the higher indicated dividend yield at ${b.yieldPct}${b.payoutPct ? ` (${b.payoutPct} payout)` : ''}, compared with ${a.yieldPct ?? 'n/a'}${a.payoutPct ? ` (${a.payoutPct} payout)` : ''} for ${a.company} (${a.ticker}) as of ${asOfLabel}.`
-          : `As of ${asOfLabel}, indicated dividend yields are ${a.yieldPct ?? 'n/a'} for ${a.ticker} and ${b.yieldPct ?? 'n/a'} for ${b.ticker}.`,
-  },
-  {
-    q: `Which stock performed better over the past year: ${a.ticker} or ${b.ticker}?`,
-    a: `Over the trailing 12 months to ${asOfLabel}, ${a.company} (${a.ticker}) returned ${a.r1y ?? 'n/a'} and ${b.company} (${b.ticker}) returned ${b.r1y ?? 'n/a'}. Over 5 years, ${a.ticker} returned ${a.r5y ?? 'n/a'} versus ${b.r5y ?? 'n/a'} for ${b.ticker}.`,
-  },
-];
+const faqs = isEtf
+  ? etf!.faqs
+  : [
+      {
+        q: `Is ${a!.ticker} or ${b!.ticker} cheaper right now on the TSX?`,
+        a:
+          fwdPeWin === 'a'
+            ? `As of ${asOfLabel}, ${a!.company} (${a!.ticker}) trades cheaper on forward earnings at ${a!.fwdPe}x forward P/E versus ${b!.fwdPe}x for ${b!.company} (${b!.ticker}). On trailing P/E, ${a!.ticker} is ${a!.pe ? `${a!.pe}x` : 'n/a'} vs ${b!.pe ? `${b!.pe}x` : 'n/a'} for ${b!.ticker}.`
+            : fwdPeWin === 'b'
+              ? `As of ${asOfLabel}, ${b!.company} (${b!.ticker}) trades cheaper on forward earnings at ${b!.fwdPe}x forward P/E versus ${a!.fwdPe}x for ${a!.company} (${a!.ticker}). On trailing P/E, ${b!.ticker} is ${b!.pe ? `${b!.pe}x` : 'n/a'} vs ${a!.pe ? `${a!.pe}x` : 'n/a'} for ${a!.ticker}.`
+              : `As of ${asOfLabel}, ${a!.ticker} trades at ${a!.pe ? `${a!.pe}x` : 'n/a'} trailing P/E (${a!.fwdPe ? `${a!.fwdPe}x` : 'n/a'} forward) versus ${b!.pe ? `${b!.pe}x` : 'n/a'} trailing (${b!.fwdPe ? `${b!.fwdPe}x` : 'n/a'} forward) for ${b!.ticker}.`,
+      },
+      {
+        q: `Which pays a higher dividend: ${a!.company} (${a!.ticker}) or ${b!.company} (${b!.ticker})?`,
+        a:
+          yieldWin === 'a'
+            ? `${a!.company} (${a!.ticker}) offers the higher indicated dividend yield at ${a!.yieldPct}${a!.payoutPct ? ` (${a!.payoutPct} payout)` : ''}, compared with ${b!.yieldPct ?? 'n/a'}${b!.payoutPct ? ` (${b!.payoutPct} payout)` : ''} for ${b!.company} (${b!.ticker}) as of ${asOfLabel}.`
+            : yieldWin === 'b'
+              ? `${b!.company} (${b!.ticker}) offers the higher indicated dividend yield at ${b!.yieldPct}${b!.payoutPct ? ` (${b!.payoutPct} payout)` : ''}, compared with ${a!.yieldPct ?? 'n/a'}${a!.payoutPct ? ` (${a!.payoutPct} payout)` : ''} for ${a!.company} (${a!.ticker}) as of ${asOfLabel}.`
+              : `As of ${asOfLabel}, indicated dividend yields are ${a!.yieldPct ?? 'n/a'} for ${a!.ticker} and ${b!.yieldPct ?? 'n/a'} for ${b!.ticker}.`,
+      },
+      {
+        q: `Which stock performed better over the past year: ${a!.ticker} or ${b!.ticker}?`,
+        a: `Over the trailing 12 months to ${asOfLabel}, ${a!.company} (${a!.ticker}) returned ${a!.r1y ?? 'n/a'} and ${b!.company} (${b!.ticker}) returned ${b!.r1y ?? 'n/a'}. Over 5 years, ${a!.ticker} returned ${a!.r5y ?? 'n/a'} versus ${b!.r5y ?? 'n/a'} for ${b!.ticker}.`,
+      },
+    ];
 
 const faqSchema = {
   '@context': 'https://schema.org',
@@ -133,7 +169,9 @@ const faqSchema = {
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: `${a.company} (${a.ticker}) vs ${b.company} (${b.ticker}) — TSX Comparison`,
+  name: isEtf
+    ? `${etf!.a.ticker} vs ${etf!.b.ticker} — Canadian ETF Comparison`
+    : `${a!.company} (${a!.ticker}) vs ${b!.company} (${b!.ticker}) — TSX Comparison`,
   description: metaDescription,
   url: `${SITE}${pageUrl}`,
   inLanguage: 'en-CA',
@@ -148,13 +186,16 @@ const webPageSchema = {
       webPageSchema,
       breadcrumbLd([
         { name: 'Home', url: '/' },
-        { name: 'Compare TSX Stocks', url: '/compare/' },
-        { name: `${a.ticker} vs ${b.ticker}`, url: pageUrl },
+        { name: 'Compare TSX Stocks & ETFs', url: '/compare/' },
+        { name: isEtf ? `${etf!.a.ticker} vs ${etf!.b.ticker}` : `${a!.ticker} vs ${b!.ticker}`, url: pageUrl },
       ]),
       faqSchema,
     ]}
   />
 
+  {isEtf && etf ? (
+    <EtfComparisonView etf={etf} pageUrl={pageUrl} />
+  ) : pair && a && b && (
   <article class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
     <nav class="text-sm text-ink-muted">
       <a href="/compare/" class="no-underline hover:text-accent-dark">Compare TSX Stocks</a>
@@ -345,4 +386,5 @@ const webPageSchema = {
     </p>
     <AuthorBox />
   </article>
+  )}
 </Layout>

@@ -95,7 +95,7 @@
 > **Rule #1 for Programmatic Finance SEO:** Never dump 2,448 thin pages into Google at once. Gate indexation with quality thresholds (market cap, liquidity, complete data fields) and pair structured screener metrics with genuine analytical commentary, peer context, and dynamic takeaways.
 
 ### 4.1 Canonical Evergreen Ticker Hubs (`/stocks/tsx/[ticker]/`)
-- [x] **Phase 1 Rollout:** Built canonical `/stocks/tsx/[ticker]/` hubs for all **134 verified TSX stocks** currently in the repo (103 weekly-screener sector leaders + 31 additional covered brief tickers) with built-in CSV drop-in support (`src/data/tsx-screener.csv`) and market-cap indexation gating (`noindex` for thin shells) to scale immediately to 300–500 liquid TSX stocks once the full CSV is committed.
+- [x] **Full TSX Rollout (`data/screener/tsx-2026-12-28.csv`):** Auto-discovers the latest weekly screener export in `data/screener/tsx-YYYY-MM-DD.csv` (falling back to `src/data/tsx-screener.csv`) to build **513 canonical `/stocks/tsx/[ticker]/` hubs** — **386 indexable** (`>= C$500M` market cap + all sector leaders & covered briefs, all included in `sitemap-0.xml`) and **127 `noindex,follow` mid/small-cap shells** (`C$250M–C$499M`, automatically excluded from `sitemap-0.xml`).
 - [x] **Required Page Modules (per ticker):**
   1. Compact SEO `<title>`: `National Bank (TSX: NA) Valuation & Dividend` (capped ≤60 chars)
   2. Latest Snapshot Strip: Price, Market Cap, P/E, Forward P/E, P/B, Dividend Yield, 1Y Return, 1Y Target & Upside, As-Of Date (all synced to CSV/sector snapshot).
@@ -105,13 +105,14 @@
   6. **Historical Briefs Timeline** linking to `/summaries/YYYY-MM-DD-.../` (which link *up* to `/stocks/tsx/[ticker]/` to concentrate link equity).
   7. **Related Comparisons** (`NA vs RY`, `NA vs CM`, `NA vs BMO`, etc.) + `FAQPage` schema answering common ticker questions.
 
-### 4.2 High-Intent "Stock vs. Stock" Comparison Pages (`/compare/[a]-vs-[b]/`)
-- [x] Launched **70 high-intent Canadian retail TSX matchups** across all 11 major sectors (Banks, Telecoms, Utilities, Pipelines, Oil & Gas, Rails & Transport, Retail, Insurers, Gold & Mining, Software & Tech, REITs):
+### 4.2 High-Intent "Stock vs. Stock" & Canadian ETF Comparison Pages (`/compare/[a]-vs-[b]/`)
+- [x] Launched **70 high-intent Canadian retail TSX matchups** across all 11 major sectors plus **8 flagship Canadian ETF comparisons** (`xeqt-vs-veqt`, `vfv-vs-vsp`, `xiu-vs-xic`, `zwb-vs-zeb`, `vdy-vs-xei`, `xgro-vs-vgro`, `xbal-vs-vbal`, `cash-to-vs-cbil`):
   - Banks: `ry-vs-td`, `bns-vs-bmo`, `cm-vs-na`, `ry-vs-bns`, plus 11 more Big Six + EQB pairs
   - Telecoms & Utilities: `bce-vs-t`, `t-vs-rci-b`, `fts-vs-ema`, `fts-vs-h`, `ema-vs-cu`, etc.
   - Energy & Pipelines: `enb-vs-trp`, `cnq-vs-su`, `ppl-vs-key`, `cnq-vs-imo`, `tou-vs-pey`, etc.
   - Rails, Retailers, Insurers, Mining, Tech & REITs: `cnr-vs-cp`, `atd-vs-dol`, `l-vs-mru`, `mfc-vs-slf`, `aem-vs-abx`, `shop-vs-csu`, `rei-un-vs-sru-un`, etc.
-- [x] Includes: At-a-glance scorecard, full side-by-side metrics table, dividend & valuation winner breakdown, plain-English "Which fits which investor" verdict, and `FAQPage` schema.
+  - Canadian ETFs: `xeqt-vs-veqt`, `vfv-vs-vsp`, `xiu-vs-xic`, `zwb-vs-zeb`, `vdy-vs-xei`, `xgro-vs-vgro`, `xbal-vs-vbal`, `cash-to-vs-cbil`
+- [x] Includes: At-a-glance scorecard, full side-by-side metrics/fund-facts table, dividend & valuation / MER & account-location breakdown, plain-English "Which fits which investor" verdict, and `FAQPage` schema.
 
 ### 4.3 Dynamic Screener Lists (`/screens/[slug]/`)
 - [x] Auto-generated **10 weekly refreshed TSX screens** from screener data:
@@ -128,8 +129,8 @@
 
 ### 4.4 TAM Expansion Beyond TSX (The 100x Multiplier)
 TSX-only limits English search volume to ~5–10% of retail investor demand. Expand in two deliberate phases once TSX templates rank:
-- [ ] **Phase A (Canadian-Owned US Bridge):** Cover top 50 US stocks & ETFs heavily held by Canadians (`NVDA`, `AAPL`, `MSFT`, `AMZN`, `META`, `GOOGL`, `TSLA`, `VOO`, `QQQ`, `SCHD`, `BRK.B`) with Canadian-specific sections (RRSP vs. TFSA 15% US dividend withholding tax, CDR vs. USD listing, FX impact).
-- [ ] **Phase B (Full S&P 500 Coverage):** Roll out `/stocks/us/[ticker]/` and top US peer/comparison hubs using the exact same proven Astro data architecture.
+- [x] **Phase A (Canadian-Owned US Bridge):** Built `/stocks/us/` hub + **50 canonical `/stocks/us/[ticker]/` pages** covering top US stocks & ETFs heavily held by Canadians (`NVDA`, `AAPL`, `MSFT`, `AMZN`, `META`, `GOOGL`, `TSLA`, `VOO`, `QQQ`, `SCHD`, `BRK.B`, etc.) with Canadian-specific sections (RRSP vs. TFSA 15% US dividend withholding tax, CAD-hedged CDR vs. USD listing, Canadian ETF alternatives, Norbert's Gambit FX playbook, and optional `src/data/us-screener.csv` drop-in support).
+- [ ] **Phase B (Full S&P 500 Coverage):** Roll out full 500-stock `/stocks/us/[ticker]/` & US peer/comparison hubs once a US screener CSV is committed (`src/data/us-screener.csv`) and Phase A templates rank.
 
 ---
 

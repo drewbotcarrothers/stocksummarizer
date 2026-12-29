@@ -3,7 +3,9 @@ import { getCollection } from 'astro:content';
 import { INVESTING_CATEGORIES } from '../lib/investing-categories';
 import { getAllTsxStocks } from '../lib/tsx-stocks';
 import { getAllComparisons } from '../lib/comparisons';
+import { getAllEtfComparisons } from '../lib/etf-comparisons';
 import { getAllScreens } from '../lib/screens';
+import { getAllUsSecurities } from '../lib/us-stocks';
 import { TOOL_CATALOG } from '../lib/ca-tax-2026';
 import { SITE, YOUTUBE_URL } from '../lib/seo';
 
@@ -17,6 +19,8 @@ export const GET: APIRoute = async () => {
     getAllComparisons(),
     getAllScreens(),
   ]);
+  const etfComparisons = getAllEtfComparisons();
+  const usSecurities = getAllUsSecurities();
 
   const sortedBriefs = [...briefs].sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
   const sortedSectors = [...sectors].sort((a, b) => a.data.sector.localeCompare(b.data.sector));
@@ -28,20 +32,27 @@ export const GET: APIRoute = async () => {
   const lines: string[] = [
     '# StockSummarizer',
     '',
-    '> Plain-English TSX stock summaries, canonical Canadian ticker hubs, head-to-head stock comparisons, dynamic weekly TSX stock screens, interactive Canadian investing calculators, TSX earnings scorecards, weekly sector deep dives and embeddable peer comparison tables, daily S&P/TSX Composite market wraps, and evergreen investing literacy guides for Canadian DIY investors. Free to read; educational only, not financial advice.',
+    '> Plain-English TSX stock summaries, canonical Canadian ticker hubs, Canadian-owned US stock & ETF guides, head-to-head Canadian ETF & TSX stock comparisons, dynamic weekly TSX stock screens, interactive Canadian investing calculators, TSX earnings scorecards, weekly sector deep dives and embeddable peer comparison tables, daily S&P/TSX Composite market wraps, and evergreen investing literacy guides for Canadian DIY investors. Free to read; educational only, not financial advice.',
     '',
     '## Core Pillars',
     `- [Homepage](${SITE}/): Overview of latest TSX close, recent stock briefs, sector deep dives, calculators, and guides`,
     `- [Canadian Investing Calculators & Tools](${SITE}/tools/): 4 interactive Canadian DIY tools (2026 Eligible Dividend Tax Credit, TFSA vs. RRSP vs. FHSA with 15% US withholding tax, live Big Six Bank DRIP, and Reverse DCF)`,
     `- [TSX Earnings Calendar & Scoreboard](${SITE}/earnings/tsx-this-week/): Weekly TSX earnings actuals vs. consensus, Big Six dividend actions, and macro catalysts`,
     `- [Canonical TSX Stock Hubs](${SITE}/stocks/tsx/): ${tsxStocks.length} evergreen TSX ticker pages with valuation multiples, dividend yields, peer tables, and coverage timelines`,
-    `- [TSX Stock vs. Stock Comparisons](${SITE}/compare/): ${comparisons.length} side-by-side Canadian stock matchups (RY vs TD, ENB vs TRP, BCE vs T, CNQ vs SU, and more)`,
+    `- [Top US Stocks & ETFs for Canadian Investors](${SITE}/stocks/us/): ${usSecurities.length} cross-border guides (NVDA, AAPL, MSFT, VOO, QQQ, SCHD, BRK.B) covering RRSP vs. TFSA 15% US withholding tax, CAD-hedged CDRs, and FX costs`,
+    `- [Canadian ETF & TSX Stock Comparisons](${SITE}/compare/): ${etfComparisons.length} Canadian ETF matchups (XEQT vs VEQT, VFV vs VSP, XIU vs XIC, ZWB vs ZEB) + ${comparisons.length} TSX stock pairs`,
     `- [Dynamic TSX Stock Screens](${SITE}/screens/): ${screens.length} weekly refreshed Canadian stock lists (highest dividends, covered payouts, cheapest P/E, 10Y compounders, analyst upside)`,
     `- [Stock Summaries](${SITE}/summaries/): ${sortedBriefs.length} single-name TSX stock briefs with bull/bear cases, peer tables, and catalysts`,
     `- [Sector Snapshots](${SITE}/sectors/): ${sortedSectors.length} living Canadian sector deep dives refreshed weekly from TSX screener data`,
     `- [TSX Peer Comparison Tables](${SITE}/peer-tables/): Free embeddable valuation, return, dividend, and analyst-target tables across ${sortedSectors.length} TSX sectors`,
     `- [Daily TSX Market Wrap](${SITE}/market-wrap/): ${sortedWraps.length} daily S&P/TSX Composite close recaps`,
     `- [Investing Literacy](${SITE}/investing/): Evergreen Canadian DIY guides across ${INVESTING_CATEGORIES.length} topic hubs`,
+    '',
+    '## Flagship Canadian ETF Matchups',
+    ...etfComparisons.map((e) => `- [${e.a.ticker} vs ${e.b.ticker} (${e.category})](${SITE}/compare/${e.slug}/): MER ${e.a.mer} vs ${e.b.mer}, ${e.a.distributionFreq} vs ${e.b.distributionFreq}`),
+    '',
+    '## Canadian-Owned US Stock & ETF Bridge (Sample)',
+    ...usSecurities.slice(0, 20).map((s) => `- [${s.company} (${s.ticker}) in Canada](${SITE}/stocks/us/${s.slug}/): ${s.cdrTicker ? `CDR ${s.cdrTicker}` : s.canadianEtfAlt ?? s.exchange}`),
     '',
     '## Interactive Canadian Investing Calculators',
     ...TOOL_CATALOG.map((t) => `- [${t.title}](${SITE}${t.href}): ${t.summary}`),

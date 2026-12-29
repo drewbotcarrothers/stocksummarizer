@@ -8,8 +8,11 @@ import AffiliateCTA from '../components/AffiliateCTA.astro';
 import EbookCard from '../components/EbookCard.astro';
 import JsonLd from '../components/JsonLd.astro';
 import NewsletterSignup from '../components/NewsletterSignup.astro';
+import { getAllTsxStocks } from '../lib/tsx-stocks';
 import { organizationLd, websiteLd } from '../lib/seo';
 
+const tsxStocks = await getAllTsxStocks();
+const tsxHubCount = tsxStocks.length;
 const briefs = (await getCollection('briefs', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
@@ -197,17 +200,20 @@ const fmtDate = (d: Date) =>
     <section class="py-12">
       <div class="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h2 class="font-display text-2xl font-semibold sm:text-3xl">TSX stock hubs, comparisons &amp; screens</h2>
-          <p class="mt-1 text-sm text-ink-muted">Evergreen Canadian equity pages refreshed weekly from our TSX screener.</p>
+          <h2 class="font-display text-2xl font-semibold sm:text-3xl">TSX &amp; US stock hubs, ETF matchups &amp; screens</h2>
+          <p class="mt-1 text-sm text-ink-muted">Evergreen Canadian equity pages, flagship ETF comparisons, and a 50-ticker Canadian-owned US stock bridge.</p>
         </div>
-        <a href="/stocks/tsx/" class="text-sm font-semibold text-accent-dark no-underline hover:underline">All 134 TSX hubs →</a>
+        <div class="flex gap-4 text-sm font-semibold">
+          <a href="/stocks/tsx/" class="text-accent-dark no-underline hover:underline">{tsxHubCount} TSX hubs →</a>
+          <a href="/stocks/us/" class="text-accent-dark no-underline hover:underline">50 US stocks (Canada) →</a>
+        </div>
       </div>
       <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {[
-          { href: '/stocks/tsx/', title: 'TSX Stock Hubs', body: 'Canonical pages with multiples, dividends, peers & briefs.' },
-          { href: '/compare/', title: 'Stock vs. Stock', body: '70 side-by-side TSX matchups: RY vs TD, ENB vs TRP, BCE vs T.' },
-          { href: '/screens/', title: 'Dynamic TSX Screens', body: 'Weekly lists: highest dividends, cheapest P/E, 10Y compounders.' },
-          { href: '/peer-tables/', title: 'Embeddable Peer Tables', body: '12 Canadian sectors with Sheets copy, Markdown & PNG export.' },
+          { href: '/stocks/tsx/', title: 'TSX Stock Hubs', body: `${tsxHubCount} canonical pages with multiples, dividends, peers & briefs.` },
+          { href: '/stocks/us/', title: 'US Stocks (Canada)', body: 'Top 50 US stocks & ETFs: RRSP vs TFSA 15% WHT & CDR guide.' },
+          { href: '/compare/', title: 'Stock & ETF Compare', body: '78 matchups: XEQT vs VEQT, VFV vs VSP, RY vs TD, ENB vs TRP.' },
+          { href: '/screens/', title: 'Dynamic TSX Screens', body: '10 weekly lists: highest dividends, cheapest P/E, 10Y compounders.' },
         ].map((item) => (
           <a href={item.href} class="rounded-xl border border-border bg-surface p-5 no-underline transition hover:border-accent/40 hover:shadow-sm">
             <h3 class="font-display text-lg font-semibold text-ink">{item.title}</h3>
@@ -217,16 +223,17 @@ const fmtDate = (d: Date) =>
       </div>
       <div class="mt-4 flex flex-wrap gap-2 text-xs">
         {[
+          { href: '/compare/xeqt-vs-veqt/', label: 'XEQT vs VEQT' },
+          { href: '/compare/vfv-vs-vsp/', label: 'VFV vs VSP' },
+          { href: '/compare/xiu-vs-xic/', label: 'XIU vs XIC' },
+          { href: '/compare/zwb-vs-zeb/', label: 'ZWB vs ZEB' },
+          { href: '/stocks/us/nvda/', label: 'NVDA in Canada' },
+          { href: '/stocks/us/voo/', label: 'VOO in RRSP' },
+          { href: '/stocks/us/schd/', label: 'SCHD in Canada' },
           { href: '/compare/ry-vs-td/', label: 'RY vs TD' },
           { href: '/compare/bns-vs-bmo/', label: 'BNS vs BMO' },
-          { href: '/compare/cm-vs-na/', label: 'CM vs NA' },
-          { href: '/compare/bce-vs-t/', label: 'BCE vs T' },
           { href: '/compare/enb-vs-trp/', label: 'ENB vs TRP' },
-          { href: '/compare/cnq-vs-su/', label: 'CNQ vs SU' },
-          { href: '/compare/cnr-vs-cp/', label: 'CNR vs CP' },
-          { href: '/compare/fts-vs-ema/', label: 'FTS vs EMA' },
           { href: '/screens/highest-dividend-tsx-stocks/', label: 'Highest TSX Dividends' },
-          { href: '/screens/cheapest-tsx-stocks-by-pe/', label: 'Cheapest TSX P/E' },
         ].map((chip) => (
           <a
             href={chip.href}

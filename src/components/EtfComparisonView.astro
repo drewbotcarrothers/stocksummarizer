@@ -1,0 +1,228 @@
+---
+import ShareBar from './ShareBar.astro';
+import NewsletterSignup from './NewsletterSignup.astro';
+import AuthorBox from './AuthorBox.astro';
+import { type EtfComparison } from '../lib/etf-comparisons';
+import { fmtLong } from '../lib/seo';
+
+interface Props {
+  etf: EtfComparison;
+  pageUrl: string;
+}
+
+const { etf, pageUrl } = Astro.props;
+const { a, b } = etf;
+const asOfLabel = fmtLong(etf.asOfDate);
+
+const merWinner =
+  Math.abs(a.merNum - b.merNum) < 0.005
+    ? { label: 'Tied', detail: `${a.mer} vs ${b.mer}` }
+    : a.merNum < b.merNum
+      ? { label: a.ticker, detail: `${a.mer} vs ${b.mer}` }
+      : { label: b.ticker, detail: `${b.mer} vs ${a.mer}` };
+
+const rows: { label: string; va: string; vb: string; edge?: 'a' | 'b' }[] = [
+  { label: 'Fund Name', va: a.name, vb: b.name },
+  { label: 'Issuer', va: a.issuer, vb: b.issuer },
+  { label: 'Exchange & Currency', va: `${a.exchange} · ${a.currency}`, vb: `${b.exchange} · ${b.currency}` },
+  { label: 'Asset Class / Strategy', va: a.assetClass, vb: b.assetClass },
+  { label: 'Index / Underlying', va: a.indexTracked, vb: b.indexTracked },
+  { label: 'Management Fee', va: a.mgmtFee, vb: b.mgmtFee },
+  {
+    label: 'Published MER',
+    va: a.mer,
+    vb: b.mer,
+    edge: Math.abs(a.merNum - b.merNum) < 0.005 ? undefined : a.merNum < b.merNum ? 'a' : 'b',
+  },
+  { label: 'Currency Hedged?', va: a.hedged, vb: b.hedged },
+  { label: 'Distribution Frequency', va: a.distributionFreq, vb: b.distributionFreq },
+  { label: 'Holdings / Scope', va: a.holdingsSummary, vb: b.holdingsSummary },
+  { label: 'Geographic / Sector Mix', va: a.geographicMix, vb: b.geographicMix },
+  { label: '15% US Withholding Tax', va: a.usWhtNote, vb: b.usWhtNote },
+  { label: 'Tax Character (Non-Reg)', va: a.taxCharacter, vb: b.taxCharacter },
+  { label: 'Best Fit', va: a.bestFor, vb: b.bestFor },
+];
+---
+
+<article class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+  <nav class="text-sm text-ink-muted" aria-label="Breadcrumb">
+    <a href="/compare/" class="no-underline hover:text-accent-dark">Compare TSX Stocks &amp; ETFs</a>
+    <span class="mx-2" aria-hidden="true">/</span>
+    <span>{a.ticker} vs {b.ticker}</span>
+  </nav>
+
+  <header class="mt-4 border-b border-border pb-8">
+    <div class="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wide text-ink-muted">
+      <span class="rounded bg-accent-soft px-2 py-0.5 text-accent-dark">{etf.category}</span>
+      <span>Canadian ETF Matchup</span>
+      <span aria-hidden="true">·</span>
+      <span>Verified <time datetime={etf.asOfDate.toISOString().slice(0, 10)}>{asOfLabel}</time></span>
+    </div>
+
+    <h1 class="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">
+      {a.ticker} vs. {b.ticker}: {etf.headlineAngle}
+    </h1>
+    <p class="mt-3 text-lg leading-7 text-ink-muted">{etf.verdictSummary}</p>
+
+    <ShareBar title={`${a.ticker} vs ${b.ticker}: Fees, Holdings & Canadian Account Fit`} path={pageUrl} ticker={a.ticker} />
+  </header>
+
+  {/* Quick Scorecard */}
+  <section class="mt-8" aria-labelledby="etf-scorecard-heading">
+    <h2 id="etf-scorecard-heading" class="font-display text-2xl font-semibold">At-a-glance scorecard</h2>
+    <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="rounded-xl border border-border bg-surface-soft p-4">
+        <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Lower MER</p>
+        <p class="mt-1.5 font-display text-xl font-bold text-accent-dark">{merWinner.label}</p>
+        <p class="mt-1 font-mono text-xs text-ink-muted">{merWinner.detail}</p>
+      </div>
+      <div class="rounded-xl border border-border bg-surface-soft p-4">
+        <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Payout Cadence</p>
+        <p class="mt-1.5 font-display text-lg font-bold text-ink">{a.distributionFreq} vs {b.distributionFreq}</p>
+        <p class="mt-1 text-xs text-ink-muted">{a.ticker} / {b.ticker}</p>
+      </div>
+      <div class="rounded-xl border border-border bg-surface-soft p-4">
+        <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Currency Hedging</p>
+        <p class="mt-1.5 font-display text-base font-bold text-ink">{a.ticker}: {a.hedged.split(' ')[0]}</p>
+        <p class="mt-1 text-xs text-ink-muted">{b.ticker}: {b.hedged.split(' ')[0]}</p>
+      </div>
+      <div class="rounded-xl border border-border bg-surface-soft p-4">
+        <p class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Issuers</p>
+        <p class="mt-1.5 font-display text-base font-bold text-ink">{a.issuer.split(' ')[0]} vs {b.issuer.split(' ')[0]}</p>
+        <p class="mt-1 text-xs text-ink-muted">TSX-listed in CAD</p>
+      </div>
+    </div>
+  </section>
+
+  {/* Side-by-Side Table */}
+  <section class="mt-10" aria-labelledby="etf-table-heading">
+    <h2 id="etf-table-heading" class="font-display text-2xl font-semibold">
+      {a.ticker} vs. {b.ticker} side-by-side fund facts
+    </h2>
+    <div class="mt-4 overflow-x-auto rounded-xl border border-border bg-surface">
+      <table class="min-w-full border-collapse text-sm">
+        <thead>
+          <tr class="bg-ink text-left text-xs font-semibold uppercase tracking-wide text-white">
+            <th class="px-4 py-3">Feature</th>
+            <th class="px-4 py-3">{a.ticker} ({a.issuer.split(' ')[0]})</th>
+            <th class="px-4 py-3">{b.ticker} ({b.issuer.split(' ')[0]})</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-border align-top">
+          {rows.map((r) => (
+            <tr class="hover:bg-surface-soft">
+              <td class="px-4 py-2.5 font-medium text-ink whitespace-nowrap">{r.label}</td>
+              <td class:list={['px-4 py-2.5', r.edge === 'a' ? 'bg-accent-soft/45 font-bold text-accent-dark' : 'text-ink-muted']}>
+                {r.va}
+              </td>
+              <td class:list={['px-4 py-2.5', r.edge === 'b' ? 'bg-accent-soft/45 font-bold text-accent-dark' : 'text-ink-muted']}>
+                {r.vb}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    {(a.mer.includes('*') || b.mer.includes('*')) && (
+      <p class="mt-2 text-xs text-ink-muted">
+        *Vanguard lowered management fees on its asset-allocation ETFs to 0.17% in late 2025; historical published MER lags management-fee cuts until a full fiscal year elapses.
+      </p>
+    )}
+  </section>
+
+  {/* Canadian Account Location */}
+  <section class="mt-10 rounded-2xl border border-border bg-surface-soft p-6" aria-labelledby="etf-accounts-heading">
+    <h2 id="etf-accounts-heading" class="font-display text-2xl font-semibold">
+      TFSA vs. RRSP vs. FHSA vs. Taxable Account Fit
+    </h2>
+    <dl class="mt-4 grid gap-4 sm:grid-cols-2">
+      <div class="rounded-xl border border-border bg-surface p-4">
+        <dt class="text-xs font-bold uppercase tracking-wide text-accent-dark">TFSA</dt>
+        <dd class="mt-1.5 text-sm leading-6 text-ink-muted">{etf.accountGuidance.tfsa}</dd>
+      </div>
+      <div class="rounded-xl border border-border bg-surface p-4">
+        <dt class="text-xs font-bold uppercase tracking-wide text-accent-dark">RRSP</dt>
+        <dd class="mt-1.5 text-sm leading-6 text-ink-muted">{etf.accountGuidance.rrsp}</dd>
+      </div>
+      <div class="rounded-xl border border-border bg-surface p-4">
+        <dt class="text-xs font-bold uppercase tracking-wide text-accent-dark">FHSA</dt>
+        <dd class="mt-1.5 text-sm leading-6 text-ink-muted">{etf.accountGuidance.fhsa}</dd>
+      </div>
+      <div class="rounded-xl border border-border bg-surface p-4">
+        <dt class="text-xs font-bold uppercase tracking-wide text-accent-dark">Non-Registered (Taxable)</dt>
+        <dd class="mt-1.5 text-sm leading-6 text-ink-muted">{etf.accountGuidance.taxable}</dd>
+      </div>
+    </dl>
+    {etf.relatedToolHref && (
+      <div class="mt-4">
+        <a
+          href={etf.relatedToolHref}
+          class="inline-flex rounded-md bg-accent px-4 py-2 text-sm font-semibold text-white no-underline hover:bg-accent-dark"
+        >
+          {etf.relatedToolLabel ?? 'Open Interactive Calculator'} →
+        </a>
+      </div>
+    )}
+  </section>
+
+  {/* Plain-English Investor Fit */}
+  <section class="mt-10 rounded-2xl border border-accent/30 bg-surface-soft p-6" aria-labelledby="etf-verdict-heading">
+    <h2 id="etf-verdict-heading" class="font-display text-2xl font-semibold">Which fits which Canadian DIY investor?</h2>
+    <div class="mt-4 grid gap-4 md:grid-cols-2">
+      <div class="rounded-xl border border-border bg-surface p-5">
+        <h3 class="font-display text-lg font-semibold text-accent-dark">Choose {a.ticker} if…</h3>
+        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-ink-muted">
+          {etf.chooseA.map((pt) => <li>{pt}</li>)}
+        </ul>
+      </div>
+      <div class="rounded-xl border border-border bg-surface p-5">
+        <h3 class="font-display text-lg font-semibold text-accent-dark">Choose {b.ticker} if…</h3>
+        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-ink-muted">
+          {etf.chooseB.map((pt) => <li>{pt}</li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  {/* FAQ */}
+  <section class="mt-10" aria-labelledby="etf-faq-heading">
+    <h2 id="etf-faq-heading" class="font-display text-2xl font-semibold">Frequently asked questions</h2>
+    <div class="mt-4 space-y-4">
+      {etf.faqs.map((f) => (
+        <div class="rounded-xl border border-border bg-surface-soft p-5">
+          <h3 class="font-display text-base font-semibold text-ink">{f.q}</h3>
+          <p class="mt-2 text-sm leading-6 text-ink-muted">{f.a}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {/* Related Links */}
+  {etf.relatedLinks && etf.relatedLinks.length > 0 && (
+    <section class="mt-10" aria-labelledby="etf-related-heading">
+      <h2 id="etf-related-heading" class="font-display text-2xl font-semibold">Related Canadian ETF &amp; stock comparisons</h2>
+      <div class="mt-4 flex flex-wrap gap-2">
+        {etf.relatedLinks.map((rl) => (
+          <a
+            href={rl.href}
+            class="rounded-full border border-border bg-surface px-4 py-2 text-sm font-medium text-ink no-underline transition hover:border-accent/50 hover:text-accent-dark"
+          >
+            {rl.label} →
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <NewsletterSignup
+    variant="inline"
+    source={`compare-${etf.slug}`}
+    heading={`Smarter Canadian ETF & TSX investing — free every weekday`}
+    subheading="Get our 3-minute 4:30 PM ET TSX Close brief, weekly valuation tables, and Canadian tax tools."
+  />
+
+  <p class="mt-8 rounded-lg border border-border bg-surface-soft p-4 text-sm text-ink-muted">
+    <strong class="text-ink">Educational only — not financial or tax advice.</strong> Fund fees, allocations, and tax rules can change; verify current ETF Facts documents with the issuer before investing.
+  </p>
+  <AuthorBox />
+</article>

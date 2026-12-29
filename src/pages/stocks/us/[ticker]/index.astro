@@ -1,0 +1,350 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import JsonLd from '../../../../components/JsonLd.astro';
+import ShareBar from '../../../../components/ShareBar.astro';
+import NewsletterSignup from '../../../../components/NewsletterSignup.astro';
+import AuthorBox from '../../../../components/AuthorBox.astro';
+import { getAllUsSecurities, getDividendWhtVerdict, type UsSecurity } from '../../../../lib/us-stocks';
+import { SITE, breadcrumbLd, fmtLong } from '../../../../lib/seo';
+
+export async function getStaticPaths() {
+  const list = getAllUsSecurities();
+  return list.map((sec) => ({
+    params: { ticker: sec.slug },
+    props: { sec },
+  }));
+}
+
+const { sec } = Astro.props as { sec: UsSecurity };
+const allUs = getAllUsSecurities();
+const peers = allUs.filter((x) => x.category === sec.category && x.ticker !== sec.ticker).slice(0, 6);
+const wht = getDividendWhtVerdict(sec.dividendTier, sec.kind);
+const pageUrl = `/stocks/us/${sec.slug}/`;
+const asOfLabel = fmtLong(sec.asOfDate);
+
+const seoTitle = sec.cdrTicker
+  ? `${sec.ticker} in Canada: TFSA, RRSP, CDR & Tax Guide`
+  : `${sec.ticker} in Canada: TFSA, RRSP & US WHT Guide`;
+
+const metaDescription = sec.cdrTicker
+  ? `How to buy ${sec.company} (${sec.ticker}) in Canada: RRSP vs TFSA 15% US withholding tax, ${sec.cdrTicker} CAD-hedged CDR vs USD shares, and Norbert’s Gambit FX guide.`
+  : `How to buy ${sec.company} (${sec.ticker}) in Canada: RRSP vs TFSA 15% US dividend withholding tax, ${sec.canadianEtfAlt ? `CAD ETF alternatives (${sec.canadianEtfAlt})` : 'CAD access'}, and FX cost breakdown.`;
+
+const liveSnapshot = [
+  { label: 'Price (USD)', value: sec.priceUsd },
+  { label: 'Market Cap', value: sec.marketCapUsd },
+  { label: 'Trailing P/E', value: sec.pe ? `${sec.pe}x` : undefined },
+  { label: 'Forward P/E', value: sec.fwdPe ? `${sec.fwdPe}x` : undefined },
+  { label: 'Dividend Yield', value: sec.yieldPct },
+  { label: '1Y Return', value: sec.r1y },
+].filter((x) => x.value);
+
+const faqs = [
+  {
+    q: `Should Canadians hold ${sec.ticker} in a TFSA or RRSP?`,
+    a:
+      sec.dividendTier === 'none'
+        ? `Because ${sec.company} (${sec.ticker}) pays no dividend, Canadian investors face 0% US dividend withholding tax inside a TFSA, RRSP, or FHSA. A TFSA is often preferred for high-growth non-dividend stocks because all capital gains are 100% tax-free on withdrawal (though losses cannot be claimed).`
+        : sec.dividendTier === 'low'
+          ? `${sec.company} (${sec.ticker}) pays a modest dividend (<1% yield). Holding ${sec.ticker} directly in an RRSP eliminates the 15% US dividend withholding tax under Canada–US Tax Treaty Article XXI, while holding it in a TFSA incurs only a tiny annual withholding drag in exchange for 100% tax-free capital gains.`
+          : `For Canadian investors, an RRSP generally beats a TFSA or FHSA for ${sec.company} (${sec.ticker}). Holding the US-listed ${sec.ticker} ticker directly inside an RRSP waives the 15% IRS dividend withholding tax under Article XXI of the Canada–US Tax Treaty, whereas dividends in a TFSA or FHSA lose 15% permanently.`,
+  },
+  ...(sec.cdrTicker
+    ? [
+        {
+          q: `Should I buy the ${sec.cdrTicker} CAD-hedged CDR or USD ${sec.ticker} shares in Canada?`,
+          a: `CIBC’s ${sec.cdrTicker} CDR lets you buy fractional exposure to ${sec.company} in Canadian dollars with 0% ongoing management fee and no upfront FX conversion — but it carries a built-in notional currency hedge spread of up to 0.60% per year. For small or short-term CAD purchases, the CDR is convenient; for large long-term positions (especially inside a USD RRSP), converting CAD cheaply via Norbert’s Gambit and buying ${sec.exchange}: ${sec.ticker} avoids ongoing annual hedge drag.`,
+        },
+      ]
+    : [
+        {
+          q: `Is there a Canadian-listed ETF alternative to ${sec.ticker}?`,
+          a: `${sec.canadianEtfAlt ? `Canadian DIY investors commonly compare ${sec.ticker} with ${sec.canadianEtfAlt} in CAD.` : `${sec.ticker} is bought directly in USD on ${sec.exchange}.`} Keep in mind that Canadian-listed ETFs holding US equities still lose 15% Level-1 US dividend withholding tax inside an RRSP, whereas holding US-listed ${sec.ticker} directly in an RRSP is treaty-exempt.`,
+        },
+      ]),
+  {
+    q: `Do ${sec.ticker} dividends qualify for the Canadian Dividend Tax Credit?`,
+    a: `No. ${sec.company} (${sec.ticker}) is a US-domiciled ${sec.kind.toLowerCase()}, so any dividends paid — even if held via a Canadian-listed CDR or ETF wrapper — are treated as foreign income in a non-registered Canadian account and taxed at your full marginal rate (with the 15% US withholding tax generally recoverable via the federal Foreign Tax Credit).`,
+  },
+  {
+    q: `Does holding ${sec.ticker} trigger CRA Form T1135 or US estate tax?`,
+    a: `Inside a TFSA, RRSP, or FHSA, foreign stocks are exempt from CRA Form T1135 reporting. In a non-registered account, you must file Form T1135 if the total cost base of all specified foreign property (including ${sec.ticker}) exceeds C$100,000 at any point in the year. Separately, US-listed securities are US-situs assets for US estate tax rules if your worldwide estate exceeds the US exemption threshold.`,
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const webPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: `${sec.company} (${sec.ticker}) for Canadian Investors: TFSA, RRSP, CDR & Tax`,
+  description: metaDescription,
+  url: `${SITE}${pageUrl}`,
+  inLanguage: 'en-CA',
+  dateModified: sec.asOfDate.toISOString().slice(0, 10),
+  about: {
+    '@type': sec.kind === 'ETF' ? 'InvestmentFund' : 'Corporation',
+    name: sec.company,
+    tickerSymbol: `${sec.exchange}:${sec.ticker}`,
+  },
+};
+---
+
+<Layout title={seoTitle} description={metaDescription} canonicalPath={pageUrl}>
+  <JsonLd
+    slot="head"
+    data={[
+      webPageSchema,
+      breadcrumbLd([
+        { name: 'Home', url: '/' },
+        { name: 'US Stocks for Canadians', url: '/stocks/us/' },
+        { name: `${sec.company} (${sec.ticker})`, url: pageUrl },
+      ]),
+      faqSchema,
+    ]}
+  />
+
+  <article class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+    <nav class="text-sm text-ink-muted" aria-label="Breadcrumb">
+      <a href="/" class="no-underline hover:text-accent-dark">Home</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <a href="/stocks/us/" class="no-underline hover:text-accent-dark">US Stocks for Canadians</a>
+      <span class="mx-2" aria-hidden="true">/</span>
+      <span>{sec.ticker}</span>
+    </nav>
+
+    <header class="mt-4 border-b border-border pb-8">
+      <div class="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wide text-ink-muted">
+        <span class="rounded bg-accent-soft px-2 py-0.5 text-accent-dark">{sec.exchange}: {sec.ticker}</span>
+        <span>{sec.category}</span>
+        {sec.cdrTicker && (
+          <>
+            <span aria-hidden="true">·</span>
+            <span class="rounded bg-surface-soft px-2 py-0.5 text-ink">CDR: {sec.cdrTicker}</span>
+          </>
+        )}
+        {sec.expenseRatio && (
+          <>
+            <span aria-hidden="true">·</span>
+            <span class="rounded bg-surface-soft px-2 py-0.5 text-ink">ER: {sec.expenseRatio}</span>
+          </>
+        )}
+      </div>
+
+      <h1 class="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">
+        {sec.company} ({sec.ticker}) in Canada: TFSA, RRSP, {sec.cdrTicker ? 'CDR' : 'CAD ETFs'} &amp; Tax Guide
+      </h1>
+      <p class="mt-3 text-lg leading-7 text-ink-muted">{sec.summary}</p>
+      <p class="mt-3 rounded-xl border border-accent/30 bg-accent-soft/25 p-4 text-sm leading-6 text-ink">
+        <strong class="text-accent-dark">Canadian DIY takeaway:</strong> {sec.canadianAngle}
+      </p>
+
+      <ShareBar title={`${sec.company} (${sec.ticker}) in Canada: TFSA, RRSP & US Withholding Guide`} path={pageUrl} />
+    </header>
+
+    {/* Optional Live US Screener Snapshot Strip (auto-populated if src/data/us-screener.csv is present) */}
+    {liveSnapshot.length > 0 && (
+      <section class="mt-8" aria-labelledby="us-snapshot-heading">
+        <h2 id="us-snapshot-heading" class="font-display text-xl font-semibold">Latest USD Screener Snapshot ({asOfLabel})</h2>
+        <dl class="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+          {liveSnapshot.map((item) => (
+            <div class="rounded-xl border border-border bg-surface-soft p-3">
+              <dt class="text-xs text-ink-muted">{item.label}</dt>
+              <dd class="mt-1 font-mono text-base font-bold text-ink">{item.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    )}
+
+    {/* 1. How Canadians Buy This Security: USD vs CDR vs CAD ETF */}
+    <section class="mt-8" aria-labelledby="access-heading">
+      <h2 id="access-heading" class="font-display text-2xl font-semibold">
+        How Canadians Can Buy {sec.ticker}: USD Direct vs. {sec.cdrTicker ? `${sec.cdrTicker} CDR` : 'CAD ETF Alternative'}
+      </h2>
+      <div class="mt-4 overflow-x-auto rounded-xl border border-border bg-surface">
+        <table class="min-w-full border-collapse text-sm">
+          <thead>
+            <tr class="bg-ink text-left text-xs font-semibold uppercase tracking-wide text-white">
+              <th class="px-4 py-3">Feature</th>
+              <th class="px-4 py-3">Direct USD ({sec.exchange}: {sec.ticker})</th>
+              {sec.cdrTicker ? (
+                <th class="px-4 py-3">CAD-Hedged CDR ({sec.cdrTicker})</th>
+              ) : (
+                <th class="px-4 py-3">Canadian-Listed ETF Equivalent</th>
+              )}
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border align-top">
+            <tr>
+              <td class="px-4 py-2.5 font-medium text-ink">Trading Currency</td>
+              <td class="px-4 py-2.5 text-ink-muted">USD (requires USD account or FX conversion)</td>
+              <td class="px-4 py-2.5 text-ink-muted">
+                {sec.cdrTicker ? 'CAD (fractional exposure on Canadian exchange)' : `CAD (${sec.canadianEtfAlt ?? 'Canadian TSX ETF wrapper'})`}
+              </td>
+            </tr>
+            <tr>
+              <td class="px-4 py-2.5 font-medium text-ink">Ongoing Fee / Hedge Cost</td>
+              <td class="px-4 py-2.5 text-ink-muted">{sec.expenseRatio ? `${sec.expenseRatio} US expense ratio` : '0.00% ongoing management fee'}</td>
+              <td class="px-4 py-2.5 text-ink-muted">
+                {sec.cdrTicker
+                  ? '0% mgmt fee, but up to ~0.60%/yr notional CAD hedge spread'
+                  : 'Higher Canadian ETF MER (typically 0.09%–0.39%) vs. US ETF'}
+              </td>
+            </tr>
+            <tr>
+              <td class="px-4 py-2.5 font-medium text-ink">Currency Exposure</td>
+              <td class="px-4 py-2.5 text-ink-muted">Unhedged USD — benefits if USD rises vs. CAD</td>
+              <td class="px-4 py-2.5 text-ink-muted">
+                {sec.cdrTicker ? 'CAD-hedged — neutralizes USD/CAD swings' : 'Choose unhedged (e.g. VFV, QQC) or CAD-hedged (VSP, XQQ)'}
+              </td>
+            </tr>
+            <tr>
+              <td class="px-4 py-2.5 font-medium text-ink">15% US Withholding in RRSP</td>
+              <td class="px-4 py-2.5 font-semibold text-accent-dark">0% (Treaty Art. XXI exempt)</td>
+              <td class="px-4 py-2.5 text-ink-muted">
+                {sec.cdrTicker
+                  ? 'Foreign US-source dividend — check broker W-8BEN / QI handling; direct USD in RRSP is cleanest'
+                  : '15% Level-1 US withholding tax applies and cannot be recovered inside an RRSP'}
+              </td>
+            </tr>
+            <tr>
+              <td class="px-4 py-2.5 font-medium text-ink">Best For</td>
+              <td class="px-4 py-2.5 text-ink-muted">Long-term holders with USD accounts or Norbert’s Gambit</td>
+              <td class="px-4 py-2.5 text-ink-muted">
+                {sec.cdrTicker
+                  ? 'Smaller CAD deposits or investors who specifically want CAD hedging'
+                  : 'Hands-off CAD dollar-cost averaging without currency conversion'}
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    {/* 2. Canadian Account-Location Matrix */}
+    <section class="mt-10 rounded-2xl border border-border bg-surface-soft p-6" aria-labelledby="account-matrix-heading">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 id="account-matrix-heading" class="font-display text-2xl font-semibold">
+          TFSA vs. RRSP vs. FHSA vs. Taxable for {sec.ticker}
+        </h2>
+        <span class="rounded-full bg-accent-soft px-3 py-1 text-xs font-bold text-accent-dark">{wht.badge}</span>
+      </div>
+      <p class="mt-2 text-sm text-ink-muted">
+        <strong class="text-ink">Recommended primary account:</strong> {wht.bestAccount}
+      </p>
+
+      <dl class="mt-4 grid gap-4 sm:grid-cols-2">
+        <div class="rounded-xl border border-border bg-surface p-4">
+          <dt class="text-xs font-bold uppercase tracking-wide text-accent-dark">TFSA</dt>
+          <dd class="mt-1.5 text-sm leading-6 text-ink-muted">{wht.tfsaText}</dd>
+        </div>
+        <div class="rounded-xl border border-border bg-surface p-4">
+          <dt class="text-xs font-bold uppercase tracking-wide text-accent-dark">RRSP</dt>
+          <dd class="mt-1.5 text-sm leading-6 text-ink-muted">{wht.rrspText}</dd>
+        </div>
+        <div class="rounded-xl border border-border bg-surface p-4">
+          <dt class="text-xs font-bold uppercase tracking-wide text-accent-dark">FHSA</dt>
+          <dd class="mt-1.5 text-sm leading-6 text-ink-muted">{wht.fhsaText}</dd>
+        </div>
+        <div class="rounded-xl border border-border bg-surface p-4">
+          <dt class="text-xs font-bold uppercase tracking-wide text-accent-dark">Non-Registered (Taxable)</dt>
+          <dd class="mt-1.5 text-sm leading-6 text-ink-muted">{wht.taxableText}</dd>
+        </div>
+      </dl>
+
+      <div class="mt-5 flex flex-wrap gap-3 text-sm">
+        <a
+          href="/tools/tfsa-vs-rrsp-vs-fhsa-calculator/"
+          class="rounded-md bg-accent px-4 py-2 font-semibold text-white no-underline hover:bg-accent-dark"
+        >
+          Model {sec.ticker} in TFSA vs. RRSP vs. FHSA →
+        </a>
+        <a
+          href="/tools/reverse-dcf-fair-value-calculator/"
+          class="rounded-md border border-border bg-surface px-4 py-2 font-semibold text-ink no-underline hover:border-accent/50"
+        >
+          Run Reverse DCF Check →
+        </a>
+      </div>
+    </section>
+
+    {/* 3. FX & Conversion Playbook */}
+    <section class="mt-10" aria-labelledby="fx-heading">
+      <h2 id="fx-heading" class="font-display text-2xl font-semibold">CAD-to-USD FX Cost Checklist for {sec.ticker}</h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-ink-muted">
+        <li>
+          <strong class="text-ink">Avoid default 1.5%–2.5% brokerage FX fees:</strong> Paying 1.5% going in and 1.5% coming out immediately costs 3.0% round-trip on {sec.ticker}.
+        </li>
+        <li>
+          <strong class="text-ink">Use Norbert’s Gambit (`DLR` / `DLR.U`) or low-FX brokers:</strong> For conversions above ~C\$2,500–C\$5,000, journaling `DLR` to `DLR.U` (or using Interactive Brokers spot FX) typically cuts currency conversion cost under 0.10%–0.20%.
+        </li>
+        <li>
+          <strong class="text-ink">Keep USD dividends in USD:</strong> Ensure your Canadian broker holds a dual-currency USD sub-account so {sec.ticker} dividends or sale proceeds aren’t auto-converted back to CAD at steep bank spreads.
+        </li>
+      </ul>
+      <p class="mt-3 text-xs text-ink-muted">
+        Deep-dive reading:{' '}
+        <a href="/investing/accounts/canada-us-tax-treaty-diy-stock-holders/">Canada–US Tax Treaty for DIY Stock Holders</a> ·{' '}
+        <a href="/investing/accounts/account-location-us-dividend-stocks/">Account Location for US Dividend Stocks</a> ·{' '}
+        <a href="/compare/vfv-vs-vsp/">VFV vs VSP</a>.
+      </p>
+    </section>
+
+    {/* 4. FAQ */}
+    <section class="mt-10" aria-labelledby="us-faq-heading">
+      <h2 id="us-faq-heading" class="font-display text-2xl font-semibold">Frequently asked questions</h2>
+      <div class="mt-4 space-y-4">
+        {faqs.map((f) => (
+          <div class="rounded-xl border border-border bg-surface-soft p-5">
+            <h3 class="font-display text-base font-semibold text-ink">{f.q}</h3>
+            <p class="mt-2 text-sm leading-6 text-ink-muted">{f.a}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    {/* 5. Related US Stocks in Same Category */}
+    {peers.length > 0 && (
+      <section class="mt-10" aria-labelledby="us-peers-heading">
+        <h2 id="us-peers-heading" class="font-display text-2xl font-semibold">More {sec.category} in Canada</h2>
+        <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {peers.map((p) => (
+            <li>
+              <a
+                href={`/stocks/us/${p.slug}/`}
+                class="block rounded-xl border border-border bg-surface p-4 no-underline transition hover:border-accent/40"
+              >
+                <span class="text-xs font-bold uppercase text-accent-dark">{p.ticker}</span>
+                <span class="mt-1 block text-sm font-semibold text-ink">{p.company}</span>
+                <span class="mt-0.5 block text-xs text-ink-muted">
+                  {p.cdrTicker ? `CDR: ${p.cdrTicker}` : p.canadianEtfAlt ?? p.exchange}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <NewsletterSignup
+      variant="inline"
+      source={`us-stock-${sec.slug}`}
+      heading="Daily TSX close wraps & cross-border Canadian investing guides"
+      subheading="Free 3-minute 4:30 PM ET market brief plus weekly valuation tables and Canadian tax calculators."
+    />
+
+    <p class="mt-8 rounded-lg border border-border bg-surface-soft p-4 text-sm text-ink-muted">
+      <strong class="text-ink">Educational only — not financial or tax advice.</strong> Cross-border withholding rules, CDR ratios/listings, and ETF fees change; verify with CRA guidance, your brokerage, and issuer prospectuses before investing.
+    </p>
+    <AuthorBox />
+  </article>
+</Layout>

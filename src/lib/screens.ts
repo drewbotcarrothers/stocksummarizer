@@ -48,7 +48,7 @@ const SCREEN_DEFS: ScreenDef[] = [
       'High yields can reflect falling share prices or stretched cash flows. Always inspect payout ratios (or AFFO/DCF for REITs and pipelines) before chasing top-decile yields.',
     primaryMetricLabel: 'Indicated yield',
     primaryMetricKey: 'yieldPct',
-    filter: (s) => s.hasFullScreener && (s.yieldNum ?? 0) >= 3.5,
+    filter: (s) => s.hasFullScreener && s.indexable && (s.yieldNum ?? 0) >= 3.5 && (s.yieldNum ?? 0) <= 20,
     sort: (a, b) => (b.yieldNum ?? 0) - (a.yieldNum ?? 0),
     limit: 30,
   },
@@ -59,14 +59,16 @@ const SCREEN_DEFS: ScreenDef[] = [
     description:
       'Canadian TSX stocks yielding 3.0%+ with trailing payout ratios between 1% and 75% — screening for dividend income without extreme earnings stretch.',
     eyebrow: 'Dividend Safety Screen',
-    criteria: 'Indicated dividend yield ≥ 3.0% and positive trailing payout ratio ≤ 75%, sorted by yield descending.',
+    criteria: 'Liquid TSX stocks (≥ C$500M) with indicated dividend yield ≥ 3.0% and positive trailing payout ratio ≤ 75%, sorted by yield descending.',
     caution:
       'Trailing payout ratios use GAAP net income, which can look low at cyclical earnings peaks (energy, mining) and artificially high for REITs or pipelines.',
     primaryMetricLabel: 'Indicated yield',
     primaryMetricKey: 'yieldPct',
     filter: (s) =>
       s.hasFullScreener &&
+      s.indexable &&
       (s.yieldNum ?? 0) >= 3.0 &&
+      (s.yieldNum ?? 0) <= 20 &&
       (s.payoutNum ?? 0) > 0 &&
       (s.payoutNum ?? 999) <= 75,
     sort: (a, b) => (b.yieldNum ?? 0) - (a.yieldNum ?? 0),
@@ -77,14 +79,14 @@ const SCREEN_DEFS: ScreenDef[] = [
     title: 'Cheapest TSX Stocks by Trailing P/E',
     seoTitle: 'Cheapest TSX Stocks by P/E Ratio (Weekly Screen)',
     description:
-      'Lowest trailing P/E stocks across 12 major Canadian TSX sectors, paired with forward P/E, price-to-book, dividend yield, and 1-year price return.',
+      'Lowest trailing P/E liquid Canadian TSX stocks, paired with forward P/E, price-to-book, dividend yield, and 1-year price return.',
     eyebrow: 'Value Screen',
-    criteria: 'Positive trailing P/E ratio (> 0x), ranked from lowest multiple upward.',
+    criteria: 'Liquid TSX stocks (≥ C$500M) with trailing P/E ≥ 3.0x (filtering one-time accounting gains), ranked from lowest multiple upward.',
     caution:
       'Cyclical producers (oil, gas, base metals, gold) often print their lowest trailing P/E near commodity cycle peaks. Compare trailing P/E against forward P/E and sector medians.',
     primaryMetricLabel: 'Trailing P/E',
     primaryMetricKey: 'pe',
-    filter: (s) => s.hasFullScreener && (s.peNum ?? 0) > 0,
+    filter: (s) => s.hasFullScreener && s.indexable && (s.peNum ?? 0) >= 3,
     sort: (a, b) => (a.peNum ?? 999) - (b.peNum ?? 999),
     limit: 25,
   },
@@ -95,12 +97,12 @@ const SCREEN_DEFS: ScreenDef[] = [
     description:
       'Liquid Canadian TSX stocks trading at the lowest forward P/E multiples, alongside trailing P/E, dividend yield, and Street consensus upside.',
     eyebrow: 'Forward Value Screen',
-    criteria: 'Positive forward P/E ratio (> 0x), ranked from cheapest forward earnings multiple upward.',
+    criteria: 'Liquid TSX stocks (≥ C$500M) with forward P/E ≥ 3.0x, ranked from cheapest forward earnings multiple upward.',
     caution:
       'Forward P/E relies on analyst EPS forecasts that can reset sharply during macro slowdowns or commodity swings. Pair it with balance-sheet leverage and consensus analyst count.',
     primaryMetricLabel: 'Forward P/E',
     primaryMetricKey: 'fwdPe',
-    filter: (s) => s.hasFullScreener && (s.fwdPeNum ?? 0) > 0,
+    filter: (s) => s.hasFullScreener && s.indexable && (s.fwdPeNum ?? 0) >= 3,
     sort: (a, b) => (a.fwdPeNum ?? 999) - (b.fwdPeNum ?? 999),
     limit: 25,
   },
@@ -124,9 +126,9 @@ const SCREEN_DEFS: ScreenDef[] = [
     title: 'Canadian REIT Distribution Yields & Valuation',
     seoTitle: 'Canadian REIT Yields & Multiples (TSX Screen)',
     description:
-      '12 liquid TSX REITs ranked by indicated distribution yield, with price-to-book, 1-year returns, and analyst targets from our weekly screener.',
+      'Liquid TSX REITs ranked by indicated distribution yield, with price-to-book, 1-year returns, and analyst targets from our weekly screener.',
     eyebrow: 'REIT Income Screen',
-    criteria: 'All 12 liquid TSX REITs in our Real Estate peer set, ranked by indicated distribution yield descending.',
+    criteria: 'All liquid TSX REITs in our Real Estate peer set, ranked by indicated distribution yield descending.',
     caution:
       'REITs should be evaluated on FFO/AFFO per unit and debt-refinancing schedules rather than GAAP P/E. Remember that REIT distributions are typically better placed inside a TFSA or RRSP.',
     primaryMetricLabel: 'Indicated yield',
@@ -139,14 +141,14 @@ const SCREEN_DEFS: ScreenDef[] = [
     title: 'Top Performing TSX Stocks Over 1 Year',
     seoTitle: 'Top Performing TSX Stocks (1-Year Return Screen)',
     description:
-      'Biggest 1-year winners across our 12-sector Canadian TSX universe, paired with 1-month momentum, forward P/E, and remaining upside to consensus targets.',
+      'Biggest 1-year winners across liquid Canadian TSX stocks, paired with 1-month momentum, forward P/E, and remaining upside to consensus targets.',
     eyebrow: 'Momentum Screen',
-    criteria: 'Liquid TSX sector leaders ranked by trailing 1-year price return descending.',
+    criteria: 'Liquid TSX stocks (≥ C$500M) ranked by trailing 1-year price return descending.',
     caution:
       'Strong trailing 1-year returns can mean re-rating is already priced in. Check 1-month pullback trends and implied upside to consensus targets before chasing winners.',
     primaryMetricLabel: '1Y return',
     primaryMetricKey: 'r1y',
-    filter: (s) => s.hasFullScreener && s.r1yNum !== undefined,
+    filter: (s) => s.hasFullScreener && s.indexable && s.r1yNum !== undefined,
     sort: (a, b) => (b.r1yNum ?? -999) - (a.r1yNum ?? -999),
     limit: 25,
   },
@@ -157,12 +159,12 @@ const SCREEN_DEFS: ScreenDef[] = [
     description:
       'Canadian TSX stocks with the strongest 10-year price appreciation across tech, industrials, financials, mining, and retail — plus current valuation multiples.',
     eyebrow: 'Long-Term Compounders',
-    criteria: 'Liquid TSX sector leaders with 10-year price-return history, ranked by 10Y return descending.',
+    criteria: 'Liquid TSX stocks (≥ C$500M) with 10-year price-return history, ranked by 10Y return descending.',
     caution:
       'Price returns exclude reinvested dividends (which represent a large share of total return for banks, pipelines, and utilities). Past compounding does not guarantee future multiples.',
     primaryMetricLabel: '10Y return',
     primaryMetricKey: 'r10y',
-    filter: (s) => s.hasFullScreener && s.r10yNum !== undefined,
+    filter: (s) => s.hasFullScreener && s.indexable && s.r10yNum !== undefined,
     sort: (a, b) => (b.r10yNum ?? -999) - (a.r10yNum ?? -999),
     limit: 25,
   },

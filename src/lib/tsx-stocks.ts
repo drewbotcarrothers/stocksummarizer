@@ -9,7 +9,7 @@
  *  3. Optional full TSX screener CSV at src/data/tsx-screener.csv (when dropped in,
  *     automatically scales ticker coverage with market-cap & completeness gating)
  */
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { extractPeerTables, type PeerTable } from './peer-tables';
@@ -337,11 +337,14 @@ function applyTableRow(stock: TsxStock, table: PeerTable, cells: string[]) {
 }
 
 /** Optional CSV loader if src/data/tsx-screener.csv is present in the repo. */
-function parseOptionalScreenerCsv(): Record<string, string>[] {
-  const csvPath = join(process.cwd(), 'src/data/tsx-screener.csv');
-  if (!existsSync(csvPath)) return [];
-  const raw = readFileSync(csvPath, 'utf8').replace(/^\uFEFF/, '');
-  const lines = raw.split(/\r?\n/).filter(Boolean);
+interface ScreenerCsvPayload {
+  rows: Record<string, string>[];
+  sourceFile: string;
+  fileDate?: string;
+}
+
+function parseCsvText(raw: string): Record<string, string>[] {
+  const lines = raw.replace(/^\uFEFF/, '').split(/\r?\n/).filter(Boolean);
   if (lines.length < 2) return [];
   const parseLine = (line: string): string[] => {
     const out: string[] = [];
@@ -364,6 +367,34 @@ function parseOptionalScreenerCsv(): Record<string, string>[] {
     headers.forEach((h, i) => { obj[h] = vals[i] ?? ''; });
     return obj;
   });
+}
+
+function loadLatestScreenerCsv(): ScreenerCsvPayload {
+  // 1. Prefer the newest dated full merge in data/screener/tsx-YYYY-MM-DD.csv (163-col TradingView merge)
+  const screenerDir = join(process.cwd(), 'data/screener');
+  if (existsSync(screenerDir)) {
+    const dated = readdirSync(screenerDir)
+      .filter((f) => /^tsx-\d{4}-\d{2}-\d{2}\.csv$/i.test(f))
+      .sort();
+    if (dated.length > 0) {
+      const latest = dated[dated.length - 1];
+      const fileDate = latest.match(/(\d{4}-\d{2}-\d{2})/)?.[1];
+      return {
+        rows: parseCsvText(readFileSync(join(screenerDir, latest), 'utf8')),
+        sourceFile: latest,
+        fileDate,
+      };
+    }
+  }
+  // 2. Fallback to optional src/data/tsx-screener.csv
+  const fallbackPath = join(process.cwd(), 'src/data/tsx-screener.csv');
+  if (existsSync(fallbackPath)) {
+    return {
+      rows: parseCsvText(readFileSync(fallbackPath, 'utf8')),
+      sourceFile: 'tsx-screener.csv',
+    };
+  }
+  return { rows: [], sourceFile: 'none' };
 }
 
 let cachedStocks: Promise<TsxStock[]> | undefined;
@@ -514,31 +545,172 @@ async function buildStocks(): Promise<TsxStock[]> {
     }
   }
 
-  // 3. Optional full TSX screener CSV support (quality-gated: >= C$250M market cap for indexation)
-  const csvRows = parseOptionalScreenerCsv();
+  // 3. Full TSX screener CSV ingestion (auto-discovers latest data/screener/tsx-YYYY-MM-DD.csv,
+  //    quality-gated: >= C$250M built, >= C$500M indexable; PR/WT/DB/USD-only classes skipped)
+  const { rows: csvRows, sourceFile: csvSourceName, fileDate: csvFileDate } = loadLatestScreenerCsv();
+
+  // Derive stable close date from matching sector frontmatter (never build-time new Date())
+  const matchingSector = sectors.find((s) => s.data.screenerFile === csvSourceName);
+  const newestSectorClose = sectors
+    .map((s) => s.data.screenerCloseDate ?? s.data.screenerDate)
+    .sort((a, b) => b.valueOf() - a.valueOf())[0];
+  let csvAsOfDate =
+    matchingSector?.data.screenerCloseDate ??
+    matchingSector?.data.screenerDate ??
+    (csvFileDate ? new Date(`${csvFileDate}T12:00:00Z`) : newestSectorClose ?? new Date('2026-12-24T12:00:00Z'));
+
+  const metaPath = join(process.cwd(), 'src/data/tsx-screener.meta.json');
+  if (!matchingSector && existsSync(metaPath)) {
+    try {
+      const meta = JSON.parse(readFileSync(metaPath, 'utf8')) as { closeDate?: string };
+      if (meta.closeDate) csvAsOfDate = new Date(`${meta.closeDate}T12:00:00Z`);
+    } catch {
+      /* ignore malformed meta */
+    }
+  }
+
+  const fmtPctCell = (raw?: string): string | undefined => {
+    const v = cleanCell(raw);
+    if (!v) return undefined;
+    if (v.includes('%')) return v;
+    const n = parseNum(v);
+    if (n === undefined) return undefined;
+    return `${n >= 0 ? '+' : ''}${n.toFixed(1)}%`;
+  };
+  const fmtYieldCell = (raw?: string): string | undefined => {
+    const v = cleanCell(raw);
+    if (!v) return undefined;
+    if (v.includes('%')) return v;
+    const n = parseNum(v);
+    if (n === undefined || n <= 0) return undefined;
+    return `${n.toFixed(2)}%`;
+  };
+  const fmtMultCell = (raw?: string): string | undefined => {
+    const n = parseNum(cleanCell(raw));
+    if (n === undefined || n <= 0) return undefined;
+    return n.toFixed(1);
+  };
+  const fmtBillions = (raw?: string): string | undefined => {
+    const n = parseNum(cleanCell(raw));
+    if (n === undefined || !Number.isFinite(n)) return undefined;
+    const sign = n < 0 ? '−' : '';
+    const abs = Math.abs(n);
+    if (abs >= 1_000_000_000) return `${sign}$${(abs / 1_000_000_000).toFixed(1)}B`;
+    if (abs >= 1_000_000) return `${sign}$${Math.round(abs / 1_000_000)}M`;
+    if (abs >= 1_000) return `${sign}$${Math.round(abs / 1_000)}K`;
+    return undefined;
+  };
+  const cleanRating = (raw?: string): string | undefined => {
+    const v = cleanCell(raw);
+    if (!v || /^no rating$/i.test(v)) return undefined;
+    return v;
+  };
+
   for (const row of csvRows) {
-    const tk = (row.Symbol || row.Ticker || '').replace(/^TSX:/i, '').trim().toUpperCase();
-    if (!tk || byTicker.has(tk)) continue;
-    const mcapB = parseMarketCapB(row['Market Capitalization'] || row.MarketCap);
-    // Gate CSV-only rows to liquid issuers (>= C$250M) with valid price
-    const priceVal = parseNum(row.Price);
-    if (!priceVal || !mcapB || mcapB < 0.25) continue;
-    const company = (row.Description || row.Name || tk).trim();
+    const tk = (row.symbol || row.Symbol || row.Ticker || '').replace(/^(TSX|TSE):/i, '').trim().toUpperCase();
+    if (!tk) continue;
+    // Skip preferreds, warrants, debentures, and USD duplicate .U share classes
+    if (/\.(PR|WT|DB|U)(\.|$)/i.test(tk)) continue;
+
+    const priceCurrency = (row['overview__Price - Currency'] || 'CAD').trim().toUpperCase();
+    if (priceCurrency !== 'CAD') continue;
+
+    const priceVal = parseNum(row['overview__Price'] || row.Price);
+    const mcapB = parseMarketCapB(
+      row['overview__Market capitalization'] || row['Market Capitalization'] || row.MarketCap || row['Market cap'],
+    );
+    if (!priceVal || priceVal <= 0 || !mcapB) continue;
+
+    const existing = byTicker.get(tk);
+    // Gate brand-new CSV-only rows to liquid issuers (>= C$250M; >= C$500M indexable)
+    if (!existing && mcapB < 0.25) continue;
+
+    const dpsVal = parseNum(
+      cleanCell(row['dividends__Dividends per share, Annual'] || row['Dividends per Share (Annual)'] || row.DPS),
+    );
+    const targetVal = parseNum(cleanCell(row['Target 1Y'] || row.Target1Y || row['Analyst Target']));
+
+    const hydrated: Partial<TsxStock> = {
+      price: `$${priceVal.toFixed(2)}`,
+      marketCap: mcapB >= 1 ? `$${mcapB.toFixed(1)}B` : `$${Math.round(mcapB * 1000)}M`,
+      revenue: fmtBillions(row['income_statement__Total revenue, Trailing 12 months']) ?? cleanCell(row['Total Revenue (TTM)'] || row.Revenue),
+      netIncome: fmtBillions(row['income_statement__Net income, Trailing 12 months']) ?? cleanCell(row['Net Income (TTM)'] || row.NetIncome),
+      r1m: fmtPctCell(row['performance__Performance %, 1 month'] || row['Performance % 1M'] || row['1M']),
+      r3m: fmtPctCell(row['performance__Performance %, 3 months']),
+      r6m: fmtPctCell(row['performance__Performance %, 6 months']),
+      rYtd: fmtPctCell(row['performance__Performance %, Year to date'] || row['Performance % YTD'] || row.YTD),
+      r1y: fmtPctCell(row['performance__Performance %, 1 year'] || row['Performance % 1Y'] || row['1Y']),
+      r5y: fmtPctCell(row['performance__Performance %, 5 years'] || row['Performance % 5Y'] || row['5Y']),
+      r10y: fmtPctCell(row['performance__Performance %, 10 years']),
+      pe: fmtMultCell(row['valuation__Price to earnings ratio'] || row['overview__Price to earnings ratio'] || row['Price to Earnings Ratio (TTM)'] || row.PE),
+      fwdPe: fmtMultCell(row['forecasts__Price to earnings ratio forward'] || row['Forward P/E'] || row.FwdPE),
+      peg: fmtMultCell(row['valuation__Price to earning to growth, Trailing 12 months']),
+      ps: fmtMultCell(row['valuation__Price to sales ratio'] || row['Price to Sales (FY)'] || row.PS),
+      pb: fmtMultCell(row['valuation__Price to book ratio'] || row['Price to Book Ratio'] || row.PB),
+      pfcf: fmtMultCell(row['valuation__Price to free cash flow ratio'] || row['Price to Free Cash Flow (TTM)'] || row.PFCF),
+      dps: dpsVal && dpsVal > 0 ? `$${dpsVal.toFixed(2)}` : undefined,
+      yieldPct: fmtYieldCell(
+        row['dividends__Dividend yield % (indicated)'] ||
+          row['Dividend Yield Forward'] ||
+          row['dividends__Dividend yield %, Trailing 12 months'] ||
+          row.Yield,
+      ),
+      payoutPct: fmtYieldCell(row['dividends__Dividend payout ratio %, Trailing 12 months'] || row['Payout Ratio (TTM)'] || row.Payout),
+      rating: cleanRating(row['overview__Analyst rating'] || row['Analyst Rating'] || row.Rating),
+      target1y: targetVal && targetVal > 0 ? `$${targetVal.toFixed(2)}` : undefined,
+      upsidePct:
+        targetVal && targetVal > 0
+          ? `${(((targetVal - priceVal) / priceVal) * 100 >= 0 ? '+' : '')}${(((targetVal - priceVal) / priceVal) * 100).toFixed(1)}%`
+          : undefined,
+      analysts: cleanCell(row.Analysts),
+    };
+
+    if (existing) {
+      // For brief-only stocks not in the 12 sector peer tables: if the weekly screener CSV
+      // is strictly newer than the brief, refresh live snapshot metrics from the CSV;
+      // otherwise only backfill missing fields.
+      if (!existing.hasFullScreener) {
+        const csvIsNewer = csvAsOfDate > existing.asOfDate;
+        existing.hasFullScreener = true;
+        existing.screenerFile = csvSourceName;
+        if (csvIsNewer) existing.asOfDate = csvAsOfDate;
+        for (const [k, v] of Object.entries(hydrated)) {
+          if (v !== undefined && (csvIsNewer || (existing as unknown as Record<string, unknown>)[k] === undefined)) {
+            (existing as unknown as Record<string, unknown>)[k] = v;
+          }
+        }
+        // Keep brief-sourced 1Y target upside math consistent if price refreshed without a CSV target
+        if (csvIsNewer && !hydrated.target1y && existing.target1y) {
+          const tNum = parseNum(existing.target1y);
+          if (tNum && tNum > 0 && priceVal > 0) {
+            const up = ((tNum - priceVal) / priceVal) * 100;
+            existing.upsidePct = `${up >= 0 ? '+' : ''}${up.toFixed(1)}%`;
+          }
+        }
+      }
+      continue;
+    }
+
+    const company = (
+      row['overview__Description'] ||
+      row['valuation__Description'] ||
+      row.Description ||
+      row.Name ||
+      row.Company ||
+      tk
+    ).trim();
+    const rowDate = cleanCell(row.CloseDate || row.AsOfDate);
     const stock: TsxStock = {
       ticker: tk,
       slug: tickerToSlug(tk),
       company,
       market: 'TSX',
-      sectorName: row.Sector || 'TSX Equities',
-      asOfDate: new Date(),
-      screenerFile: 'tsx-screener.csv',
+      sectorName: cleanCell(row['overview__Sector'] || row.Sector) || 'TSX Equities',
+      asOfDate: rowDate ? new Date(`${rowDate}T12:00:00Z`) : csvAsOfDate,
+      screenerFile: csvSourceName,
       hasFullScreener: true,
       indexable: mcapB >= 0.5, // stricter indexation threshold (>= C$500M) for CSV-only hubs
-      price: `$${priceVal.toFixed(2)}`,
-      marketCap: mcapB >= 1 ? `$${mcapB.toFixed(1)}B` : `$${Math.round(mcapB * 1000)}M`,
-      pe: cleanCell(row['Price to Earnings Ratio (TTM)'] || row.PE),
-      pb: cleanCell(row['Price to Book Ratio'] || row.PB),
-      yieldPct: cleanCell(row['Dividend Yield Forward'] || row.Yield),
+      ...hydrated,
       briefs: [],
     };
     byTicker.set(tk, stock);
