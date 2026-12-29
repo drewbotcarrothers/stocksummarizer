@@ -30,6 +30,14 @@ ATCO Ltd. (TSX: ACO.X), the Calgary-based holding company that owns 52.39% of Ca
 
 Even after that 74% run, ATCO trades at **17.9x forward earnings** and **11.8x EV/EBITDA** — the lowest multiples across seven major Canadian utilities. The question for investors ahead of the January 22 proxy deadline is whether the market is still underpricing the standalone ATCO spin-off, or whether regulatory hurdles and a cautious **CA$83.43** consensus target cap near-term upside. Below we break down the merger circular, the implied spin-off math, third-quarter segment results, and how ATCO compares with Fortis, Hydro One, Emera, AltaGas, Canadian Utilities, and Capital Power on size, returns, valuation, dividends, and analyst targets.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/aco-2026-12-25-hook-640.webp 640w, /images/summaries/aco-2026-12-25-hook.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/aco-2026-12-25-hook.jpg" srcset="/images/summaries/aco-2026-12-25-hook-640.jpg 640w, /images/summaries/aco-2026-12-25-hook.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="Aerial view of high-voltage transmission towers crossing golden prairie farmland toward snow-capped Rocky Mountains at sunset" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Transmission towers on the Alberta prairie, from the opening clip of the ATCO video. Photorealistic AI-generated aerial illustration of high-voltage transmission towers across Alberta prairie farmland toward the Rocky Mountains at golden hour.</figcaption>
+</figure>
+
 ## What happened: merger circular filed, Jan. 26 vote set, timeline pulled forward
 
 On **December 23, 2026**, ATCO, Canadian Utilities, and Emera announced the filing of their Joint Management Information Circular after receiving an interim order from the Court of King's Bench of Alberta on **December 18, 2026**. Key terms and dates in the filing include:
@@ -41,6 +49,14 @@ On **December 23, 2026**, ATCO, Canadian Utilities, and Emera announced the fili
 - **Combined utility scale:** the merged Emera–Canadian Utilities platform expects roughly **80% of adjusted earnings** from Alberta and Florida, backed by **$33.5 billion** in planned capital spending (Canadian Utilities 2026–2030 plus Emera 2027–2031).
 
 Do the arithmetic on what ATCO holders are buying at CA$91.50. At Emera's December 11 screener price of **CA$74.35**, the 0.865 Emera share component is worth roughly **CA$64.31** per ATCO share. Subtracting that from CA$91.50 leaves an implied market value of about **CA$27.19 per share** for the spun-off New ATCO entity — housing ATCO Structures & Logistics, ATCO Frontec defence and operational support services, Neltume Ports, and corporate investments.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/aco-2026-12-25-sunset-lines-640.webp 640w, /images/summaries/aco-2026-12-25-sunset-lines.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/aco-2026-12-25-sunset-lines.jpg" srcset="/images/summaries/aco-2026-12-25-sunset-lines-640.jpg 640w, /images/summaries/aco-2026-12-25-sunset-lines.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="Silhouetted high-voltage transmission towers and power lines against an orange sunset sky" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Transmission lines at sunset. This photo is also the background of the video thumbnail. Photo: Kkiefuik, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Transmission_Lines_at_Sunset.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### The Q3 2026 print behind the spin-off case
 
@@ -58,6 +74,14 @@ The weak spot in GAAP trailing numbers is Canadian Utilities' one-time charges, 
 ATCO operates as a diversified infrastructure holding company: its 52.39% ownership of Canadian Utilities provides regulated electricity and natural gas transmission and distribution in Alberta and Australia, while ATCO Structures & Logistics, ATCO Frontec, and Neltume Ports generate higher-growth, non-regulated industrial and logistics cash flows. Separating those two engines is the core strategic logic of the Emera arrangement.
 
 On the TSX screener, ATCO sits in the **Utilities** sector. **Fortis (FTS)** and **Hydro One (H)** are Canada's largest regulated electric and gas transmission benchmarks. **Emera (EMA)** and **Canadian Utilities (CU)** are the direct merger counterparties. **AltaGas (ALA)** pairs regulated U.S. gas utilities with midstream infrastructure, while **Capital Power (CPX)** offers a contracted and merchant power-generation comparison. Smaller renewable names and U.S.-dollar island utilities were excluded to keep the peer set liquid and comparable.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/aco-2026-12-25-alberta-grid-640.webp 640w, /images/summaries/aco-2026-12-25-alberta-grid.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/aco-2026-12-25-alberta-grid.jpg" srcset="/images/summaries/aco-2026-12-25-alberta-grid-640.jpg 640w, /images/summaries/aco-2026-12-25-alberta-grid.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="Wooden power poles and lines running across open prairie under a grey, cloudy sky" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Power lines on the Alberta prairie. Photo: Tonyglen14, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:SaskPower_230kV_-_Cypress_County,_AB_(42798729282).jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### Overview table
 
@@ -166,11 +190,27 @@ The old narrative was ATCO as a **conglomerate holding company** — forced to t
 
 On the balance sheet, ATCO carries **CA$13.19 billion** in consolidated debt against **CA$939 million** in cash and **CA$2.10 billion** in trailing CAPEX. Because the vast majority of that regulated utility debt moves into the combined Emera entity upon closing, standalone New ATCO emerges with a much cleaner capital structure and higher growth profile — though without regulated utility ballast.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/aco-2026-12-25-substation-640.webp 640w, /images/summaries/aco-2026-12-25-substation.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/aco-2026-12-25-substation.jpg" srcset="/images/summaries/aco-2026-12-25-substation-640.jpg 640w, /images/summaries/aco-2026-12-25-substation.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A high-voltage electrical substation with transformers and steel gantries under an orange and blue sunset sky" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A high-voltage utility substation at golden hour. AI-generated illustrative background of a high-voltage electrical utility substation at golden hour.</figcaption>
+</figure>
+
 ## Bull case
 
 1. **Discounted entry into the merged utility plus a growing spin-off.** At **17.9x forward P/E** and **11.8x EV/EBITDA**, ATCO trades cheaper than both Emera (20.5x / 13.5x) and Canadian Utilities (20.3x / 15.5x) even as the closing window moves forward to Q2–Q3 2027.
 2. **Real momentum in Structures & Logistics and Frontec.** Q3 2026 adjusted earnings jumped **25%** YoY at Structures & Logistics (to C$40M) and tripled at Frontec (to C$6M), giving New ATCO tangible earnings growth outside utility rate caps.
 3. **Peer-leading free cash flow.** ATCO's **CA$247M** in trailing FCF tops all six major TSX utility peers, giving management flexibility through the separation.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/aco-2026-12-25-modular-640.webp 640w, /images/summaries/aco-2026-12-25-modular.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/aco-2026-12-25-modular.jpg" srcset="/images/summaries/aco-2026-12-25-modular-640.jpg 640w, /images/summaries/aco-2026-12-25-modular.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="Rows of white prefabricated modular buildings on a gravel yard, with a construction crane and mountains behind" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Prefabricated modular buildings. AI-generated illustrative background of prefabricated modular construction buildings.</figcaption>
+</figure>
 
 ## Bear case and risks
 

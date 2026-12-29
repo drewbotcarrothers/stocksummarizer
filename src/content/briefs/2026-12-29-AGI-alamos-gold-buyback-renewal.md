@@ -30,6 +30,14 @@ Alamos Gold (TSX: AGI), a Canadian gold producer with mines in Ontario and Mexic
 
 At about **11.4x trailing earnings**, Alamos is valued almost exactly in line with its peers, but at **68.7x free cash flow** it is the most expensive of the six companies compared here. Below we go through the buyback terms, the latest quarterly results, and how Alamos compares with Agnico Eagle, Kinross Gold, Barrick Mining, IAMGOLD and Lundin Gold on size, returns, valuation, dividends and analyst targets.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/agi-2026-12-29-hook-640.webp 640w, /images/summaries/agi-2026-12-29-hook.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/agi-2026-12-29-hook.jpg" srcset="/images/summaries/agi-2026-12-29-hook-640.jpg 640w, /images/summaries/agi-2026-12-29-hook.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="Aerial view of a terraced open-pit mine with winding haul roads and a pale pit floor" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>An open-pit mine, from the opening clip of the Alamos Gold video. Photo: Kelly, <a href="https://www.pexels.com/license/">Pexels License</a>, via Pexels.</figcaption>
+</figure>
+
 ## What happened: Alamos renews its buyback for up to 20.8 million shares
 
 On **December 22, 2026**, Alamos announced that the Toronto Stock Exchange had accepted its renewed normal course issuer bid. The terms:
@@ -40,6 +48,14 @@ On **December 22, 2026**, Alamos announced that the Toronto Stock Exchange had a
 - cancellation of every share purchased, which increases the ownership share of remaining shareholders.
 
 The new ceiling is higher than the **18,580,120 shares** allowed under the previous bid. Alamos used only about **12%** of that earlier allowance, buying and cancelling 2,259,501 shares for **C$105.6M**, an average of **C$46.72** per share. The board says the shares can trade below their underlying value. At C$39.93, using the entire new authorization would cost roughly C$831M, but that is a ceiling, not a commitment.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/agi-2026-12-29-mulatos-night-sky-640.webp 640w, /images/summaries/agi-2026-12-29-mulatos-night-sky.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/agi-2026-12-29-mulatos-night-sky.jpg" srcset="/images/summaries/agi-2026-12-29-mulatos-night-sky-640.jpg 640w, /images/summaries/agi-2026-12-29-mulatos-night-sky.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="The Milky Way in a starry night sky above the horizon, lit by a blue beam of light from the ground" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>The night sky over the Mulatos mine airstrip. Photo: Israel Chaidez, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Milky_Way_From_Mulatos_Mine_Airstrip_(157557079).jpeg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### The third-quarter results behind the buyback
 
@@ -58,6 +74,14 @@ Management said in October that it expected to remain active on the buyback. It 
 Alamos operates three gold-producing districts: the **Island Gold District** and **Young-Davidson** in northern Ontario, and the **Mulatos District** in Sonora, Mexico. Its growth projects include the Island Gold District expansion and **Lynn Lake** in Manitoba. Gold prices drive revenue, while mine grades, production rates and operating costs determine how much of that revenue becomes profit.
 
 On the TSX screener, Alamos sits in the **Non-energy minerals** sector. Agnico Eagle (AEM), Kinross Gold (K) and Barrick Mining (ABX) are larger, liquid gold producers that serve as benchmarks. IAMGOLD (IMG) and Lundin Gold (LUG) are closer to Alamos in market value. Royalty companies and smaller miners were left out to keep the comparison to six operating gold producers.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/agi-2026-12-29-gold-bar-museum-640.webp 640w, /images/summaries/agi-2026-12-29-gold-bar-museum.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/agi-2026-12-29-gold-bar-museum.jpg" srcset="/images/summaries/agi-2026-12-29-gold-bar-museum-640.jpg 640w, /images/summaries/agi-2026-12-29-gold-bar-museum.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A large stamped gold bullion bar resting on a display stand" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A gold bullion bar. Photo: Ank Kumar, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Bullion_Gold_bar_at_Swiss_Money_Museum_(Ank_Kumar,_Infosys).jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### Overview table
 
@@ -157,11 +181,27 @@ The old narrative was Alamos as a **high-margin gold producer benefiting from ri
 
 The balance sheet gives Alamos flexibility. At September 30, 2026, it had **C$911M** in cash and short-term investments against **C$322M** of total debt. That allows it to fund mine construction and repurchases together while gold prices remain supportive. Alamos also received a US$160M payment in October 2026 from the sale of its Turkish projects, with a final US$150M due in October 2027. The open question is whether management will use much more of this buyback now that the share price is lower than its previous average purchase price.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/agi-2026-12-29-dubreuilville-640.webp 640w, /images/summaries/agi-2026-12-29-dubreuilville.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/agi-2026-12-29-dubreuilville.jpg" srcset="/images/summaries/agi-2026-12-29-dubreuilville-640.jpg 640w, /images/summaries/agi-2026-12-29-dubreuilville.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A community building and houses in Dubreuilville, Ontario, with a mine headframe and industrial buildings on the hill behind" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Dubreuilville, Ontario, with mine buildings on the hill behind the town. Photo: P199, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Dubreuilville_ON_1.JPG">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
+
 ## Bull case
 
 1. **Larger production ahead.** Alamos expects to nearly double its production rate to about one million ounces a year by 2030, at substantially lower costs, through Island Gold and Lynn Lake.
 2. **Lower repurchase prices.** At C$39.93, each dollar spent retires more shares than at the previous program's C$46.72 average, leaving remaining shareholders with a larger stake.
 3. **Strong balance sheet.** Cash and short-term investments are nearly three times total debt, giving Alamos room to pay for growth, dividends and buybacks without relying heavily on borrowing.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/agi-2026-12-29-gold-ore-640.webp 640w, /images/summaries/agi-2026-12-29-gold-ore.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/agi-2026-12-29-gold-ore.jpg" srcset="/images/summaries/agi-2026-12-29-gold-ore-640.jpg 640w, /images/summaries/agi-2026-12-29-gold-ore.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A close-up of gold ore with gold-coloured veins running through grey and white rock" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Gold ore from the Red Lake mine in Ontario. Photo: James St. John, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Red_Lake_Gold_Ore,_Red_Lake_Mine,_Ontario,_Canada.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ## Bear case and risks
 

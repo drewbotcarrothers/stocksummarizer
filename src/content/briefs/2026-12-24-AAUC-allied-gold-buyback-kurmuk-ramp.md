@@ -30,6 +30,14 @@ Allied Gold Corporation (TSX: AAUC), a Canadian-based emerging senior gold produ
 
 At **4.2x forward earnings** — the lowest in its peer group and half the **8.5x** average — the question for a new buyer is whether Allied Gold's shift from heavy capital spending to free cash flow will finally close its valuation discount. Below we go through the December 23 announcement, the Q3 2026 results behind it, and how Allied Gold compares with six liquid TSX gold producers — B2Gold, Centerra Gold, Eldorado Gold, IAMGOLD, Kinross Gold and Agnico Eagle Mines — on size, returns, valuation and analyst targets.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/aauc-2026-12-24-open-pit-gold-mine-640.webp 640w, /images/summaries/aauc-2026-12-24-open-pit-gold-mine.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/aauc-2026-12-24-open-pit-gold-mine.jpg" srcset="/images/summaries/aauc-2026-12-24-open-pit-gold-mine-640.jpg 640w, /images/summaries/aauc-2026-12-24-open-pit-gold-mine.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A terraced open-pit gold mine with haul roads winding down the pit walls under a blue sky" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>An open-pit gold mine. This photo is also the background of the video thumbnail. Photo: Paul Peter, CSIRO, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_5914_Open_cut_mining_operations_at_the_Paddington_Gold_Mine_near_Kalgoorlie_WA_1998.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
+
 ## What happened: TSX-approved buyback and Kurmuk nearing nameplate
 
 On **December 23, 2026** (after the close), Allied Gold announced two milestones in a single release:
@@ -39,6 +47,14 @@ On **December 23, 2026** (after the close), Allied Gold announced two milestones
 - **Kurmuk Mine ramp-up:** Operating on **full grid power since early December**, Kurmuk's grinding circuit is running at **550 to 650 tonnes per hour** for significant portions of the day — roughly **79% to 93%** of its **700 tonnes per hour** nameplate design capacity. Downstream gravity recovery, leaching and carbon stripping are operating normally, with **first gold sales anticipated in the coming days** and consistent nameplate targeted in **early 2027**.
 
 Management noted that near-term operational work at Kurmuk is focused on optimizing operating practices and improving material handling in the crushing circuit, while ore stockpiles grow and additional loading and hauling equipment has arrived for 2027 mining plans. As with any NCIB, authorization is not an obligation: Allied Gold can pace, suspend or stop buybacks depending on share price, liquidity and cash needs.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/aauc-2026-12-24-gold-bullion-bars-640.webp 640w, /images/summaries/aauc-2026-12-24-gold-bullion-bars.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/aauc-2026-12-24-gold-bullion-bars.jpg" srcset="/images/summaries/aauc-2026-12-24-gold-bullion-bars-640.jpg 640w, /images/summaries/aauc-2026-12-24-gold-bullion-bars.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A pile of gold bullion bars stacked on a light background" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Gold bullion bars. Photo: Stevebidmead, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Gold_bullion_bars.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### The Q3 2026 print behind the inflection
 
@@ -57,6 +73,14 @@ The clear weak spot in the trailing numbers is cash burn during construction: tr
 Allied Gold operates four mines across Côte d’Ivoire (Bonikro and Agbaou), Mali (Sadiola) and Ethiopia (Kurmuk). That gives the company a larger production growth profile than most mid-tier peers, paired with higher West and East African jurisdiction risk than North America-weighted producers.
 
 On the TSX screener, Allied Gold sits in the **Non-energy minerals** sector. To keep the comparison focused on liquid gold producers with active analyst coverage, we benchmarked AAUC against six TSX gold miners: **B2Gold (BTO)** (fellow Africa-weighted mid-tier producer with Mali exposure), **Centerra Gold (CG)** (closest in market cap), **Eldorado Gold (ELD)** (mid-tier producer also ramping a major new mine, Skouries), **IAMGOLD (IMG)** (West Africa and Canada producer), **Kinross Gold (K)** (senior producer with West Africa exposure) and **Agnico Eagle Mines (AEM)** (Canada's premier senior gold benchmark). Royalty and streaming companies (Wheaton, Franco-Nevada) and non-gold miners (copper, potash, uranium) were excluded to keep operating economics comparable.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/aauc-2026-12-24-gold-bar-mould-640.webp 640w, /images/summaries/aauc-2026-12-24-gold-bar-mould.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/aauc-2026-12-24-gold-bar-mould.jpg" srcset="/images/summaries/aauc-2026-12-24-gold-bar-mould-640.jpg 640w, /images/summaries/aauc-2026-12-24-gold-bar-mould.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="Gold bars cooling in moulds on a workbench inside a gold refinery, with equipment and stairs behind" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Gold bars cooling out of the mould. Photo: Dan Brown (London, UK), <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Gold_Bullion_Bar_Cooling_Out_of_the_Mould_-_Gold_Reef_City.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### Overview table
 
@@ -144,11 +168,27 @@ The old narrative was Allied Gold as a **high-capex African gold developer**, bu
 
 The December 23 release directly bridges those two stories: Kurmuk is already running on full grid power at up to 93% of nameplate, and the NCIB opens January 7, 2027. The open question is whether actual 2027 cash generation and unit-cost reductions validate that confidence quickly enough to re-rate a 4.2x forward multiple.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/aauc-2026-12-24-haul-truck-excavator-640.webp 640w, /images/summaries/aauc-2026-12-24-haul-truck-excavator.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/aauc-2026-12-24-haul-truck-excavator.jpg" srcset="/images/summaries/aauc-2026-12-24-haul-truck-excavator-640.jpg 640w, /images/summaries/aauc-2026-12-24-haul-truck-excavator.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A large mining haul truck being loaded by an excavator in an open-pit mine" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A haul truck loaded by a mining excavator. Photo: Sandrerro, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Belaz_haul_truck_and_a_Hitachi_mining_excavator.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
+
 ## Bull case
 
 1. **Rock-bottom forward valuation backed by net cash.** At **4.21x forward P/E** and **8.28x Price/Cash**, AAUC is the cheapest stock in its peer group on both metrics while holding **CA$280 million in net cash** (CA$538 million cash vs CA$258 million debt) after its August Zijin Gold placement.
 2. **Major volume inflection already underway.** Kurmuk is operating on full grid power at 550–650 tph (79%–93% of nameplate) with first gold sales days away, underpinning management's **615,000–670,000 oz** 2027 production outlook (+54% vs 2026 midpoint).
 3. **Capital-return catalyst starting January 7.** Clearing a **10% public-float NCIB** (up to 9.34 million shares) with an ASPP — plus a planned base dividend — gives management a direct tool to retire shares at a steep discount to the CA$48.03 consensus target.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/aauc-2026-12-24-mine-processing-plant-640.webp 640w, /images/summaries/aauc-2026-12-24-mine-processing-plant.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/aauc-2026-12-24-mine-processing-plant.jpg" srcset="/images/summaries/aauc-2026-12-24-mine-processing-plant-640.jpg 640w, /images/summaries/aauc-2026-12-24-mine-processing-plant.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A mine processing plant with tall silos and a conveyor, surrounded by terraced waste-rock piles" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A mine processing plant. Photo: James St. John, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Waste_rock_slurry_plant_(Continental_Mine,_Butte,_Montana,_USA).jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ## Bear case and risks
 

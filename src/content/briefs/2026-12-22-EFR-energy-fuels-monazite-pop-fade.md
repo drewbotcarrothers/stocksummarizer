@@ -34,6 +34,14 @@ Below we go through the monazite deal and the mine-to-magnet plan, the pending p
 
 ---
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/efr-2026-12-22-white-mesa-mill-640.webp 640w, /images/summaries/efr-2026-12-22-white-mesa-mill.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/efr-2026-12-22-white-mesa-mill.jpg" srcset="/images/summaries/efr-2026-12-22-white-mesa-mill-640.jpg 640w, /images/summaries/efr-2026-12-22-white-mesa-mill.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="The White Mesa uranium mill near Blanding, Utah, with processing tanks, a conveyor and yellow railings beside turquoise ponds" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>The White Mesa Mill in Blanding, Utah, Energy Fuels' uranium and rare-earth processing mill. This photo is also the background of the video thumbnail. Photo: Nuclear Regulatory Commission, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a>, via <a href="https://commons.wikimedia.org/wiki/File:White_Mesa_uranium_mill_in_Blanding,_Utah_(14492258388).jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
+
 ## What happened: a 1,048-tonne monazite purchase on December 21
 
 Before the open on **Monday, December 21, 2026**, Energy Fuels announced an agreement to purchase approximately **1,048 metric tonnes** of monazite concentrate recovered from mineral sands operations in Australia. The seller is described only as "a leading global mineral sands producer." The deal adds:
@@ -44,6 +52,14 @@ Before the open on **Monday, December 21, 2026**, Energy Fuels announced an agre
 - **No price disclosed.** The company did not disclose the purchase price, the grade or the seller.
 
 The company said it worked with U.S. State Department officials on arrangements to procure and transport the shipment, and that it is pursuing more feedstock purchases from this supplier and others while it develops its own mineral projects: Donald in Australia, Vara Mada in Madagascar and Bahia in Brazil.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/efr-2026-12-22-mineral-sands-beach-640.webp 640w, /images/summaries/efr-2026-12-22-mineral-sands-beach.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/efr-2026-12-22-mineral-sands-beach.jpg" srcset="/images/summaries/efr-2026-12-22-mineral-sands-beach-640.jpg 640w, /images/summaries/efr-2026-12-22-mineral-sands-beach.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A wide dark mineral-sand beach with palm trees along the shore" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A mineral-sands beach. Monazite is recovered from heavy mineral sands. Photo: Johannes Noppen, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Heavy_Mineral_Sands_beaches_Guinea.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### How big is 1,048 tonnes?
 
@@ -62,6 +78,14 @@ The bigger cheque is the magnet maker. The pending VAC acquisition totals about 
 Energy Fuels produces uranium from conventional mines in the western United States and processes it, along with rare earths, at the White Mesa Mill, the only operating conventional uranium mill in the country. It also produces vanadium at times, holds heavy-mineral-sand projects abroad, and since August 2026 has owned Australian Strategic Materials, including the Korean Metal Plant.
 
 On the TSX screener, Energy Fuels sits in the **Non-energy minerals** sector, which is dominated by gold miners. To keep the comparison meaningful, the peers are business-comparable names from that same sector: **Cameco (CCO)**, the largest Canadian uranium producer; **NexGen Energy (NXE)** and **Denison Mines (DML)**, Athabasca Basin uranium developers; and **Neo Performance Materials (NEO)**, a rare-earth magnet materials producer and the only profitable company in the group. IsoEnergy was left out because it is much smaller (about C$0.57 billion). Peer figures use the **December 11, 2026 TSX close**.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/efr-2026-12-22-neodymium-magnet-640.webp 640w, /images/summaries/efr-2026-12-22-neodymium-magnet.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/efr-2026-12-22-neodymium-magnet.jpg" srcset="/images/summaries/efr-2026-12-22-neodymium-magnet-640.jpg 640w, /images/summaries/efr-2026-12-22-neodymium-magnet.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A single curved segment of a neodymium magnet on a plain surface" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A neodymium magnet segment. Rare-earth magnets are a key end use for the material in monazite. Photo: Tremaster at en.wikipedia, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a>, via <a href="https://commons.wikimedia.org/wiki/File:Neodymium_magnet_-_19-11-2010.JPG">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### Overview table
 
@@ -149,11 +173,27 @@ The old narrative was Energy Fuels as a **U.S. uranium producer**, valued on nuc
 
 The monazite deal fits the new narrative, because feedstock is the first link in that chain. The open question is cost and timing. Heavy rare-earth separation is not expected until 2028, the VAC deal adds a large cash and share commitment, and Monday's fade suggests investors want evidence that rare earths can make money, not just more raw material.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/efr-2026-12-22-yellowcake-uranium-640.webp 640w, /images/summaries/efr-2026-12-22-yellowcake-uranium.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/efr-2026-12-22-yellowcake-uranium.jpg" srcset="/images/summaries/efr-2026-12-22-yellowcake-uranium-640.jpg 640w, /images/summaries/efr-2026-12-22-yellowcake-uranium.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="Bright yellow chunks of yellowcake uranium piled together" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Yellowcake uranium, the product of conventional uranium milling. Photo: Nuclear Regulatory Commission, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a>, via <a href="https://commons.wikimedia.org/wiki/File:Yellow_Cake_Uranium_(14492248719).jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
+
 ## Bull case
 
 1. **Balance sheet.** Energy Fuels holds more cash and short-term investments (about C$1.22 billion) than debt (about C$970 million), and it has the lowest price to cash of its peers at 1.60.
 2. **A partly built chain.** White Mesa already has commercial-scale NdPr separation, and the Korean Metal Plant is operating, so the company is not starting from zero.
 3. **Analyst support after the drop.** After a 65% one-year decline, the average target of C$32.13 from 7 analysts implies a large rebound if the magnet plan works.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/efr-2026-12-22-magnet-stacks-640.webp 640w, /images/summaries/efr-2026-12-22-magnet-stacks.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/efr-2026-12-22-magnet-stacks.jpg" srcset="/images/summaries/efr-2026-12-22-magnet-stacks-640.jpg 640w, /images/summaries/efr-2026-12-22-magnet-stacks.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="Stacks of small round magnets and blocks of ferrite and neodymium magnets arranged on a sheet of paper on a red wooden table" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Stacks of ferrite and neodymium magnets. Photo: Junyu-K, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:202612_Stacks_of_ferrite_magnet_and_neodymium-iron-boron.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ## Bear case and risks
 

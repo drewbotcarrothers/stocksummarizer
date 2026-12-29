@@ -30,6 +30,14 @@ On **December 21, 2026**, Saturn closed two previously announced light-oil acqui
 
 With both deals closed, management forecasts a **2026 exit production rate of 64,000 to 65,000 boe/d** and **C$1.0 billion to C$1.1 billion in adjusted funds flow in 2027**, targeting **0.8x to 1.0x net debt to adjusted EBITDA** exiting 2027. Yet against a **C$1.45 billion market cap**, Saturn trades at just **3.55x trailing EV/EBITDA** and **7.47x price to free cash flow** — the lowest free-cash-flow multiple across seven liquid TSX energy peers. The core question for investors entering 2027 is whether rapid post-deal deleveraging unlocks a re-rating toward larger Canadian oil producers, or whether nearly C$1 billion of pre-close net debt and dual integration risk justify the discount.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/soil-2026-12-26-hook-640.webp 640w, /images/summaries/soil-2026-12-26-hook.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/soil-2026-12-26-hook.jpg" srcset="/images/summaries/soil-2026-12-26-hook-640.jpg 640w, /images/summaries/soil-2026-12-26-hook.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A pumpjack oil rig operating in a dry field, backlit by bright sun with lens flare" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A pumpjack operating in the sun, from the opening clip of the Saturn Oil & Gas video. Photo: Andres Ormaechea, <a href="https://www.pexels.com/license/">Pexels License</a>, via Pexels.</figcaption>
+</figure>
+
 ## What happened: two deals closed and a C$750M credit facility
 
 December 21, 2026 marked a major inflection point in Saturn's multi-year roll-up strategy:
@@ -43,6 +51,14 @@ December 21, 2026 marked a major inflection point in Saturn's multi-year roll-up
 ## Business overview: Saturn Oil & Gas vs TSX Energy Minerals peers
 
 Saturn Oil & Gas is a Calgary-based light-oil producer operating across Saskatchewan, Alberta and southwest Manitoba. On the TSX screener it sits in the **Energy Minerals** sector. The comparison set is six liquid Western Canadian producers from that same sector: **Tamarack Valley Energy (TVE)**, **Peyto Exploration & Development (PEY)**, **Vermilion Energy (VET)**, **Cardinal Energy (CJ)**, **Surge Energy (SGY)** and **Obsidian Energy (OBE)**.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/soil-2026-12-26-pumpjacks-prairie-640.webp 640w, /images/summaries/soil-2026-12-26-pumpjacks-prairie.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/soil-2026-12-26-pumpjacks-prairie.jpg" srcset="/images/summaries/soil-2026-12-26-pumpjacks-prairie-640.jpg 640w, /images/summaries/soil-2026-12-26-pumpjacks-prairie.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="Pumpjacks scattered across a flat, pale prairie under a soft pink and grey sky" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Pumpjacks on the prairie. Photo: Masterhatch, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Pumpjacks_01_RM_of_Coalfields.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
 
 ### Overview table
 
@@ -131,12 +147,28 @@ Saturn's valuation discount comes down to one trade-off: **balance-sheet leverag
 
 By adding ~16,600 boe/d of light oil and locking in a **C$750 million credit facility through February 2030**, management bought both scale and runway. In an upstream E&P with meaningful debt, enterprise value stays fixed while every dollar of net debt paid down transfers dollar-for-dollar into equity value — even without multiple expansion. If crude prices hold and Saturn hits its **C$1.0B–$1.1B** 2027 adjusted funds flow target, reaching **0.8x–1.0x net debt/EBITDA** by late 2027 would materially de-risk the equity and remove the main reason the market values SOIL at half of Tamarack Valley's EBITDA multiple.
 
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/soil-2026-12-26-alberta-pumpjack-640.webp 640w, /images/summaries/soil-2026-12-26-alberta-pumpjack.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/soil-2026-12-26-alberta-pumpjack.jpg" srcset="/images/summaries/soil-2026-12-26-alberta-pumpjack-640.jpg 640w, /images/summaries/soil-2026-12-26-alberta-pumpjack.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A red and grey pumpjack in an Alberta oil field, with hay bales and grass around it" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A pumpjack in an Alberta oil field. This photo is also the background of the video thumbnail. Photo: Marek Ślusarczyk (Tupungato), <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:31_Pumpjack_in_oil_well_-_oil_industry_in_Alberta,_Canada.jpg">Wikimedia Commons</a>. Cropped and resized.</figcaption>
+</figure>
+
 ## Bull case
 
 1. **Deep cash-flow discount:** Cheapest P/FCF in the peer group (**7.47x**) and **3.55x** trailing EV/EBITDA (2.27x forward) despite tripling in 2026.
 2. **Step-change scale:** Forecast **64,000–65,000 boe/d** exiting 2026 and **C$1.0B–$1.1B** in 2027 adjusted funds flow.
 3. **Deleveraging + buybacks:** Every dollar of debt reduction builds equity value directly, reinforced by an active share buyback program and a new C$750M credit facility maturing in 2030.
 4. **Re-rating room:** Consensus target of **C$11.71** implies **+55.9% upside** if execution stays clean.
+
+<figure class="sector-photo">
+  <picture>
+    <source type="image/webp" srcset="/images/summaries/soil-2026-12-26-pumpjack-field-640.webp 640w, /images/summaries/soil-2026-12-26-pumpjack-field.webp 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" />
+    <img src="/images/summaries/soil-2026-12-26-pumpjack-field.jpg" srcset="/images/summaries/soil-2026-12-26-pumpjack-field-640.jpg 640w, /images/summaries/soil-2026-12-26-pumpjack-field.jpg 1280w" sizes="(min-width: 768px) 720px, calc(100vw - 2rem)" alt="A pumpjack in a green field, backlit by low sunlight with lens flare" width="1280" height="720" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>A pumpjack in a field at low sun. Photo: Ivan, <a href="https://www.pexels.com/license/">Pexels License</a>, via Pexels. Cropped and resized.</figcaption>
+</figure>
 
 ## Bear case and risks
 
