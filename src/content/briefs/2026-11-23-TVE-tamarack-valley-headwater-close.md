@@ -68,7 +68,7 @@ The tables use the TSX screener's **November 20 close** (in C$). Tamarack's figu
 | Surge Energy (SGY) | $9.78 | $970M | $568M | $42M |
 | *Average (incl. TVE)* | — | $6.93B | $2.73B | $479M |
 
-*Source: TSX screener (November 23, 2026, tsx-2026-11-23.csv) · CAD · LTM = last 12 months. Average includes TVE; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 23, 2026) · CAD · LTM = last 12 months. Average includes TVE; blank cells skipped.*
 
 Before the deal, Tamarack was worth about **C$5.47 billion**, with **C$1.54 billion** of revenue and **C$372 million** of net income over the last twelve months. Adding the roughly 238 million new shares at Friday's price puts the combined company closer to **C$8.3 billion**, which would make it the second-largest in this group after Whitecap (about C$19.6 billion) and ahead of Strathcona (about C$8.2 billion). Surge Energy is the smallest, at just under C$1 billion.
 
@@ -86,7 +86,7 @@ Before the deal, Tamarack was worth about **C$5.47 billion**, with **C$1.54 bill
 | Surge Energy (SGY) | −22.4% | −13.1% | −1.0% | +29.5% | +123% | −58.6% |
 | *Average (incl. TVE)* | −16.7% | −10.4% | −8.6% | +28.6% | +238% | +173% |
 
-*Source: TSX screener (November 23, 2026). Average includes TVE; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes TVE; blank cells skipped. Price change by window.*
 
 Tamarack is up about **56.6% over one year**, the best in the group, ahead of Athabasca (about 46%) and Whitecap (about 37%). But over the last month it fell about **19.5%**, and Whitecap, Cardinal and Surge fell by similar amounts as oil stocks sold off. Only Athabasca held up, down about 4.5%. **Strathcona** is the weakest over one year, down about 12.8%. Over five years, Tamarack is up about 211%.
 
@@ -104,7 +104,7 @@ Tamarack is up about **56.6% over one year**, the best in the group, ahead of At
 | Surge Energy (SGY) | 24.77 | <mark>5.58</mark> | — | <mark>1.77</mark> | <mark>1.32</mark> | 9.53 | 19.70 |
 | *Average (incl. TVE)* | 18.12 | 9.54 | 1.14 | 2.80 | 2.06 | 11.01 | 23.79 |
 
-*Source: TSX screener (November 23, 2026). Average includes TVE; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes TVE; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On earnings, Tamarack looks cheaper than most of the group. It trades at about **15.2 times** trailing earnings, below the group average of about **18.1**, and about **10.7 times** forward earnings. On **enterprise value to EBITDA**, a measure that includes debt, it is about **4.5 times** against an average of about 5.4; Surge Energy is the cheapest at about 3.2 times. The exception is **price to book**: at about **2.9 times**, Tamarack is the most expensive in the group. Keep in mind these ratios use Tamarack's pre-deal results, and Headwater's earnings and shares will change them from the next quarter.
 
@@ -122,7 +122,7 @@ On earnings, Tamarack looks cheaper than most of the group. It trades at about *
 | Surge Energy (SGY) | $0.52 | 5.62% | 125.5% |
 | *Average (incl. TVE)* | $0.66 | 4.37% | 81.2% |
 
-*Source: TSX screener (November 23, 2026). Average includes TVE; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes TVE; blank cells skipped. Yield = indicated.*
 
 Before the raise, Tamarack's indicated yield was about **1.7%**, the lowest of the payers here. At the new rate of 24 cents a year, the yield is closer to **2.1%**. **Cardinal** yields the most, about 6.8%, and Surge about 5.6%, but both pay out more than they earned over the last twelve months. Tamarack pays out only about **22%** of its profit, which leaves room for further increases. Athabasca does not pay a dividend.
 
@@ -191,7 +191,7 @@ Tamarack Valley is now the biggest pure Clearwater producer, with a lower 2027 b
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; November 20 close; CAD). Tamarack's values are before the Headwater deal: twelve-month results to September 30, 2026 and the share count before the roughly 237.8 million new shares issued on November 19. The combined market value (~C$8.3 billion) is our estimate: about 710 million shares times the C$11.65 close. The ~2.1% yield is the new 24-cent annualized dividend divided by C$11.65. Peers are liquid TSX-listed oil-weighted producers in the same screener sector (Energy minerals): Whitecap Resources, Strathcona Resources, Athabasca Oil, Cardinal Energy and Surge Energy. Headwater was left out because it has been acquired, and Baytex because the merge lacks its twelve-month revenue and net income. Average rows include TVE and skip blank cells. Strathcona's payout ratio is blank because the screener shows 0%, and Athabasca pays no dividend. Targets are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled November 23, 2026 (TVE 12, WCP 20, SCR 9, ATH 10, CJ 7, SGY 10 analysts); individual analyst actions are from TipRanks via stockanalysis.com. Budget, savings, dividend, production and break-even figures are company guidance from the November 19 release.
+Table figures are StockSummarizer TSX market data (November 20 close; CAD). Tamarack's values are before the Headwater deal: twelve-month results to September 30, 2026 and the share count before the roughly 237.8 million new shares issued on November 19. The combined market value (~C$8.3 billion) is our estimate: about 710 million shares times the C$11.65 close. The ~2.1% yield is the new 24-cent annualized dividend divided by C$11.65. Peers are liquid TSX-listed oil-weighted producers in the same screener sector (Energy minerals): Whitecap Resources, Strathcona Resources, Athabasca Oil, Cardinal Energy and Surge Energy. Headwater was left out because it has been acquired, and Baytex because the snapshot lacks its twelve-month revenue and net income. Average rows include TVE and skip blank cells. Strathcona's payout ratio is blank because the screener shows 0%, and Athabasca pays no dividend. Targets are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled November 23, 2026 (TVE 12, WCP 20, SCR 9, ATH 10, CJ 7, SGY 10 analysts); individual analyst actions are from TipRanks via stockanalysis.com. Budget, savings, dividend, production and break-even figures are company guidance from the November 19 release.
 
 ## Sources
 
@@ -202,7 +202,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; N
 - Maplestime / The Canadian Press — "TSX Sinks A Seventh Straight Day In Worst Week Since 2020", November 21, 2026
 - Investcom — TSX movers, November 20, 2026
 - stockanalysis.com — TVE, WCP, SCR, ATH, CJ and SGY forecasts (pulled November 23, 2026)
-- TSX screener merge November 23, 2026 (2,448 rows)
+- StockSummarizer TSX market data (November 23, 2026)
 
 ## Media credits
 

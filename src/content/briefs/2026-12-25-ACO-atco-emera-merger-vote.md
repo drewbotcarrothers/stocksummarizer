@@ -96,7 +96,7 @@ On the TSX screener, ATCO sits in the **Utilities** sector. **Fortis (FTS)** and
 | Capital Power (CPX) | $82.62 | $13.0B | $3.77B | $25M |
 | *Average (incl. ACO.X)* | — | $22.5B | $8.42B | $748M |
 
-*Source: TSX screener (December 14, 2026, tsx-2026-12-14.csv (December 11, 2026 close)) · CAD · LTM = last 12 months. Average includes ACO.X; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close)) · CAD · LTM = last 12 months. Average includes ACO.X; blank cells skipped.*
 
 ATCO is the smallest name in the seven-company set by market capitalization (**CA$9.23B**) versus the peer average of **CA$22.5B**, yet it generates **CA$5.47B** in trailing revenue — ahead of both Canadian Utilities (**CA$3.87B**) and Capital Power (**CA$3.77B**). Trailing GAAP net income of **CA$180M** reflects the same Canadian Utilities charges that depressed CU's trailing profit to **CA$118M**.
 
@@ -115,7 +115,7 @@ ATCO is the smallest name in the seven-company set by market capitalization (**C
 | Capital Power (CPX) | +27.0% | +37.1% | +12.9% | +31.0% | +114% | +255% |
 | *Average (incl. ACO.X)* | +6.1% | +17.6% | +9.0% | +32.0% | +83.6% | +118% |
 
-*Source: TSX screener (December 14, 2026). Average includes ACO.X; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes ACO.X; blank cells skipped. Price change by window.*
 
 Over the past twelve months, ATCO's **+74.2%** rally nearly doubles second-place AltaGas (**+38.4%**) and more than doubles Canadian Utilities (**+34.1%**) and Capital Power (**+31.0%**), while Emera (**+13.8%**) and Hydro One (**+10.8%**) lagged. Over the past month, ATCO gained **+4.4%**, trailing Capital Power's **+27.0%** breakout while still outpacing Canadian Utilities (**+3.9%**) and Emera (**+2.4%**).
 
@@ -136,7 +136,7 @@ Zooming out, ATCO is up **+123%** over five years and **+113%** over ten years �
 | Capital Power (CPX) | — | 24.81 | — | 3.46 | 2.74 | 88.01 | 86.84 |
 | *Average (incl. ACO.X)* | 90.19 | 21.98 | — | 2.89 | 2.31 | 112 | 70.56 |
 
-*Source: TSX screener (December 14, 2026). Average includes ACO.X; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes ACO.X; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Despite its 74% surge, ATCO still screens as the cheapest stock in the peer group on three key multiples: **17.92x forward P/E** (versus the **21.98x** peer average), **11.83x EV/EBITDA** (versus the **15.0x** group average, not shown in the compact table above), and **42.12x P/FCF**. Every single peer trades above 20x forward earnings, including merger partners Canadian Utilities (**20.25x**) and Emera (**20.54x**).
 
@@ -157,7 +157,7 @@ The catch is the headline **58.10x** trailing P/E, which reflects one-time charg
 | Capital Power (CPX) | $2.69 | 3.36% | -8267.3% |
 | *Average (incl. ACO.X)* | $2.07 | 2.93% | -944.7% |
 
-*Source: TSX screener (December 14, 2026). Average includes ACO.X; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes ACO.X; blank cells skipped. Yield = indicated.*
 
 ATCO pays **CA$2.02** per share annually for a **2.26%** trailing yield (**2.27%** indicated), backed by **36 consecutive years** of dividend payments. That yield sits below the **2.93%** peer average, where Emera leads at **3.93%**, Capital Power pays **3.36%**, and Canadian Utilities pays **3.33%**.
 
@@ -245,14 +245,14 @@ ATCO has earned its 74% re-rating by finally putting a concrete timeline on dism
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; December 11, 2026 close; CAD). Peers are same-sector (Utilities) and liquid Canadian benchmarks: Fortis (regulated transmission/distribution), Hydro One (Ontario transmission), Emera and Canadian Utilities (merger counterparties), AltaGas (regulated gas utilities + midstream), and Capital Power (power generation); smaller renewable and U.S.-dollar island utilities were excluded. Average rows include ACO.X and skip blank cells. Target 1Y reflects MarketBeat / S&P Global consensus pulled December 25, 2026 (ACO.X 6, FTS 11, H 13, EMA 9, ALA 8, CU 7, CPX 6 analysts). Merger circular and Q3 2026 segment figures come from ATCO / Emera / Canadian Utilities filings dated December 23, 2026 and November 6, 2026.
+Table figures are StockSummarizer TSX market data (December 11, 2026 close; CAD). Peers are same-sector (Utilities) and liquid Canadian benchmarks: Fortis (regulated transmission/distribution), Hydro One (Ontario transmission), Emera and Canadian Utilities (merger counterparties), AltaGas (regulated gas utilities + midstream), and Capital Power (power generation); smaller renewable and U.S.-dollar island utilities were excluded. Average rows include ACO.X and skip blank cells. Target 1Y reflects MarketBeat / S&P Global consensus pulled December 25, 2026 (ACO.X 6, FTS 11, H 13, EMA 9, ALA 8, CU 7, CPX 6 analysts). Merger circular and Q3 2026 segment figures come from ATCO / Emera / Canadian Utilities filings dated December 23, 2026 and November 6, 2026.
 
 ## Sources
 
 - ATCO, Canadian Utilities & Emera Joint News Release, December 23, 2026 — *Emera, ATCO and Canadian Utilities Announce Filing of Joint Management Information Circular and Receipt of Interim Order*
 - ATCO Ltd. Q3 2026 Management's Discussion & Analysis / Form 6-K exhibit, November 6 / December 23, 2026
 - MarketBeat / S&P Global / Defense World — ACO.X consensus (C$83.43, 6 firms) and National Bank Financial target raise (C$99.00, Dec. 15, 2026); FTS, H, EMA, ALA, CU, CPX consensus targets
-- TSX screener merge December 14, 2026 (2,563 rows)
+- StockSummarizer TSX market data (December 14, 2026)
 
 ## Media credits
 

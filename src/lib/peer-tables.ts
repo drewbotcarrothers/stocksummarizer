@@ -35,11 +35,13 @@ const fmtMonthDayUtc = (d: Date) =>
   d.toLocaleDateString('en-CA', { month: 'long', day: 'numeric', timeZone: 'UTC' });
 
 function syncScreenerNote(note: string | undefined, meta?: ScreenerMeta): string | undefined {
-  if (!note || !meta?.file || !meta.exportDate) return note;
-  const rowsPart = meta.rows ? `${meta.rows.toLocaleString('en-US')} rows, ` : '';
-  const closePart = meta.closeDate ? `; ${fmtMonthDayUtc(meta.closeDate)} close` : '';
-  const replacement = `Source: TSX screener merge \`${meta.file}\` (${rowsPart}${fmtLongUtc(meta.exportDate)} file${closePart})`;
-  return note.replace(/^Source:\s*TSX screener merge\s*`[^`]+`\s*\([^)]*\)/i, replacement);
+  if (!note) return note;
+  const closeDate = meta?.closeDate ?? meta?.exportDate;
+  if (!closeDate) return note;
+  const replacement = `Source: StockSummarizer TSX market data (${fmtLongUtc(closeDate)} close)`;
+  return note
+    .replace(/^Source:\s*TSX screener(?:\s+merge)?\s*(?:`[^`]+`\s*)?\([^)]*\)/i, replacement)
+    .replace(/^Source:\s*StockSummarizer TSX market data\s*\([^)]*\)/i, replacement);
 }
 
 export function extractPeerTables(body: string, meta?: ScreenerMeta): PeerTable[] {

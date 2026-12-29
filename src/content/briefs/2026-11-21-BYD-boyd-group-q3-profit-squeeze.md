@@ -71,7 +71,7 @@ The tables below use the TSX screener's **November 13 close** (in C$). Boyd's sc
 | AutoCanada (ACQ) | $26.99 | $620M | $4.96B | $59M |
 | *Average (incl. BYD)* | — | $9.14B | $4.45B | $484M |
 
-*Source: TSX screener (November 14, 2026, tsx-2026-11-14.csv) · CAD · LTM = last 12 months. Average includes BYD; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 14, 2026) · CAD · LTM = last 12 months. Average includes BYD; blank cells skipped.*
 
 Boyd was worth about **C$2.96 billion**, with about **C$5.3 billion of revenue over the last twelve months**, yet it **lost about C$2 million** over that period, so it was essentially break-even. AutoCanada has a similar revenue base (about C$4.96 billion) but a market value of only about C$620 million, a reminder of how much more investors still pay for Boyd's repair model than for car retailing. Restaurant Brands is the giant of the group at about C$48.6 billion.
 
@@ -89,7 +89,7 @@ Boyd was worth about **C$2.96 billion**, with about **C$5.3 billion of revenue o
 | AutoCanada (ACQ) | +10.6% | +11.9% | +25.7% | +19.4% | −30.0% | +33.9% |
 | *Average (incl. BYD)* | +7.1% | +2.3% | +6.6% | +0.4% | −13.0% | +8.1% |
 
-*Source: TSX screener (November 14, 2026). Average includes BYD; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes BYD; blank cells skipped. Price change by window.*
 
 Boyd is the only company in the table that fell over the past year, down **52.6%**, and it also lost **5.8% over the last month**. Every peer rose over the year, led by **AutoCanada (+19.4%)** and Cineplex (+16.7%). Boyd is still up about 22% over ten years, but the five-year return is now about −49%, so long-term holders have given back most of the gains from its acquisition years.
 
@@ -107,7 +107,7 @@ Boyd is the only company in the table that fell over the past year, down **52.6%
 | AutoCanada (ACQ) | 11.16 | 12.26 | — | <mark>0.14</mark> | 1.21 | — | <mark>3.84</mark> |
 | *Average (incl. BYD)* | 13.25 | 13.60 | 0.27 | 1.47 | 2.70 | 10.74 | 26.80 |
 
-*Source: TSX screener (November 14, 2026). Average includes BYD; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes BYD; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Because Boyd barely made a profit, its **trailing P/E is not meaningful**. On other measures the picture is split. On sales it trades at about **0.56 times**, well below the group average of about 1.47, and on free cash flow at about **6.5 times**, versus an average of about 10.7. Only MTY is cheaper on free cash flow. On **forward earnings, though, Boyd is about 19.7 times**, above the group average of about 13.6, which tells you the market is already counting on a sharp profit recovery. Boyd also has the highest price-to-cash ratio in the group, because it holds very little cash against its debt.
 
@@ -125,7 +125,7 @@ Because Boyd barely made a profit, its **trailing P/E is not meaningful**. On ot
 | AutoCanada (ACQ) | — | — | — |
 | *Average (incl. BYD)* | $1.83 | 3.31% | 45.6% |
 
-*Source: TSX screener (November 14, 2026). Average includes BYD; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes BYD; blank cells skipped. Yield = indicated.*
 
 Boyd pays a small dividend and has paid one for **19 straight years**. The indicated yield is only about **0.59%**, the lowest of the four payers here; the group average is about **3.3%**, led by A&W (5.13%) and MTY (4.43%). With almost no trailing profit, the payout ratio on earnings is not meaningful, but free cash flow of about C$453 million over the last twelve months covers the roughly C$17 million a year it costs many times over. For Boyd, the dividend is a signal of continuity, not a reason to own the stock.
 
@@ -203,7 +203,7 @@ Boyd is growing fast, but the market wants proof that growth turns into profit. 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; November 13 close; CAD). No newer screener export was available on November 21, 2026, so the November 16–20 moves are not in the tables; the November 20 close (C$105.81, +4.41%) is from TSX quotes. Boyd reports in US dollars: Q3 figures in the "What happened" section are US$ from the company's November 11, 2026 release; screener figures are C$ conversions. Peers are same-sector (Consumer services) Restaurant Brands LP (QSP.UN), MTY Food Group, A&W Food Services and Cineplex, plus AutoCanada (ACQ, screener sector Retail trade) as the closest auto-aftermarket peer; Stingray was dropped because no C$ consensus target was available, and microcaps are excluded. Average rows include BYD and skip blank cells; trailing P/E and payout ratios are blank where trailing earnings are near zero or negative. Dividend yield is the indicated yield; dividends per share are the last full fiscal year. The 19-year dividend record is the screener's continuous-payout count. Total debt (C$2.89B) and cash (C$40M) are the screener's quarterly balance-sheet values. Targets are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled November 21, 2026 (BYD 15, MTY 6, AW 2, CGX 6, ACQ 9 analysts; A&W is below 5, so treat its target as thin coverage); Restaurant Brands LP uses the NYSE QSR consensus (US$85.32, 28 analysts) converted at 0.6968 USD/CAD. The US$0.85 EPS expectation is as reported by Benzinga. The director purchase is from insider filings as shown by Seeking Alpha.
+Table figures are StockSummarizer TSX market data (November 13 close; CAD). No newer TSX market snapshot was available on November 21, 2026, so the November 16–20 moves are not in the tables; the November 20 close (C$105.81, +4.41%) is from TSX quotes. Boyd reports in US dollars: Q3 figures in the "What happened" section are US$ from the company's November 11, 2026 release; screener figures are C$ conversions. Peers are same-sector (Consumer services) Restaurant Brands LP (QSP.UN), MTY Food Group, A&W Food Services and Cineplex, plus AutoCanada (ACQ, screener sector Retail trade) as the closest auto-aftermarket peer; Stingray was dropped because no C$ consensus target was available, and microcaps are excluded. Average rows include BYD and skip blank cells; trailing P/E and payout ratios are blank where trailing earnings are near zero or negative. Dividend yield is the indicated yield; dividends per share are the last full fiscal year. The 19-year dividend record is the screener's continuous-payout count. Total debt (C$2.89B) and cash (C$40M) are the screener's quarterly balance-sheet values. Targets are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled November 21, 2026 (BYD 15, MTY 6, AW 2, CGX 6, ACQ 9 analysts; A&W is below 5, so treat its target as thin coverage); Restaurant Brands LP uses the NYSE QSR consensus (US$85.32, 28 analysts) converted at 0.6968 USD/CAD. The US$0.85 EPS expectation is as reported by Benzinga. The director purchase is from insider filings as shown by Seeking Alpha.
 
 ## Sources
 
@@ -215,7 +215,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; N
 - Seeking Alpha — BGSI insider transactions (November 18, 2026)
 - Baystreet.ca — "Stocks Plummet to End Rough Week", November 20, 2026
 - stockanalysis.com — BYD, MTY, AW, CGX and ACQ forecasts; NYSE QSR forecast (pulled November 21, 2026)
-- TSX screener merge November 14, 2026 (2,561 rows)
+- StockSummarizer TSX market data (November 14, 2026)
 
 ## Media credits
 

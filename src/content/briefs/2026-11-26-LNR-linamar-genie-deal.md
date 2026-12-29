@@ -73,7 +73,7 @@ The figures below are the screener's **November 20 close**, before the deal and 
 | NFI Group (NFI) | $23.58 | $2.81B | $5.42B | $271M |
 | *Average (incl. LNR)* | — | $6.42B | $15.4B | $390M |
 
-*Source: TSX screener (November 23, 2026, tsx-2026-11-23.csv) · CAD · LTM = last 12 months. Average includes LNR; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 23, 2026) · CAD · LTM = last 12 months. Average includes LNR; blank cells skipped.*
 
 Linamar had about **C$11.7 billion** of revenue and **C$663 million** of net income over the last twelve months, at a market value of about **C$4.7 billion**. Only Magna, the giant of the group at about C$21.7 billion, earns more. Linamar's profit is more than five times BRP's or Martinrea's, yet BRP is valued higher. Martinrea is the smallest at about C$691 million.
 
@@ -91,7 +91,7 @@ Linamar had about **C$11.7 billion** of revenue and **C$663 million** of net inc
 | NFI Group (NFI) | −7.1% | +1.2% | +13.7% | +76.1% | +4.6% | −43.9% |
 | *Average (incl. LNR)* | −3.3% | −10.1% | −7.0% | +11.5% | −15.9% | +91.9% |
 
-*Source: TSX screener (November 23, 2026). Average includes LNR; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes LNR; blank cells skipped. Price change by window.*
 
 Before this week, Linamar was up only **about 2.6% over one year**, well behind the group average of about 11.5%. Over the last month it fell **about 10.7%**, the weakest of the six, and it was down about 22% over three months. **NFI Group** leads over the year, up about 76%, and **Magna** gained about 24%. **ATS** is the laggard, down about 33% over one year. BRP had the best month, up about 12%. The Genie rally started from a beaten-down level.
 
@@ -109,7 +109,7 @@ Before this week, Linamar was up only **about 2.6% over one year**, well behind 
 | NFI Group (NFI) | 10.35 | 11.03 | — | 0.54 | 3.17 | 14.19 | 21.47 |
 | *Average (incl. LNR)* | 20.57 | 10.84 | — | 0.51 | 4.38 | 7.04 | 10.51 |
 
-*Source: TSX screener (November 23, 2026). Average includes LNR; blank cells skipped. Highlighted = lowest (cheapest) positive value per column. ATS trailing P/E (about 278x on near-zero earnings) and Linamar's distorted PEG are shown as blank and left out of the averages.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes LNR; blank cells skipped. Highlighted = lowest (cheapest) positive value per column. ATS trailing P/E (about 278x on near-zero earnings) and Linamar's distorted PEG are shown as blank and left out of the averages.*
 
 At C$81.07, Linamar traded at about **7.3x trailing earnings**, second lowest after Martinrea at about 6.2x, against a group average of about **20.6x**. Even at Wednesday's C$90.83 close it is only about **8.2x**. It also trades **below book value**, at about 0.72x, and has the **lowest price to cash** in the group. **BRP** is the most expensive at about 60x trailing earnings, though its forward P/E is far lower. On forward earnings, Linamar (6.9x) is again second only to Martinrea. In short, the market still prices Linamar like a cyclical auto supplier.
 
@@ -127,7 +127,7 @@ At C$81.07, Linamar traded at about **7.3x trailing earnings**, second lowest af
 | NFI Group (NFI) | — | — | — |
 | *Average (incl. LNR)* | $1.24 | 1.99% | 36.8% |
 
-*Source: TSX screener (November 23, 2026). Average includes LNR; blank cells skipped. Yield = indicated (Linamar at its 32¢ quarterly rate). Dividend / share = last full fiscal year.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes LNR; blank cells skipped. Yield = indicated (Linamar at its 32¢ quarterly rate). Dividend / share = last full fiscal year.*
 
 Linamar yields about **1.6%**, below the group average of about 2%. It pays out only **about 11% of its profit**, the lowest here, so the dividend is very well covered even with more debt coming. **Magna** yields the most at about 3.2%, with a payout of about 63%. ATS and NFI Group pay no dividend.
 
@@ -198,7 +198,7 @@ Linamar bought a leading lift brand at a low multiple, and the stock was cheap t
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; November 20, 2026 close; CAD). Peers are the largest liquid names in Linamar's screener sector (Producer manufacturing) that make vehicles, vehicle parts or industrial equipment: Magna, BRP, Martinrea, ATS Corporation and NFI Group. Average rows include LNR and skip blank cells; ATS's trailing P/E (about 278x on near-zero earnings) and Linamar's distorted PEG are left blank. Linamar's "about 8.2x" P/E at C$90.83 is the November 25 close divided by trailing EPS implied by the screener (C$81.07 ÷ 7.27, StockSummarizer calculation); the ~CA$5.3B market cap in the header uses the same close. "About 8% in two days" is C$83.84 (November 23 close) to C$90.83 (November 25 close). US$1.4 billion ≈ C$2.0 billion at about 0.70 US$ per C$. Target 1Y is S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-26 (LNR 6, MG 21, DOO 20, MRE 5, ATS 8, NFI 8 analysts; MRE is the thinnest coverage). The Globe and Mail cited a C$103.80 Street average for Linamar on November 25. Deal terms, synergies, multiple, leverage, mix and timing are company figures from the November 23, 2026 release and November 24 conference call; Q3 figures are from the November 4, 2026 release.
+Table figures are StockSummarizer TSX market data (November 20, 2026 close; CAD). Peers are the largest liquid names in Linamar's screener sector (Producer manufacturing) that make vehicles, vehicle parts or industrial equipment: Magna, BRP, Martinrea, ATS Corporation and NFI Group. Average rows include LNR and skip blank cells; ATS's trailing P/E (about 278x on near-zero earnings) and Linamar's distorted PEG are left blank. Linamar's "about 8.2x" P/E at C$90.83 is the November 25 close divided by trailing EPS implied by the screener (C$81.07 ÷ 7.27, StockSummarizer calculation); the ~CA$5.3B market cap in the header uses the same close. "About 8% in two days" is C$83.84 (November 23 close) to C$90.83 (November 25 close). US$1.4 billion ≈ C$2.0 billion at about 0.70 US$ per C$. Target 1Y is S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-26 (LNR 6, MG 21, DOO 20, MRE 5, ATS 8, NFI 8 analysts; MRE is the thinnest coverage). The Globe and Mail cited a C$103.80 Street average for Linamar on November 25. Deal terms, synergies, multiple, leverage, mix and timing are company figures from the November 23, 2026 release and November 24 conference call; Q3 figures are from the November 4, 2026 release.
 
 ## Sources
 
@@ -209,7 +209,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; N
 - The Globe and Mail, November 25, 2026 — Wednesday's analyst upgrades and downgrades (TD Cowen, BMO, Raymond James on Linamar)
 - Stock Target Advisor, November 26, 2026 — Raymond James raises Linamar target to C$105
 - stockanalysis.com — LNR, MG, DOO, MRE, ATS and NFI forecast and quote pages (S&P Global consensus; TipRanks broker actions), pulled 2026-11-26
-- TSX screener merge November 23, 2026 (2,448 rows)
+- StockSummarizer TSX market data (November 23, 2026)
 
 ## Media credits
 

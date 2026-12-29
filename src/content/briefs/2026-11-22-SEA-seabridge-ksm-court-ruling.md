@@ -69,7 +69,7 @@ The tables below use the TSX screener's **November 13 close** (in C$), so they s
 | Western Copper and Gold (WRN) | $2.04 | $462M | $0 | −$7M |
 | *Average (incl. SEA)* | — | $3.26B | $0 | −$74M |
 
-*Source: TSX screener (November 14, 2026, tsx-2026-11-14.csv) · CAD · LTM = last 12 months. Average includes SEA; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 14, 2026) · CAD · LTM = last 12 months. Average includes SEA; blank cells skipped.*
 
 Every company in this group has **zero revenue**; these are all mine developers, so market value is a bet on a future mine. Seabridge was worth about **C$3.83 billion** before the ruling, the third-largest here behind Skeena (C$5.14 billion) and NGEx (C$4.38 billion); Western Copper and Gold is the smallest at about C$462 million. Seabridge is the only one showing a profit over the last twelve months (about C$74 million), but that came from **one-time gains**, including a C$151.7 million gain on a property distribution, not from operations.
 
@@ -86,7 +86,7 @@ Every company in this group has **zero revenue**; these are all mine developers,
 | Western Copper and Gold (WRN) | −25.8% | −38.6% | −47.7% | −33.1% | +4.6% | +77.4% |
 | *Average (incl. SEA)* | −11.4% | −24.1% | −22.7% | +2.4% | +397% | +1,060% |
 
-*Source: TSX screener (November 14, 2026). Average includes SEA; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes SEA; blank cells skipped. Price change by window.*
 
 Before the ruling, Seabridge was roughly **flat over one year (+1.1%)** and down about **3.8% over the last month**. **Skeena** led the group, up about **62%** over the year as it moves Eskay Creek toward production, while **Western Copper and Gold** was the weakest at about **−33%**. Every name was already down over three and six months, and the November 20 slide in gold and copper prices hit the group again. Seabridge's own −30% move since November 13 is not in the table.
 
@@ -103,7 +103,7 @@ Before the ruling, Seabridge was roughly **flat over one year (+1.1%)** and down
 | Western Copper and Gold (WRN) | — | — | — | — | <mark>1.65</mark> | — | <mark>3.82</mark> |
 | *Average (incl. SEA)* | — | — | — | — | 13.82 | — | 20.67 |
 
-*Source: TSX screener (November 14, 2026). Average includes SEA; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes SEA; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 With no revenue and negative cash flow across the group, **sales and cash-flow ratios do not apply**, and the only trailing P/E (Seabridge's) is not meaningful because its profit came from one-time gains. **Price to book** is the cleaner yardstick. Seabridge traded at about **3.4 times book**, well below the group average of about **13.8**; only Western Copper and Gold (about 1.65 times) was cheaper. After the fall to C$24.80, Seabridge is closer to **2.4 times book**. Seabridge's price-to-cash ratio is high (about 54) because it held only about C$56 million of cash at September 30.
 
@@ -172,7 +172,7 @@ Seabridge still owns a giant gold-copper asset, and the court did not cancel its
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; November 13 close; CAD), so they show Seabridge before the November 19 ruling. No newer screener export was available on November 22, 2026; the November 19 (C$25.92, −29.3%) and November 20 (C$24.80, −4.3%) closes are from TSX quotes, and the post-drop market value (~C$2.7 billion) and price to book (~2.4x) scale the screener values by the November 20 price. Peers are TSX-listed pre-revenue developers in the same screener sector (Non-energy minerals): Skeena Resources, Snowline Gold, NGEx Minerals and Western Copper and Gold. Producers such as Artemis Gold were left out because their revenue and earnings ratios are not comparable with a pre-revenue developer. Average rows include SEA and skip blank cells. Seabridge's trailing P/E (about 53.5) is shown as not meaningful because its twelve-month net income came from one-time items, mainly a C$151.7 million gain on the distribution of mineral properties in the first nine months of 2026. Seabridge does not pay a dividend, so there is no dividend table. Targets are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled November 22, 2026 (SEA 4, SKE 7, SGD 8, NGEX 9, WRN 6 analysts); Seabridge has fewer than 5 analysts and its targets were last updated September 15, 2026, before the ruling. Cash, loan and spending figures are from Seabridge's third-quarter 2026 MD&A and its November 19 release.
+Table figures are StockSummarizer TSX market data (November 13 close; CAD), so they show Seabridge before the November 19 ruling. No newer TSX market snapshot was available on November 22, 2026; the November 19 (C$25.92, −29.3%) and November 20 (C$24.80, −4.3%) closes are from TSX quotes, and the post-drop market value (~C$2.7 billion) and price to book (~2.4x) scale the screener values by the November 20 price. Peers are TSX-listed pre-revenue developers in the same screener sector (Non-energy minerals): Skeena Resources, Snowline Gold, NGEx Minerals and Western Copper and Gold. Producers such as Artemis Gold were left out because their revenue and earnings ratios are not comparable with a pre-revenue developer. Average rows include SEA and skip blank cells. Seabridge's trailing P/E (about 53.5) is shown as not meaningful because its twelve-month net income came from one-time items, mainly a C$151.7 million gain on the distribution of mineral properties in the first nine months of 2026. Seabridge does not pay a dividend, so there is no dividend table. Targets are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled November 22, 2026 (SEA 4, SKE 7, SGD 8, NGEX 9, WRN 6 analysts); Seabridge has fewer than 5 analysts and its targets were last updated September 15, 2026, before the ruling. Cash, loan and spending figures are from Seabridge's third-quarter 2026 MD&A and its November 19 release.
 
 ## Sources
 
@@ -183,7 +183,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; N
 - Seeking Alpha — "Seabridge Gold sinks as KSM substantial start determination stays quashed after court clarification", November 19, 2026
 - The Motley Fool Canada — "TSX Today: What to Watch for in Stocks on Friday, November 20", November 20, 2026
 - stockanalysis.com — SEA, SKE, SGD, NGEX and WRN forecasts; NYSE SA forecast (pulled November 22, 2026)
-- TSX screener merge November 14, 2026 (2,561 rows)
+- StockSummarizer TSX market data (November 14, 2026)
 
 ## Media credits
 

@@ -66,7 +66,7 @@ On the TSX screener it sits in the **Non-energy minerals** sector. The peers are
 | K92 Mining (KNT) | $25.36 | $6.23B | $1.10B | $500M |
 | *Average (incl. GMIN)* | — | $14.2B | $2.75B | $1.10B |
 
-*Source: TSX screener (November 14, 2026, tsx-2026-11-14.csv) · CAD · LTM = last 12 months. Average includes GMIN; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 14, 2026) · CAD · LTM = last 12 months. Average includes GMIN; blank cells skipped.*
 
 G Mining is worth about **C$13.7 billion**, in the middle of this group, but it has the **smallest revenue here**, about C$918 million over the last twelve months. It kept about C$476 million of that as net income, a margin of roughly 52% that reflects a young, low-cost mine and high gold prices. Lundin Gold is the biggest name, at about C$22 billion.
 
@@ -84,7 +84,7 @@ G Mining is worth about **C$13.7 billion**, in the middle of this group, but it 
 | K92 Mining (KNT) | −5.6% | −10.9% | −3.7% | +25.8% | +215% | +2,013% |
 | *Average (incl. GMIN)* | −4.5% | −7.8% | −5.8% | +12.4% | +409% | +869% |
 
-*Source: TSX screener (November 14, 2026). Average includes GMIN; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes GMIN; blank cells skipped. Price change by window.*
 
 Over the last month, G Mining was the **only stock in the group to rise** (+0.4%), and only because of the November 13 jump; Eldorado fell about 11% and Alamos about 7%. Over the last year G Mining gained about **52%**, the best in the group. K92 and IAMGOLD rose more than 20%, while Alamos and Lundin Gold fell. Over five years G Mining is up about 560%, though its 10-year cell is blank because its history is shorter than that.
 
@@ -102,7 +102,7 @@ Over the last month, G Mining was the **only stock in the group to rise** (+0.4%
 | K92 Mining (KNT) | 12.58 | 10.03 | 0.19 | 5.77 | 4.49 | 25.13 | <mark>12.66</mark> |
 | *Average (incl. GMIN)* | 13.77 | 11.12 | 0.25 | 6.38 | 6.67 | 28.77 | 26.10 |
 
-*Source: TSX screener (November 14, 2026). Average includes GMIN; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes GMIN; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 G Mining trades at about **24 times trailing earnings**, versus a group average near 14 and IAMGOLD at under 8. On forward earnings it is about **17 times**, still the highest here, against an 11 times average. Its **price to sales ratio of about 13 is roughly double the average**. IAMGOLD is the cheapest on trailing earnings, sales and free cash flow, while Eldorado is cheapest on forward earnings and book value. G Mining's PEG of 0.43 is not extreme, because earnings have grown fast, and its price to free cash flow is blank because Oko construction spending pushes free cash flow on the screener's basis below zero.
 
@@ -171,7 +171,7 @@ G Mining has earned some of its premium: a 22% jump in quarterly output, a profi
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; November 13 close; CAD). Peers are same-sector (Non-energy minerals) TSX gold producers: Lundin Gold, Alamos Gold, IAMGOLD, Eldorado Gold and K92 Mining; Agnico Eagle, Barrick, Kinross and the royalty companies are excluded as much larger or different business models, and Artemis Gold was considered but had no consensus target page. Average rows include GMIN and skip blank cells. GMIN's price to free cash flow is blank because screener free cash flow after construction spending is negative; IAMGOLD's PEG is shown as not meaningful; GMIN's 10-year return is blank (less than ten years of history). G Mining pays no dividend, so there is no dividend table. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-16 (GMIN 13, LUG 12, AGI 12, IMG 14, ELD 11, KNT 8 analysts; none below 5); GMIN's consensus was last updated October 16, before the Q3 report. Company figures are in US dollars from G Mining's November 12, 2026 release; adjusted net income, all-in sustaining costs, cash costs and free cash flow are non-IFRS measures. Revenue and EPS estimates (about US$208.9 million and US$0.297) are from Investing.com.
+Table figures are StockSummarizer TSX market data (November 13 close; CAD). Peers are same-sector (Non-energy minerals) TSX gold producers: Lundin Gold, Alamos Gold, IAMGOLD, Eldorado Gold and K92 Mining; Agnico Eagle, Barrick, Kinross and the royalty companies are excluded as much larger or different business models, and Artemis Gold was considered but had no consensus target page. Average rows include GMIN and skip blank cells. GMIN's price to free cash flow is blank because screener free cash flow after construction spending is negative; IAMGOLD's PEG is shown as not meaningful; GMIN's 10-year return is blank (less than ten years of history). G Mining pays no dividend, so there is no dividend table. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-16 (GMIN 13, LUG 12, AGI 12, IMG 14, ELD 11, KNT 8 analysts; none below 5); GMIN's consensus was last updated October 16, before the Q3 report. Company figures are in US dollars from G Mining's November 12, 2026 release; adjusted net income, all-in sustaining costs, cash costs and free cash flow are non-IFRS measures. Revenue and EPS estimates (about US$208.9 million and US$0.297) are from Investing.com.
 
 ## Sources
 
@@ -179,7 +179,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; N
 - Investing.com — G Mining Ventures Q3 2026 earnings call transcript, November 13, 2026
 - Investing.com — "Canada stocks lower at close of trade; S&P/TSX Composite down 0.09%", November 13, 2026
 - stockanalysis.com — GMIN forecast and price targets (S&P Global consensus; CIBC, RBC, Jefferies, Stifel, BMO actions), plus LUG, AGI, IMG, ELD and KNT forecasts (pulled November 16, 2026)
-- TSX screener merge November 14, 2026 (2,561 rows)
+- StockSummarizer TSX market data (November 14, 2026)
 
 ## Media credits
 

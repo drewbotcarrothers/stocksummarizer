@@ -27,7 +27,7 @@ const { sector, tables } = Astro.props as { sector: any; tables: PeerTable[] };
 const exportDateLabel = fmtLong(sector.data.screenerDate);
 const closeDateLabel = sector.data.screenerCloseDate ? fmtLong(sector.data.screenerCloseDate) : undefined;
 const asOfSummary = closeDateLabel
-  ? `${closeDateLabel} close (exported ${exportDateLabel}${sector.data.screenerFile ? ` from ${sector.data.screenerFile}` : ''})`
+  ? `${closeDateLabel} close (updated ${exportDateLabel})`
   : exportDateLabel;
 const shortAsOf = closeDateLabel ?? exportDateLabel;
 const pageUrl = `/peer-tables/${sector.id}/`;

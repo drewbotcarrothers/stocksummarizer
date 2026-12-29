@@ -63,7 +63,7 @@ On the TSX screener, Bird sits in the **Industrial services** sector. We compare
 | Badger Infrastructure (BDGI) | $71.66 | $2.41B | $1.33B | $82M |
 | *Average (incl. BDT)* | — | $10.0B | $8.76B | $340M |
 
-*Source: TSX screener (November 23, 2026, tsx-2026-11-23.csv) · CAD · LTM = last 12 months. Average includes BDT; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 23, 2026) · CAD · LTM = last 12 months. Average includes BDT; blank cells skipped.*
 
 WSP Global is the giant here at about **C$24.0B** in market value. Bird, at about **C$3.85B**, is the second-smallest; only Badger is smaller. Bird's revenue of about **C$4.0B** is close to its market value, while its last-twelve-month net income of about **C$79M** is thin relative to revenue, which matters for the earnings multiples below.
 
@@ -81,7 +81,7 @@ WSP Global is the giant here at about **C$24.0B** in market value. Bird, at abou
 | Badger Infrastructure (BDGI) | −18.5% | −16.4% | −14.5% | −3.3% | +117% | +144% |
 | *Average (incl. BDT)* | +0.3% | −0.2% | +3.9% | +32.7% | +182% | +272% |
 
-*Source: TSX screener (November 23, 2026). Average includes BDT; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes BDT; blank cells skipped. Price change by window.*
 
 Bird's **+165%** one-year gain is roughly double the next best, Aecon at **+81.9%**, and far ahead of the engineering firms: WSP is the laggard at **−28.4%**, with Stantec and AtkinsRéalis also down over the year. Over five years Bird is up about **567%**.
 
@@ -101,7 +101,7 @@ The last month was different. Bird slipped about **5.7%** in the month to Novemb
 | Badger Infrastructure (BDGI) | 29.31 | 17.45 | — | 1.87 | 5.06 | — | 99.27 |
 | *Average (incl. BDT)* | 32.10 | 18.28 | 2.40 | 1.22 | 4.16 | 16.67 | 31.35 |
 
-*Source: TSX screener (November 23, 2026). Average includes BDT; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes BDT; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At C$69.45, Bird traded at about **48.8x trailing earnings**, the highest in the group and well above the **32.1x** average. Aecon has no meaningful trailing P/E because of a trailing loss. Bird's trailing profit is held down by **non-cash fair-value losses on warrants** it issued to a strategic customer earlier in 2026, so the trailing multiple overstates how expensive it is on underlying earnings.
 
@@ -121,7 +121,7 @@ On **forward earnings** Bird is about **17.8x**, just below the **18.3x** averag
 | Badger Infrastructure (BDGI) | $0.75 | 1.09% | 31.6% |
 | *Average (incl. BDT)* | $0.81 | 0.93% | 26.9% |
 
-*Source: TSX screener (November 23, 2026). Average includes BDT; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes BDT; blank cells skipped. Yield = indicated.*
 
 Bird yields about **1.21%**, above the group average of about **0.93%**; only Aecon yields more at about **1.56%**. Bird pays its dividend monthly. Its payout ratio of about **59%** of trailing net income is the highest in the group, but that ratio is inflated by the same non-cash warrant charges that lift the trailing P/E. Aecon's payout is shown as not meaningful because of its trailing loss.
 
@@ -190,7 +190,7 @@ Bird Construction is using a strong share price to buy a steady, maintenance-hea
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; November 20, 2026 close; CAD). No newer screener exports were available on November 29. Peers are same-sector (Industrial services) construction, engineering and infrastructure-services companies: Aecon, AtkinsRéalis, Stantec, WSP Global and Badger Infrastructure; pipelines, waste and oilfield-services names in the same screener sector were excluded. Aecon's trailing P/E and payout ratio are not meaningful because of a trailing loss and are left blank. Average rows include BDT and skip blank cells. Target 1Y is the MarketBeat consensus as of the November 27, 2026 close (BDT 9, ARE 11, STN 11, WSP 13, BDGI 8 analysts); AtkinsRéalis uses the S&P Global Market Intelligence consensus via stockanalysis.com (15 analysts, last updated November 17, 2026) because its MarketBeat page was unavailable. Deal terms are from Bird's November 16, 2026 release; Q3 figures from Bird's November 11, 2026 results. Adjusted EBITDA, adjusted EPS and backlog are non-GAAP or supplementary measures as defined by Bird.
+Table figures are StockSummarizer TSX market data (November 20, 2026 close; CAD). No newer TSX market snapshots were available on November 29. Peers are same-sector (Industrial services) construction, engineering and infrastructure-services companies: Aecon, AtkinsRéalis, Stantec, WSP Global and Badger Infrastructure; pipelines, waste and oilfield-services names in the same screener sector were excluded. Aecon's trailing P/E and payout ratio are not meaningful because of a trailing loss and are left blank. Average rows include BDT and skip blank cells. Target 1Y is the MarketBeat consensus as of the November 27, 2026 close (BDT 9, ARE 11, STN 11, WSP 13, BDGI 8 analysts); AtkinsRéalis uses the S&P Global Market Intelligence consensus via stockanalysis.com (15 analysts, last updated November 17, 2026) because its MarketBeat page was unavailable. Deal terms are from Bird's November 16, 2026 release; Q3 figures from Bird's November 11, 2026 results. Adjusted EBITDA, adjusted EPS and backlog are non-GAAP or supplementary measures as defined by Bird.
 
 ## Sources
 
@@ -201,7 +201,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; N
 - TipRanks, November 2026 — BMO raises Bird Construction target to C$105
 - The Globe and Mail, November 23, 2026 — Monday's analyst upgrades and downgrades
 - Reuters via MSN, November 27, 2026 — TSX posts weekly gain of nearly 5%
-- TSX screener merge November 23, 2026 (2,448 rows)
+- StockSummarizer TSX market data (November 23, 2026)
 
 ## Media credits
 

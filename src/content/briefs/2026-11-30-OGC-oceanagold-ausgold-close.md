@@ -60,7 +60,7 @@ OceanaGold runs four producing operations: **Haile** in South Carolina, **Macrae
 | DPM Metals (DPM) | $40.44 | $8.87B | $1.83B | $953M |
 | *Average (incl. OGC)* | — | $8.23B | $3.60B | $1.22B |
 
-*Source: TSX screener (November 23, 2026, tsx-2026-11-23.csv) · CAD · LTM = last 12 months. Average includes OGC; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 23, 2026) · CAD · LTM = last 12 months. Average includes OGC; blank cells skipped.*
 
 At the November 20 close of **C$32.19**, OceanaGold was worth about **C$7.1 billion**, in the middle of the group. IAMGOLD is the largest at about **C$11.7 billion**, and Centerra the smallest at about **C$4.6 billion**. OceanaGold's last-twelve-month net income of about **C$1.36 billion** on **C$3.7 billion** of revenue means roughly **37 cents of profit on every dollar of sales**, one of the highest margins here; only DPM Metals converts more of its revenue into profit.
 
@@ -78,7 +78,7 @@ At the November 20 close of **C$32.19**, OceanaGold was worth about **C$7.1 bill
 | DPM Metals (DPM) | −31.3% | −41.1% | −11.1% | +17.6% | +349% | +1,826% |
 | *Average (incl. OGC)* | −22.5% | −31.2% | −10.8% | +9.2% | +229% | +461% |
 
-*Source: TSX screener (November 23, 2026). Average includes OGC; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes OGC; blank cells skipped. Price change by window.*
 
 Gold miners sold off hard in the month to November 20. Every company in the group fell, and OceanaGold had the **smallest drop, about 14%**, while DPM Metals fell the most, about **31%**. Over one year OceanaGold was down about **4.3%**, below the group average of about **+9%**. **Centerra** led over one year, up about **42%**, while **Eldorado** was the laggard at about **−11%**. The miners bounced in the week to November 27, when the TSX had its best week since October 2023, but the one-month damage shows how sensitive these shares are to swings in the gold price.
 
@@ -96,7 +96,7 @@ Gold miners sold off hard in the month to November 20. Every company in the grou
 | DPM Metals (DPM) | 9.38 | 7.00 | <mark>0.13</mark> | 5.15 | 2.13 | 9.92 | 7.44 |
 | *Average (incl. OGC)* | 7.18 | 6.57 | 0.18 | 2.80 | 1.57 | 22.29 | 11.38 |
 
-*Source: TSX screener (November 23, 2026). Average includes OGC; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes OGC; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On almost every earnings-based measure, OceanaGold screens cheaply against its peers. Its trailing P/E of **5.39x** compares with a group average of **7.18x**; only **B2Gold**, at **5.19x**, is lower. On forward earnings it is about **5.62x**, below the **6.57x** average, and its enterprise value is only about **2.87x EBITDA**, versus **4.52x** for the group (B2Gold is again the lowest at 2.60x). On free cash flow, OceanaGold is about **6.5x**; only **IAMGOLD** is lower, at 4.92x. It also has the lowest price-to-cash ratio in the group. The PEG ratios for OceanaGold, B2Gold and IAMGOLD are not meaningful in this export and are left blank. A low multiple can reflect doubts about how long current gold prices and margins last, so cheap here is a starting point, not a conclusion.
 
@@ -114,7 +114,7 @@ On almost every earnings-based measure, OceanaGold screens cheaply against its p
 | DPM Metals (DPM) | $0.22 | 0.55% | 5.2% |
 | *Average (incl. OGC)* | $0.22 | 1.22% | 7.9% |
 
-*Source: TSX screener (November 23, 2026). Average includes OGC; blank cells skipped. Yield = trailing 12 months (the indicated yield in this export is distorted for OceanaGold and B2Gold).*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes OGC; blank cells skipped. Yield = trailing 12 months (the indicated yield in this export is distorted for OceanaGold and B2Gold).*
 
 OceanaGold yielded about **1.28%** over the last twelve months, slightly above the **1.22%** average of the dividend payers. **B2Gold** yielded the most, about **1.88%**. OceanaGold pays out only about **8%** of its profit as dividends, which leaves plenty of room for share buybacks: in the third quarter it returned US$79 million to shareholders, of which US$59 million was buybacks. **Eldorado** and **IAMGOLD** do not pay a dividend. We use trailing yields for every company because the indicated yield fields in this export were distorted for OceanaGold and B2Gold.
 
@@ -183,7 +183,7 @@ OceanaGold looks cheap and cash rich, with one of the lowest earnings multiples 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; November 20, 2026 close; CAD). The box could not reach the Mac on November 30, so no newer screener exports were checked; the newest merge was used. Peers are TSX-listed intermediate gold producers in the same screener sector (Non-energy minerals): Eldorado Gold, B2Gold, IAMGOLD, Centerra Gold and DPM Metals. Dividend yields are trailing 12-month yields for every company, because the indicated yields in this export were distorted (OceanaGold 0.09%, B2Gold 3.70%). PEG ratios below 0.05 are shown as not meaningful. Average rows include OGC and skip blank cells. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled November 30, 2026 (OGC 10, ELD 12, BTO 14, IMG 14, CG 11, DPM 12 analysts); OGC's rating split (5 Strong Buy, 4 Buy, 1 Hold) and broker moves are from the same page. Friday prices are November 27, 2026 TSX closes. Deal terms are from OceanaGold's August 17 and November 27, 2026 releases; Q3 figures from OceanaGold's November 4, 2026 results, which are reported in US dollars. AISC, free cash flow and adjusted figures are non-IFRS measures as defined by OceanaGold.
+Table figures are StockSummarizer TSX market data (November 20, 2026 close; CAD). The box could not reach the Mac on November 30, so no newer TSX market snapshots were checked; the newest merge was used. Peers are TSX-listed intermediate gold producers in the same screener sector (Non-energy minerals): Eldorado Gold, B2Gold, IAMGOLD, Centerra Gold and DPM Metals. Dividend yields are trailing 12-month yields for every company, because the indicated yields in this export were distorted (OceanaGold 0.09%, B2Gold 3.70%). PEG ratios below 0.05 are shown as not meaningful. Average rows include OGC and skip blank cells. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled November 30, 2026 (OGC 10, ELD 12, BTO 14, IMG 14, CG 11, DPM 12 analysts); OGC's rating split (5 Strong Buy, 4 Buy, 1 Hold) and broker moves are from the same page. Friday prices are November 27, 2026 TSX closes. Deal terms are from OceanaGold's August 17 and November 27, 2026 releases; Q3 figures from OceanaGold's November 4, 2026 results, which are reported in US dollars. AISC, free cash flow and adjusted figures are non-IFRS measures as defined by OceanaGold.
 
 ## Sources
 
@@ -193,7 +193,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; N
 - stockanalysis.com — OGC, ELD, BTO, IMG, CG and DPM forecast pages (S&P Global Market Intelligence consensus, pulled 2026-11-30)
 - Reuters, August 17, 2026 — Canada's OceanaGold to buy Ausgold for about $553 million
 - Baystreet.ca and Investing.com, November 27, 2026 — TSX market close reports
-- TSX screener merge November 23, 2026 (2,448 rows)
+- StockSummarizer TSX market data (November 23, 2026)
 
 ## Media credits
 

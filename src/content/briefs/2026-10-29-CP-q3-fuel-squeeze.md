@@ -70,7 +70,7 @@ On the TSX screener, CPKC sits in the **Transportation** sector. **CN Rail (CNR)
 | Cargojet (CJT) | $83.11 | $1.23B | $1.04B | $46M |
 | *Average (incl. CP)* | — | $39.7B | $8.59B | $1.58B |
 
-*Source: TSX screener (October 25, 2026, tsx-2026-10-25.csv) · CAD · LTM = last 12 months. Average includes CP; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 25, 2026) · CAD · LTM = last 12 months. Average includes CP; blank cells skipped.*
 
 
 CPKC is the largest company here by market value at **C$110.3B**, just ahead of CN at **C$104.4B**, even though CN brings in more revenue (**C$17.8B vs C$15.4B**) and more net income (**C$4.78B vs C$3.87B**). The market is paying more for each dollar of CPKC's profit, and that gap is the growth premium. The truckers and air-cargo names are a fraction of the size.
@@ -89,7 +89,7 @@ CPKC is the largest company here by market value at **C$110.3B**, just ahead of 
 | Cargojet (CJT) | −3.4% | −2.3% | +4.5% | +1.7% | −58.2% | +85.5% |
 | *Average (incl. CP)* | −0.8% | −7.5% | +10.0% | +35.4% | +41.3% | +190% |
 
-*Source: TSX screener (October 25, 2026). Average includes CP; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes CP; blank cells skipped. Price change by window.*
 
 
 Over one month, CPKC is up **1.5%**, behind CN's **3.0%** and well behind Mullen's **9.6%**, while TFI fell **10.4%**. Over one year, CPKC's **+17.3%** trails CN at **+28.3%** and Mullen, which roughly doubled (**+99.9%**). Cargojet is nearly flat at **+1.7%**. CPKC has not led this group on recent returns.
@@ -110,7 +110,7 @@ Over the longer windows, CPKC's **+225%** over ten years is well ahead of CN's *
 | Cargojet (CJT) | 26.93 | 20.67 | — | 1.21 | <mark>1.68</mark> | 14.52 | 310 |
 | *Average (incl. CP)* | 26.67 | 20.15 | 1.63 | 3.13 | 2.99 | 24.40 | 184 |
 
-*Source: TSX screener (October 25, 2026). Average includes CP; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes CP; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 
 CPKC trades at about **29x trailing earnings**, above the group average of **26.67** and well above CN at **22.16**, the cheapest in the group. On expected earnings the gap narrows to about **23x vs 20x**, so the market is pricing in faster profit growth at CPKC than at CN. Its price-to-sales ratio of **7.29** is the highest here by a wide margin. That reflects margins: railways keep far more of each revenue dollar than truckers do, so TFI at **1.18** sales is not a like-for-like bargain.
@@ -131,7 +131,7 @@ The catch is cash flow. At **46.34** times free cash flow, CPKC is the most expe
 | Cargojet (CJT) | $1.40 | 1.85% | 47.6% |
 | *Average (incl. CP)* | $1.98 | 1.98% | 49.9% |
 
-*Source: TSX screener (October 25, 2026). Average includes CP; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes CP; blank cells skipped. Yield = indicated.*
 
 
 CPKC's annual dividend per share is about **C$0.87**, and the quarterly dividend is now **C$0.268**, up from C$0.228 a year earlier. The indicated yield of **0.79%** is the lowest in this group, against an average of **1.98%**, and the payout ratio of **22.1%** is also the lowest. Mullen (**2.92%**) and Exchange Income (**2.56%**) are the income names here. CPKC is not an income pick at this price. Buybacks, which were roughly six times the quarter's dividend payments, are the main way it returns cash.
@@ -200,7 +200,7 @@ CPKC has earned its growth premium on volume: revenue up 15%, record grain and i
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; October 23, 2026 closes; CAD). Peers are from CPKC's screener sector (Transportation) and business-comparable freight and logistics names: CN Rail (the other Canadian Class I railway), TFI International and Mullen Group (trucking and logistics), Exchange Income (aviation and manufacturing) and Cargojet (air cargo); Air Canada, Westshore Terminals, StorageVault and sub-C$1B names were left out. Average rows include CPKC and skip blank cells. Target 1Y is the MarketBeat TSX-listing consensus in CAD pulled 2026-10-27: CPKC C$135.20 (15 analysts), CN C$183.11 (20), TFI C$179.40 (4, thin), Exchange Income C$145.92 (13), Mullen C$30.22 (8) and Cargojet C$121.00 (11). October 28 closes are from Yahoo Finance chart history. Quarterly figures are from CPKC's Q3 2026 release (CAD unless marked); the consensus EPS estimate and the after-hours move on the NYSE listing are from Investing.com's October 28 earnings call coverage.
+Table figures are StockSummarizer TSX market data (October 23, 2026 closes; CAD). Peers are from CPKC's screener sector (Transportation) and business-comparable freight and logistics names: CN Rail (the other Canadian Class I railway), TFI International and Mullen Group (trucking and logistics), Exchange Income (aviation and manufacturing) and Cargojet (air cargo); Air Canada, Westshore Terminals, StorageVault and sub-C$1B names were left out. Average rows include CPKC and skip blank cells. Target 1Y is the MarketBeat TSX-listing consensus in CAD pulled 2026-10-27: CPKC C$135.20 (15 analysts), CN C$183.11 (20), TFI C$179.40 (4, thin), Exchange Income C$145.92 (13), Mullen C$30.22 (8) and Cargojet C$121.00 (11). October 28 closes are from Yahoo Finance chart history. Quarterly figures are from CPKC's Q3 2026 release (CAD unless marked); the consensus EPS estimate and the after-hours move on the NYSE listing are from Investing.com's October 28 earnings call coverage.
 
 ## Sources
 
@@ -210,7 +210,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; O
 - MarketBeat, October 15, 2026 — ATB Cormark target change and CPKC consensus; MarketBeat TSX forecast pages pulled October 27, 2026
 - MarketBeat — Citi (October 7, 2026) and Susquehanna (October 2, 2026) target changes on NYSE: CP
 - Yahoo Finance chart history — TSX closes, October 21–28, 2026
-- TSX screener merge October 25, 2026 (2,532 rows)
+- StockSummarizer TSX market data (October 25, 2026)
 
 ## Media credits
 

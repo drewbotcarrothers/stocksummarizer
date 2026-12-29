@@ -54,7 +54,7 @@ On **Monday, November 16**, Canadian Natural Resources agreed to buy Advantage E
 
 Kelt explores for and produces oil, natural gas liquids and natural gas in western Canada. It is a growth company rather than an income stock: it does not pay a dividend and spends its cash flow on drilling, mostly in the Montney. Results move with production volumes, realized prices and the uptime of the gas plants that process its output.
 
-On the TSX screener Kelt sits in the **Energy minerals** sector. The peers are liquid, gas-weighted Montney and Deep Basin producers of similar size: Advantage Energy (AAV), now under agreement to be bought; Peyto (PEY), a low-cost Deep Basin gas producer; Birchcliff (BIR), a Montney gas producer; Paramount Resources (POU), which has Montney and Duvernay assets; and Spartan Delta (SDE), a Deep Basin and Duvernay grower. Tourmaline is many times larger and ARC Resources is not in the screener merge, so they are left out.
+On the TSX screener Kelt sits in the **Energy minerals** sector. The peers are liquid, gas-weighted Montney and Deep Basin producers of similar size: Advantage Energy (AAV), now under agreement to be bought; Peyto (PEY), a low-cost Deep Basin gas producer; Birchcliff (BIR), a Montney gas producer; Paramount Resources (POU), which has Montney and Duvernay assets; and Spartan Delta (SDE), a Deep Basin and Duvernay grower. Tourmaline is many times larger and ARC Resources is not in the TSX market snapshot, so they are left out.
 
 ### Overview table
 
@@ -68,7 +68,7 @@ On the TSX screener Kelt sits in the **Energy minerals** sector. The peers are l
 | Spartan Delta (SDE) | $11.35 | $2.33B | $611M | $69M |
 | *Average (incl. KEL)* | — | $3.05B | $851M | $113M |
 
-*Source: TSX screener (November 14, 2026, tsx-2026-11-14.csv) · CAD · LTM = last 12 months. Average includes KEL; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 14, 2026) · CAD · LTM = last 12 months. Average includes KEL; blank cells skipped.*
 
 At the November 13 close Kelt was worth about **C$2.3 billion**, in the middle of this group. It had about **C$579 million of revenue** over the last twelve months and **C$57 million of net income**, a thinner margin than most of the group. Peyto is the biggest and most profitable name here, at about C$5.3 billion, while Advantage was the smallest, at about C$1.8 billion before the deal.
 
@@ -86,7 +86,7 @@ At the November 13 close Kelt was worth about **C$2.3 billion**, in the middle o
 | Spartan Delta (SDE) | −19.4% | −5.9% | −15.6% | +56.1% | +68.4% | −24.3% |
 | *Average (incl. KEL)* | −2.1% | +4.4% | +1.5% | +24.1% | +66.6% | +30.7% |
 
-*Source: TSX screener (November 14, 2026). Average includes KEL; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes KEL; blank cells skipped. Price change by window.*
 
 These returns run to the November 13 close, so they include Friday's jump but not Monday's. Over the last year Kelt gained about **46%**, second only to Spartan Delta at about 56%. Advantage and Birchcliff were down over the year before the takeover news. Over the last month Kelt was up about 2%, while Spartan Delta fell about 19%. Kelt's three-month gain of about 21% is the best in the group.
 
@@ -104,7 +104,7 @@ These returns run to the November 13 close, so they include Friday's jump but no
 | Spartan Delta (SDE) | 34.68 | <mark>7.80</mark> | 0.52 | 4.03 | 3.16 | — | <mark>13.06</mark> |
 | *Average (incl. KEL)* | 22.99 | 12.49 | 0.27 | 3.55 | 1.77 | 19.54 | 41.73 |
 
-*Source: TSX screener (November 14, 2026). Average includes KEL; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes KEL; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On **trailing earnings Kelt looks expensive, at about 42 times**, versus a group average near 23. That number is high because profit over the last twelve months was small. On **forward earnings it is about 11 times**, a bit below the group average of about 12.5. Peyto is the cheapest on trailing earnings, at under 10 times, and Spartan Delta is the cheapest on forward earnings, at under 8 times. Kelt's price to sales and price to book are close to the group average, and its price to free cash flow is blank because heavy drilling has kept screener free cash flow near or below zero.
 
@@ -173,7 +173,7 @@ Kelt delivered a strong quarter: 27% more production, more than double the cash 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; November 13 close; CAD), so Kelt's November 16 jump is not in the tables. Peers are same-sector (Energy minerals) TSX gas-weighted Montney and Deep Basin producers: Advantage Energy, Peyto, Birchcliff, Paramount Resources and Spartan Delta; Tourmaline is excluded as much larger and ARC Resources is not in the merge. Average rows include KEL and skip blank cells. Paramount's trailing P/E is blank (net loss over the last twelve months); Kelt's PEG, price to free cash flow and price to cash are blank or not meaningful on the screener basis. Kelt, Advantage and Spartan Delta pay no dividend, so there is no dividend table. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-17 (KEL 12, AAV 12, PEY 12, BIR 13, POU 10, SDE 12 analysts; none below 5); broker actions via TipRanks. Company figures are from Kelt's November 13, 2026 release; adjusted funds from operations, net debt and netbacks are non-GAAP or other financial measures. The two-day move compares the November 12 close (C$10.56) with the November 16 close (C$12.72).
+Table figures are StockSummarizer TSX market data (November 13 close; CAD), so Kelt's November 16 jump is not in the tables. Peers are same-sector (Energy minerals) TSX gas-weighted Montney and Deep Basin producers: Advantage Energy, Peyto, Birchcliff, Paramount Resources and Spartan Delta; Tourmaline is excluded as much larger and ARC Resources is not in the market snapshot. Average rows include KEL and skip blank cells. Paramount's trailing P/E is blank (net loss over the last twelve months); Kelt's PEG, price to free cash flow and price to cash are blank or not meaningful on the screener basis. Kelt, Advantage and Spartan Delta pay no dividend, so there is no dividend table. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-17 (KEL 12, AAV 12, PEY 12, BIR 13, POU 10, SDE 12 analysts; none below 5); broker actions via TipRanks. Company figures are from Kelt's November 13, 2026 release; adjusted funds from operations, net debt and netbacks are non-GAAP or other financial measures. The two-day move compares the November 12 close (C$10.56) with the November 16 close (C$12.72).
 
 ## Sources
 
@@ -182,7 +182,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; N
 - Investing.com — "Canada stocks lower at close of trade; S&P/TSX Composite down 1.06%", November 16, 2026
 - Kalkine Media — "Why TSX:KEL jumped on the S&P/TSX Composite as a rival Montney producer drew a C$2.53 billion takeover", November 17, 2026
 - stockanalysis.com — KEL forecast and price targets (S&P Global consensus; Raymond James, CIBC, RBC, TD Cowen and Scotiabank actions), plus AAV, PEY, BIR, POU and SDE forecasts (pulled November 17, 2026)
-- TSX screener merge November 14, 2026 (2,561 rows)
+- StockSummarizer TSX market data (November 14, 2026)
 
 ## Media credits
 

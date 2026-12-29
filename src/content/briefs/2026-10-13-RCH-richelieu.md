@@ -74,7 +74,7 @@ That is why we compare it with business-comparable **distribution** names rather
 | Doman (DBM) | $10.72 | $942M | $3.11B | $84M |
 | *Average (incl. RCH)* | — | $6.67B | $4.87B | $253M |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes RCH; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes RCH; blank cells skipped.*
 
 Richelieu is the small, steady name here: about **C$1.9B** of market value against **C$13.9B** for Finning and **C$17.7B** for Toromont. It brings in about **C$2.0B** of last-twelve-months revenue and **C$87M** of net income — a thin-margin model built on thousands of small, repeat orders rather than big-ticket equipment.
 
@@ -92,7 +92,7 @@ Richelieu is the small, steady name here: about **C$1.9B** of market value again
 | Doman (DBM) | +0.4% | −4.2% | +11.1% | +18.3% | +71.5% | +65.4% |
 | *Average (incl. RCH)* | +11.6% | +6.9% | +17.7% | +46.1% | +103% | +224% |
 
-*Source: TSX screener (October 8, 2026). Average includes RCH; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes RCH; blank cells skipped. Price change by window.*
 
 Through the data window, Richelieu was up only about **3%** over one year, while **every** peer did better — Russel Metals more than doubled and Finning gained about **60%**. The one-month column tells the same story: Richelieu slipped about **2%** while most peers rose double digits. The **+11.4%** post-earnings jump on October 8 is **not** in these columns, so the stock's near-term chart looks better than the table.
 
@@ -110,7 +110,7 @@ Through the data window, Richelieu was up only about **3%** over one year, while
 | Doman (DBM) | <mark>11.17</mark> | 12.09 | 0.84 | <mark>0.30</mark> | <mark>1.32</mark> | 7.14 | 119 |
 | *Average (incl. RCH)* | 21.35 | 17.36 | 2.30 | 1.23 | 2.87 | 25.64 | 74.41 |
 
-*Source: TSX screener (October 8, 2026). Average includes RCH; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes RCH; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Before the jump, Richelieu traded near **22x** trailing earnings — right around the group average of about 21x. After the rally that multiple is closer to **25x**, which is no longer cheap for a business growing low double digits. On **sales**, Richelieu is inexpensive at under **1x**, alongside Russel Metals and Doman, and on **free cash flow** it is about **11x**, well below Toromont and Finning. Wajax and Doman remain the cheapest names on most columns.
 
@@ -130,7 +130,7 @@ The key point is that the re-rating has already happened in one day. At roughly 
 | Doman (DBM) | $0.56 | 5.22% | 58.3% |
 | *Average (incl. RCH)* | $1.26 | 2.53% | 42.0% |
 
-*Source: TSX screener (October 8, 2026). Average includes RCH; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes RCH; blank cells skipped. Yield = indicated.*
 
 Richelieu pays about **C$0.61** per share a year, an indicated yield near **1.8%** before the jump (lower after it). That trails the group average of about **2.5%**, which is lifted by Doman above **5%** and Wajax near **3.9%**. The payout ratio is about **39%** of trailing earnings, so the dividend is comfortably covered and has room to grow with earnings.
 
@@ -199,7 +199,7 @@ Richelieu finally gave the market a reason to re-rate it: a real sales beat, a n
 
 ## Data notes
 
-Screener figures (price, performance, valuation, dividends, ratings) come from the TSX screener merge `tsx-2026-10-08.csv` (3,581 rows; RCH present). That file's RCH price of C$34.68 predates the October 8 post-earnings jump; the October 8 close of C$38.63 (+11.4%) is web-sourced for news context. Richelieu is classified as Producer manufacturing in the screener, but that sector's large names are manufacturers, so peers are business-comparable distributors from the closest sector, Distribution services. Target 1Y: RCH C$39.25 is the average of two analysts (National Bank Financial C$39.50, CIBC C$39.00) — thin coverage; TIH, FTT, RUS and WJX MarketBeat TSE consensus (pulled 2026-10-05); DBM MarketBeat consensus C$12.65 from 5 analysts (pulled 2026-10-13). Quarterly figures are from Richelieu's October 7, 2026 news release.
+Screener figures (price, performance, valuation, dividends, ratings) come from StockSummarizer TSX market data. That snapshot's RCH price of C$34.68 predates the October 8 post-earnings jump; the October 8 close of C$38.63 (+11.4%) is web-sourced for news context. Richelieu is classified as Producer manufacturing in the screener, but that sector's large names are manufacturers, so peers are business-comparable distributors from the closest sector, Distribution services. Target 1Y: RCH C$39.25 is the average of two analysts (National Bank Financial C$39.50, CIBC C$39.00) — thin coverage; TIH, FTT, RUS and WJX MarketBeat TSE consensus (pulled 2026-10-05); DBM MarketBeat consensus C$12.65 from 5 analysts (pulled 2026-10-13). Quarterly figures are from Richelieu's October 7, 2026 news release.
 
 ## Sources
 
@@ -208,7 +208,7 @@ Screener figures (price, performance, valuation, dividends, ratings) come from t
 - TipRanks — RCH Q3 2026 earnings report (consensus sales C$534.1M, EPS C$0.47)
 - The Motley Fool Canada — TSX Today, October 9, 2026 (RCH +11.4% to C$38.63)
 - MarketBeat — National Bank Financial raises Richelieu target to C$39.50 (October 9, 2026); DBM, TIH, FTT, RUS, WJX consensus pages
-- TSX screener merge `tsx-2026-10-08.csv`
+- StockSummarizer TSX market data
 
 ## Media credits
 

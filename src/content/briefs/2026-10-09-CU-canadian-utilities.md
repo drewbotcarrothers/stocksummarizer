@@ -63,7 +63,7 @@ On the TSX screener it sits in the **Utilities** sector. Emera (EMA) is the acqu
 | ATCO (ACO.X) | $81.91 | $8.27B | $5.32B | $182M |
 | *Average (incl. CU)* | — | $21.3B | $8.88B | $868M |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes CU; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes CU; blank cells skipped.*
 
 Canadian Utilities is fifth of the six by market value at about **C$13.6B**, roughly two-thirds the size of Emera. Its **C$124M** of last-twelve-month net income looks tiny next to C$3.76B of revenue because one-off charges depress the trailing number, and that distortion runs through its valuation and payout ratios below.
 
@@ -81,7 +81,7 @@ Canadian Utilities is fifth of the six by market value at about **C$13.6B**, rou
 | ATCO (ACO.X) | +14.8% | +9.4% | +17.1% | +62.0% | +97.1% | +76.5% |
 | *Average (incl. CU)* | +0.9% | −5.2% | +0.0% | +20.7% | +62.3% | +67.9% |
 
-*Source: TSX screener (October 8, 2026). Average includes CU; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes CU; blank cells skipped. Price change by window.*
 
 Over the past year Canadian Utilities is up about **29%**, while Emera is **down almost 3%**, so the target already outran the buyer before the deal. In the past month, Canadian Utilities slipped about 1% and Emera fell almost 6%, along with Hydro One (−5.0%) and Fortis (−1.1%) as rate-sensitive utilities fell out of favour. ATCO is the standout, up **62%** over the year and **15%** in the month as the market priced its spin-off. Over five and ten years, Canadian Utilities trails Fortis, Hydro One and AltaGas.
 
@@ -99,7 +99,7 @@ Over the past year Canadian Utilities is up about **29%**, while Emera is **down
 | ATCO (ACO.X) | 51.24 | <mark>16.02</mark> | — | 1.73 | 1.94 | <mark>25.00</mark> | <mark>9.44</mark> |
 | *Average (incl. CU)* | 28.65 | 19.40 | 2.22 | 2.56 | 2.00 | 43.44 | 60.69 |
 
-*Source: TSX screener (October 8, 2026). Average includes CU; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes CU; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Canadian Utilities' trailing P/E (about 294) is not meaningful because of the charges, so it is shown as blank. On **forward earnings it trades near 18.3x**, in line with Emera (18.1x) and below Fortis (20.4x), Hydro One (21.4x) and the group average of about **19.4x**. Only ATCO is cheaper on that measure, at about 16x.
 
@@ -119,7 +119,7 @@ The catch is the balance sheet multiples. Canadian Utilities is the **priciest n
 | ATCO (ACO.X) | $2.02 | 2.54% | 126.6% |
 | *Average (incl. CU)* | $1.97 | 3.21% | 83.3% |
 
-*Source: TSX screener (October 8, 2026). Average includes CU; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes CU; blank cells skipped. Yield = indicated.*
 
 Canadian Utilities pays **C$1.83** per share a year, for an indicated yield of about **3.7%**, above the group average of about 3.2% and second only to Emera's 4.5%. The trailing payout ratio (about 1,067%) is distorted by the same charges, so it is left blank. The deal sweetener is simple math: 0.755 Emera shares at Emera's C$2.91 annual dividend pay about **C$2.20** a year, roughly **20% more income** than today, once the deal closes. The trade-off is that the income then depends on Emera, whose payout is already about 92% of trailing earnings.
 
@@ -188,7 +188,7 @@ Canadian Utilities has earned its reputation as one of Canada's steadiest divide
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 7 close, after the October 6 deal news; CAD). Peers are the five largest liquid names in the screener's Utilities sector alongside Canadian Utilities: Emera (the acquirer), Fortis and Hydro One (large regulated utilities), AltaGas (regulated gas plus midstream) and ATCO (parent and deal party); Capital Power (power producer) was skipped to keep six rows. Average rows include CU and skip blank cells; distorted values (Canadian Utilities' trailing P/E of about 294 and payout of 1,067%, Fortis' PEG of 203) are shown as blank and excluded. Target 1Y is the MarketBeat consensus (TSE listings): CU pulled 2026-10-09 (7 analysts, includes TD's October 7 upgrade), peers pulled 2026-10-07 (EMA 9, FTS 10, H 9, ALA 8, ACO.X 6); none under 5. Deal value = 0.755 × Emera's screener price; deal terms come from the companies' October 6, 2026 release; broker moves from MarketBeat; TD's comments, Fitch's view and post-deal moves from the Globe and Mail.
+Table figures are StockSummarizer TSX market data (October 7 close, after the October 6 deal news; CAD). Peers are the five largest liquid names in the screener's Utilities sector alongside Canadian Utilities: Emera (the acquirer), Fortis and Hydro One (large regulated utilities), AltaGas (regulated gas plus midstream) and ATCO (parent and deal party); Capital Power (power producer) was skipped to keep six rows. Average rows include CU and skip blank cells; distorted values (Canadian Utilities' trailing P/E of about 294 and payout of 1,067%, Fortis' PEG of 203) are shown as blank and excluded. Target 1Y is the MarketBeat consensus (TSE listings): CU pulled 2026-10-09 (7 analysts, includes TD's October 7 upgrade), peers pulled 2026-10-07 (EMA 9, FTS 10, H 9, ALA 8, ACO.X 6); none under 5. Deal value = 0.755 × Emera's screener price; deal terms come from the companies' October 6, 2026 release; broker moves from MarketBeat; TD's comments, Fitch's view and post-deal moves from the Globe and Mail.
 
 ## Sources
 
@@ -196,7 +196,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - Canadian Utilities second-quarter 2026 results, July 29, 2026
 - MarketBeat — Canadian Utilities (TSE:CU) raised to Strong-Buy at TD Securities (October 8, 2026); CU consensus and broker moves (pulled 2026-10-09); EMA, FTS, H, ALA and ACO.X consensus (pulled 2026-10-07)
 - The Globe and Mail — The logic behind Emera's $14.3-billion acquisition of Canadian Utilities is murky so far (October 2026)
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

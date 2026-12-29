@@ -28,7 +28,7 @@ Quick version: [60-second Short](https://youtube.com/shorts/8STJcDE8siY)
 
 Aritzia (TSX: ATZ), the Vancouver-based women's fashion house behind its own exclusive labels, had its biggest trading day in years on **October 9, 2026**. The stock jumped **20.5%** to close at **CA$146.91**, a day after second-quarter results showed **net revenue up 44%** to C$1.17 billion. The new story is that Aritzia is **a U.S. growth company with a Canadian head office**: American sales grew 60% and now make up two thirds of the business.
 
-The TSX screener data in our tables runs to the October 8 merge, before the jump, when Aritzia traded at **about 32x trailing earnings** against a peer average near 23x. The question for a new buyer is simple: after a 20% day, how much of this growth is already in the price? Below we go through the quarter, the raised outlook, and how Aritzia compares with five of the largest TSX retailers — Dollarama, Canadian Tire, Couche-Tard, Loblaw and Pet Valu — on size, returns, valuation and analyst targets.
+The TSX screener data in our tables runs to the October 8 snapshot, before the jump, when Aritzia traded at **about 32x trailing earnings** against a peer average near 23x. The question for a new buyer is simple: after a 20% day, how much of this growth is already in the price? Below we go through the quarter, the raised outlook, and how Aritzia compares with five of the largest TSX retailers — Dollarama, Canadian Tire, Couche-Tard, Loblaw and Pet Valu — on size, returns, valuation and analyst targets.
 
 ## What happened: Q2 fiscal 2027 results and a raised outlook
 
@@ -70,7 +70,7 @@ On the TSX screener, Aritzia sits in the **Retail trade** sector. There is no ot
 | Pet Valu (PET) | $18.50 | $1.24B | $1.19B | $99M |
 | *Average (incl. ATZ)* | — | $36.3B | $34.4B | $1.64B |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes ATZ; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes ATZ; blank cells skipped.*
 
 At about C$14 billion of market value before the jump, Aritzia is a mid-sized name: Loblaw and Couche-Tard are roughly five times bigger, while Canadian Tire has four times the revenue but a smaller market value. Aritzia's C$457 million of net income on C$3.99 billion of sales is a richer margin than the grocers and the convenience-store giant, which is part of why it trades at a higher multiple.
 
@@ -88,7 +88,7 @@ At about C$14 billion of market value before the jump, Aritzia is a mid-sized na
 | Pet Valu (PET) | −1.6% | −0.4% | −10.2% | −48.0% | −37.7% | −22.9% |
 | *Average (incl. ATZ)* | −1.4% | −6.5% | −2.5% | +0.3% | +101% | +257% |
 
-*Source: TSX screener (October 8, 2026). Average includes ATZ; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes ATZ; blank cells skipped. Price change by window.*
 
 Even before Friday, Aritzia was up **49% over the last year**, by far the best in this group. Dollarama gained about 4%, while Canadian Tire fell 24% and Pet Valu lost almost half its value. The last month had been soft, down about 2%, and three months down 16%, as investors worried growth would slow. The 20.5% jump on October 9 more than erased that pullback.
 
@@ -108,7 +108,7 @@ Over five and ten years, Aritzia (+196% and +613%) and Dollarama (+237% and +443
 | Pet Valu (PET) | <mark>12.84</mark> | <mark>11.22</mark> | 1.65 | 1.01 | 13.66 | <mark>8.61</mark> | 51.76 |
 | *Average (incl. ATZ)* | 23.44 | 20.65 | 1.54 | 2.24 | 11.46 | 19.64 | 47.01 |
 
-*Source: TSX screener (October 8, 2026). Average includes ATZ; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes ATZ; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At the pre-earnings price, Aritzia traded at **32.3x trailing earnings** and **23.9x forward earnings**, both above the group averages of 23.4x and 20.7x. Price to book near 10 is also high. But Aritzia has the **lowest PEG ratio in the table, at 0.35**, because its trailing earnings per share grew about 92% year over year. That is the core of the bull argument: the multiple looks high only if growth slows sharply.
 
@@ -186,7 +186,7 @@ Aritzia has earned its rally: revenue up 44%, U.S. sales up 60%, a record margin
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; prices from before the October 8 after-close results; CAD). Aritzia closed at C$146.91 on October 9 (+20.5%), which is not yet reflected in the tables. Peers are the largest same-sector (Retail trade) consumer-facing retailers: Dollarama, Canadian Tire (screener symbol CTC, the Class A shares), Couche-Tard, Loblaw and Pet Valu; George Weston, Metro and Empire were skipped to avoid more grocers. Aritzia pays no dividend, so there is no dividend table. Average rows include ATZ and skip blank cells. Target 1Y is the MarketBeat consensus (TSE listings) pulled October 10, 2026 (ATZ 15, DOL 11, CTC.A 9, ATD 12, L 8, PET 9 analysts). Quarter and guidance figures are from Aritzia's October 8, 2026 release; broker moves are from October 9, 2026 reports.
+Table figures are StockSummarizer TSX market data (prices from before the October 8 after-close results; CAD). Aritzia closed at C$146.91 on October 9 (+20.5%), which is not yet reflected in the tables. Peers are the largest same-sector (Retail trade) consumer-facing retailers: Dollarama, Canadian Tire (screener symbol CTC, the Class A shares), Couche-Tard, Loblaw and Pet Valu; George Weston, Metro and Empire were skipped to avoid more grocers. Aritzia pays no dividend, so there is no dividend table. Average rows include ATZ and skip blank cells. Target 1Y is the MarketBeat consensus (TSE listings) pulled October 10, 2026 (ATZ 15, DOL 11, CTC.A 9, ATD 12, L 8, PET 9 analysts). Quarter and guidance figures are from Aritzia's October 8, 2026 release; broker moves are from October 9, 2026 reports.
 
 ## Sources
 
@@ -196,7 +196,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; p
 - Benzinga / StreetInsider — UBS and RBC target changes, October 9, 2026
 - Reuters via MarketScreener — TSX posts biggest gain in five weeks, October 9, 2026
 - MarketBeat — ATZ consensus (15 analysts) and peer consensus targets, pulled October 10, 2026
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

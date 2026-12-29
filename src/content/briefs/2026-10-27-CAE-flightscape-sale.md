@@ -74,7 +74,7 @@ On the TSX screener, CAE sits in **Commercial services**, where every other name
 | Calian (CGY) | $84.36 | $972M | $870M | $38M |
 | *Average (incl. CAE)* | — | $9.86B | $4.34B | $343M |
 
-*Source: TSX screener (October 25, 2026, tsx-2026-10-25.csv) · CAD · LTM = last 12 months. Average includes CAE; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 25, 2026) · CAD · LTM = last 12 months. Average includes CAE; blank cells skipped.*
 
 CAE is worth about **C$11.2B**, second only to Bombardier, and brought in about **C$5.0B** of revenue over the last twelve months. Net income of about **C$287M** is a thin margin on that revenue, partly because of restructuring costs. Bombardier is far bigger, with about C$13.5B of revenue; Calian is the smallest, just under C$1B in market value.
 
@@ -92,7 +92,7 @@ CAE is worth about **C$11.2B**, second only to Bombardier, and brought in about 
 | Calian (CGY) | +0.4% | +8.7% | +20.2% | +67.0% | +33.9% | +256% |
 | *Average (incl. CAE)* | −2.0% | −4.7% | +12.4% | +47.4% | +174% | +233% |
 
-*Source: TSX screener (October 25, 2026). Average includes CAE; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes CAE; blank cells skipped. Price change by window.*
 
 Over the last month, CAE edged up about **2%**, while MDA Space fell about 13% and Exchange Income about 5%. The one-year window is where CAE stands out: down about **11%**, it is the **only decline in the group**. Magellan roughly doubled, Bombardier rose about 73%, Calian about 67% and Exchange Income about 46%.
 
@@ -112,7 +112,7 @@ That makes CAE's weakness stock-specific, not sector-wide: defence and aerospace
 | Calian (CGY) | 25.28 | <mark>18.14</mark> | — | <mark>1.14</mark> | 2.86 | 37.49 | 21.31 |
 | *Average (incl. CAE)* | 33.53 | 23.77 | 0.47 | 2.03 | 2.68 | 20.84 | 32.65 |
 
-*Source: TSX screener (October 25, 2026). Average includes CAE; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes CAE; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On trailing earnings, CAE looks pricey at about **39x**, against a group average of about 34x. Restructuring charges inflate that multiple. On expected earnings for the next year, it is about **27x**, above the 23.8x average and close to MDA Space. Price to sales of about 2.3x is a little above average, and Calian is the cheapest on sales and forward earnings.
 
@@ -182,7 +182,7 @@ CAE has a strong position in flight simulation and pilot training, a growing def
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; October 23, 2026 closes; CAD). CAE's screener sector (Commercial services) has no comparable large peers, so peers are business-comparable aerospace, defence and aviation names from the closest sectors, plus same-sector Calian; Air Canada and sub-C$1B names were left out. BBD.B is not in the merge, so Bombardier's company metrics come from the BBD.A row and its price is the BBD.B October 23 close (C$326.56). Several peers lack a meaningful PEG or P/FCF and only Exchange Income, Magellan and Calian pay dividends (CAE does not, so there is no dividend table). Average rows include CAE and skip blank cells. Target 1Y is the S&P Global consensus via stockanalysis.com, pulled 2026-10-27: CAE C$44.27 from 15 analysts (range C$26–54), BBD.B C$357.28 (15), MDA C$64.92 (12), EIF C$152.18 (11), MAL C$45.67 (3, thin; last updated August 13) and CGY C$105.00 (10). MarketBeat (October 21) shows a Moderate Buy with a C$47.00 consensus. The October 26 close is from the TSX daily trading report; deal terms come from the CAE and SITA releases, and quarterly figures from CAE's Q1 fiscal 2027 release and MD&A. Net debt (~C$2.6B) is total debt less cash and short-term investments at June 30, 2026.
+Table figures are StockSummarizer TSX market data (October 23, 2026 closes; CAD). CAE's screener sector (Commercial services) has no comparable large peers, so peers are business-comparable aerospace, defence and aviation names from the closest sectors, plus same-sector Calian; Air Canada and sub-C$1B names were left out. BBD.B is not in the market snapshot, so Bombardier's company metrics come from the BBD.A row and its price is the BBD.B October 23 close (C$326.56). Several peers lack a meaningful PEG or P/FCF and only Exchange Income, Magellan and Calian pay dividends (CAE does not, so there is no dividend table). Average rows include CAE and skip blank cells. Target 1Y is the S&P Global consensus via stockanalysis.com, pulled 2026-10-27: CAE C$44.27 from 15 analysts (range C$26–54), BBD.B C$357.28 (15), MDA C$64.92 (12), EIF C$152.18 (11), MAL C$45.67 (3, thin; last updated August 13) and CGY C$105.00 (10). MarketBeat (October 21) shows a Moderate Buy with a C$47.00 consensus. The October 26 close is from the TSX daily trading report; deal terms come from the CAE and SITA releases, and quarterly figures from CAE's Q1 fiscal 2027 release and MD&A. Net debt (~C$2.6B) is total debt less cash and short-term investments at June 30, 2026.
 
 ## Sources
 
@@ -194,7 +194,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; O
 - TSX Daily Trading Report, October 26, 2026; Investing.com TSX close, October 26, 2026
 - MarketBeat, October 21, 2026 — National Bank Financial target cut and CAE consensus
 - stockanalysis.com — CAE and peer consensus targets and recent broker actions (pulled October 27, 2026)
-- TSX screener merge October 25, 2026 (2,532 rows)
+- StockSummarizer TSX market data (October 25, 2026)
 
 ## Media credits
 

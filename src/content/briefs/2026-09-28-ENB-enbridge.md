@@ -65,7 +65,7 @@ On the TSX screener, Enbridge sits in the **Industrial services** sector. The pe
 | South Bow (SOBO) | $48.51 | $10.1B | $2.11B | $602M |
 | *Average (incl. ENB)* | — | $59.8B | $23.3B | $2.49B |
 
-*Source: TSX screener (September 25, 2026, tsx-2026-09-25.csv) · CAD · LTM = last 12 months. Average includes ENB; blank cells skipped.*
+*Source: StockSummarizer TSX market data (September 25, 2026) · CAD · LTM = last 12 months. Average includes ENB; blank cells skipped.*
 
 Enbridge is about a **C$152B** company, nearly twice TC Energy and about four times Pembina. It reported about **C$83.3B** of revenue and **C$6.13B** of net income over the last twelve months. South Bow is the smallest at about C$10B. Enbridge's large revenue figure reflects pass-through energy marketing, so its low net margin (about 7%) is not a like-for-like weakness against the pure pipeline names.
 
@@ -82,7 +82,7 @@ Enbridge is about a **C$152B** company, nearly twice TC Energy and about four ti
 | South Bow (SOBO) | −5.6% | −6.4% | +2.9% | +24.7% | +73.2% | +73.2% |
 | *Average (incl. ENB)* | −4.9% | −10.0% | −2.7% | +13.3% | +53.6% | +42.0% |
 
-*Source: TSX screener (September 25, 2026). Average includes ENB; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes ENB; blank cells skipped. Price change by window.*
 
 Over three months Enbridge is down about **16%**, in line with TC Energy's slide and far worse than Pembina, which is down only about 4%. Over one year Enbridge is roughly flat (**−2.7%**), while South Bow is up about **25%**, Pembina about 16% and TC Energy and Keyera about 14% each. Keyera has the weakest one-month tape, down about 11%. The gap over twelve months is **stock-specific**: the equity raise and leadership change landed on top of a sector-wide pullback.
 
@@ -101,7 +101,7 @@ The longer windows are not flattering either. Enbridge is up about **32%** over 
 | South Bow (SOBO) | <mark>16.83</mark> | 18.86 | <mark>0.38</mark> | 4.78 | 2.68 | <mark>10.75</mark> | <mark>9.83</mark> |
 | *Average (incl. ENB)* | 25.57 | 20.43 | 0.38 | 3.76 | 2.80 | 28.15 | 78.33 |
 
-*Source: TSX screener (September 25, 2026). Average includes ENB; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes ENB; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Enbridge trades at about **26x trailing earnings** and **22x forward**, right at the peer average of about 26x trailing and close to TC Energy. **South Bow looks cheapest** on trailing P/E (about 17x), PEG, free cash flow and cash. Enbridge is the cheapest name on price to sales, near **1.8x**, but that partly reflects its marketing revenue.
 
@@ -120,7 +120,7 @@ The catch is **free cash flow**. At about **62x** price to free cash flow, Enbri
 | South Bow (SOBO) | $2.78 | 5.88% | 96.8% |
 | *Average (incl. ENB)* | $2.98 | 4.93% | 119.9% |
 
-*Source: TSX screener (September 25, 2026). Average includes ENB; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes ENB; blank cells skipped. Yield = indicated.*
 
 Enbridge pays **C$3.77** a share a year, an indicated yield of about **5.8%**, the second-highest in the group behind South Bow near **5.9%**. The peer average yield is about 4.9%. Trailing payout ratios on GAAP earnings print **above 100%** for most of these names, including Enbridge near **146%**. That is common in midstream, where depreciation-heavy GAAP earnings sit well below distributable cash flow, so the payout ratio overstates the strain. Still, income investors will want to see the dividend growth path hold after the raise.
 
@@ -186,7 +186,7 @@ Enbridge has kept its reputation as a dependable dividend payer and used a tough
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-09-25.csv`, 929 rows; September 24 close; CAD). Peers are same-sector (Industrial services) midstream and pipeline names: TC Energy, Pembina, Keyera and South Bow; Waste Connections was excluded as not a midstream peer, and preferred-share lines were skipped. Average rows include ENB and skip blank cells. Payout ratios are trailing GAAP figures; values above 100% are common in midstream when cash flow and earnings diverge. Target 1Y is S&P Global consensus via stockanalysis.com, pulled 2026-09-28 (ENB 23, TRP 24, PPL 19, KEY 15, SOBO 15 analysts; none under 5). Yahoo Finance showed a September 25 close of CA$66.13, about 1.3% below the screener print, which does not change the headline. Deal, offering and leadership figures are from Enbridge's September 8–14, 2026 releases; leverage is from the Q2 2026 report.
+Table figures are StockSummarizer TSX market data (September 24 close; CAD). Peers are same-sector (Industrial services) midstream and pipeline names: TC Energy, Pembina, Keyera and South Bow; Waste Connections was excluded as not a midstream peer, and preferred-share lines were skipped. Average rows include ENB and skip blank cells. Payout ratios are trailing GAAP figures; values above 100% are common in midstream when cash flow and earnings diverge. Target 1Y is S&P Global consensus via stockanalysis.com, pulled 2026-09-28 (ENB 23, TRP 24, PPL 19, KEY 15, SOBO 15 analysts; none under 5). Yahoo Finance showed a September 25 close of CA$66.13, about 1.3% below the screener print, which does not change the headline. Deal, offering and leadership figures are from Enbridge's September 8–14, 2026 releases; leverage is from the Q2 2026 report.
 
 ## Sources
 
@@ -196,7 +196,7 @@ Table figures are TSX screener values (merge `tsx-2026-09-25.csv`, 929 rows; Sep
 - Enbridge Q2 2026 results release
 - Broker notes: National Bank, BMO, ATB, CIBC and Raymond James (September 2026)
 - stockanalysis.com — S&P Global consensus for ENB, TRP, PPL, KEY and SOBO (pulled 2026-09-28)
-- TSX screener merge September 25, 2026 (929 rows)
+- StockSummarizer TSX market data (September 25, 2026)
 
 ## Media credits
 

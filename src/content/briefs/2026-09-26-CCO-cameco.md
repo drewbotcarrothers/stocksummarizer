@@ -72,7 +72,7 @@ On the TSX screener, Cameco sits in the **Non-energy minerals** sector. **NexGen
 | Agnico Eagle (AEM) | $273.91 | $139.6B | $20.1B | $8.12B |
 | *Average (incl. CCO)* | — | $50.4B | $7.51B | $2.09B |
 
-*Source: TSX screener (September 25, 2026, tsx-2026-09-25.csv) · CAD · LTM = last 12 months. Average includes CCO; blank cells skipped.*
+*Source: StockSummarizer TSX market data (September 25, 2026) · CAD · LTM = last 12 months. Average includes CCO; blank cells skipped.*
 
 Cameco is a **C$54.3B** company, bigger than Teck and second only to Agnico Eagle here, and it is the **only uranium name with real revenue**: about **C$3.47B** over the last twelve months and **C$355M** of net income. NexGen and Denison post losses while they build. Agnico and Teck earn far more profit on far larger revenue, which is the gap the valuation section has to explain.
 
@@ -89,7 +89,7 @@ Cameco is a **C$54.3B** company, bigger than Teck and second only to Agnico Eagl
 | Agnico Eagle (AEM) | −6.8% | +22.6% | +5.3% | +21.6% | +326% | +272% |
 | *Average (incl. CCO)* | −12.0% | +1.2% | +0.8% | +18.7% | +224% | +504% |
 
-*Source: TSX screener (September 25, 2026). Average includes CCO; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes CCO; blank cells skipped. Price change by window.*
 
 Over one year Cameco is up just **2.5%**, while Teck gained about **71%** and Agnico about **22%**. The uranium names lagged as a group: NexGen is up about 3% and Denison is down about 5%. The last month hit uranium hardest, with Cameco down almost **13%**, NexGen about 14% and Denison about **24%**, so the recent slide looks **sector-wide in uranium**, not specific to Cameco.
 
@@ -108,7 +108,7 @@ The long windows are the reminder of how far the theme has come. Cameco is up ab
 | Agnico Eagle (AEM) | <mark>16.94</mark> | <mark>16.24</mark> | 0.18 | 6.90 | 3.42 | <mark>21.93</mark> | 27.92 |
 | *Average (incl. CCO)* | 62.81 | 32.49 | 0.10 | 8.75 | 5.84 | 52.79 | 20.02 |
 
-*Source: TSX screener (September 25, 2026). Average includes CCO; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes CCO; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 This is the tension. Cameco trades at **153x trailing earnings** and about **62x forward**, against roughly **17–18x** for Agnico Eagle and Teck. Its price-to-sales ratio of about **16x** is double the group average near 8.8x, and its price-to-book of about 7.6x sits above the 5.8x average. NexGen and Denison have no earnings or meaningful sales, so only their book and cash multiples show. On almost every column, **Agnico and Teck are the cheapest names**, which is what established producers with large profits usually look like.
 
@@ -127,7 +127,7 @@ The other catch is **free cash flow**. At about **108x** price to free cash flow
 | Agnico Eagle (AEM) | $2.24 | 0.82% | 14.5% |
 | *Average (incl. CCO)* | $0.99 | 0.51% | 12.1% |
 
-*Source: TSX screener (September 25, 2026). Average includes CCO; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes CCO; blank cells skipped. Yield = indicated.*
 
 Cameco pays **C$0.24** a share a year, an indicated yield of about **0.19%**, the lowest of the three payers here. Teck yields about 0.5% and Agnico about 0.8%, both on payouts below 15% of earnings; NexGen and Denison pay nothing. The screener shows no usable payout ratio for Cameco, so it is left blank. Scotiabank expects Cameco's free cash flow to rise sharply by 2028, and a partial Westinghouse sale could fund bigger payouts, but at this price Cameco is **not an income stock**.
 
@@ -193,7 +193,7 @@ Cameco has earned its place as the TSX's main way to own the nuclear buildout: r
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-09-25.csv`, 929 rows; September 24 close; CAD). Peers are same-sector (Non-energy minerals): NexGen and Denison as uranium developers, Teck and Agnico Eagle as the sector's largest producer benchmarks; IsoEnergy was skipped as sub-C$1B. Average rows include CCO and skip blank cells; the Dividends average is the video's figure, taken over the three payers (CCO, TECK.B, AEM). Blanks mark metrics that are not meaningful: NexGen and Denison PEG (negative earnings), Denison P/S (about C$4M of pre-production revenue), and Cameco's payout ratio (the screener's 0.0 conflicts with its C$0.24 dividend). Target 1Y is MarketBeat TSX consensus pulled 2026-09-26 (CCO 15, NXE 8, DML 5, TECK.B 8, AEM 9 analysts; none under 5). Q2 figures are from Cameco's July 31, 2026 release; IPO figures from the Bloomberg report as relayed by IPO Watch and The Northern Miner.
+Table figures are StockSummarizer TSX market data (September 24 close; CAD). Peers are same-sector (Non-energy minerals): NexGen and Denison as uranium developers, Teck and Agnico Eagle as the sector's largest producer benchmarks; IsoEnergy was skipped as sub-C$1B. Average rows include CCO and skip blank cells; the Dividends average is the video's figure, taken over the three payers (CCO, TECK.B, AEM). Blanks mark metrics that are not meaningful: NexGen and Denison PEG (negative earnings), Denison P/S (about C$4M of pre-production revenue), and Cameco's payout ratio (the screener's 0.0 conflicts with its C$0.24 dividend). Target 1Y is MarketBeat TSX consensus pulled 2026-09-26 (CCO 15, NXE 8, DML 5, TECK.B 8, AEM 9 analysts; none under 5). Q2 figures are from Cameco's July 31, 2026 release; IPO figures from the Bloomberg report as relayed by IPO Watch and The Northern Miner.
 
 ## Sources
 
@@ -203,7 +203,7 @@ Table figures are TSX screener values (merge `tsx-2026-09-25.csv`, 929 rows; Sep
 - Cameco Q2 2026 results release, July 31, 2026
 - The Globe and Mail — Scotiabank on Cameco's free cash flow and dividend outlook
 - MarketBeat — TSX consensus for CCO, NXE, DML, TECK.B and AEM (pulled 2026-09-26); TD and RBC target changes (September 24, 2026)
-- TSX screener merge September 25, 2026 (929 rows)
+- StockSummarizer TSX market data (September 25, 2026)
 
 ## Media credits
 

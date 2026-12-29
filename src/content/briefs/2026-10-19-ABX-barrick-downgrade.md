@@ -66,7 +66,7 @@ On the income statement, though, Barrick is the biggest business here. Over the 
 | Alamos Gold (AGI) | $44.94 | $18.8B | $3.08B | $1.62B |
 | *Average (incl. ABX)* | — | $72.1B | $11.8B | $4.67B |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes ABX; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes ABX; blank cells skipped.*
 
 *Interpretation:* Barrick earns about 40% of the group's revenue and close to a third of its profit, yet it is not the most valuable company in the table. That gap between size and market value is the core of the "cheap" argument, and it is also the gap the IPO is designed to close.
 
@@ -88,7 +88,7 @@ The month to October 8 was rough for the whole group as gold cooled from its hig
 | Alamos Gold (AGI) | −11.5% | +6.2% | −31.8% | −7.1% | +380% | +360% |
 | *Average (incl. ABX)* | −11.7% | +12.7% | −14.8% | +7.5% | +265% | +373% |
 
-*Source: TSX screener (October 8, 2026). Average includes ABX; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes ABX; blank cells skipped. Price change by window.*
 
 *Interpretation:* The one-year column is the only one where Barrick leads. On every longer window it trails the group, often by a wide margin. CIBC's case is that the recent catch-up has already priced in the turnaround. The bull case is that a decade of underperformance leaves room for more.
 
@@ -110,7 +110,7 @@ The streamers sit at the other end of the table. Wheaton and Franco-Nevada trade
 | Alamos Gold (AGI) | 11.68 | 12.81 | <mark>0.05</mark> | 6.38 | 2.76 | 43.16 | 19.73 |
 | *Average (incl. ABX)* | 18.28 | 16.89 | 0.16 | 10.19 | 3.85 | 27.15 | 22.60 |
 
-*Source: TSX screener (October 8, 2026). Average includes ABX; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes ABX; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 *Interpretation:* Barrick is not expensive by any measure in the table. The real question is why the market keeps the discount. Two reasons stand out: **rising costs** (all-in sustaining costs were up 11% from a year earlier in the second quarter) and a portfolio with large mines in **riskier countries**. Kinross is the closest like-for-like comparison and is slightly cheaper still.
 
@@ -130,7 +130,7 @@ Barrick's dividend policy aims to return **half of its attributable free cash fl
 | Alamos Gold (AGI) | $0.14 | 0.30% | 4.7% |
 | *Average (incl. ABX)* | $1.13 | 0.82% | 14.5% |
 
-*Source: TSX screener (October 8, 2026). Average includes ABX; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes ABX; blank cells skipped. Yield = indicated.*
 
 *Interpretation:* Gold stocks are rarely bought for income, and that is clear in this table: four of the six names yield under 1%. Barrick's higher yield comes from the free-cash-flow formula, which means the year-end top-up will move with gold prices and spending. Buybacks are doing most of the heavy lifting on shareholder returns, at US$1.2 billion in the second quarter alone.
 
@@ -199,7 +199,7 @@ Barrick has done much of what investors asked: steady production, net cash, big 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 8 close; CAD). The October 16 closes quoted in the text (ABX C$57.74; AEM C$267.66; WPM C$189.71; FNV C$344.54; K C$33.99; AGI C$45.49) are from session data and are not used in the tables; the ~10.7x trailing P/E at C$57.74 is the table P/E scaled by the price change. Peers are gold-focused large caps from the same screener sector (Non-energy minerals): Agnico Eagle and Kinross (senior gold producers), Alamos Gold (a mid-tier producer), and Wheaton Precious Metals and Franco-Nevada (the largest streaming and royalty names). Uranium, base-metal and copper names (Cameco, Teck, First Quantum, Lundin Mining, Ivanhoe Mines) were left out, and Lundin Gold was left out because it was covered on October 12. Wheaton's price-to-free-cash-flow is not available in the export, and its price-to-cash value was distorted and is shown as not available. Average rows include ABX and skip blank cells. Target 1Y: MarketBeat consensus (TSE listings, CAD), pulled 2026-10-19 — ABX C$67.67 (14 analysts; 3 Strong Buy / 7 Buy / 4 Hold; range C$41–C$95), AEM (9), WPM (6), FNV (5), K (8), AGI (3, thin coverage). Barrick reports in U.S. dollars; second-quarter figures are from its August 10, 2026 release. AISC = all-in sustaining costs.
+Table figures are StockSummarizer TSX market data (October 8 close; CAD). The October 16 closes quoted in the text (ABX C$57.74; AEM C$267.66; WPM C$189.71; FNV C$344.54; K C$33.99; AGI C$45.49) are from session data and are not used in the tables; the ~10.7x trailing P/E at C$57.74 is the table P/E scaled by the price change. Peers are gold-focused large caps from the same screener sector (Non-energy minerals): Agnico Eagle and Kinross (senior gold producers), Alamos Gold (a mid-tier producer), and Wheaton Precious Metals and Franco-Nevada (the largest streaming and royalty names). Uranium, base-metal and copper names (Cameco, Teck, First Quantum, Lundin Mining, Ivanhoe Mines) were left out, and Lundin Gold was left out because it was covered on October 12. Wheaton's price-to-free-cash-flow is not available in the snapshot, and its price-to-cash value was distorted and is shown as not available. Average rows include ABX and skip blank cells. Target 1Y: MarketBeat consensus (TSE listings, CAD), pulled 2026-10-19 — ABX C$67.67 (14 analysts; 3 Strong Buy / 7 Buy / 4 Hold; range C$41–C$95), AEM (9), WPM (6), FNV (5), K (8), AGI (3, thin coverage). Barrick reports in U.S. dollars; second-quarter figures are from its August 10, 2026 release. AISC = all-in sustaining costs.
 
 ## Sources
 
@@ -208,7 +208,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - TheFly via TipRanks, October 16, 2026 — CIBC downgrades Barrick to Neutral
 - MarketBeat, October 2026 — Barrick management remarks on IPO timing; ABX, AEM, WPM, FNV, K and AGI forecast pages (pulled October 19, 2026)
 - Market data, October 16, 2026 — TSX closes and spot gold
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

@@ -72,7 +72,7 @@ On the TSX screener, First Majestic sits in the **Non-energy minerals** sector. 
 | Avino (ASM) | $5.51 | $943M | $182M | $60M |
 | *Average (incl. AG)* | — | $6.67B | $1.85B | $537M |
 
-*Source: TSX screener (December 14, 2026, tsx-2026-12-14.csv) · CAD · LTM = last 12 months. Average includes AG; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 14, 2026) · CAD · LTM = last 12 months. Average includes AG; blank cells skipped.*
 
 At the December 11 close, First Majestic was the second-largest name at about C$8.6 billion, behind Pan American's C$20.6 billion. Its roughly C$547 million of trailing earnings on C$2.43 billion of revenue is a net margin near **23%**, fourth of six, behind Pan American (35%), Aya (34%) and Avino (33%) and ahead of Endeavour (17%) and Silvercorp (10%). Endeavour, the target, was worth about C$2.9 billion before the announcement.
 
@@ -90,7 +90,7 @@ At the December 11 close, First Majestic was the second-largest name at about C$
 | Avino (ASM) | −12.0% | −35.8% | −42.8% | −36.6% | +435% | +215% |
 | *Average (incl. AG)* | −10.4% | −28.2% | −26.8% | −12.8% | +162% | +1,102% |
 
-*Source: TSX screener (December 14, 2026). Average includes AG; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes AG; blank cells skipped. Price change by window.*
 
 Silver stocks sold off hard across the board: First Majestic was down about **12% over one month** and **27% over one year** at the December 11 close, in line with Pan American (−29%) and Endeavour (−26%). Aya is the standout, up about **56% over twelve months**, while Avino is the laggard at about −37%. Wednesday's 13% drop from the December 11 price means First Majestic's one-year loss is now roughly **36%**. Over five years it is still up about **27%**, well behind Silvercorp (+129%), Aya (+227%) and Avino (+435%), a reminder that the group's returns depend heavily on when you start counting.
 
@@ -108,7 +108,7 @@ Silver stocks sold off hard across the board: First Majestic was down about **12
 | Avino (ASM) | 15.77 | 13.12 | 0.22 | 5.33 | 2.28 | 22.49 | 4.90 |
 | *Average (incl. AG)* | 21.15 | 12.02 | 0.34 | 4.61 | 2.83 | 30.43 | 8.15 |
 
-*Source: TSX screener (December 14, 2026). Average includes AG; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes AG; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On trailing earnings First Majestic traded at about **15.9 times** on December 11, below the **21.2 times** group average, which is lifted by Silvercorp (41.9) and Aya (26.0). Scaling for Wednesday's close, the trailing multiple is about **13.9 times** (our calculation). On forward earnings it sat at 14.7 times, above the 12.0 average, so the discount is on trailing numbers rather than expected ones. Enterprise value to EBITDA was about **5.5 times** against a 7.4 average, price to sales 3.57 against 4.61, and price to book 1.99 against 2.83. Pan American was the cheapest on trailing earnings (9.6) and free cash flow, and Silvercorp was the cheapest on forward earnings (8.1) and on price to book.
 
@@ -126,7 +126,7 @@ On trailing earnings First Majestic traded at about **15.9 times** on December 1
 | Avino (ASM) | — | — | — |
 | *Average (incl. AG)* | $0.24 | 0.64% | 12.3% |
 
-*Source: TSX screener (December 14, 2026). Average includes AG; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes AG; blank cells skipped. Yield = indicated.*
 
 First Majestic pays a token dividend: about C$0.03 a share a year, an indicated yield of **0.19%** and a payout of only about **7%** of earnings. That leaves plenty of room but makes it a growth and metal-price story, not an income one. Pan American yields about **1.48%**, the highest of the three payers; Silvercorp yields 0.24%. Endeavour, Aya and Avino pay no dividend.
 
@@ -193,7 +193,7 @@ First Majestic has built a cash-rich, low-multiple silver producer, and on Wedne
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; **December 11, 2026 close**, before the December 16 announcement; CAD). The December 14 merge was the newest available when this post was built; no newer screener exports were present on Andrew's Mac. Peers are same-sector (Non-energy minerals) and business-comparable silver producers: Pan American (PAAS), Silvercorp (SVM), Aya (AYA), Endeavour (EDR, the target) and Avino (ASM); gold-only miners were left out. Average rows include AG and skip blank cells; PEG values below 0.05 or above 50 and non-meaningful payout ratios are blanked. Target 1Y is S&P Global consensus via stockanalysis.com TSX forecast pages pulled 2026-12-17 (AG 5 analysts, PAAS 8, SVM 6, AYA 9, EDR 5, ASM 5; Avino's targets are widely dispersed). Our calculations: the C$15.23 close is 13.0% below C$17.51, the implied offer is 0.752 × C$15.23 = C$11.45 versus Endeavour's C$9.68 prior close (about +18%), and trailing P/E scales to about 13.9x. Deal and quarter figures are US dollars as announced by the companies; Tuesday-price values are the companies' figures.
+Table figures are StockSummarizer TSX market data (**December 11, 2026 close**, before the December 16 announcement; CAD). The December 14 market snapshot was the newest available. Peers are same-sector (Non-energy minerals) and business-comparable silver producers: Pan American (PAAS), Silvercorp (SVM), Aya (AYA), Endeavour (EDR, the target) and Avino (ASM); gold-only miners were left out. Average rows include AG and skip blank cells; PEG values below 0.05 or above 50 and non-meaningful payout ratios are blanked. Target 1Y is S&P Global consensus via stockanalysis.com TSX forecast pages pulled 2026-12-17 (AG 5 analysts, PAAS 8, SVM 6, AYA 9, EDR 5, ASM 5; Avino's targets are widely dispersed). Our calculations: the C$15.23 close is 13.0% below C$17.51, the implied offer is 0.752 × C$15.23 = C$11.45 versus Endeavour's C$9.68 prior close (about +18%), and trailing P/E scales to about 13.9x. Deal and quarter figures are US dollars as announced by the companies; Tuesday-price values are the companies' figures.
 
 ## Sources
 
@@ -203,7 +203,7 @@ Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; *
 - Investing.com, December 16, 2026 — Canada stocks higher at close of trade; S&P/TSX Composite up 0.06%
 - First Majestic Silver, November 5, 2026 — Q3 2026 financial results and quarterly dividend; Q3 production release and San Dimas update
 - stockanalysis.com — AG, PAAS, SVM, AYA, EDR and ASM TSX forecast pages (S&P Global Market Intelligence consensus, pulled 2026-12-17)
-- TSX screener merge December 14, 2026 (2,563 rows; December 11 close)
+- StockSummarizer TSX market data (December 11 close)
 
 ## Media credits
 

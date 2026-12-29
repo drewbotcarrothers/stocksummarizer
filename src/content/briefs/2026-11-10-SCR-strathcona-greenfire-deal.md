@@ -76,7 +76,7 @@ On the TSX screener Strathcona sits in the **Energy minerals** sector. For peers
 | Athabasca Oil (ATH) | $11.45 | $5.52B | $1.39B | $237M |
 | *Average (incl. SCR)* | — | $71.7B | $37.4B | $6.46B |
 
-*Source: TSX screener (November 9, 2026, tsx-2026-11-09.csv) · CAD · LTM = last 12 months. Average includes SCR; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 9, 2026) · CAD · LTM = last 12 months. Average includes SCR; blank cells skipped.*
 
 Strathcona is the second-smallest company here at about **C$7.6B** of market cap, a fraction of Canadian Natural (C$143B) or Suncor (C$118B) and only a little larger than Athabasca (C$5.5B). Its profitability holds up well: **C$846M of net income on C$4.1B of revenue is a net margin near 20%**, behind only Canadian Natural at about 26% and ahead of Suncor, Cenovus, Imperial and Athabasca.
 
@@ -94,7 +94,7 @@ Strathcona is the second-smallest company here at about **C$7.6B** of market cap
 | Athabasca Oil (ATH) | −6.1% | +16.6% | +0.9% | +61.3% | +922% | +816% |
 | *Average (incl. SCR)* | −5.0% | +5.2% | +2.3% | +46.7% | +351% | +324% |
 
-*Source: TSX screener (November 9, 2026). Average includes SCR; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes SCR; blank cells skipped. Price change by window.*
 
 The one-year column is the story. Strathcona is **down about 1%**, while every peer is **up at least 40%**: Cenovus and Suncor near **+65%**, Athabasca +61%, Canadian Natural +51% and Imperial +40%. Over the last month Strathcona fell about **10%** as oil prices pulled back, and only Cenovus fell harder (−14%); Suncor and Canadian Natural were roughly flat and Imperial edged up.
 
@@ -114,7 +114,7 @@ Strathcona's 5Y and 10Y cells are blank on purpose: the current company has only
 | Athabasca Oil (ATH) | 23.65 | 13.66 | — | 4.10 | 2.85 | 11.36 | 18.20 |
 | *Average (incl. SCR)* | 12.94 | 9.47 | 0.24 | 2.43 | 2.54 | 11.82 | 25.83 |
 
-*Source: TSX screener (November 9, 2026). Average includes SCR; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes SCR; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Strathcona trades at about **9.2x trailing earnings**, against a group average near **12.9x**; only Cenovus (8.2x) is lower. On **book value it is the cheapest in the group at 1.70x**, against an average near 2.5x, and on forward earnings it trades near **7x** versus an average near 9.5x. Its price to sales of about 2.0x is also below the average.
 
@@ -134,7 +134,7 @@ The exception is **price to free cash flow at about 16x**, above the group avera
 | Athabasca Oil (ATH) | — | — | — |
 | *Average (incl. SCR)* | $1.90 | 2.75% | 28.6% |
 
-*Source: TSX screener (November 9, 2026). Average includes SCR; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes SCR; blank cells skipped. Yield = indicated.*
 
 The table still reflects the old **C$0.30** quarterly rate (C$1.20 a year, a **3.37%** indicated yield). At the new **C$0.32** quarterly rate, the annual dividend is C$1.28, or about **3.5%** at the November 6 price. Either way that is above the group average near **2.75%** and second only to Canadian Natural at 3.61%. The payout ratio of about **30%** is close to the group average, and management says it will consider future increases in step with production growth per share. Athabasca Oil pays no dividend, so its row is blank.
 
@@ -203,7 +203,7 @@ Strathcona has delivered production growth, solid margins and a rising dividend,
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-09.csv`, 2,564 rows; November 6, 2026 close; CAD). Peers are same-sector (Energy minerals) oil sands and thermal producers: Canadian Natural, Suncor, Cenovus and Imperial Oil (integrated or diversified oil sands majors) and Athabasca Oil (a smaller thermal producer); gas-weighted and light-oil producers were left out. Average rows include SCR and skip blank cells. Strathcona's 5Y and 10Y performance cells are left blank because the current company has traded only since its October 2023 combination with Pipestone Energy (the screener's longer windows reflect the predecessor listing). The screener's dividend figures use the pre-raise C$0.30 quarterly rate; the new C$0.32 rate is from the November 8 release. Target 1Y is the stockanalysis.com consensus (S&P Global Market Intelligence; individual brokers via TipRanks) pulled 2026-11-10: SCR 9 analysts (page last updated October 22, before the deal), CNQ 23, SU 21, CVE 16, IMO 18, ATH 10; none under 5. Deal terms, synergies, tax-pool and reserve figures are company estimates from the November 8, 2026 joint release; Q3 figures are from Strathcona's November 8 results release and MD&A. November 9 closing prices for SCR and GFR are from Baystreet.ca and stockanalysis.com.
+Table figures are StockSummarizer TSX market data (November 6, 2026 close; CAD). Peers are same-sector (Energy minerals) oil sands and thermal producers: Canadian Natural, Suncor, Cenovus and Imperial Oil (integrated or diversified oil sands majors) and Athabasca Oil (a smaller thermal producer); gas-weighted and light-oil producers were left out. Average rows include SCR and skip blank cells. Strathcona's 5Y and 10Y performance cells are left blank because the current company has traded only since its October 2023 combination with Pipestone Energy (the screener's longer windows reflect the predecessor listing). The screener's dividend figures use the pre-raise C$0.30 quarterly rate; the new C$0.32 rate is from the November 8 release. Target 1Y is the stockanalysis.com consensus (S&P Global Market Intelligence; individual brokers via TipRanks) pulled 2026-11-10: SCR 9 analysts (page last updated October 22, before the deal), CNQ 23, SU 21, CVE 16, IMO 18, ATH 10; none under 5. Deal terms, synergies, tax-pool and reserve figures are company estimates from the November 8, 2026 joint release; Q3 figures are from Strathcona's November 8 results release and MD&A. November 9 closing prices for SCR and GFR are from Baystreet.ca and stockanalysis.com.
 
 ## Sources
 
@@ -215,7 +215,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-09.csv`, 2,564 rows; N
 - Baystreet.ca, November 9, 2026 — TSX Enjoys Large Gains at Close
 - stockanalysis.com — SCR, CNQ, SU, CVE, IMO and ATH forecast pages (S&P Global Market Intelligence consensus; TipRanks broker data), pulled 2026-11-10
 - MarketBeat, October 30, 2026 — Strathcona Resources consensus rating and recent broker target changes
-- TSX screener merge November 9, 2026 (2,564 rows)
+- StockSummarizer TSX market data (November 9, 2026)
 
 ## Media credits
 

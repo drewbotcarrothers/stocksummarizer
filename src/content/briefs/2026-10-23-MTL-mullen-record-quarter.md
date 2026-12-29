@@ -68,7 +68,7 @@ On the TSX screener, Mullen sits in the **Transportation** sector. We compare it
 | Cargojet (CJT) | $86.26 | $1.28B | $1.04B | $46M |
 | *Average (incl. MTL)* | — | $38.0B | $8.57B | $1.58B |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes MTL; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes MTL; blank cells skipped.*
 
 Mullen is one of the smaller names here, worth about C$2.6 billion in the table, against roughly C$100 billion each for the railways. Its net income of about C$105M on C$2.25B of revenue is a net margin under 5%, close to TFI's and far below the railways' 25% or more, which is typical for trucking.
 
@@ -85,7 +85,7 @@ Mullen is one of the smaller names here, worth about C$2.6 billion in the table,
 | Cargojet (CJT) | +7.5% | +0.0% | +5.2% | −7.2% | −55.6% | +101% |
 | *Average (incl. MTL)* | −1.4% | −4.2% | +12.1% | +32.2% | +47.5% | +195% |
 
-*Source: TSX screener (October 8, 2026). Average includes MTL; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes MTL; blank cells skipped. Price change by window.*
 
 Over the twelve months to October 8, Mullen was up about **89%**, far ahead of Exchange Income at about 56% and TFI and CN in the low 20s. Cargojet is the only name down over the year. Over the last month Mullen gained almost 7% while TFI fell 13%, so the move looks stock-specific rather than sector-wide. And that was before Thursday's 11.5% jump.
 
@@ -104,7 +104,7 @@ The longer windows tell a different story. Mullen's ten-year gain of about 61% i
 | Cargojet (CJT) | 27.95 | 21.12 | — | 1.26 | <mark>1.74</mark> | 15.07 | 321 |
 | *Average (incl. MTL)* | 27.05 | 20.24 | 1.81 | 3.03 | 2.96 | 23.39 | 182 |
 
-*Source: TSX screener (October 8, 2026). Average includes MTL; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes MTL; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At the October 8 price, Mullen traded at about **24.5 times trailing earnings**, below the group average of about 27, and about 19 times forward earnings. It was the cheapest stock in the table on **price to sales (1.17)** and **price to cash (15.2)**, and its price to free cash flow of about 15 was in line with TFI and Cargojet and well below the railways.
 
@@ -123,7 +123,7 @@ The catch is that these multiples use a price about 21% lower than Thursday's cl
 | Cargojet (CJT) | $1.40 | 1.79% | 47.6% |
 | *Average (incl. MTL)* | $1.98 | 2.01% | 51.4% |
 
-*Source: TSX screener (October 8, 2026). Average includes MTL; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes MTL; blank cells skipped. Yield = indicated.*
 
 Mullen pays a **monthly dividend of C$0.07**, or **C$0.84 a year**. At the October 8 price that was an indicated yield of about 3.1%, the highest in the group, but at C$32.28 it is closer to **2.6%**. The payout ratio of about 74% of trailing earnings is the highest in the table, with Exchange Income close behind. The dividend has not been raised in 2026, so the rising earnings would give the board room to resume increases.
 
@@ -191,7 +191,7 @@ Mullen Group has earned the rally: a record quarter, wider margins in every segm
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 8 close; CAD). The October 22 closes quoted in the text (MTL C$32.28; TFII C$161.13; CNR C$175.01; CP C$126.93; EIF C$114.21; CJT C$84.24) are from session data and are not used in the tables. Peers are same-sector (Transportation) freight names: TFI International (trucking and LTL), CN Rail and CPKC (rail), Exchange Income (aviation and manufacturing) and Cargojet (air cargo); Air Canada (passenger airline), Westshore Terminals (coal port) and sub-C$1.1B names were left out. PEG is blank where the screener has no meaningful value, and Exchange Income's price to free cash flow is blank. Average rows include MTL and skip blank cells. Target 1Y (CAD) is the S&P Global consensus via stockanalysis.com, retrieved October 23, 2026 (MTL 11 analysts, last updated October 20, before the Q3 print; TFII 19; CNR 30; CP 30; EIF 11; CJT 13). MarketBeat's MTL consensus was C$27.25 from 7 ratings. The ~24x forward multiple uses the 2026 EPS consensus of about C$1.33 and the C$32.28 close. Third-quarter figures are from Mullen Group's October 22, 2026 release; consensus estimates (revenue about C$615M, adjusted EPS C$0.41) are as reported by Investing.com.
+Table figures are StockSummarizer TSX market data (October 8 close; CAD). The October 22 closes quoted in the text (MTL C$32.28; TFII C$161.13; CNR C$175.01; CP C$126.93; EIF C$114.21; CJT C$84.24) are from session data and are not used in the tables. Peers are same-sector (Transportation) freight names: TFI International (trucking and LTL), CN Rail and CPKC (rail), Exchange Income (aviation and manufacturing) and Cargojet (air cargo); Air Canada (passenger airline), Westshore Terminals (coal port) and sub-C$1.1B names were left out. PEG is blank where the screener has no meaningful value, and Exchange Income's price to free cash flow is blank. Average rows include MTL and skip blank cells. Target 1Y (CAD) is the S&P Global consensus via stockanalysis.com, retrieved October 23, 2026 (MTL 11 analysts, last updated October 20, before the Q3 print; TFII 19; CNR 30; CP 30; EIF 11; CJT 13). MarketBeat's MTL consensus was C$27.25 from 7 ratings. The ~24x forward multiple uses the 2026 EPS consensus of about C$1.33 and the C$32.28 close. Third-quarter figures are from Mullen Group's October 22, 2026 release; consensus estimates (revenue about C$615M, adjusted EPS C$0.41) are as reported by Investing.com.
 
 ## Sources
 
@@ -201,7 +201,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - Investing.com, October 22, 2026 — "Why is Mullen stock surging today?" and TSX close report
 - stockanalysis.com — MTL and peer consensus targets, broker moves and October 22 closes (October 23, 2026)
 - MarketBeat — Mullen Group analyst coverage (October 2026)
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

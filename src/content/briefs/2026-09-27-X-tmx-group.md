@@ -57,7 +57,7 @@ Two closings push TMX further outside Canada and deeper into data; two pending d
 
 TMX runs Canada's main equity exchanges (TSX and TSX Venture), the Montréal Exchange for derivatives, clearing and depository services, and a data and analytics arm that includes Trayport (energy trading software), Datalinx and VettaFi. The steadier part is recurring revenue from data, index licensing, listings fees and technology; the cyclical part is trading, clearing and new-issue activity.
 
-On the TSX screener, TMX sits in the **Finance** sector, which is dominated by the Big Six banks. The banks were **deliberately excluded**, since a bank's balance sheet is a poor comparison for an exchange-and-data operator. The peer set uses liquid capital-markets and diversified financial names: **IGM Financial (IGM)**, a wealth and asset manager; **Onex (ONEX)**, an alternative-asset manager and investor; and three large diversified financials, **Intact (IFC)**, **Sun Life (SLF)** and **Great-West (GWO)**. CI Financial was missing from the screener merge.
+On the TSX screener, TMX sits in the **Finance** sector, which is dominated by the Big Six banks. The banks were **deliberately excluded**, since a bank's balance sheet is a poor comparison for an exchange-and-data operator. The peer set uses liquid capital-markets and diversified financial names: **IGM Financial (IGM)**, a wealth and asset manager; **Onex (ONEX)**, an alternative-asset manager and investor; and three large diversified financials, **Intact (IFC)**, **Sun Life (SLF)** and **Great-West (GWO)**. CI Financial was not included in the market snapshot.
 
 ### Overview table
 
@@ -71,7 +71,7 @@ On the TSX screener, TMX sits in the **Finance** sector, which is dominated by t
 | Great-West (GWO) | $92.26 | $82.5B | $48.6B | $4.63B |
 | *Average (incl. X)* | — | $38.7B | $21.7B | $2.29B |
 
-*Source: TSX screener (September 25, 2026, tsx-2026-09-25.csv) · CAD · LTM = last 12 months. Average includes X; blank cells skipped.*
+*Source: StockSummarizer TSX market data (September 25, 2026) · CAD · LTM = last 12 months. Average includes X; blank cells skipped.*
 
 TMX is about a **C$15B** company, smaller than the insurers and IGM; only Onex is smaller, at about C$8.3B. Its revenue of about **C$2.93B** and net income of **C$603M** imply a net margin near **21%**, roughly double the 8–11% that Intact, Sun Life and Great-West earn on their much larger revenue, which is part of why the market pays more per dollar of sales.
 
@@ -89,7 +89,7 @@ TMX is about a **C$15B** company, smaller than the insurers and IGM; only Onex i
 | Great-West (GWO) | +3.4% | +3.6% | +43.8% | +68.8% | +140% | +179% |
 | *Average (incl. X)* | −1.3% | +4.2% | +21.1% | +25.7% | +76.9% | +174% |
 
-*Source: TSX screener (September 25, 2026). Average includes X; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes X; blank cells skipped. Price change by window.*
 
 Over three months TMX is up about **20%**, the strongest short-term tape in the group. Over one year it is roughly flat, up about **1.5%**, while Great-West gained about **69%**, IGM about **65%** and Sun Life about 36%. Onex is down about 12% and Intact about 5% over the year. So TMX's recent run is **stock-specific**, a recovery after a weak stretch rather than part of a sector-wide rally.
 
@@ -109,7 +109,7 @@ Over longer windows TMX has been the compounder: up about **98%** over five year
 | Great-West (GWO) | 19.02 | 15.35 | 0.89 | 1.72 | 3.09 | 19.76 | — |
 | *Average (incl. X)* | 17.68 | 15.71 | 1.31 | 6.07 | 2.29 | 15.69 | 25.80 |
 
-*Source: TSX screener (September 25, 2026). Average includes X; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes X; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 TMX trades at about **25x trailing earnings** and **21x forward**, a clear premium to the peer average near **18x** trailing and 16x forward. **Onex looks cheapest on earnings and book value** (about 12x and 0.6x), reflecting its holding-company structure, and **Sun Life is cheapest on sales and free cash flow**. On price to sales, TMX (about 5.2x) is close to IGM; the insurers sit below 2x because their revenue includes premiums that carry thin margins.
 
@@ -129,7 +129,7 @@ TMX is not cheap on **free cash flow** either, at about **26x** against a group 
 | Great-West (GWO) | $2.44 | 2.90% | 52.4% |
 | *Average (incl. X)* | $2.46 | 2.31% | 40.0% |
 
-*Source: TSX screener (September 25, 2026). Average includes X; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes X; blank cells skipped. Yield = indicated.*
 
 TMX pays **C$0.84** a share a year, an indicated yield of about **1.9%**, on a payout near **42%** of earnings. That is the second-lowest yield in the group, ahead of only Onex (about 0.4%). Sun Life leads at about **3.4%**, with IGM and Great-West near 2.9%. The payout leaves room for growth while TMX funds technology and acquisitions, but at this price **the story is growth and mix shift, not income**.
 
@@ -196,7 +196,7 @@ TMX has earned a premium: the dominant position in Canadian listings, a growing 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-09-25.csv`, 929 rows; September 24 close; CAD). Peers follow a documented closest-business exception: the Finance sector is dominated by the Big Six banks, which were excluded as poor comparables for an exchange-and-data operator; the set uses IGM and Onex (asset management and alternatives) and Intact, Sun Life and Great-West (large diversified financials). CI Financial was missing from the merge. Average rows include X and skip blank cells. Target 1Y is S&P Global consensus via stockanalysis.com, pulled 2026-09-27 (X 7, IGM 8, ONEX 4, IFC 13, SLF 14, GWO 12 analysts); Onex has fewer than 5 analysts. Yahoo Finance showed a September 25 close of CA$54.03, about 0.8% below the screener print, which does not change the headline numbers. Presentation figures are from coverage of the September 24, 2026 CIBC conference.
+Table figures are StockSummarizer TSX market data (September 24 close; CAD). Peers follow a documented closest-business exception: the Finance sector is dominated by the Big Six banks, which were excluded as poor comparables for an exchange-and-data operator; the set uses IGM and Onex (asset management and alternatives) and Intact, Sun Life and Great-West (large diversified financials). CI Financial was not included in the market snapshot. Average rows include X and skip blank cells. Target 1Y is S&P Global consensus via stockanalysis.com, pulled 2026-09-27 (X 7, IGM 8, ONEX 4, IFC 13, SLF 14, GWO 12 analysts); Onex has fewer than 5 analysts. Yahoo Finance showed a September 25 close of CA$54.03, about 0.8% below the screener print, which does not change the headline numbers. Presentation figures are from coverage of the September 24, 2026 CIBC conference.
 
 ## Sources
 
@@ -204,7 +204,7 @@ Table figures are TSX screener values (merge `tsx-2026-09-25.csv`, 929 rows; Sep
 - Transcript Daily / MarketBeat summary of the CIBC presentation, September 26–27, 2026
 - Broker notes: Scotiabank (August 3, 2026), CIBC (August 17, 2026), RBC (August 25, 2026)
 - stockanalysis.com — S&P Global consensus for X, IGM, ONEX, IFC, SLF and GWO (pulled 2026-09-27); Yahoo Finance X.TO price and target re-check (September 25–27, 2026)
-- TSX screener merge September 25, 2026 (929 rows)
+- StockSummarizer TSX market data (September 25, 2026)
 
 ## Media credits
 

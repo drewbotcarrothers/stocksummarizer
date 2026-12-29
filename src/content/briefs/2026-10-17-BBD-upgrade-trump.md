@@ -69,7 +69,7 @@ On the TSX screener, Bombardier sits in the **Electronic technology** sector. Ce
 | Magellan (MAL) | $31.99 | $1.83B | $1.12B | $60M |
 | *Average (incl. BBD.B)* | — | $23.1B | $8.61B | $672M |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes BBD.B; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes BBD.B; blank cells skipped.*
 
 Bombardier is the second-largest company here at about **C$29.7 billion**, behind only Celestica, and it booked about **C$13.5 billion** of revenue and **C$1.36 billion** of net income over the last twelve months. Only Celestica earned more, which makes Bombardier's lower multiple in the valuation table stand out.
 
@@ -86,7 +86,7 @@ Bombardier is the second-largest company here at about **C$29.7 billion**, behin
 | Magellan (MAL) | +0.8% | −10.0% | +27.2% | +84.3% | +215% | +98.8% |
 | *Average (incl. BBD.B)* | +4.4% | −10.3% | +8.0% | +38.3% | +1,070% | +896% |
 
-*Source: TSX screener (October 8, 2026). Average includes BBD.B; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes BBD.B; blank cells skipped. Price change by window.*
 
 Over twelve months Bombardier is up about **50%**, behind Magellan's 84% and Celestica's 60%, but far ahead of CAE, which is down about 18%. The one-month move to October 8 was close to flat at about −2%, and the three-month window shows a 13% drop, which lines up with the summer pullback and the September trade headline. The October 15 jump came after these figures.
 
@@ -105,7 +105,7 @@ Over five and ten years Bombardier's gain of roughly **449%** and **514%** refle
 | Magellan (MAL) | 30.67 | — | 0.55 | <mark>1.67</mark> | 2.11 | — | 44.76 |
 | *Average (incl. BBD.B)* | 36.45 | 25.38 | 0.38 | 2.47 | 6.11 | 36.34 | 34.76 |
 
-*Source: TSX screener (October 8, 2026). Average includes BBD.B; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes BBD.B; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 This is where Bombardier stands out. Its trailing P/E of about **22.7** is the lowest in the group, against an average of about 36, and its forward P/E of about **21.8** is also the cheapest. It is lowest on price to free cash flow too, at about **10x**, and on PEG and price to cash. On price to sales, Magellan is cheaper, and CAE has the lowest price to book.
 
@@ -172,7 +172,7 @@ Bombardier has earned its place as a cash generator: record services revenue, po
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 8 close; CAD). BBD.B is not in that export, so Bombardier's row uses the BBD.A line; market cap, revenue, net income and multiples are company-level and identical for both classes, and the two classes trade within about 1% of each other. Peers are same-sector (Electronic technology) — Celestica (sector's largest), MDA Space (space and defence) and Magellan Aerospace (aerostructures) — plus CAE as a closest-sector exception (Commercial services; the most comparable Canadian aviation name); Kraken Robotics and sub-C$600M names were left out. Bombardier's price-to-book cell is blank in the source data. Average rows include BBD.B and skip blank cells. Target 1Y: MarketBeat consensus (CAD) for BBD.B (11 analysts; 6 Buy / 4 Hold / 1 Sell) and CAE (12), pulled 2026-10-17; MDA (12) and MAL (3 — thin coverage), pulled 2026-10-16; CLS from S&P Global consensus via stockanalysis.com (22), pulled 2026-10-17, because MarketBeat's TSE:CLS target looked stale. Bombardier reports in U.S. dollars; quarterly figures above are US$. The ~7% October 15 move and C$309–311 price level are from MarketBeat and Investing.com session reports.
+Table figures are StockSummarizer TSX market data (October 8 close; CAD). BBD.B is not in that export, so Bombardier's row uses the BBD.A line; market cap, revenue, net income and multiples are company-level and identical for both classes, and the two classes trade within about 1% of each other. Peers are same-sector (Electronic technology) — Celestica (sector's largest), MDA Space (space and defence) and Magellan Aerospace (aerostructures) — plus CAE as a closest-sector exception (Commercial services; the most comparable Canadian aviation name); Kraken Robotics and sub-C$600M names were left out. Bombardier's price-to-book cell is blank in the source data. Average rows include BBD.B and skip blank cells. Target 1Y: MarketBeat consensus (CAD) for BBD.B (11 analysts; 6 Buy / 4 Hold / 1 Sell) and CAE (12), pulled 2026-10-17; MDA (12) and MAL (3 — thin coverage), pulled 2026-10-16; CLS from S&P Global consensus via stockanalysis.com (22), pulled 2026-10-17, because MarketBeat's TSE:CLS target looked stale. Bombardier reports in U.S. dollars; quarterly figures above are US$. The ~7% October 15 move and C$309–311 price level are from MarketBeat and Investing.com session reports.
 
 ## Sources
 
@@ -184,7 +184,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - stockanalysis.com (S&P Global consensus) — Celestica TSX:CLS forecast, October 2026
 - Reuters and CBC, September 7, 2026 — coverage of President Trump's Bombardier post
 - Investing.com, October 15, 2026 — TSX close and top performers
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

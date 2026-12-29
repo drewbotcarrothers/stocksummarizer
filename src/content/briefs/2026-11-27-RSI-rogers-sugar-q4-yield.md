@@ -64,7 +64,7 @@ Our screener puts Rogers Sugar in "Process industries", next to fertilizer, chem
 | Lassonde (LAS.A) | $223.90 | $1.51B | $2.88B | $155M |
 | *Average (incl. RSI)* | — | $5.49B | $6.91B | $286M |
 
-*Source: TSX screener (November 23, 2026, tsx-2026-11-23.csv) · CAD · LTM = last 12 months. Average includes RSI; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 23, 2026) · CAD · LTM = last 12 months. Average includes RSI; blank cells skipped.*
 
 Rogers Sugar is the smallest company here, worth about C$854 million on revenue of about C$1.2 billion and net income of about C$67 million over the last twelve months. Saputo is the giant, at about C$17.7 billion in market value and as much in revenue. The size gap matters less than it looks: Rogers Sugar's net margin, around 5.5%, is higher than Saputo's or Premium Brands', because refining in a protected domestic market is a steady business.
 
@@ -81,7 +81,7 @@ Rogers Sugar is the smallest company here, worth about C$854 million on revenue 
 | Lassonde (LAS.A) | −8.6% | −9.6% | +2.3% | −5.5% | +40.8% | +7.7% |
 | *Average (incl. RSI)* | +3.1% | −0.8% | −2.4% | +1.9% | +13.4% | +7.3% |
 
-*Source: TSX screener (November 23, 2026). Average includes RSI; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes RSI; blank cells skipped. Price change by window.*
 
 Rogers Sugar was up about **5.1% over one year** to November 20 and roughly flat over the last month, in line with its reputation as a low-volatility income stock. Saputo led the group over one year, up about 16.4%, while Premium Brands was the laggard, down about 16.6%. Over the last month, Lassonde fell the most, about 8.6%. The total return story for Rogers Sugar is mostly the dividend: with a yield above 5%, the share price does not need to move much for holders to earn a reasonable return.
 
@@ -98,7 +98,7 @@ Rogers Sugar was up about **5.1% over one year** to November 20 and roughly flat
 | Lassonde (LAS.A) | 9.83 | — | 0.37 | 0.52 | <mark>1.22</mark> | <mark>9.88</mark> | 103 |
 | *Average (incl. RSI)* | 18.70 | 15.15 | 6.17 | 0.74 | 1.94 | 14.41 | 99.73 |
 
-*Source: TSX screener (November 23, 2026). Average includes RSI; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes RSI; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At C$6.64, Rogers Sugar traded at about **13.9 times trailing earnings**, below the group average of about 18.7 times. On forward earnings it was about 12.2 times, against an average of about 15.2. Enterprise value was about **8.4 times EBITDA**, close to the 9.0 times average, which shows that its debt narrows the gap. Lassonde is the cheapest on EV/EBITDA, at about 5.7 times. Maple Leaf shows the lowest trailing P/E, about 7.1, but one-time gains inflate its trailing profit, so that number flatters it. Rogers Sugar's PEG and price-to-cash figures are not useful here, because earnings growth is slow and the company holds little cash; its price to free cash flow is blank because heavy LEAP spending made screener free cash flow negative.
 
@@ -115,7 +115,7 @@ At C$6.64, Rogers Sugar traded at about **13.9 times trailing earnings**, below 
 | Lassonde (LAS.A) | $4.40 | 2.23% | 21.3% |
 | *Average (incl. RSI)* | $1.97 | 3.41% | 61.4% |
 
-*Source: TSX screener (November 23, 2026). Average includes RSI; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes RSI; blank cells skipped. Yield = indicated.*
 
 Rogers Sugar yields about **5.42%** at its 9-cent quarterly rate, the highest in the group and well above the 3.41% average. It pays out about **69% of its profit**, second only to Premium Brands, which pays out about 140% of earnings while yielding about 4.5%. 
 
@@ -185,7 +185,7 @@ Rogers Sugar is a high-yield, low-growth stock. The fourth quarter missed, but t
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; November 20, 2026 close; CAD; Rogers Sugar LTM to its June 2026 quarter, before the Q4 release). Closest-sector exception: the screener puts RSI in Process industries, whose large names are fertilizer, chemical, packaging and energy-services companies, so peers are the largest liquid TSX food manufacturers instead (Saputo and Lassonde are Consumer non-durables; Maple Leaf Foods and Premium Brands are Distribution services). High Liner Foods was excluded because it trades at deal-related C$27 targets. Average rows include RSI and skip blank cells. Maple Leaf's trailing P/E includes one-time gains. The header market cap uses the C$6.90 November 26 close. Target 1Y is S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-27 (RSI 5, SAP 11, MFI 10, PBH 12, LAS.A 4 analysts; LAS.A is the thinnest coverage); the RSI consensus was last updated August 10, 2026. The ~13-cent Q4 consensus is from Investing.com. Results, LEAP cost and timing, the fiscal 2027 volume outlook and the tribunal review are company figures from the November 26, 2026 release and call; free cash flow is the company's non-IFRS measure.
+Table figures are StockSummarizer TSX market data (November 20, 2026 close; CAD; Rogers Sugar LTM to its June 2026 quarter, before the Q4 release). Closest-sector exception: the screener puts RSI in Process industries, whose large names are fertilizer, chemical, packaging and energy-services companies, so peers are the largest liquid TSX food manufacturers instead (Saputo and Lassonde are Consumer non-durables; Maple Leaf Foods and Premium Brands are Distribution services). High Liner Foods was excluded because it trades at deal-related C$27 targets. Average rows include RSI and skip blank cells. Maple Leaf's trailing P/E includes one-time gains. The header market cap uses the C$6.90 November 26 close. Target 1Y is S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-27 (RSI 5, SAP 11, MFI 10, PBH 12, LAS.A 4 analysts; LAS.A is the thinnest coverage); the RSI consensus was last updated August 10, 2026. The ~13-cent Q4 consensus is from Investing.com. Results, LEAP cost and timing, the fiscal 2027 volume outlook and the tribunal review are company figures from the November 26, 2026 release and call; free cash flow is the company's non-IFRS measure.
 
 ## Sources
 
@@ -193,7 +193,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; N
 - Rogers Sugar Q4 2026 earnings call transcript, November 26, 2026 (stockanalysis.com)
 - Investing.com, November 26, 2026 — Rogers Sugar Q4 2026 slides: record EBITDA, but EPS falls short
 - stockanalysis.com — RSI, SAP, MFI, PBH and LAS.A forecast and quote pages (S&P Global consensus; TipRanks broker actions), pulled 2026-11-27
-- TSX screener merge November 23, 2026 (2,448 rows)
+- StockSummarizer TSX market data (November 23, 2026)
 
 ## Media credits
 

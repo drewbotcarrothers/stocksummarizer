@@ -93,7 +93,7 @@ On the TSX screener, Magna sits in the **Producer manufacturing** sector. Linama
 | NFI Group (NFI) | $23.90 | $2.77B | $5.42B | $271M |
 | *Average (incl. MG)* | — | $7.57B | $18.0B | $465M |
 
-*Source: TSX screener (December 14, 2026, tsx-2026-12-14.csv (December 11, 2026 close)) · CAD · LTM = last 12 months. Average includes MG; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close)) · CAD · LTM = last 12 months. Average includes MG; blank cells skipped.*
 
 Magna is in a different size class: a **CA$23.2 billion** market cap, **CA$58.6 billion** of last-twelve-months revenue and **CA$1.17 billion** of net income, against a peer average of CA$7.6 billion, CA$18.0 billion and CA$465 million. Scale helps absorb shocks, but much of Magna's production sits in the North American trade flows the deadline puts in play.
 
@@ -110,7 +110,7 @@ Magna is in a different size class: a **CA$23.2 billion** market cap, **CA$58.6 
 | NFI Group (NFI) | −2.0% | +2.7% | +4.1% | +81.7% | +14.1% | −40.4% |
 | *Average (incl. MG)* | +2.1% | +0.5% | −0.7% | +21.7% | +2.8% | +58.7% |
 
-*Source: TSX screener (December 14, 2026). Average includes MG; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes MG; blank cells skipped. Price change by window.*
 
 Over one month Magna gained **5.1%**, ahead of the 2.1% peer average, while BRP fell 6.0% and NFI slipped 2.0%. Over one year Magna is up **30.4%**, second only to NFI Group at 81.7%, and well ahead of Linamar at 13.9%, Martinrea at 2.1% and BRP at −19.8%. 
 
@@ -129,7 +129,7 @@ Over five years Magna is down **7.7%**, and over ten years it is up 51.9%. The p
 | NFI Group (NFI) | 10.49 | 11.18 | — | 0.51 | 3.22 | 14.38 | 21.76 |
 | *Average (incl. MG)* | 21.10 | 9.55 | 0.10 | 0.43 | 4.47 | 7.24 | 10.65 |
 
-*Source: TSX screener (December 14, 2026). Average includes MG; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes MG; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Magna's trailing P/E of **21.6x** sits right at the 21.1x peer average, so on reported earnings it does not look cheap. Trailing earnings were reduced by charges tied to businesses held for sale, which is one reason the forward multiple is so much lower. On forward earnings Magna trades at **8.65x**, below the 9.55x average. Martinrea is cheaper at 4.40x and Linamar at 7.31x, while BRP (16.20x) and NFI (11.18x) are more expensive.
 
@@ -148,7 +148,7 @@ Cash flow supports the cheaper reading: Magna's price to free cash flow is **5.4
 | NFI Group (NFI) | $0.00 | — | 0.0% |
 | *Average (incl. MG)* | $0.99 | 1.69% | 30.2% |
 
-*Source: TSX screener (December 14, 2026). Average includes MG; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes MG; blank cells skipped. Yield = indicated.*
 
 Magna pays **CA$2.73** a share a year, an indicated yield of **2.20%**. That is the highest indicated yield among the four dividend payers in the group, above the 1.69% average, with Martinrea at 1.93%, Linamar at 1.41% and BRP at 1.22%. NFI Group does not pay a dividend. Magna's trailing payout ratio is **62.9%**, close to BRP and far above Linamar and Martinrea, so the dividend is covered but takes a meaningful share of earnings. For income investors, the yield plus the buyback is the main cushion while the tariff question is unresolved.
 
@@ -233,7 +233,7 @@ Magna has turned lower sales into higher profit, with third-quarter adjusted EPS
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; December 11, 2026 close; CAD). Peers are same-sector (Producer manufacturing) and business-comparable: Linamar and Martinrea (Canadian auto-parts makers), BRP (recreational vehicles, tariff-exposed finished vehicles) and NFI Group (buses); smaller parts makers such as Exco Technologies were excluded. Average rows include MG and skip blank cells. Target 1Y is the MarketBeat consensus for the TSX listings, pulled December 27, 2026 (MG 4, LNR 7, MRE 4, DOO 15, NFI 7 analysts); MG and MRE have thin coverage (fewer than 5 analysts). The US-listing consensus for Magna (US$69.86, 16 analysts, Hold) is from MarketBeat, pulled December 27, 2026. Third-quarter figures are from Magna's Q3 2026 report (US dollars). Tariff status is from reporting dated December 26, 2026.
+Table figures are StockSummarizer TSX market data (December 11, 2026 close; CAD). Peers are same-sector (Producer manufacturing) and business-comparable: Linamar and Martinrea (Canadian auto-parts makers), BRP (recreational vehicles, tariff-exposed finished vehicles) and NFI Group (buses); smaller parts makers such as Exco Technologies were excluded. Average rows include MG and skip blank cells. Target 1Y is the MarketBeat consensus for the TSX listings, pulled December 27, 2026 (MG 4, LNR 7, MRE 4, DOO 15, NFI 7 analysts); MG and MRE have thin coverage (fewer than 5 analysts). The US-listing consensus for Magna (US$69.86, 16 analysts, Hold) is from MarketBeat, pulled December 27, 2026. Third-quarter figures are from Magna's Q3 2026 report (US dollars). Tariff status is from reporting dated December 26, 2026.
 
 ## Sources
 
@@ -242,7 +242,7 @@ Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; D
 - Magna Q3 2026 earnings call transcript, October 30, 2026
 - Canada News Media, "Will U.S. auto tariffs on Canada jump to 50% on Jan. 1?", December 26, 2026
 - MarketBeat — MG, LNR, MRE, DOO and NFI TSX consensus targets; MGA (NYSE) consensus target and rating
-- TSX screener merge December 14, 2026 (2,563 rows)
+- StockSummarizer TSX market data (December 14, 2026)
 
 ## Media credits
 

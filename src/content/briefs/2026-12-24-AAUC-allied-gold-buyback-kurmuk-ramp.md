@@ -95,7 +95,7 @@ On the TSX screener, Allied Gold sits in the **Non-energy minerals** sector. To 
 | Agnico Eagle (AEM) | $249.83 | $125.7B | $20.9B | $8.56B |
 | *Average (incl. AAUC)* | — | $28.9B | $7.26B | $2.57B |
 
-*Source: TSX screener (December 14, 2026, tsx-2026-12-14.csv (December 11, 2026 close)) · CAD · LTM = last 12 months. Average includes AAUC; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close)) · CAD · LTM = last 12 months. Average includes AAUC; blank cells skipped.*
 
 Allied Gold is the smallest company in this group at **CA$4.39 billion**, just below Centerra Gold at CA$5.52 billion and well below senior benchmarks Kinross (CA$32.2 billion) and Agnico Eagle (CA$125.7 billion). Crucially, AAUC generated **CA$2.15 billion** in trailing revenue — nearly matching Centerra's CA$2.50 billion — yet is the **only producer in the table with a trailing net loss (−CA$21 million)**, reflecting elevated build-phase costs and depreciation ahead of Kurmuk's commercial contribution.
 
@@ -114,7 +114,7 @@ Allied Gold is the smallest company in this group at **CA$4.39 billion**, just b
 | Agnico Eagle (AEM) | −2.3% | −7.7% | +2.5% | +4.3% | +310% | +387% |
 | *Average (incl. AAUC)* | −0.7% | −11.0% | −3.0% | +3.0% | +265% | +284% |
 
-*Source: TSX screener (December 14, 2026). Average includes AAUC; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes AAUC; blank cells skipped. Price change by window.*
 
 Over the past year, Allied Gold slipped **−2.0%** — lagging the **+3.0%** group average and well behind **Centerra Gold (+42.2%)** and **IAMGOLD (+13.5%)**, though holding up better than **Eldorado (−12.3%)** and **Kinross (−31.5%)**. The six-month drawdown of **−15.6%** reflects both the August equity placement and investor patience wearing thin during heavy Kurmuk capex, while the **+4.4%** one-month bounce (best in the group alongside IAMGOLD's +4.5%) suggests the market has started positioning for first gold.
 
@@ -135,7 +135,7 @@ On longer five- and ten-year windows, Allied Gold's **+98.3%** reflects its shor
 | Agnico Eagle (AEM) | 14.68 | 15.55 | — | 6.05 | 3.00 | 22.04 | 24.60 |
 | *Average (incl. AAUC)* | 9.42 | 8.54 | — | 3.09 | 2.22 | 28.91 | 15.27 |
 
-*Source: TSX screener (December 14, 2026). Average includes AAUC; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes AAUC; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Because Allied Gold posted a small trailing net loss and negative free cash flow, its trailing P/E and P/FCF cells are blank — whereas profitable peers average **9.42x** trailing earnings. Look forward, however, and AAUC stands out immediately: it trades at **4.21x forward earnings**, the **lowest in the group** and less than half the **8.54x** peer average (with B2Gold next lowest at 6.05x and Agnico Eagle at 15.55x). It is also the cheapest on **Price/Cash at 8.28x** (vs **15.27x** average), supported by its CA$538 million cash pile, and trades at **2.08x sales** (vs 3.09x average) and **5.18x trailing EV/EBITDA** (vs 5.54x average).
 
@@ -222,7 +222,7 @@ Allied Gold has done the heavy lifting to bring Kurmuk online on full grid power
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; December 11, 2026 close; CAD). Peers are same-sector (Non-energy minerals) and business-comparable TSX gold producers: B2Gold (Africa-weighted mid-tier), Centerra Gold (closest market cap), Eldorado Gold (mid-tier ramping a major mine), IAMGOLD (West Africa/Canada producer), Kinross Gold (senior with West Africa exposure) and Agnico Eagle Mines (senior Canadian benchmark); royalty/streaming companies and non-gold miners were excluded. Average rows include AAUC and skip blank cells. Target 1Y is S&P Global / StockAnalysis consensus for AAUC (5 analysts) and MarketBeat TSE consensus for peers (BTO 5, CG 5, ELD 11, IMG 5, K 7, AEM 10 analysts), all pulled December 23, 2026. December 23 TSX closing price (CA$30.77, +0.42%) and NCIB/Kurmuk figures are from Allied Gold's December 23, 2026 GlobeNewswire release; Q3 2026 production, AISC, Zijin Gold placement and 2026–2029 guidance are from Allied Gold's November 4, 2026 Q3 results release.
+Table figures are StockSummarizer TSX market data (December 11, 2026 close; CAD). Peers are same-sector (Non-energy minerals) and business-comparable TSX gold producers: B2Gold (Africa-weighted mid-tier), Centerra Gold (closest market cap), Eldorado Gold (mid-tier ramping a major mine), IAMGOLD (West Africa/Canada producer), Kinross Gold (senior with West Africa exposure) and Agnico Eagle Mines (senior Canadian benchmark); royalty/streaming companies and non-gold miners were excluded. Average rows include AAUC and skip blank cells. Target 1Y is S&P Global / StockAnalysis consensus for AAUC (5 analysts) and MarketBeat TSE consensus for peers (BTO 5, CG 5, ELD 11, IMG 5, K 7, AEM 10 analysts), all pulled December 23, 2026. December 23 TSX closing price (CA$30.77, +0.42%) and NCIB/Kurmuk figures are from Allied Gold's December 23, 2026 GlobeNewswire release; Q3 2026 production, AISC, Zijin Gold placement and 2026–2029 guidance are from Allied Gold's November 4, 2026 Q3 results release.
 
 ## Sources
 
@@ -230,7 +230,7 @@ Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; D
 - Allied Gold Corporation Q3 2026 results release, November 4, 2026 — *Allied Gold Reports Q3 2026 Results, Begins Production at the Kurmuk Mine and Delivers Strong Performance at the Côte D’Ivoire Complex*
 - StockAnalysis / S&P Global — AAUC analyst consensus and Stifel, National Bank, CIBC, ATB Cormark and Canaccord coverage (pulled December 23, 2026)
 - MarketBeat — BTO, CG, ELD, IMG, K and AEM TSX analyst consensus targets (pulled December 23, 2026)
-- TSX screener merge December 14, 2026 (`tsx-2026-12-14.csv`, 2,563 rows, December 11 close)
+- StockSummarizer TSX market data (December 11 close)
 
 ## Media credits
 

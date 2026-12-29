@@ -66,7 +66,7 @@ On the TSX screener, Stantec sits in the **Industrial services** sector. **WSP G
 | Badger Infrastructure (BDGI) | $74.74 | $2.83B | $1.26B | $84M |
 | *Average (incl. STN)* | — | $10.7B | $8.48B | $326M |
 
-*Source: TSX screener (November 9, 2026, tsx-2026-11-09.csv) · CAD · LTM = last 12 months. Average includes STN; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 9, 2026) · CAD · LTM = last 12 months. Average includes STN; blank cells skipped.*
 
 Stantec is worth about **C$12.4B**, the **third-largest name here** after **WSP (C$26.8B)** and AtkinsRéalis (C$14.5B). WSP also has the most revenue, about **C$19.3B**. Over the last twelve months Stantec brought in about **C$8.55B of revenue and C$505M of net income**, a steady profit for a consulting firm. By contrast, **Aecon lost about C$52M** over the same period, and the two contractors earn much thinner profits on their revenue.
 
@@ -84,7 +84,7 @@ Stantec is worth about **C$12.4B**, the **third-largest name here** after **WSP 
 | Badger Infrastructure (BDGI) | −21.3% | −15.9% | −10.5% | −0.3% | +114% | +161% |
 | *Average (incl. STN)* | −4.5% | −1.7% | −5.0% | +21.4% | +186% | +276% |
 
-*Source: TSX screener (November 9, 2026). Average includes STN; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes STN; blank cells skipped. Price change by window.*
 
 Over **one year**, Stantec fell about **34%** and **WSP about 32%**, so this was a sell-off across engineering consultants rather than a Stantec-only problem. Builders went the other way: **Bird Construction more than doubled (+127%)** and **Aecon gained about 76%**. Over the **last month**, Stantec was already up about **10%**, alongside WSP, while Bird and Badger fell more than 17%, and that was before the November 13 jump.
 
@@ -104,7 +104,7 @@ The long windows are kinder. Over **ten years Stantec is up about 249%**, behind
 | Badger Infrastructure (BDGI) | 29.98 | 19.18 | 3.33 | 2.26 | 5.68 | — | 251 |
 | *Average (incl. STN)* | 35.39 | 19.53 | 2.28 | 1.33 | 4.36 | 16.21 | 58.76 |
 
-*Source: TSX screener (November 9, 2026). Average includes STN; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes STN; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Before the jump, Stantec had the **lowest trailing P/E in the group, about 23.7x**, against a group average of about **35.4x**, and the lowest PEG ratio (1.53). On **forward earnings** it traded at about **16x; only WSP was cheaper at 14.4x**. On price to sales (1.42x) it sits slightly above the 1.33x average, and its price to book of 3.48x is below the 4.36x average. Aecon looks cheapest on sales, free cash flow and cash, but it lost money over the last year, so its P/E is blank.
 
@@ -124,7 +124,7 @@ After the 14% move to C$122.20, Stantec's trailing P/E is closer to **28x**. Tha
 | Badger Infrastructure (BDGI) | $0.75 | 0.93% | 30.7% |
 | *Average (incl. STN)* | $0.81 | 0.87% | 30.9% |
 
-*Source: TSX screener (November 9, 2026). Average includes STN; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes STN; blank cells skipped. Yield = indicated.*
 
 Stantec's indicated yield is about **0.9%**, right at the group average, on an annual dividend of C$0.90 a share. Its **payout ratio of about 21%** of trailing net income means the dividend is well covered. **Aecon pays the highest yield here, near 1.4%**, though its payout ratio is not meaningful after a net loss, and AtkinsRéalis pays almost nothing. Stantec returns more of its cash through **buybacks: C$350.4M so far in 2026**. This is a compounding story with a small dividend, not an income pick.
 
@@ -191,7 +191,7 @@ Stantec's third quarter was strong across the board: 9.4% net revenue growth, a 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-09.csv`, 2,564 rows; CAD), taken before Stantec's November 12 report, so the table price (C$105.02) is below the November 13 close of C$122.20 (stockanalysis.com). Peers are same-sector (Industrial services) engineering, construction and infrastructure-services names: WSP Global, AtkinsRéalis, Aecon, Bird Construction and Badger Infrastructure; pipelines, Waste Connections and Precision Drilling were excluded as not business-comparable. Revenue (LTM) on the screener is gross revenue; the quarterly figures above use Stantec's net revenue. Average rows include STN and skip blank cells. Aecon's trailing P/E and payout ratio are blank because of a net loss; Badger's P/FCF is blank as not meaningful. The post-jump trailing P/E (~28x) scales the screener P/E by the November 13 close. Net revenue, adjusted EBITDA, adjusted EPS, project margin and backlog are company non-GAAP or supplementary measures from the Q3 2026 release; regional detail is from the November 13 earnings call. The backlog restatement is from the footnote table of the Q3 release. Target 1Y is the stockanalysis.com consensus (S&P Global Market Intelligence) pulled 2026-11-14: STN 11 analysts, WSP 14, ATRL 15, ARE 11, BDT 8, BDGI 7; none under 5. MarketBeat shows a C$140.92 STN consensus from 11 Buy ratings. Broker actions are from TipRanks via stockanalysis.com and MarketBeat.
+Table figures are StockSummarizer TSX market data (CAD), taken before Stantec's November 12 report, so the table price (C$105.02) is below the November 13 close of C$122.20 (stockanalysis.com). Peers are same-sector (Industrial services) engineering, construction and infrastructure-services names: WSP Global, AtkinsRéalis, Aecon, Bird Construction and Badger Infrastructure; pipelines, Waste Connections and Precision Drilling were excluded as not business-comparable. Revenue (LTM) on the screener is gross revenue; the quarterly figures above use Stantec's net revenue. Average rows include STN and skip blank cells. Aecon's trailing P/E and payout ratio are blank because of a net loss; Badger's P/FCF is blank as not meaningful. The post-jump trailing P/E (~28x) scales the screener P/E by the November 13 close. Net revenue, adjusted EBITDA, adjusted EPS, project margin and backlog are company non-GAAP or supplementary measures from the Q3 2026 release; regional detail is from the November 13 earnings call. The backlog restatement is from the footnote table of the Q3 release. Target 1Y is the stockanalysis.com consensus (S&P Global Market Intelligence) pulled 2026-11-14: STN 11 analysts, WSP 14, ATRL 15, ARE 11, BDT 8, BDGI 7; none under 5. MarketBeat shows a C$140.92 STN consensus from 11 Buy ratings. Broker actions are from TipRanks via stockanalysis.com and MarketBeat.
 
 ## Sources
 
@@ -201,7 +201,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-09.csv`, 2,564 rows; C
 - Reuters via MarketScreener — TSX posts second straight weekly gain, November 13, 2026 (https://www.marketscreener.com/news/tsx-posts-second-straight-weekly-gain-as-market-shows-resilience-ce785eded98efe21)
 - Finsee — Stantec Q3 2026 earnings review (backlog revision) (https://finsee.ai/earnings/stn/2026/q3/en/)
 - stockanalysis.com — STN, WSP, ATRL, ARE, BDT and BDGI forecast pages (S&P Global Market Intelligence consensus; TipRanks broker actions), pulled 2026-11-14
-- TSX screener merge November 9, 2026 (2,564 rows)
+- StockSummarizer TSX market data (November 9, 2026)
 
 ## Media credits
 

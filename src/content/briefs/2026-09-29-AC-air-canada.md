@@ -65,7 +65,7 @@ On the TSX screener, Air Canada sits in the **Transportation** sector. The peers
 | Chorus Aviation (CHR) | $30.50 | $688M | $1.32B | $48M |
 | *Average (incl. AC)* | — | $40.2B | $12.2B | $1.63B |
 
-*Source: TSX screener (September 25, 2026, tsx-2026-09-25.csv) · CAD · LTM = last 12 months. Average includes AC; blank cells skipped.*
+*Source: StockSummarizer TSX market data (September 25, 2026) · CAD · LTM = last 12 months. Average includes AC; blank cells skipped.*
 
 Air Canada is about a **C$8.1B** company, small next to CPKC and CN at roughly C$103–109B but larger than Exchange Income and Chorus. Its revenue is the biggest in the group at about **C$23.6B**, yet net income was only about **C$430M**, a margin under 2%. The rails earn more than **C$3.8B** each on less revenue, which explains most of the valuation gap.
 
@@ -83,7 +83,7 @@ Air Canada is about a **C$8.1B** company, small next to CPKC and CN at roughly C
 | Chorus Aviation (CHR) | +4.0% | +23.8% | +35.6% | +37.4% | +16.2% | −29.4% |
 | *Average (incl. AC)* | −3.4% | +3.0% | +27.7% | +41.5% | +50.7% | +212% |
 
-*Source: TSX screener (September 25, 2026). Average includes AC; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes AC; blank cells skipped. Price change by window.*
 
 Over three months Air Canada is up about **18%**, stronger than the rails, which are roughly flat, and far ahead of TFI, which is down about 16%. Over one year Air Canada is up about **56%**, second only to Exchange Income near **68%**. Chorus leads the one-month tape, up about 4%, while TFI is the weakest, down about 8%. The airline's run was **stock-specific**: recovery and capital-return hopes, not a sector-wide move.
 
@@ -103,7 +103,7 @@ The longer windows favour the compounders. Air Canada is up about **24%** over f
 | Chorus Aviation (CHR) | <mark>15.52</mark> | <mark>12.90</mark> | — | 0.53 | <mark>1.36</mark> | <mark>5.85</mark> | 26.68 |
 | *Average (incl. AC)* | 25.12 | 20.47 | 1.82 | 2.83 | 3.13 | 20.83 | 135 |
 
-*Source: TSX screener (September 25, 2026). Average includes AC; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes AC; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Air Canada trades at about **20x trailing earnings**, toward the cheap end of the group (average about 25x), but about **26x forward**, which signals that analysts expect earnings to dip. It is the **cheapest name on price to sales (0.33x)** and on price to cash (about 1.2x), and its price to free cash flow near **8x** is second only to Chorus at about 6x. **Chorus is cheapest on trailing and forward P/E, book value and free cash flow**, reflecting its small size.
 
@@ -171,7 +171,7 @@ Air Canada has used the value inside Aeroplan to shrink its share count by about
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-09-25.csv`, 929 rows; September 24 close; CAD). Peers are same-sector (Transportation) liquid names: CPKC and CN (rail), TFI International (trucking and logistics), Exchange Income (regional aviation and services) and Chorus Aviation (regional aviation and leasing, included despite a market value near C$0.7B); CAE was excluded as Commercial services. Air Canada pays no dividend, so there is no Dividends table. Average rows include AC and skip blank cells. Target 1Y is S&P Global consensus via stockanalysis.com, pulled 2026-09-29 (AC 15, CP 30, CNR 30, TFII 19, EIF 11, CHR 7 analysts; none under 5). The post-bid September 28 close of CA$26.15 (stockanalysis.com) is about 9.7% below the screener print; tables keep screener values. Bid figures are from Air Canada's September 25 and September 28, 2026 releases.
+Table figures are StockSummarizer TSX market data (September 24 close; CAD). Peers are same-sector (Transportation) liquid names: CPKC and CN (rail), TFI International (trucking and logistics), Exchange Income (regional aviation and services) and Chorus Aviation (regional aviation and leasing, included despite a market value near C$0.7B); CAE was excluded as Commercial services. Air Canada pays no dividend, so there is no Dividends table. Average rows include AC and skip blank cells. Target 1Y is S&P Global consensus via stockanalysis.com, pulled 2026-09-29 (AC 15, CP 30, CNR 30, TFII 19, EIF 11, CHR 7 analysts; none under 5). The post-bid September 28 close of CA$26.15 (stockanalysis.com) is about 9.7% below the screener print; tables keep screener values. Bid figures are from Air Canada's September 25 and September 28, 2026 releases.
 
 ## Sources
 
@@ -179,7 +179,7 @@ Table figures are TSX screener values (merge `tsx-2026-09-25.csv`, 929 rows; Sep
 - Air Canada news release (GlobeNewswire), September 28, 2026 — completion of the C$800M substantial issuer bid
 - Broker notes: Scotiabank, BMO, Stifel, CIBC and Jefferies (August–September 2026)
 - stockanalysis.com — S&P Global consensus for AC, CP, CNR, TFII, EIF and CHR (pulled 2026-09-29) and September 28 close
-- TSX screener merge September 25, 2026 (929 rows)
+- StockSummarizer TSX market data (September 25, 2026)
 
 ## Media credits
 

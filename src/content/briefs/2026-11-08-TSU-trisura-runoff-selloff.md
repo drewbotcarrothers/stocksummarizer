@@ -64,7 +64,7 @@ On the TSX screener Trisura sits in the **Finance** sector. For peers we used th
 | iA Financial (IAG) | $215.18 | $18.8B | $13.9B | $1.12B |
 | *Average (incl. TSU)* | — | $26.4B | $23.2B | $2.25B |
 
-*Source: TSX screener (November 3, 2026, tsx-2026-11-03.csv) · CAD · LTM = last 12 months. Average includes TSU; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 3, 2026) · CAD · LTM = last 12 months. Average includes TSU; blank cells skipped.*
 
 Trisura is by far the smallest name here: about C$1.95 billion of market cap before the drop and closer to C$1.4 billion after it, against C$9 billion for Definity and C$47–56 billion for Intact and Fairfax. Its roughly C$156 million of net income on C$3.26 billion of revenue is a thin margin, and that is the fronting model at work rather than a sign of weak underwriting.
 
@@ -81,7 +81,7 @@ Trisura is by far the smallest name here: about C$1.95 billion of market cap bef
 | iA Financial (IAG) | +5.9% | +3.4% | +30.3% | +31.9% | +193% | +315% |
 | *Average (incl. TSU)* | +6.3% | −0.4% | +9.1% | +13.9% | +161% | +307% |
 
-*Source: TSX screener (November 3, 2026). Average includes TSU; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes TSU; blank cells skipped. Price change by window.*
 
 These figures are from the November 3 screen, so the ~30% fall is not in them. Even so, the one-month column stands out: Trisura slipped about **1%** while every peer rose between about **6% and 13%**. Over twelve months Trisura was up about **11%**, roughly level with Fairfax (+10%) and Definity (+15%), well behind iA Financial (+32%) and ahead of Intact (+2%).
 
@@ -100,7 +100,7 @@ The long windows tell two stories. Trisura's ten-year gain of about 588% reflect
 | iA Financial (IAG) | 18.51 | 14.15 | 2.10 | 1.38 | 2.67 | 7.29 | — |
 | *Average (incl. TSU)* | 14.81 | 14.49 | 1.52 | 1.15 | 2.09 | 16.38 | — |
 
-*Source: TSX screener (November 3, 2026). Average includes TSU; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes TSU; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Even before the drop, Trisura was the cheapest name in the group on **price to sales (0.61)** and **price to free cash flow (6.78)**. Its trailing P/E of about **12.8** sat under the group average near **14.8**; only Fairfax was lower at about **8.8**. Price to book was about **1.9x** versus a group average of about **2.1x**, and Fairfax was cheapest at about 1.35x. Price/Cash is blank for every insurer in the screen.
 
@@ -168,7 +168,7 @@ Trisura's primary lines keep growing, the balance sheet is conservative, and ope
 
 ## Data notes
 
-Peer tables use the TSX screener merge `tsx-2026-11-03.csv` (2,569 rows; November 3, 2026 close; CAD), taken **before** the November 6 drop — no newer export was available. The peer set is the liquid TSX P&C and specialty insurers plus iA Financial; banks, life-only insurers, asset managers and REITs were skipped as non-comparable. Average rows are the straight mean of every displayed row including Trisura, skipping blank cells; Price/Cash is blank for all names and Trisura pays no dividend, so there is no dividend table. Analyst targets were pulled on November 8, 2026: Trisura uses the mean of the seven latest named broker targets (C$52.00), because the S&P Global consensus (C$55.28, 9 analysts) had not refreshed after November 6; peers use stockanalysis.com / S&P Global consensus (IFC 13, DFY 11, FFH 7, IAG 8 analysts). The post-drop close (C$29.58) is from stockanalysis.com / TipRanks; ~1.4x book = C$29.58 ÷ C$20.93 Q3 book value per share; ~9.7x = C$29.58 ÷ C$3.04 consensus 2026 EPS. Q3 figures are from Trisura's release and call.
+Peer tables use StockSummarizer TSX market data (November 3, 2026 close; CAD), taken **before** the November 6 drop — no newer snapshot was available. The peer set is the liquid TSX P&C and specialty insurers plus iA Financial; banks, life-only insurers, asset managers and REITs were skipped as non-comparable. Average rows are the straight mean of every displayed row including Trisura, skipping blank cells; Price/Cash is blank for all names and Trisura pays no dividend, so there is no dividend table. Analyst targets were pulled on November 8, 2026: Trisura uses the mean of the seven latest named broker targets (C$52.00), because the S&P Global consensus (C$55.28, 9 analysts) had not refreshed after November 6; peers use stockanalysis.com / S&P Global consensus (IFC 13, DFY 11, FFH 7, IAG 8 analysts). The post-drop close (C$29.58) is from stockanalysis.com / TipRanks; ~1.4x book = C$29.58 ÷ C$20.93 Q3 book value per share; ~9.7x = C$29.58 ÷ C$3.04 consensus 2026 EPS. Q3 figures are from Trisura's release and call.
 
 ## Sources
 
@@ -178,7 +178,7 @@ Peer tables use the TSX screener merge `tsx-2026-11-03.csv` (2,569 rows; Novembe
 - 5i Research, Trisura Q&A on the price reaction, November 6, 2026
 - TipRanks / StreetInsider, TD Cowen downgrade to Hold (C$45), November 6, 2026; AInvest, Raymond James target cut to C$52, November 6, 2026
 - stockanalysis.com / S&P Global Market Intelligence forecast pages for TSU, IFC, DFY, FFH, IAG (pulled November 8, 2026)
-- TSX screener merge `tsx-2026-11-03.csv` (2,569 rows)
+- StockSummarizer TSX market data
 
 ## Media credits
 

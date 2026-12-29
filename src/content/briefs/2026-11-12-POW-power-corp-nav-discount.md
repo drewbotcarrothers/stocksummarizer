@@ -69,7 +69,7 @@ On the TSX screener it sits in the **Finance** sector. For peers we used its two
 | Onex (ONEX) | $108.55 | $8.54B | $387M | $664M |
 | *Average (incl. POW)* | — | $51.7B | $33.7B | $2.89B |
 
-*Source: TSX screener (November 9, 2026, tsx-2026-11-09.csv) · CAD · LTM = last 12 months. Average includes POW; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 9, 2026) · CAD · LTM = last 12 months. Average includes POW; blank cells skipped.*
 
 Power Corp is worth about **C$60B**, smaller than Manulife (C$106B) and its own subsidiary Great-West (C$84B) and close to Sun Life (C$64B). Because it consolidates Great-West, its last-twelve-months **revenue is huge at C$59B**, but **net income of C$2.7B** is well below Manulife's C$6.6B and Great-West's C$4.6B, since much of Great-West's and IGM's profit belongs to their other shareholders.
 
@@ -88,7 +88,7 @@ Power Corp is worth about **C$60B**, smaller than Manulife (C$106B) and its own 
 | Onex (ONEX) | +5.4% | −3.5% | −6.8% | −7.0% | +15.2% | +26.9% |
 | *Average (incl. POW)* | +0.6% | −4.7% | +11.9% | +29.7% | +101% | +173% |
 
-*Source: TSX screener (November 9, 2026). Average includes POW; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes POW; blank cells skipped. Price change by window.*
 
 Over **one year** Power Corp is up about **38%**, ahead of Manulife, iA and Sun Life but behind its own subsidiaries **Great-West and IGM, both near +49%**. The parent rose less than its holdings, so the discount did not close as fast as the value grew. **Onex is the only name down**, about 7%. Over the **last month** it gained about **3%**, while **Sun Life fell about 8%**; every name is negative over three months, so the pullback is sector-wide.
 
@@ -109,7 +109,7 @@ Over **five and ten years** it is up about **116%** and **221%**, ahead of the a
 | Onex (ONEX) | <mark>11.71</mark> | — | — | 21.41 | <mark>0.60</mark> | — | 45.08 |
 | *Average (incl. POW)* | 17.29 | 13.40 | 1.72 | 4.82 | 2.18 | 10.11 | 28.82 |
 
-*Source: TSX screener (November 9, 2026). Average includes POW; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes POW; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On **trailing earnings**, Power Corp looks like the **priciest name here at about 22x**, against a group average near 17x. On **expected earnings** it trades near **13x, right at the group average** (Sun Life is cheapest at about 12x). It has the **lowest price to sales (1.0x)**, but that mostly reflects consolidated insurance revenue rather than a bargain. For a holding company, the cleaner test is the **discount to net asset value**: about 15% at the November 11 close (C$95.87 against C$113.28), or about 19% at the C$91.36 table price.
 
@@ -130,7 +130,7 @@ Cash flow and book value tell a similar story. Power Corp's **price to free cash
 | Onex (ONEX) | $0.40 | 0.36% | 4.3% |
 | *Average (incl. POW)* | $2.37 | 2.47% | 44.7% |
 
-*Source: TSX screener (November 9, 2026). Average includes POW; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes POW; blank cells skipped. Yield = indicated.*
 
 Power Corp pays **66.75 cents a share each quarter**, about **C$2.67 a year**. The table shows an indicated yield near **2.8%**, above the group average of about **2.5%** (Onex's tiny 0.4% yield pulls the average down). **Sun Life and Manulife yield more**, above 3%. Its payout ratio on trailing net income is about **62%**, in line with Sun Life and higher than most peers; Onex pays out almost nothing. At this price it is a slightly richer income name than most of this set, but not the highest-yielding one, and the 62% payout leaves less room than peers that pay out closer to half of earnings.
 
@@ -198,13 +198,13 @@ Power Corp's assets are worth more than ever: adjusted NAV rose 32% this year to
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-09.csv`, 2,564 rows; prices as of the November 6, 2026 close; CAD). Peers are same-sector (Finance) business comparables: Great-West Lifeco and IGM Financial (Power Corp's listed subsidiaries), Manulife, Sun Life, iA Financial and Onex; no sector exception was needed. Average rows include POW and skip blank cells. Power Corp's PEG and Price/Cash are blank in the screener. Payout ratios are on trailing net income. The dividend per share column is the screener's annual figure (C$2.45); the current quarterly dividend is 66.75 cents (C$2.67 a year). The ~15% discount compares the November 11 close (C$95.87, stockanalysis.com) with adjusted NAV per share of C$113.28 at September 30, 2026, a company non-IFRS measure that is not a guarantee of realizable value. Target 1Y is the stockanalysis.com consensus (S&P Global Market Intelligence) pulled 2026-11-12: POW 10 analysts, GWO 13, IGM 9, MFC 15, SLF 14, IAG 8, ONEX 5; none under 5. Broker target changes are from TipRanks via stockanalysis.com. Q3 figures, NAV, holdings, capital returns and the dividend are company figures from the November 11, 2026 release.
+Table figures are StockSummarizer TSX market data (prices as of the November 6, 2026 close; CAD). Peers are same-sector (Finance) business comparables: Great-West Lifeco and IGM Financial (Power Corp's listed subsidiaries), Manulife, Sun Life, iA Financial and Onex; no sector exception was needed. Average rows include POW and skip blank cells. Power Corp's PEG and Price/Cash are blank in the screener. Payout ratios are on trailing net income. The dividend per share column is the screener's annual figure (C$2.45); the current quarterly dividend is 66.75 cents (C$2.67 a year). The ~15% discount compares the November 11 close (C$95.87, stockanalysis.com) with adjusted NAV per share of C$113.28 at September 30, 2026, a company non-IFRS measure that is not a guarantee of realizable value. Target 1Y is the stockanalysis.com consensus (S&P Global Market Intelligence) pulled 2026-11-12: POW 10 analysts, GWO 13, IGM 9, MFC 15, SLF 14, IAG 8, ONEX 5; none under 5. Broker target changes are from TipRanks via stockanalysis.com. Q3 figures, NAV, holdings, capital returns and the dividend are company figures from the November 11, 2026 release.
 
 ## Sources
 
 - Power Corporation of Canada news release, November 11, 2026 — Power Corporation Reports Third Quarter 2026 Financial Results (https://www.powercorporation.com/en/news/press-releases/2026/2026-11-11-power-corporation-reports-third-quarter-2026-financial-results/)
 - stockanalysis.com — POW, GWO, IGM, MFC, SLF, IAG and ONEX forecast pages (S&P Global Market Intelligence consensus; TipRanks broker actions), pulled 2026-11-12
-- TSX screener merge November 9, 2026 (2,564 rows)
+- StockSummarizer TSX market data (November 9, 2026)
 
 ## Media credits
 

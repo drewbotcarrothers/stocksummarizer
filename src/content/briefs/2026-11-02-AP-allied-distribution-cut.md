@@ -74,7 +74,7 @@ On the TSX screener, REITs sit in the **Finance** sector alongside banks and ins
 | Dream Office (D.UN) | $15.81 | $301M | $197M | −$83M |
 | *Average (incl. AP.UN)* | — | $4.44B | $813M | −$120M |
 
-*Source: TSX screener (October 25, 2026, tsx-2026-10-25.csv) · CAD · LTM = last 12 months. Average includes AP.UN; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 25, 2026) · CAD · LTM = last 12 months. Average includes AP.UN; blank cells skipped.*
 
 Allied is the **second-smallest** name in the group, ahead of only Dream Office. The table uses the October 23 price; at the October 30 close of C$4.03, Allied's roughly 196 million units and exchangeable units are worth about **C$790M**. It brought in **C$581M** of revenue over the last twelve months but **lost about C$2.0B**, mostly from fair-value write-downs on its buildings as cap rates rose in Toronto and Montreal. Choice Properties is the largest REIT here, at almost **C$11B**.
 
@@ -92,7 +92,7 @@ Allied is the **second-smallest** name in the group, ahead of only Dream Office.
 | Dream Office (D.UN) | −10.9% | −17.7% | −7.8% | −18.4% | −66.8% | −53.5% |
 | *Average (incl. AP.UN)* | −5.6% | −13.8% | −10.8% | −9.5% | −26.0% | −13.0% |
 
-*Source: TSX screener (October 25, 2026). Average includes AP.UN; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes AP.UN; blank cells skipped. Price change by window.*
 
 Over the last year, Allied units fell about **70%**, the worst result in the group by a wide margin; **First Capital** did best, up about **19%**, and RioCan rose 11%. Over the last month, Allied was already down **29%** before the cut was announced, while Dream Office fell 11% and the rest of the group barely moved. None of these numbers include the roughly 28% fall from the October 23 close to C$4.03 on October 30.
 
@@ -112,7 +112,7 @@ The long-term picture is worse: Allied is down about **87%** over five years. Th
 | Dream Office (D.UN) | — | — | — | <mark>1.59</mark> | 0.34 | — | 26.94 |
 | *Average (incl. AP.UN)* | 17.31 | — | — | 4.94 | 0.98 | 26.84 | 88.40 |
 
-*Source: TSX screener (October 25, 2026). Average includes AP.UN; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes AP.UN; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Allied has **no P/E ratio** because it lost money over the last twelve months, and the PEG and forward P/E columns are blank or not meaningful for most REITs. On the metrics that work, Allied is the cheapest in the group on **price to book (0.31x)**, **price to free cash flow (4.5x)** and **price to cash (13.2x)**, all at the pre-cut price.
 
@@ -132,7 +132,7 @@ At C$4.03, the gap is even wider. Allied reported a **net asset value of C$18.75
 | Dream Office (D.UN) | $1.00 | 6.32% | — |
 | *Average (incl. AP.UN)* | $0.76 | 4.71% | 91.2% |
 
-*Source: TSX screener (October 25, 2026). Average includes AP.UN; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes AP.UN; blank cells skipped. Yield = indicated.*
 
 *Allied's row uses the new C$0.072 annualized rate and the October 30 close of C$4.03; the screener's indicated yield (12.8% on C$0.72 a year) is from before the cut. Payout ratios are blank where net income was negative.*
 
@@ -203,7 +203,7 @@ Allied Properties has turned from an income REIT into a deleveraging story. The 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; October 23, 2026 close; CAD), so they predate the distribution cut and the October 29–30 drop. Peers are the large TSX REITs in the screener's Finance sector (RioCan, Choice Properties, First Capital, Dream Industrial) plus Dream Office, kept below C$1B as the closest pure-office peer; banks and insurers were left out, and H&R REIT was skipped. Average rows include AP.UN and skip blank cells. Allied's dividend row uses the new C$0.072 annualized rate and the C$4.03 October 30 close; P/E, PEG and payout cells are blank where earnings were negative or not meaningful. Target 1Y is the S&P Global Market Intelligence consensus from stockanalysis.com, in C$, pulled 2026-11-02 (AP.UN 9 analysts, updated October 31; REI.UN 12; CHP.UN 8; FCR.UN 7, last updated July 29; DIR.UN 10, last updated October 2; D.UN 9). The October 30 market value (~C$790M) uses about 195.8 million units and exchangeable LP units; price-to-book at C$4.03 (~0.22x) and the post-cut yield (~1.8%) scale the screener values to that close. FFO, AFFO and payout figures exclude condominium-related items, financing prepayment costs and the mark-to-market on unit-based compensation, as Allied reports them.
+Table figures are StockSummarizer TSX market data (October 23, 2026 close; CAD), so they predate the distribution cut and the October 29–30 drop. Peers are the large TSX REITs in the screener's Finance sector (RioCan, Choice Properties, First Capital, Dream Industrial) plus Dream Office, kept below C$1B as the closest pure-office peer; banks and insurers were left out, and H&R REIT was skipped. Average rows include AP.UN and skip blank cells. Allied's dividend row uses the new C$0.072 annualized rate and the C$4.03 October 30 close; P/E, PEG and payout cells are blank where earnings were negative or not meaningful. Target 1Y is the S&P Global Market Intelligence consensus from stockanalysis.com, in C$, pulled 2026-11-02 (AP.UN 9 analysts, updated October 31; REI.UN 12; CHP.UN 8; FCR.UN 7, last updated July 29; DIR.UN 10, last updated October 2; D.UN 9). The October 30 market value (~C$790M) uses about 195.8 million units and exchangeable LP units; price-to-book at C$4.03 (~0.22x) and the post-cut yield (~1.8%) scale the screener values to that close. FFO, AFFO and payout figures exclude condominium-related items, financing prepayment costs and the mark-to-market on unit-based compensation, as Allied reports them.
 
 ## Sources
 
@@ -213,7 +213,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; O
 - The Motley Fool Canada, "TSX Today: What to Watch for in Stocks on Friday, October 30," October 30, 2026
 - MarketBeat and pricetargets.com — AP.UN broker target changes, October 30, 2026
 - stockanalysis.com (S&P Global Market Intelligence) — AP.UN and peer consensus targets and October 29–30 closes, pulled 2026-11-02
-- TSX screener merge October 25, 2026 (2,532 rows)
+- StockSummarizer TSX market data (October 25, 2026)
 
 ## Media credits
 

@@ -57,7 +57,7 @@ That is the balance the market struck on results day: a clear beat on the quarte
 
 AltaGas has two halves. The **Utilities** business is Washington Gas (Washington D.C., Maryland and Virginia) and SEMCO (Michigan), regulated natural-gas distribution that earns most of its money in winter. The **Midstream** business gathers and processes gas in the Montney, separates natural gas liquids, and exports propane and butane to buyers across Asia from two West Coast terminals. A third Ridley Island export site, REEF, is about 90% built.
 
-On the TSX screener, AltaGas sits in the **Utilities** sector. For this quarter we use a **documented sector exception**: 87% of Q3 normalized EBITDA (C$337M of C$389M) came from Midstream, so the peers are business-comparable TSX midstream names, which the screener files under Industrial services and Distribution services. **Enbridge (ENB)** and **TC Energy (TRP)** are the large pipeline companies, and Enbridge also owns gas utilities. **Pembina (PPL)** and **Keyera (KEY)** are the Western Canadian processing and liquids businesses closest to AltaGas's export chain. **Gibson Energy (GEI)** is the smaller terminals and marketing name. South Bow was left out because it has no Canadian-dollar target, and the regulated utilities (Fortis, Emera, Hydro One) are covered in our utilities sector note.
+On the TSX screener, AltaGas sits in the **Utilities** sector. For this quarter we use a **documented sector exception**: 87% of Q3 normalized EBITDA (C$337M of C$389M) came from Midstream, so the peers are business-comparable TSX midstream names, which the TSX market snapshots under Industrial services and Distribution services. **Enbridge (ENB)** and **TC Energy (TRP)** are the large pipeline companies, and Enbridge also owns gas utilities. **Pembina (PPL)** and **Keyera (KEY)** are the Western Canadian processing and liquids businesses closest to AltaGas's export chain. **Gibson Energy (GEI)** is the smaller terminals and marketing name. South Bow was left out because it has no Canadian-dollar target, and the regulated utilities (Fortis, Emera, Hydro One) are covered in our utilities sector note.
 
 ### Overview table
 
@@ -71,7 +71,7 @@ On the TSX screener, AltaGas sits in the **Utilities** sector. For this quarter 
 | Gibson Energy (GEI) | $33.61 | $5.80B | $12.8B | $169M |
 | *Average (incl. ALA)* | — | $54.0B | $23.5B | $2.11B |
 
-*Source: TSX screener (October 25, 2026, tsx-2026-10-25.csv) · CAD · LTM = last 12 months. Average includes ALA; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 25, 2026) · CAD · LTM = last 12 months. Average includes ALA; blank cells skipped.*
 
 AltaGas is a mid-sized company in this group at **C$17.3B** of market value, almost exactly Keyera's size and about one-ninth of Enbridge. Its **C$13.8B** of revenue is high for its size because utility and marketing sales pass through the income statement. Net income of **C$632M** is the cleaner size check, well above Keyera's C$361M and Gibson's C$169M, but far below Pembina's C$1.78B.
 
@@ -89,7 +89,7 @@ AltaGas is a mid-sized company in this group at **C$17.3B** of market value, alm
 | Gibson Energy (GEI) | +8.2% | +8.7% | +20.7% | +39.0% | +37.3% | +84.8% |
 | *Average (incl. ALA)* | +4.7% | −5.5% | +10.0% | +24.1% | +56.9% | +50.0% |
 
-*Source: TSX screener (October 25, 2026). Average includes ALA; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes ALA; blank cells skipped. Price change by window.*
 
 Over one month, AltaGas is up **5.3%**, behind Pembina's **9.2%** and Gibson's **8.2%** but ahead of Enbridge, which slipped 0.2%. Over one year, AltaGas's **+28.3%** sits in the middle of the pack with Pembina (+30.4%) and Keyera (+26.2%), behind Gibson's **+39.0%** and far ahead of Enbridge's **+0.6%**. The whole group gave back ground over three months, so October's bounce is partly a recovery.
 
@@ -109,7 +109,7 @@ Over five years, AltaGas has more than doubled (**+108%**), the best in the grou
 | Gibson Energy (GEI) | 33.68 | 23.03 | <mark>9.83</mark> | <mark>0.45</mark> | 5.65 | 20.61 | 146 |
 | *Average (incl. ALA)* | 29.55 | 22.14 | 9.83 | 2.70 | 3.22 | 31.34 | 114 |
 
-*Source: TSX screener (October 25, 2026). Average includes ALA; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes ALA; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 AltaGas trades at about **28x trailing earnings**, a bit below the group average of **29.55**. Pembina is the cheapest at **24.82**, and Keyera the most expensive at **38.68**. On expected earnings, AltaGas is about **22.5x**, right on the group average of 22.14, while Keyera's forward multiple drops to **18.85**, the lowest here. On that measure, the market already prices AltaGas like a full midstream company, not like a discounted utility.
 
@@ -129,7 +129,7 @@ AltaGas has the lowest price to book in the group, at **1.85**. That reflects th
 | Gibson Energy (GEI) | $1.72 | 5.36% | 175.4% |
 | *Average (incl. ALA)* | $2.52 | 4.30% | 124.0% |
 
-*Source: TSX screener (October 25, 2026). Average includes ALA; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes ALA; blank cells skipped. Yield = indicated.*
 
 AltaGas is the low-yield name here, at **2.41%** against a group average of **4.30%**. Enbridge (**5.76%**) and Gibson (**5.36%**) are the income picks. The trade-off is coverage: AltaGas has the lowest payout ratio at **65.8%** of trailing earnings, while every peer pays out more than its trailing accounting earnings, from Pembina's 100.8% to Gibson's 175.4%. Pipeline payouts are usually judged on cash flow rather than accounting earnings, but the gap still says AltaGas has more room to raise its dividend. The current quarterly dividend is **C$0.334**, raised from C$0.315 in March 2026.
 
@@ -198,7 +198,7 @@ AltaGas has earned its five-year run: a record quarter, normalized EBITDA up 45%
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; October 23, 2026 closes; CAD). The screener files AltaGas under Utilities; because 87% of Q3 2026 normalized EBITDA came from Midstream, peers are business-comparable TSX midstream names (a documented sector exception): Enbridge and TC Energy (large pipelines), Pembina and Keyera (Western Canadian processing and liquids) and Gibson Energy (terminals and marketing). South Bow was left out because it has no Canadian-dollar target. Average rows include AltaGas and skip blank cells. Target 1Y is the MarketBeat TSX-listing consensus in CAD: AltaGas C$57.44 (7 analysts) pulled 2026-10-30; Enbridge C$77.63 (13), TC Energy C$96.29 (15), Pembina C$69.29 (13), Keyera C$73.00 (14) and Gibson C$33.10 (9) pulled 2026-10-27. October 29 closes are from Yahoo Finance chart history. Quarterly figures are from AltaGas's Q3 2026 release (CAD unless marked); the EBITDA estimate is the FactSet mean cited by MarketWatch, and the strike details and CEO comments are from CBC News coverage of the October 29 call.
+Table figures are StockSummarizer TSX market data (October 23, 2026 closes; CAD). The TSX market snapshots AltaGas under Utilities; because 87% of Q3 2026 normalized EBITDA came from Midstream, peers are business-comparable TSX midstream names (a documented sector exception): Enbridge and TC Energy (large pipelines), Pembina and Keyera (Western Canadian processing and liquids) and Gibson Energy (terminals and marketing). South Bow was left out because it has no Canadian-dollar target. Average rows include AltaGas and skip blank cells. Target 1Y is the MarketBeat TSX-listing consensus in CAD: AltaGas C$57.44 (7 analysts) pulled 2026-10-30; Enbridge C$77.63 (13), TC Energy C$96.29 (15), Pembina C$69.29 (13), Keyera C$73.00 (14) and Gibson C$33.10 (9) pulled 2026-10-27. October 29 closes are from Yahoo Finance chart history. Quarterly figures are from AltaGas's Q3 2026 release (CAD unless marked); the EBITDA estimate is the FactSet mean cited by MarketWatch, and the strike details and CEO comments are from CBC News coverage of the October 29 call.
 
 ## Sources
 
@@ -208,7 +208,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; O
 - MarketBeat — AltaGas TSX forecast page (consensus, CIBC downgrade October 22, 2026, earlier target changes), pulled October 30, 2026; peer TSX forecast pages pulled October 27, 2026
 - TipRanks, October 26, 2026 — Jefferies Buy rating and C$64 target
 - Yahoo Finance chart history — TSX closes, October 23–29, 2026
-- TSX screener merge October 25, 2026 (2,532 rows)
+- StockSummarizer TSX market data (October 25, 2026)
 
 ## Media credits
 

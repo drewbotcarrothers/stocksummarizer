@@ -72,7 +72,7 @@ On the TSX screener, Badger sits in the **Industrial services** sector. That sec
 | Aecon (ARE) | $55.60 | $3.77B | $6.35B | −$52M |
 | *Average (incl. BDGI)* | — | $11.1B | $8.76B | $340M |
 
-*Source: TSX screener (December 11, 2026 close, tsx-2026-12-14.csv) · CAD · LTM = last 12 months. Average includes BDGI; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close) · CAD · LTM = last 12 months. Average includes BDGI; blank cells skipped.*
 
 Badger is the smallest of the six, at about **C$2.8 billion**. WSP is nearly ten times its size. But Badger turns more of its revenue into profit: C$82 million of net income on C$1.33 billion of revenue is a net margin of about **6.2%**, the highest in the group and just ahead of Stantec. Aecon lost money over the period.
 
@@ -90,7 +90,7 @@ Badger is the smallest of the six, at about **C$2.8 billion**. WSP is nearly ten
 | Aecon (ARE) | −0.0% | +25.5% | +23.9% | +78.6% | +228% | +262% |
 | *Average (incl. BDGI)* | +5.0% | +14.8% | +15.8% | +40.6% | +230% | +309% |
 
-*Source: TSX screener (December 11, 2026 close). Average includes BDGI; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close). Average includes BDGI; blank cells skipped. Price change by window.*
 
 Going into Monday, Badger was up about **9.0% over one month** and **7.4% over one year**, in the middle of the pack. The 10.9% drop on December 14 more than wiped out that one-month gain. Over twelve months, **Bird Construction (+170%)** and **Aecon (+78.6%)** ran far ahead on the construction boom, while **WSP (−16.5%)** lagged.
 
@@ -110,7 +110,7 @@ The longer view is stronger. Badger is up about **180% over five years**, though
 | Aecon (ARE) | — | 27.61 | — | <mark>0.62</mark> | 3.83 | <mark>6.40</mark> | <mark>3.71</mark> |
 | *Average (incl. BDGI)* | 36.16 | 20.52 | 2.65 | 1.33 | 4.69 | 18.57 | 35.98 |
 
-*Source: TSX screener (December 11, 2026 close). Average includes BDGI; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close). Average includes BDGI; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At the December 11 price, Badger traded at about **34.7x trailing** and **20.6x forward earnings**, almost exactly the group averages (36.2x and 20.5x). Its **EV/EBITDA of 12.4x** was the second-lowest after WSP. At Monday's C$75.50 close, the forward P/E falls to roughly **18.4x**. That would be second only to WSP (16.2x) as the cheapest in the group.
 
@@ -130,7 +130,7 @@ Two columns show the bear case. **Price to book of about 6x** is the second-high
 | Aecon (ARE) | $0.76 | 1.40% | — |
 | *Average (incl. BDGI)* | $0.81 | 0.84% | 26.9% |
 
-*Source: TSX screener (December 11, 2026 close). Average includes BDGI; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close). Average includes BDGI; blank cells skipped. Yield = indicated.*
 
 Badger pays **C$0.195 a quarter**, or C$0.78 a year (the table shows the last full fiscal year, C$0.75). At the December 11 price the indicated yield was just under **1%**, slightly above the 0.84% group average; at C$75.50 it is about 1.0%. The **31.6% payout ratio** is above the 26.9% average but leaves plenty of room. Nobody owns this group for income, so the dividend is a footnote to the growth story.
 
@@ -195,7 +195,7 @@ Badger is still growing fast, with record revenue and EBITDA and a bigger fleet 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; **December 11, 2026 close**, before the December 14 drop; CAD). The December 14 merge was the newest available when this post was built. Badger reports in US dollars; the screener converts its figures to Canadian dollars, so the overview table is in C$, while the Q3 figures quoted above are US$ from the company's release. The peer set is the infrastructure services, engineering and construction names in the screener's Industrial services sector; pipelines, waste and drilling companies in the same sector were left out as different businesses. Average rows include Badger and skip blank cells. Price to free cash flow is blank for Badger because its trailing free cash flow is negative; Aecon's P/E and payout are blank because of a trailing net loss. The forward P/E at the December 14 close (≈18.4x) is the screener's 20.63x scaled to C$75.50. Target 1Y and the Rating column are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled December 15, 2026 (BDGI C$114.35 from 8 analysts, low C$95.87, high C$127.89; WSP 14, ATRL 15, STN 11, BDT 8, ARE 11 analysts). Upside in the table is measured against the December 11 price; the 51% figure uses the December 14 close of C$75.50. Adjusted figures are non-GAAP measures as defined by Badger.
+Table figures are StockSummarizer TSX market data (**December 11, 2026 close**, before the December 14 drop; CAD). The December 14 market snapshot was the newest available. Badger reports in US dollars; the screener converts its figures to Canadian dollars, so the overview table is in C$, while the Q3 figures quoted above are US$ from the company's release. The peer set is the infrastructure services, engineering and construction names in the screener's Industrial services sector; pipelines, waste and drilling companies in the same sector were left out as different businesses. Average rows include Badger and skip blank cells. Price to free cash flow is blank for Badger because its trailing free cash flow is negative; Aecon's P/E and payout are blank because of a trailing net loss. The forward P/E at the December 14 close (≈18.4x) is the screener's 20.63x scaled to C$75.50. Target 1Y and the Rating column are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled December 15, 2026 (BDGI C$114.35 from 8 analysts, low C$95.87, high C$127.89; WSP 14, ATRL 15, STN 11, BDT 8, ARE 11 analysts). Upside in the table is measured against the December 11 price; the 51% figure uses the December 14 close of C$75.50. Adjusted figures are non-GAAP measures as defined by Badger.
 
 ## Sources
 
@@ -206,7 +206,7 @@ Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; *
 - MarketBeat, December 14, 2026 — Badger Infrastructure Solutions (TSE:BDGI) stock rating cut to "Sector Perform" at National Bank Financial
 - Badger Infrastructure Solutions, November 5, 2026 — Badger Delivers Record Third Quarter 2026 Revenue, Adjusted EBITDA and Adjusted Net Earnings (ir.badgerinc.com)
 - stockanalysis.com — BDGI, WSP, ATRL, STN, BDT and ARE forecast pages (S&P Global Market Intelligence consensus, pulled 2026-12-15)
-- TSX screener merge December 14, 2026 (2,563 rows; December 11 close)
+- StockSummarizer TSX market data (December 11 close)
 
 ## Media credits
 

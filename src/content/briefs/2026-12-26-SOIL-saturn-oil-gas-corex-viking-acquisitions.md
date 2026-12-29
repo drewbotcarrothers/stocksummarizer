@@ -73,7 +73,7 @@ Saturn Oil & Gas is a Calgary-based light-oil producer operating across Saskatch
 | Obsidian Energy (OBE) | $11.44 | $838M | $579M | $29M |
 | *Average (incl. SOIL)* | — | $3.11B | $1.10B | $88M |
 
-*Source: TSX screener (December 14, 2026 TSX screener merge, tsx-2026-12-14.csv (December 11, 2026 close)) · CAD · LTM = last 12 months. Average includes SOIL; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close)) · CAD · LTM = last 12 months. Average includes SOIL; blank cells skipped.*
 
 At a **C$1.45 billion** market cap, Saturn sits in the middle of the seven-company group — larger than **Surge Energy (C$1.03B)** and **Obsidian Energy (C$838M)**, and well behind **Tamarack Valley (C$8.92B)** and **Peyto (C$5.27B)**. Before the Corex and Viking closings, Saturn already generated **C$1.08 billion in trailing revenue**, **C$688 million in EBITDA**, and **C$179 million in free cash flow** after **C$278 million in capital expenditures**. Adding ~16,600 boe/d of high-netback light oil pushes its 2027 adjusted funds flow guidance above **C$1.0 billion** — roughly 70% of its entire current equity market capitalization in a single year.
 
@@ -92,7 +92,7 @@ At a **C$1.45 billion** market cap, Saturn sits in the middle of the seven-compa
 | Obsidian Energy (OBE) | −18.1% | −39.1% | −20.4% | +37.3% | +149% | −34.1% |
 | *Average (incl. SOIL)* | −9.4% | −15.5% | −2.2% | +51.5% | +130% | +67.6% |
 
-*Source: TSX screener (December 14, 2026 TSX screener merge). Average includes SOIL; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes SOIL; blank cells skipped. Price change by window.*
 
 Saturn's **+188% one-year** and **+209% year-to-date** surge is in a class of its own among Canadian energy peers. The next-closest one-year performers — **Tamarack Valley (+53.8%)**, **Surge (+39.6%)**, and **Obsidian (+37.3%)** — posted strong years, yet Saturn more than tripled Tamarack's return. Over five years, Saturn's **+123%** gain tracks alongside **Surge (+124%)**, **Cardinal (+140%)**, and **Peyto (+154%)**. Crucially, the entire group sold off over the past month, with Saturn dropping **−13.7%** — giving new buyers a lower entry point just as both acquisitions closed.
 
@@ -111,7 +111,7 @@ Saturn's **+188% one-year** and **+209% year-to-date** surge is in a class of it
 | Obsidian Energy (OBE) | 28.05 | — | — | 1.51 | <mark>0.54</mark> | — | 984 |
 | *Average (incl. SOIL)* | 18.99 | — | — | 2.45 | 1.56 | 10.76 | 195 |
 
-*Source: TSX screener (December 14, 2026 TSX screener merge). Average includes SOIL; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes SOIL; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Because Saturn posted a slight trailing GAAP net loss (**−C$6.3 million**, or −C$0.08 diluted EPS), its trailing P/E ratio is not meaningful. Cash-flow multiples tell the real story:
 - **Price to free cash flow:** Saturn trades at **7.47x**, the lowest multiple across the entire peer group (peer average **10.76x**; Surge **9.44x**, Vermilion **9.67x**, Tamarack **10.21x**, Peyto **11.48x**, Cardinal **16.29x**).
@@ -135,7 +135,7 @@ Five of Saturn's six peers pay regular cash dividends — led by **Cardinal Ener
 | Obsidian Energy (OBE) | Buy | $11.44 | $18.10 | +58.2% | 5 |
 | *Average (incl. SOIL)* | — | — | — | +44.8% | — |
 
-*Rating & price: TSX screener (December 14, 2026 TSX screener merge). Target 1Y: consensus Upside = target ÷ price − 1.*
+*Rating & price: StockSummarizer TSX market data (December 14, 2026). Target 1Y: consensus Upside = target ÷ price − 1.*
 
 All seven producers carry **Buy** or **Strong Buy** consensus ratings. Across seven analysts polled by S&P Global, **Saturn** holds a **Buy** consensus with a **C$11.71** average one-year price target (range **C$9.50–C$13.50**), implying **+55.9% upside** from C$7.51. That trails only **Obsidian (+58.2%)** and sits ahead of **Surge (+51.2%)**, **Vermilion (+51.2%)**, **Tamarack Valley (+45.8%)**, **Cardinal (+38.3%)**, and **Peyto (+13.2%)**.
 
@@ -206,7 +206,7 @@ Saturn Oil & Gas closed both the Corex Resources and Viking light-oil acquisitio
 
 ## Data notes
 
-Table figures are TSX screener values (merge tsx-2026-12-14.csv, 2,563 rows; December 11, 2026 close; CAD). Peers are same-sector (Energy Minerals) and business-comparable Western Canadian producers: Tamarack Valley Energy, Peyto Exploration & Development, Vermilion Energy, Cardinal Energy, Surge Energy and Obsidian Energy. Average rows include SOIL and skip blank cells. Saturn pays no dividend, and the video does not include a dividends peer table. Target 1Y is the StockAnalysis / S&P Global consensus pulled December 26, 2026 (SOIL 7, TVE 12, PEY 13, VET 11, CJ 7, SGY 10, OBE 5 analysts). Acquisition and credit-facility figures are from Saturn Oil & Gas Inc.'s December 21, 2026 closing release.
+Table figures are StockSummarizer TSX market data (December 11, 2026 close; CAD). Peers are same-sector (Energy Minerals) and business-comparable Western Canadian producers: Tamarack Valley Energy, Peyto Exploration & Development, Vermilion Energy, Cardinal Energy, Surge Energy and Obsidian Energy. Average rows include SOIL and skip blank cells. Saturn pays no dividend, and the video does not include a dividends peer table. Target 1Y is the StockAnalysis / S&P Global consensus pulled December 26, 2026 (SOIL 7, TVE 12, PEY 13, VET 11, CJ 7, SGY 10, OBE 5 analysts). Acquisition and credit-facility figures are from Saturn Oil & Gas Inc.'s December 21, 2026 closing release.
 
 ## Sources
 
@@ -214,7 +214,7 @@ Table figures are TSX screener values (merge tsx-2026-12-14.csv, 2,563 rows; Dec
 - Corex acquisition terms (about C$302M, about 7,000 boe/d, announced October 19, 2026), via Mugglehead / Mining.com.au
 - Viking acquisition terms (about C$253M, about 9,600 boe/d, 85% oil-weighted, announced December 4, 2026), via The Deep Dive
 - StockAnalysis / S&P Global — SOIL and peer consensus ratings and one-year CAD price targets, pulled December 26, 2026
-- TSX screener merge December 14, 2026 (2,563 rows)
+- StockSummarizer TSX market data (December 14, 2026)
 
 ## Media credits
 

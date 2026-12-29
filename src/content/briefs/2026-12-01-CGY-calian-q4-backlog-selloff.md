@@ -73,7 +73,7 @@ In our TSX screener Calian sits in **Commercial services**, where the only compa
 | Firan Technology (FTG) | $28.15 | $709M | $213M | $22M |
 | *Average (incl. CGY)* | — | $4.32B | $1.83B | $102M |
 
-*Source: TSX screener (November 23, 2026, tsx-2026-11-23.csv) · CAD · LTM = last 12 months. Average includes CGY; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 23, 2026) · CAD · LTM = last 12 months. Average includes CGY; blank cells skipped.*
 
 At the November 20 close, Calian was worth about **C$908M**, the second-smallest company here; **CAE** is the giant at about **C$12.2B**, and only **Firan** is smaller, at about **C$709M**. Calian's revenue of about **C$870M** is large for its size, but net income of about **C$38M** works out to roughly **4 cents of profit per dollar of sales**, a thin margin that helps explain why its multiples sit below the group's.
 
@@ -90,7 +90,7 @@ At the November 20 close, Calian was worth about **C$908M**, the second-smallest
 | Firan Technology (FTG) | −15.4% | +21.7% | +38.7% | +170% | +1,054% | +682% |
 | *Average (incl. CGY)* | −4.9% | +0.8% | +3.5% | +74.4% | +294% | +247% |
 
-*Source: TSX screener (November 23, 2026). Average includes CGY; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes CGY; blank cells skipped. Price change by window.*
 
 Over the month to November 20, Calian slipped about **5%**. **CAE** was the only gainer, up about **12%**, while **Firan** fell the most, about **15%**. Over one year, Calian was up about **64%**, a strong run, but **Firan** led by a wide margin at about **+170%**, and **CAE** lagged at only about **+4%**. These returns end before the November 30 selloff, so Calian's one-year gain is now smaller. Over ten years Calian is up about **228%**, and the group's long-term numbers show how much defence and aerospace names have re-rated since 2022.
 
@@ -107,7 +107,7 @@ Over the month to November 20, Calian slipped about **5%**. **CAE** was the only
 | Firan Technology (FTG) | 32.21 | 23.25 | 0.62 | 3.65 | 6.30 | 34.71 | 56.12 |
 | *Average (incl. CGY)* | 34.73 | 23.54 | 0.59 | 2.41 | 3.03 | 27.99 | 26.70 |
 
-*Source: TSX screener (November 23, 2026). Average includes CGY; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes CGY; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On the November 20 price, Calian had the **lowest trailing P/E** in the group at about **23.6x**, against a **34.7x** average; **MDA Space** (46.2x) and **CAE** (45.5x) were the most expensive. On forward earnings Calian was about **17.3x**, also the lowest, versus a **23.5x** average. It had the lowest **price-to-sales** ratio, about **1.1x**, and the lowest **EV/EBITDA**, about **11x** versus a 14.3x average. After the drop to C$75.41, every one of those multiples is a little lower.
 
@@ -126,7 +126,7 @@ The catch is cash flow and margins. Calian's **price-to-free-cash-flow** of abou
 | Firan Technology (FTG) | — | — | — |
 | *Average (incl. CGY)* | $0.62 | 1.04% | 25.1% |
 
-*Source: TSX screener (November 23, 2026). Average includes CGY; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes CGY; blank cells skipped. Yield = indicated.*
 
 Calian pays **C$1.12** a share a year (four payments of C$0.28), an indicated yield of about **1.42%** at the November 20 price, the highest of the two dividend payers here. **Magellan Aerospace** yields about **0.65%**, while **CAE**, **MDA Space** and **Firan** pay no dividend. Calian pays out about **a third** of its profit, versus about **17%** at Magellan, which leaves room for acquisitions and buybacks under its normal course issuer bid. The dividend is a bonus, not the reason to own the stock.
 
@@ -194,7 +194,7 @@ Calian has earned its re-rating over the past year: record revenue, record signi
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; November 20, 2026 close; CAD); they predate the November 30 selloff. This was a weekday run, so no newer screener exports were checked. Calian is in the screener's Commercial services sector, where CAE is the only comparable large company, so the peer set adds TSX aerospace, defence and space names from Electronic technology (MDA Space, Magellan Aerospace, Firan Technology) as a documented closest-sector exception. Average rows include CGY and skip blank cells; P/FCF values above 200 and zero payouts are blanked as not meaningful. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-12-01 (CGY 11, CAE 16, MDA 15, MAL 3, FTG 4 analysts; MAL and FTG are thin, under five). November 30 prices are TSX closes. Results are from Calian's November 30, 2026 release; the Q4 consensus estimates and segment figures are as reported by Investing.com. Adjusted EBITDA, adjusted EPS and operating free cash flow are non-IFRS measures as defined by Calian.
+Table figures are StockSummarizer TSX market data (November 20, 2026 close; CAD); they predate the November 30 selloff. This was a weekday run, so no newer TSX market snapshots were checked. Calian is in the screener's Commercial services sector, where CAE is the only comparable large company, so the peer set adds TSX aerospace, defence and space names from Electronic technology (MDA Space, Magellan Aerospace, Firan Technology) as a documented closest-sector exception. Average rows include CGY and skip blank cells; P/FCF values above 200 and zero payouts are blanked as not meaningful. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-12-01 (CGY 11, CAE 16, MDA 15, MAL 3, FTG 4 analysts; MAL and FTG are thin, under five). November 30 prices are TSX closes. Results are from Calian's November 30, 2026 release; the Q4 consensus estimates and segment figures are as reported by Investing.com. Adjusted EBITDA, adjusted EPS and operating free cash flow are non-IFRS measures as defined by Calian.
 
 ## Sources
 
@@ -202,7 +202,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; N
 - Investing.com, November 30, 2026 — Calian FY2026 slides: revenue tops $900M, Q4 misses estimates
 - stockanalysis.com — CGY, CAE, MDA, MAL and FTG forecast pages and CGY ratings history (S&P Global Market Intelligence consensus, pulled 2026-12-01)
 - Defense World, December 1, 2026 — Calian Group share price and analyst summary (November 30 close and intraday low)
-- TSX screener merge November 23, 2026 (2,448 rows)
+- StockSummarizer TSX market data (November 23, 2026)
 
 ## Media credits
 

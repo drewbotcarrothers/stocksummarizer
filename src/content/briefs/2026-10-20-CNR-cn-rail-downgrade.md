@@ -69,7 +69,7 @@ The screener puts CN in the **Transportation** sector. The natural comparison is
 | Cargojet (CJT) | $86.26 | $1.28B | $1.04B | $46M |
 | *Average (incl. CNR)* | — | $44.3B | $9.54B | $1.85B |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes CNR; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes CNR; blank cells skipped.*
 
 CN is worth about **C$100B**, just behind CPKC at about C$105B, and together they dwarf the rest of the table. But CN is the **bigger business**, with about **C$17.8B of revenue** and **C$4.8B of net income** over the last twelve months, both the most in the group. TFI earns about C$464M on C$11.2B of revenue, which shows how much thinner trucking margins are than railway margins.
 
@@ -86,7 +86,7 @@ CN is worth about **C$100B**, just behind CPKC at about C$105B, and together the
 | Cargojet (CJT) | +7.5% | +0.0% | +5.2% | −7.2% | −55.6% | +101% |
 | *Average (incl. CNR)* | −1.4% | −2.8% | +12.2% | +27.6% | +24.3% | +186% |
 
-*Source: TSX screener (October 8, 2026). Average includes CNR; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes CNR; blank cells skipped. Price change by window.*
 
 Over the last year CN is up about **22%**, ahead of CPKC at 10% and close to TFI at 24%. **Mullen** leads the table, up about 89%, while **Cargojet** is down about 7%. Over the last month CN slipped about 3%, CPKC about 5% and TFI about 13%; Mullen and Cargojet were the only gainers.
 
@@ -105,7 +105,7 @@ So the downgrade is not about a stock that has collapsed. It is about **what com
 | Cargojet (CJT) | 27.95 | 21.12 | — | 1.26 | <mark>1.74</mark> | 15.07 | 321 |
 | *Average (incl. CNR)* | 25.95 | 19.42 | 2.96 | 3.27 | 2.83 | 23.39 | 202 |
 
-*Source: TSX screener (October 8, 2026). Average includes CNR; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes CNR; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On trailing earnings, CN trades at about **21x**, the **lowest in the table**, against a group average near **26x** and CPKC near **28x**. At the October 19 close of C$169.63, the trailing multiple is closer to 22x, still the lowest. On forward earnings CN is about **19x**, in line with the group, and its price to free cash flow of about **28x** is well below CPKC's **44x**. Against its only true railway peer, CN looks cheaper on almost every line.
 
@@ -124,7 +124,7 @@ The catch is the rest of the table. CN's **price to book is the highest in the g
 | Cargojet (CJT) | $1.40 | 1.79% | 47.6% |
 | *Average (incl. CNR)* | $1.84 | 1.92% | 47.2% |
 
-*Source: TSX screener (October 8, 2026). Average includes CNR; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes CNR; blank cells skipped. Yield = indicated.*
 
 CN pays **C$0.915 a share each quarter** (C$3.66 a year at the current rate; the table's C$3.55 is the trailing amount) and has **raised its dividend for nearly three decades**. That is an indicated yield of about **2.2%**, above the group average of about 1.9% and far above CPKC's 0.8%; only Mullen yields more, at about 3.1%. The payout ratio of about **46%** is right at the group average, and **buybacks add more**: CN repurchased C$1.32B of stock in the first half. It is a dividend-growth name rather than a high-income pick.
 
@@ -190,7 +190,7 @@ CN has earned its place as Canada's largest and most profitable transport stock:
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 8 close; CAD). The October 19 closes quoted in the text (CNR C$169.63; CP C$122.24; TFII C$157.80; MTL C$27.37; CJT C$85.04) are from session data and are not used in the tables; the ~22x trailing P/E at C$169.63 is the table P/E scaled by the price change. Peers come from the same screener sector (Transportation): CPKC (the other Class I railway) plus the largest TSX freight and logistics names, TFI International, Mullen Group and Cargojet. Air Canada and Chorus (passenger airlines), Exchange Income (conglomerate) and Westshore Terminals (one analyst) were left out. Only CN has a PEG value in the export. Average rows include CNR and skip blank cells. Target 1Y: MarketBeat consensus (TSE listings, CAD), pulled 2026-10-20 — CNR C$183.11 (20 analysts; 3 Strong Buy / 8 Buy / 9 Hold; range C$120–C$205), CP (15), TFII (4, thin coverage), MTL (8), CJT (11). Traffic figures and the Raymond James rating and target are from The Globe and Mail's October 19 analyst roundup; second-quarter figures are from CN's July 24, 2026 release; the grain record and results date are from CN's October 6, 2026 releases. Revenue ton miles measure freight volume times distance.
+Table figures are StockSummarizer TSX market data (October 8 close; CAD). The October 19 closes quoted in the text (CNR C$169.63; CP C$122.24; TFII C$157.80; MTL C$27.37; CJT C$85.04) are from session data and are not used in the tables; the ~22x trailing P/E at C$169.63 is the table P/E scaled by the price change. Peers come from the same screener sector (Transportation): CPKC (the other Class I railway) plus the largest TSX freight and logistics names, TFI International, Mullen Group and Cargojet. Air Canada and Chorus (passenger airlines), Exchange Income (conglomerate) and Westshore Terminals (one analyst) were left out. Only CN has a PEG value in the snapshot. Average rows include CNR and skip blank cells. Target 1Y: MarketBeat consensus (TSE listings, CAD), pulled 2026-10-20 — CNR C$183.11 (20 analysts; 3 Strong Buy / 8 Buy / 9 Hold; range C$120–C$205), CP (15), TFII (4, thin coverage), MTL (8), CJT (11). Traffic figures and the Raymond James rating and target are from The Globe and Mail's October 19 analyst roundup; second-quarter figures are from CN's July 24, 2026 release; the grain record and results date are from CN's October 6, 2026 releases. Revenue ton miles measure freight volume times distance.
 
 ## Sources
 
@@ -199,7 +199,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - The Globe and Mail, October 19, 2026 — "Monday's analyst upgrades and downgrades" (Raymond James downgrade of CN; Scotiabank and ATB targets)
 - MarketBeat — CNR, CP, TFII, MTL and CJT forecast pages (pulled October 20, 2026)
 - Market data, October 19, 2026 — TSX closes
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

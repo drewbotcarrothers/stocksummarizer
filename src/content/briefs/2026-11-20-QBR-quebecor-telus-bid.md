@@ -68,7 +68,7 @@ The tables below use the TSX screener's **November 13 close, the last close befo
 | Cogeco Inc. (CGO) | $47.50 | $458M | $2.89B | −$340M |
 | *Average (incl. QBR.A)* | — | $15.6B | $13.2B | $154M |
 
-*Source: TSX screener (November 14, 2026, tsx-2026-11-14.csv) · CAD · LTM = last 12 months. Average includes QBR.A; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 14, 2026) · CAD · LTM = last 12 months. Average includes QBR.A; blank cells skipped.*
 
 Before the bid, Quebecor was worth about **C$17.4B**, a bit less than Telus at about **C$19.3B**. Over the last twelve months it had about **C$5.84B of revenue and C$1.00B of net income**; Telus had more than three times the revenue (C$20.2B) but **lost about C$2.08B**. So the smaller, more profitable company is trying to buy the bigger one, which is exactly why the financing and the balance sheet matter so much.
 
@@ -86,7 +86,7 @@ Before the bid, Quebecor was worth about **C$17.4B**, a bit less than Telus at a
 | Cogeco Inc. (CGO) | +4.7% | −18.9% | −23.4% | −22.6% | −43.0% | −4.4% |
 | *Average (incl. QBR.A)* | +10.7% | −4.8% | −8.3% | −6.9% | −10.4% | +36.6% |
 
-*Source: TSX screener (November 14, 2026). Average includes QBR.A; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes QBR.A; blank cells skipped. Price change by window.*
 
 Quebecor was the only stock in this group that rose over one year (**+53.9%**), and it added about **27% in the month before the bid**. Every peer fell over the year, and Telus lost about **40.8%**. That run made Quebecor's shares a valuable currency for a part-stock offer, and it also meant there was a lot of gain for shareholders to give back once the risk changed. The November 16–19 move (about −24% for QBR.B) is not in this table.
 
@@ -104,7 +104,7 @@ Quebecor was the only stock in this group that rose over one year (**+53.9%**), 
 | Cogeco Inc. (CGO) | — | <mark>5.17</mark> | — | <mark>0.16</mark> | <mark>0.91</mark> | <mark>0.97</mark> | <mark>5.03</mark> |
 | *Average (incl. QBR.A)* | 19.96 | 11.49 | 0.78 | 1.21 | 2.11 | 7.89 | 36.44 |
 
-*Source: TSX screener (November 14, 2026). Average includes QBR.A; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes QBR.A; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On trailing earnings Quebecor looked ordinary: **18.4x, close to the 20.0x average** of the three companies with positive earnings. On every other measure it was the premium name: **16.5x forward earnings vs an 11.5x average**, about **3.1x sales vs 1.2x**, and the highest **EV/EBITDA at 9.7x vs a 6.7x average** (BCE 6.8x, Rogers 7.4x, TELUS 7.0x). Investors were paying for a growing, lightly levered challenger. A deal that adds Telus's slower business and debt changes that profile, which is a large part of why the premium came out of the stock so quickly. Cogeco Inc.'s very low P/FCF and price to cash reflect its holding-company structure and are not a like-for-like comparison.
 
@@ -122,7 +122,7 @@ On trailing earnings Quebecor looked ordinary: **18.4x, close to the 20.0x avera
 | Cogeco Inc. (CGO) | $3.95 | 8.48% | — |
 | *Average (incl. QBR.A)* | $2.54 | 5.71% | 74.8% |
 
-*Source: TSX screener (November 14, 2026). Average includes QBR.A; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes QBR.A; blank cells skipped. Yield = indicated.*
 
 Quebecor now pays **45 cents a share each quarter, or C$1.80 a year** (the C$1.40 in the table is the last full fiscal year). At the pre-bid price that was an indicated yield of about **2.3%, the lowest in the group** against a **5.7% average**. After the drop, at C$58.40, the same dividend yields about **3.1%**. The payout was only about **36% of earnings** over the last twelve months, and Quebecor says it would keep the C$1.80 if a deal goes ahead; TELUS, Cogeco Communications and Cogeco Inc. payout ratios are blank because their trailing earnings are negative.
 
@@ -191,7 +191,7 @@ Quebecor made a bold bet on Telus, and its own shareholders paid for it first: a
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; November 13 close, the last close before the bid; CAD), so the November 16–19 moves are not in the tables. QBR.B is not in this export; the table row is Quebecor Class A (QBR.A, C$80.00, thinly traded) and company-level figures (revenue, net income, multiples, payout) apply to both classes; prices quoted in the text are QBR.B. Peers are same-sector (Communications) BCE, Rogers (RCI.A), TELUS and Cogeco Inc., plus Cogeco Communications (CCA, screener sector Consumer services) as the closest-sector cable/wireless peer; microcaps are excluded. Average rows include QBR.A and skip blank cells; payout ratios are blank where trailing earnings are negative. Dividend yield is the indicated yield; dividends per share are the last full fiscal year. QBR.B daily closes are from stockanalysis.com price history (Nov 13 C$77.06, Nov 16 C$65.25, Nov 17 C$57.00, Nov 18 C$54.31, Nov 19 C$58.40). The C$16.28 offer value is our calculation (C$6.35 + 0.17 × C$58.40). Quebecor's C$79.50 target is the Street average reported by The Globe and Mail on November 17 (analyst count not given; it may not reflect every cut); peer targets are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled November 20, 2026 (BCE 19, RCI.B 18, T 17, CCA 11, CGO 2 analysts; Cogeco Inc. is below 5, so treat its target as thin coverage). Leverage figures: Quebecor's 2.69x consolidated net debt to adjusted EBITDA is from its proposal release; the 4.1x pro forma figure is BMO's estimate. The BCE–Telus talks were reported by The Globe and Mail citing unnamed sources and have not been confirmed by BCE.
+Table figures are StockSummarizer TSX market data (November 13 close, the last close before the bid; CAD), so the November 16–19 moves are not in the tables. QBR.B is not in this export; the table row is Quebecor Class A (QBR.A, C$80.00, thinly traded) and company-level figures (revenue, net income, multiples, payout) apply to both classes; prices quoted in the text are QBR.B. Peers are same-sector (Communications) BCE, Rogers (RCI.A), TELUS and Cogeco Inc., plus Cogeco Communications (CCA, screener sector Consumer services) as the closest-sector cable/wireless peer; microcaps are excluded. Average rows include QBR.A and skip blank cells; payout ratios are blank where trailing earnings are negative. Dividend yield is the indicated yield; dividends per share are the last full fiscal year. QBR.B daily closes are from stockanalysis.com price history (Nov 13 C$77.06, Nov 16 C$65.25, Nov 17 C$57.00, Nov 18 C$54.31, Nov 19 C$58.40). The C$16.28 offer value is our calculation (C$6.35 + 0.17 × C$58.40). Quebecor's C$79.50 target is the Street average reported by The Globe and Mail on November 17 (analyst count not given; it may not reflect every cut); peer targets are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled November 20, 2026 (BCE 19, RCI.B 18, T 17, CCA 11, CGO 2 analysts; Cogeco Inc. is below 5, so treat its target as thin coverage). Leverage figures: Quebecor's 2.69x consolidated net debt to adjusted EBITDA is from its proposal release; the 4.1x pro forma figure is BMO's estimate. The BCE–Telus talks were reported by The Globe and Mail citing unnamed sources and have not been confirmed by BCE.
 
 ## Sources
 
@@ -204,7 +204,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; N
 - TipRanks — BMO downgrade of Quebecor to Hold, target C$70, November 16, 2026
 - Reuters via Kitco — "TSX posts longest daily losing streak since 2024 as gold selloff deepens", November 19, 2026
 - stockanalysis.com — QBR.B price history; BCE, T, RCI.B, CCA and CGO forecasts (pulled November 20, 2026)
-- TSX screener merge November 14, 2026 (2,561 rows)
+- StockSummarizer TSX market data (November 14, 2026)
 
 ## Media credits
 

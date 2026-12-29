@@ -98,7 +98,7 @@ On the TSX screener, Energy Fuels sits in the **Non-energy minerals** sector, wh
 | Neo Performance Materials (NEO) | $25.02 | $1.14B | $936M | $13M |
 | *Average (incl. EFR)* | — | $10.4B | $917M | $8M |
 
-*Source: TSX screener (December 11, 2026 close, tsx-2026-12-14.csv) · CAD · LTM = last 12 months. Average includes EFR; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close) · CAD · LTM = last 12 months. Average includes EFR; blank cells skipped.*
 
 **What stands out:** At about **C$2.00 billion**, Energy Fuels is the second-smallest company in the group, ahead of only Neo (C$1.14 billion) and far behind Cameco (C$39.3 billion). Its last-twelve-months revenue of about **C$167 million** is less than a fifth of Neo's **C$936 million**, and its net loss of about **C$167 million** is the largest in the group. NexGen and Denison are pre-production developers, so their small or zero revenue is expected; Energy Fuels is producing, which makes its loss more telling.
 
@@ -117,7 +117,7 @@ On the TSX screener, Energy Fuels sits in the **Non-energy minerals** sector, wh
 | Neo Performance Materials (NEO) | −2.5% | −18.4% | −25.4% | +51.9% | +18.6% | +43.2% |
 | *Average (incl. EFR)* | −10.7% | −32.9% | −40.6% | −18.9% | +69.9% | +303% |
 
-*Source: TSX screener (December 14, 2026). Average includes EFR; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes EFR; blank cells skipped. Price change by window.*
 
 **What stands out:** Over the year to December 11, Energy Fuels fell **65.1%**, more than double Cameco's **30.7%** decline and far worse than the **18.9%** group average. Neo was the only peer with a gain, up **51.9%**. Over the past month Energy Fuels fell **19.8%**, again the worst, against a group average of **10.7%**.
 
@@ -138,7 +138,7 @@ The slide built through the autumn. Over three months the stock fell **56.7%** a
 | Neo Performance Materials (NEO) | 115 | <mark>10.63</mark> | — | <mark>1.28</mark> | 1.69 | — | 10.98 |
 | *Average (incl. EFR)* | 108 | 50.91 | — | 156 | 3.76 | 129 | 14.53 |
 
-*Source: TSX screener (December 14, 2026). Average includes EFR; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes EFR; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 **What stands out:** Energy Fuels has no trailing P/E because it lost money, and no PEG or price to free cash flow either. On price to sales it trades at **11.46**, almost identical to Cameco (11.30) and far above Neo (1.28). Denison's 602 price to sales reflects its tiny revenue and pulls the group average up to 156, so that average is not a useful benchmark.
 
@@ -227,7 +227,7 @@ Energy Fuels is trying to turn a uranium business into a Western supply chain fo
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; December 11, 2026 close; CAD). Peers are same-sector (Non-energy minerals) and business-comparable: Cameco (uranium producer), NexGen Energy and Denison Mines (uranium developers) and Neo Performance Materials (rare-earth magnet materials); gold miners that dominate the sector by market cap were not used because they are not business-comparable, and IsoEnergy was skipped as much smaller. Average rows include EFR and skip blank cells. Denison's price to sales of 602 reflects minimal revenue. Target 1Y is the S&P Global consensus via StockAnalysis, pulled December 22, 2026 (EFR 7, CCO 21, NXE 16, DML 16, NEO 6 analysts). Monday December 21 prices (open C$8.93, high C$9.48, close C$8.33, −1.30%) and Friday's C$8.44 close are TSX market prices from StockAnalysis price history. Deal terms are from the Energy Fuels news release of December 21, 2026; quarterly figures are from Q3 2026 results reported November 5, 2026 (US$).
+Table figures are StockSummarizer TSX market data (December 11, 2026 close; CAD). Peers are same-sector (Non-energy minerals) and business-comparable: Cameco (uranium producer), NexGen Energy and Denison Mines (uranium developers) and Neo Performance Materials (rare-earth magnet materials); gold miners that dominate the sector by market cap were not used because they are not business-comparable, and IsoEnergy was skipped as much smaller. Average rows include EFR and skip blank cells. Denison's price to sales of 602 reflects minimal revenue. Target 1Y is the S&P Global consensus via StockAnalysis, pulled December 22, 2026 (EFR 7, CCO 21, NXE 16, DML 16, NEO 6 analysts). Monday December 21 prices (open C$8.93, high C$9.48, close C$8.33, −1.30%) and Friday's C$8.44 close are TSX market prices from StockAnalysis price history. Deal terms are from the Energy Fuels news release of December 21, 2026; quarterly figures are from Q3 2026 results reported November 5, 2026 (US$).
 
 ## Sources
 
@@ -238,7 +238,7 @@ Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; D
 - EnergyNews, *Energy Fuels buys 1,048 t of Australian monazite: the NdPr math*, December 22, 2026: https://energynews.biz/energy-fuels-monazite-1048-t-australia-ndpr/
 - TokenPost, *Energy Fuels Posts US$52.37 Million Q3 Loss as Revenue Rises*, November 6, 2026: https://www.tokenpost.com/news/business/49943
 - StockAnalysis, EFR price history and forecast: https://stockanalysis.com/quote/tsx/EFR/history/ · https://stockanalysis.com/quote/tsx/EFR/forecast/ ; peer forecasts: CCO, NXE, DML, NEO on stockanalysis.com
-- TSX screener merge December 14, 2026 (2,563 rows)
+- StockSummarizer TSX market data (December 14, 2026)
 
 ## Media credits
 

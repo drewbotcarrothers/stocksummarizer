@@ -69,7 +69,7 @@ On the TSX screener 5N Plus sits in the broad **Non-energy minerals** sector, wh
 | Neo Performance (NEO) | $24.90 | $1.14B | $833M | $2M |
 | *Average (incl. VNP)* | — | $10.8B | $5.99B | $398M |
 
-*Source: TSX screener (November 9, 2026, tsx-2026-11-09.csv) · CAD · LTM = last 12 months. Average includes VNP; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 9, 2026) · CAD · LTM = last 12 months. Average includes VNP; blank cells skipped.*
 
 5N Plus sits in the middle of this group by size at about C$2.9 billion of market cap, well below Celestica (C$41.6 billion) and MDA Space (C$5.9 billion) and above Hammond Power (C$2.5 billion) and Neo (C$1.1 billion). The more striking number is profitability: roughly **C$79 million of net income on C$664 million of revenue, a net margin near 12%**, while every peer here runs near 6% or less (Neo, at about C$2 million, is close to break-even).
 
@@ -86,7 +86,7 @@ On the TSX screener 5N Plus sits in the broad **Non-energy minerals** sector, wh
 | Neo Performance (NEO) | −18.5% | −39.1% | −13.3% | +41.3% | +35.3% | +42.5% |
 | *Average (incl. VNP)* | −20.1% | −21.1% | −25.1% | +20.3% | +1,004% | +1,386% |
 
-*Source: TSX screener (November 9, 2026). Average includes VNP; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes VNP; blank cells skipped. Price change by window.*
 
 Over twelve months 5N Plus is up about **56%**, level with MDA Space (+55%) and ahead of Neo (+41%), while Hammond Power is down about 10% and Celestica is down about 41%. The one-month column is the standout: 5N Plus gained about **5%** while MDA Space slipped 4%, Neo fell 18%, Hammond Power fell 36% and Celestica fell 46%. In other words, the 25% pop came while the rest of this theme was being sold hard.
 
@@ -105,7 +105,7 @@ The long windows show a stock that has been a very large multi-year winner (+1,1
 | Neo Performance (NEO) | — | 12.19 | — | <mark>1.37</mark> | <mark>1.70</mark> | — | 8.42 |
 | *Average (incl. VNP)* | 34.87 | 18.87 | 0.66 | 2.29 | 4.56 | 39.29 | 18.33 |
 
-*Source: TSX screener (November 9, 2026). Average includes VNP; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes VNP; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 5N Plus is the **priciest name in the group on price to sales (3.55 vs an average of 2.29)** and on **price to book (8.50 vs 4.56)**. Its trailing P/E of about **38** is above the group average of roughly 35, with only MDA Space higher at about 50. On forward earnings it trades near **29 times**, against a group average near 19, and its PEG of about 1.0 sits above the average of roughly 0.66. Price to free cash flow is blank because trailing free cash flow is negative. Neo's trailing P/E is blank because earnings are close to zero, and Celestica is the cheapest on P/E and PEG.
 
@@ -175,7 +175,7 @@ The **old narrative** was a niche specialty-metals refiner with lumpy margins. T
 
 ## Data notes
 
-Peer tables use the TSX screener merge `tsx-2026-11-09.csv` (2,564 rows; November 6, 2026 close; CAD). The screener sector for 5N Plus (Non-energy minerals) has no comparable large peers, so the peer set is a documented closest-sector exception built from business-comparable TSX growth names (Celestica, MDA Space, Hammond Power Solutions, Neo Performance Materials). Average rows are the straight mean of every displayed row including 5N Plus, skipping blank cells; PEG, P/E and price to free cash flow are blank where negative or not meaningful, and there is no dividend table because 5N Plus pays no dividend. Company results are in U.S. dollars as reported; screener data and analyst targets are in Canadian dollars. Analyst targets were pulled on November 9, 2026 from stockanalysis.com (S&P Global Market Intelligence consensus; TipRanks for individual brokers): VNP 8 analysts, CLS 21, MDA 14, HPS.A 7, NEO 6 (last updated October 21). The November 3 share-price move and C$32.62 close are from Motley Fool Canada and SpaceQ reporting.
+Peer tables use StockSummarizer TSX market data (November 6, 2026 close; CAD). The screener sector for 5N Plus (Non-energy minerals) has no comparable large peers, so the peer set is a documented closest-sector exception built from business-comparable TSX growth names (Celestica, MDA Space, Hammond Power Solutions, Neo Performance Materials). Average rows are the straight mean of every displayed row including 5N Plus, skipping blank cells; PEG, P/E and price to free cash flow are blank where negative or not meaningful, and there is no dividend table because 5N Plus pays no dividend. Company results are in U.S. dollars as reported; screener data and analyst targets are in Canadian dollars. Analyst targets were pulled on November 9, 2026 from stockanalysis.com (S&P Global Market Intelligence consensus; TipRanks for individual brokers): VNP 8 analysts, CLS 21, MDA 14, HPS.A 7, NEO 6 (last updated October 21). The November 3 share-price move and C$32.62 close are from Motley Fool Canada and SpaceQ reporting.
 
 ## Sources
 
@@ -185,7 +185,7 @@ Peer tables use the TSX screener merge `tsx-2026-11-09.csv` (2,564 rows; Novembe
 - Motley Fool Canada, "TSX Today: What to Watch for in Stocks on Wednesday, November 4," November 4, 2026
 - SpaceQ, "The Weekly Close: November 6, 2026"
 - stockanalysis.com / S&P Global Market Intelligence forecast pages for VNP, CLS, MDA, HPS.A, NEO (pulled November 9, 2026)
-- TSX screener merge `tsx-2026-11-09.csv` (2,564 rows)
+- StockSummarizer TSX market data
 
 ## Media credits
 

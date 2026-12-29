@@ -66,7 +66,7 @@ The screener puts Methanex in **Process industries**. From that sector we kept t
 | CES Energy (CEU) | $20.13 | $4.24B | $2.68B | $198M |
 | *Average (incl. MX)* | — | $15.4B | $11.6B | $991M |
 
-*Source: TSX screener (November 3, 2026, tsx-2026-11-03.csv) · CAD · LTM = last 12 months. Average includes MX; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 3, 2026) · CAD · LTM = last 12 months. Average includes MX; blank cells skipped.*
 
 Methanex is mid-sized here, at about **C$7.4B** of market value against Nutrien's **C$46.8B**. Its last-twelve-months net income of about **C$502M** was held down by a second-quarter write-down on its Trinidad assets, so it understates the current earnings run-rate.
 
@@ -83,7 +83,7 @@ Methanex is mid-sized here, at about **C$7.4B** of market value against Nutrien'
 | CES Energy (CEU) | +12.3% | +26.5% | +7.5% | +110% | +906% | +288% |
 | *Average (incl. MX)* | +6.2% | +10.3% | +2.1% | +53.9% | +222% | +103% |
 
-*Source: TSX screener (November 3, 2026). Average includes MX; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes MX; blank cells skipped. Price change by window.*
 
 Over the last year, Methanex rose about **95%**, second only to CES Energy at about **110%**. Nutrien and CCL rose about **25% to 29%**, and Chemtrade about **10%**. Over the last month, Methanex added another **17%**, the best in the group, while Nutrien was flat.
 
@@ -102,7 +102,7 @@ The longer windows show how cyclical the stock is: even after doubling, Methanex
 | CES Energy (CEU) | 21.92 | 15.18 | 1.58 | 1.66 | 4.79 | 21.25 | — |
 | *Average (incl. MX)* | 16.98 | 12.58 | 1.37 | 1.38 | 2.56 | 14.04 | 24.01 |
 
-*Source: TSX screener (November 3, 2026). Average includes MX; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes MX; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On trailing earnings, Methanex trades at about **15x**, a little under the group average of about **17x**. On next year's expected earnings it drops to about **7x**, the lowest in the table by a wide margin; Chemtrade is next at about 9x. Methanex is also the cheapest on price to free cash flow, at about **4.5x**, and on price to cash.
 
@@ -121,7 +121,7 @@ That does not automatically make it a bargain. A multiple that low usually means
 | CES Energy (CEU) | $0.17 | 1.09% | 21.0% |
 | *Average (incl. MX)* | $1.24 | 2.34% | 32.8% |
 
-*Source: TSX screener (November 3, 2026). Average includes MX; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes MX; blank cells skipped. Yield = indicated.*
 
 Methanex pays about **C$1.02 a share a year** on the screener (US$0.185 a quarter), for an indicated yield of about **1.1%**, tied with CES Energy for the lowest in the group. Chemtrade yields the most at about **4.9%** and Nutrien about **3.2%**. With a payout ratio of only about **16%**, the dividend is easily covered; Methanex is simply putting debt repayment and buybacks ahead of a bigger dividend. It is not an income pick at this price.
 
@@ -187,7 +187,7 @@ Methanex has turned a supply shock into real cash: a big earnings beat, the 2027
 
 ## Data notes
 
-Peer tables use the TSX screener merge tsx-2026-11-03.csv (2,569 rows; November 2, 2026 closes; CAD). Peers come from the same screener sector (Process industries), limited to chemicals and materials names with real scale: Nutrien, CCL Industries, Chemtrade Logistics and CES Energy Solutions. Cannabis producers in the same sector were skipped as not comparable; Winpak, Cascades and Neo Performance Materials were left out to keep the set chemicals-focused. Averages include Methanex and skip blank cells. Target 1Y is the MarketBeat consensus pulled 2026-11-03: Methanex and Nutrien use their US listings in US$ (MEOH 11 analysts, NTR 23) because their TSX-listing pages are thin or USD-based; CCL.A has a single analyst (thin coverage). Methanex results figures are in US dollars from the company's October 29, 2026 release.
+Peer tables use StockSummarizer TSX market data (November 2, 2026 closes; CAD). Peers come from the same screener sector (Process industries), limited to chemicals and materials names with real scale: Nutrien, CCL Industries, Chemtrade Logistics and CES Energy Solutions. Cannabis producers in the same sector were skipped as not comparable; Winpak, Cascades and Neo Performance Materials were left out to keep the set chemicals-focused. Averages include Methanex and skip blank cells. Target 1Y is the MarketBeat consensus pulled 2026-11-03: Methanex and Nutrien use their US listings in US$ (MEOH 11 analysts, NTR 23) because their TSX-listing pages are thin or USD-based; CCL.A has a single analyst (thin coverage). Methanex results figures are in US dollars from the company's October 29, 2026 release.
 
 ## Sources
 
@@ -197,7 +197,7 @@ Peer tables use the TSX screener merge tsx-2026-11-03.csv (2,569 rows; November 
 - Market close and oil move: Baystreet.ca (November 2, 2026)
 - US-listing closes: stockanalysis.com (MEOH, NTR, November 2, 2026)
 - Analyst targets: MarketBeat consensus pages, pulled 2026-11-03
-- TSX screener merge tsx-2026-11-03.csv (November 2, 2026 closes, 2,569 rows)
+- StockSummarizer TSX market data (November 2, 2026 closes)
 
 ## Media credits
 

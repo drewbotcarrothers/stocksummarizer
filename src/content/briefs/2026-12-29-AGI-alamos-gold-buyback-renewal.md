@@ -95,7 +95,7 @@ On the TSX screener, Alamos sits in the **Non-energy minerals** sector. Agnico E
 | Lundin Gold (LUG) | $98.18 | $23.7B | $3.06B | $1.42B |
 | *Average (incl. AGI)* | — | $49.0B | $12.3B | $4.46B |
 
-*Source: TSX screener (December 28, 2026, tsx-2026-12-28.csv; December 24, 2026 close) · CAD · LTM = last 12 months. Average includes AGI; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 24, 2026 close) · CAD · LTM = last 12 months. Average includes AGI; blank cells skipped.*
 
 Alamos earned **C$1.48B** on **C$3.16B** of revenue over the last twelve months, a net margin of about 47%; revenue grew about 41% year over year. Lundin Gold produced a similar amount of revenue and net income but carries a market value about C$7B higher.
 
@@ -113,7 +113,7 @@ Alamos earned **C$1.48B** on **C$3.16B** of revenue over the last twelve months,
 | Lundin Gold (LUG) | +13.5% | +7.5% | +27.5% | −17.3% | +903% | +1,763% |
 | *Average (incl. AGI)* | +9.5% | −11.0% | +2.3% | −15.5% | +402% | +622% |
 
-*Source: TSX screener (December 28, 2026). Average includes AGI; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 28, 2026). Average includes AGI; blank cells skipped. Price change by window.*
 
 Over the past year, Alamos lost **27.7%**, the second-worst result here; only Kinross, down 33.0%, did worse. IAMGOLD was the only gainer at +3.8%. The decline was therefore widespread but **larger at Alamos** than the group average of −15.5%.
 
@@ -133,7 +133,7 @@ All six stocks rose over the past month. Alamos gained 7.8%, slightly less than 
 | Lundin Gold (LUG) | 16.82 | 17.37 | 0.35 | 7.76 | 29.07 | 14.76 | 29.27 |
 | *Average (incl. AGI)* | 11.24 | 11.95 | 0.15 | 4.54 | 6.82 | 21.82 | 17.36 |
 
-*Source: TSX screener (December 28, 2026). Average includes AGI; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 28, 2026). Average includes AGI; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Alamos trades at **11.41x trailing earnings**, almost exactly the **11.24x** average, and at 12.26x forward earnings versus 11.95x. Kinross is the cheapest on trailing earnings at 7.32x, while Lundin Gold is the most expensive at 16.82x. On sales, Alamos is above average at 5.32x versus 4.54x; on book value, its 2.38x is close to Kinross, Barrick and IAMGOLD. The 6.82x average price-to-book figure is pulled up by Lundin Gold's 29.07x. IAMGOLD is the cheapest on several columns, including price to free cash flow.
 
@@ -153,7 +153,7 @@ The catch is **price to free cash flow of 68.74x**, the highest in the group and
 | Lundin Gold (LUG) | $1.65 | 1.68% | 28.4% |
 | *Average (incl. AGI)* | $1.07 | 1.16% | 15.7% |
 
-*Source: TSX screener (December 28, 2026). Average includes AGI; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (December 28, 2026). Average includes AGI; blank cells skipped. Yield = indicated.*
 
 Alamos has the **lowest indicated dividend yield** here at **0.34%**, compared with 1.16% across the five dividend-paying companies; IAMGOLD pays no dividend. Barrick has the highest yield at 2.26%, followed by Lundin Gold at 1.68%. The screener shows C$0.14 per share in annual dividends and a trailing yield of 0.50%. Alamos reported a quarterly dividend of **US$0.04 per share** for the third quarter. Its payout ratio is only **5.7%** of earnings, versus a 15.7% average, so the dividend is well covered, but the stock offers little income at the current price.
 
@@ -236,7 +236,7 @@ Alamos renewed its buyback with a slightly larger limit after a year in which it
 
 ## Data notes
 
-Table figures are TSX screener values (merge tsx-2026-12-28.csv, 2,564 rows; December 24, 2026 close; CAD). Peers are same-sector (Non-energy minerals) gold producers: Agnico Eagle, Kinross and Barrick (senior benchmarks), IAMGOLD and Lundin Gold (similar market value). Royalties and smaller miners were skipped. Average rows include AGI and skip blank cells. Target 1Y sources, pulled 2026-12-29: StockAnalysis consensus for AGI (12 analysts), whose MarketBeat listing had only three targets, and MarketBeat consensus for AEM (10), K (7), ABX (13), IMG (5) and LUG (2; thin coverage). Company results are reported in US dollars. The dividend yield shown is the screener's indicated yield; the trailing yield was 0.50%, and the company's latest quarterly dividend was US$0.04 per share. News figures come from Alamos releases dated October 28 and December 22, 2026.
+Table figures are StockSummarizer TSX market data (December 24, 2026 close; CAD). Peers are same-sector (Non-energy minerals) gold producers: Agnico Eagle, Kinross and Barrick (senior benchmarks), IAMGOLD and Lundin Gold (similar market value). Royalties and smaller miners were skipped. Average rows include AGI and skip blank cells. Target 1Y sources, pulled 2026-12-29: StockAnalysis consensus for AGI (12 analysts), whose MarketBeat listing had only three targets, and MarketBeat consensus for AEM (10), K (7), ABX (13), IMG (5) and LUG (2; thin coverage). Company results are reported in US dollars. The dividend yield shown is the screener's indicated yield; the trailing yield was 0.50%, and the company's latest quarterly dividend was US$0.04 per share. News figures come from Alamos releases dated October 28 and December 22, 2026.
 
 ## Sources
 
@@ -244,7 +244,7 @@ Table figures are TSX screener values (merge tsx-2026-12-28.csv, 2,564 rows; Dec
 - Alamos Gold Q3 2026 results release, October 28, 2026 — [Alamos Gold Reports Third Quarter 2026 Results](https://www.globenewswire.com/news-release/2026/10/28/3390814/0/en/alamos-gold-reports-third-quarter-2026-results.html)
 - [StockAnalysis — Alamos Gold (TSX: AGI) forecast](https://stockanalysis.com/quote/tsx/AGI/forecast/) and [analyst ratings](https://stockanalysis.com/quote/tsx/AGI/ratings/), pulled December 29, 2026
 - MarketBeat — consensus targets for AEM, K, ABX, IMG and LUG, as of December 24, 2026
-- TSX screener merge December 28, 2026 (2,564 rows)
+- StockSummarizer TSX market data (December 28, 2026)
 
 ## Media credits
 

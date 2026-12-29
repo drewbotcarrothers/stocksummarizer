@@ -100,7 +100,7 @@ On the TSX screener, Chorus sits in the **Transportation** sector. Exchange Inco
 | CPKC (CP) | $129.47 | $112.3B | $16.0B | $3.86B |
 | *Average (incl. CHR)* | — | $23.1B | $9.78B | $834M |
 
-*Source: TSX screener (December 14, 2026, tsx-2026-12-14.csv (December 11, 2026 close)) · CAD · LTM = last 12 months. Average includes CHR; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close)) · CAD · LTM = last 12 months. Average includes CHR; blank cells skipped.*
 
 Chorus is the smallest company here, with a market cap of about **$782 million**, against **$1.78 billion** at Cargojet and **$7.12 billion** at Exchange Income. Revenue of **$1.34 billion** is larger than Cargojet’s **$1.10 billion**, while net income of **$53 million** is close to Cargojet’s **$57 million**.
 
@@ -118,7 +118,7 @@ Chorus is the smallest company here, with a market cap of about **$782 million**
 | CPKC (CP) | −4.4% | +4.3% | +3.6% | +24.4% | +40.7% | +223% |
 | *Average (incl. CHR)* | +3.5% | +11.9% | +13.6% | +41.5% | +49.0% | +155% |
 
-*Source: TSX screener (December 14, 2026). Average includes CHR; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes CHR; blank cells skipped. Price change by window.*
 
 Over the past month Chorus is up **0.8%**, while Air Canada is up **14.7%** and Cargojet is up **13.4%**. Over the past year Chorus leads this group at **+71.1%**, ahead of Cargojet at **+60.8%** and Exchange Income at **+56.0%**, while TFI International is down **5.5%**. The one-year figure says a large part of the transformation story is already in the price.
 
@@ -138,7 +138,7 @@ Over five years Chorus is up **50.6%**, but over ten years it is still down **19
 | CPKC (CP) | 29.83 | 22.95 | — | 7.08 | 2.46 | 38.81 | 285 |
 | *Average (incl. CHR)* | 26.40 | 20.06 | 1.18 | 2.07 | 2.72 | 22.76 | 86.29 |
 
-*Source: TSX screener (December 14, 2026). Average includes CHR; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes CHR; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On trailing earnings, Chorus trades at **16.5 times**, the lowest on this table and well below the **26.4 times** average. Forward earnings are **13.2 times**, again the lowest here, versus **24.9 times** at Exchange Income and **14.5 times** at TFI International. Price to book is **1.6 times**, also the lowest, against a **2.7 times** average.
 
@@ -158,7 +158,7 @@ Price to free cash flow is the sharpest contrast: **6.6 times** for Chorus, agai
 | CPKC (CP) | $0.87 | 0.80% | 22.9% |
 | *Average (incl. CHR)* | $1.58 | 1.51% | 38.5% |
 
-*Source: TSX screener (December 14, 2026). Average includes CHR; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (December 14, 2026). Average includes CHR; blank cells skipped. Yield = indicated.*
 
 Chorus pays **11 cents a share each quarter**. The indicated annual rate used here is **$0.44**, because the screener’s annual dividend-per-share field of $0.27 is a trailing figure that does not match four quarters at the current quarterly rate. The indicated yield is **1.22%**, below Exchange Income at **2.28%** and TFI International at **1.97%**, and close to Cargojet at **1.27%**. The peer average yield is **1.51%**. Air Canada does not pay a dividend, so its cells are blank.
 
@@ -249,7 +249,7 @@ The December 17 agreement to buy Air Tindi for about $149 million is the latest 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; December 11, 2026 close; CAD). Peers are same-sector (Transportation): Exchange Income (northern and regional aviation), Air Canada (Jazz’s capacity-purchase customer), Cargojet (air cargo), TFI International (trucking and logistics) and CPKC (largest same-sector benchmark). Microcaps JET, PDO and CULT were dropped; Westshore, Mullen, StorageVault and Algoma were omitted to keep six rows. Average rows include CHR and skip blank cells. Chorus dividend per share is shown as the indicated annual rate of $0.44 (quarterly $0.11 × 4); the screener annual field is $0.27 trailing. Target 1Y is MarketBeat consensus pulled December 28, 2026 for the December 24, 2026 snapshot (CHR 7, EIF 17, AC 12, CJT 10, TFII 4, CP 16 analysts; TFII flagged below 5). Deal figures are from the Chorus Aviation news release of December 17, 2026. Third-quarter and guidance figures are from the Chorus Aviation results release of November 9, 2026. Broker target changes are from TipRanks analyst history (Scotiabank and National Bank, December 21, 2026; Stifel, December 18, 2026).
+Table figures are StockSummarizer TSX market data (December 11, 2026 close; CAD). Peers are same-sector (Transportation): Exchange Income (northern and regional aviation), Air Canada (Jazz’s capacity-purchase customer), Cargojet (air cargo), TFI International (trucking and logistics) and CPKC (largest same-sector benchmark). Microcaps JET, PDO and CULT were dropped; Westshore, Mullen, StorageVault and Algoma were omitted to keep six rows. Average rows include CHR and skip blank cells. Chorus dividend per share is shown as the indicated annual rate of $0.44 (quarterly $0.11 × 4); the screener annual field is $0.27 trailing. Target 1Y is MarketBeat consensus pulled December 28, 2026 for the December 24, 2026 snapshot (CHR 7, EIF 17, AC 12, CJT 10, TFII 4, CP 16 analysts; TFII flagged below 5). Deal figures are from the Chorus Aviation news release of December 17, 2026. Third-quarter and guidance figures are from the Chorus Aviation results release of November 9, 2026. Broker target changes are from TipRanks analyst history (Scotiabank and National Bank, December 21, 2026; Stifel, December 18, 2026).
 
 ## Sources
 
@@ -257,7 +257,7 @@ Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; D
 - Chorus Aviation Inc. third quarter 2026 financial results and raised guidance, November 9, 2026
 - MarketBeat — CHR and peer consensus price targets, snapshot December 24, 2026
 - TipRanks — Chorus Aviation analyst target changes, December 18 and December 21, 2026
-- TSX screener merge December 14, 2026 (2,563 rows; December 11, 2026 close)
+- StockSummarizer TSX market data (December 11, 2026 close)
 
 ## Media credits
 

@@ -68,7 +68,7 @@ On the TSX screener, TFI sits in the **Transportation** sector. **CN Rail (CNR)*
 | Cargojet (CJT) | $83.11 | $1.23B | $1.04B | $46M |
 | *Average (incl. TFII)* | — | $39.7B | $8.59B | $1.58B |
 
-*Source: TSX screener (October 25, 2026, tsx-2026-10-25.csv) · CAD · LTM = last 12 months. Average includes TFII; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 25, 2026) · CAD · LTM = last 12 months. Average includes TFII; blank cells skipped.*
 
 TFI is the third-largest company in the group by revenue, at **C$11.2B** over the last twelve months, but its **C$464M** of net income is about a tenth of either railway's. Trucking is a thin-margin business compared with rail. After the October 30 drop, TFI's market value is roughly **C$10.7B**, about a tenth of CN's or CPKC's.
 
@@ -86,7 +86,7 @@ TFI is the third-largest company in the group by revenue, at **C$11.2B** over th
 | Cargojet (CJT) | −3.4% | −2.3% | +4.5% | +1.7% | −58.2% | +85.5% |
 | *Average (incl. TFII)* | −0.8% | −7.5% | +10.0% | +35.4% | +41.3% | +190% |
 
-*Source: TSX screener (October 25, 2026). Average includes TFII; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes TFII; blank cells skipped. Price change by window.*
 
 Over the last year, TFI was up about **19%** at the October 23 close, behind Mullen Group (**+99.9%**), Exchange Income (+46.0%) and CN Rail (+28.3%). Over the last month it was already the weakest name in the group, down about **10%**, while Mullen rose almost **10%**. None of these figures include the 17% drop on October 30, which takes TFI's one-year change to roughly flat.
 
@@ -106,7 +106,7 @@ Over longer windows TFI has been one of the best compounders on the TSX, up abou
 | Cargojet (CJT) | 26.93 | 20.67 | — | 1.21 | <mark>1.68</mark> | 14.52 | 310 |
 | *Average (incl. TFII)* | 26.67 | 20.15 | 1.63 | 3.13 | 2.99 | 24.40 | 184 |
 
-*Source: TSX screener (October 25, 2026). Average includes TFII; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes TFII; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At the October 23 price, TFI traded at about **28x trailing earnings**, close to the group average of about 27x; CN Rail was the cheapest at about 22x. TFI was already the cheapest name on **forward P/E (~16x)**, price to sales (1.18x) and price to free cash flow (14.2x).
 
@@ -126,7 +126,7 @@ Those multiples use the pre-drop price. At **C$130**, the forward P/E falls to r
 | Cargojet (CJT) | $1.40 | 1.85% | 47.6% |
 | *Average (incl. TFII)* | $1.98 | 1.98% | 49.9% |
 
-*Source: TSX screener (October 25, 2026). Average includes TFII; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes TFII; blank cells skipped. Yield = indicated.*
 
 TFI pays **US$0.47** a share each quarter, up 4% from a year earlier; the screener shows **C$2.53** a year in Canadian dollars. The indicated yield was 1.65% at the October 23 price; at C$130.05 it is **close to 2%**, in line with the group average of about 2.0%. The payout ratio of about **46%** sits near the middle of the group, and Mullen Group pays the highest yield here, at almost 3%. TFI also bought back 392,053 shares for US$45.6M in October, after the quarter ended.
 
@@ -195,7 +195,7 @@ TFI International has earned its reputation: truckload and logistics are growing
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; October 23, 2026 close; CAD), so they predate the October 30 drop. Peers are same-sector (Transportation): CN Rail and CPKC (the railways), Exchange Income (aviation and manufacturing), Mullen Group (Canadian trucking and logistics) and Cargojet (air cargo); Air Canada and Westshore Terminals were left out. Average rows include TFII and skip blank cells. Target 1Y is the MarketBeat TSE-page consensus in C$, pulled 2026-11-01 (TFII 4 analysts, thin and pre-results; CNR 21, CP 16, EIF 13, MTL 8, CJT 11). The U.S.-listing TFII consensus (US$167.94, 19 analysts, range US$130–263) is from MarketBeat's NYSE page, pulled 2026-11-01; its latest rating change is dated October 15. The post-drop forward P/E (~13x), market value (~C$10.7B) and yield (~2%) scale the screener values to the C$130.05 close. Q3 and outlook figures are from TFI's October 29 results release (US$); October 30 closes are from Yahoo Finance chart history.
+Table figures are StockSummarizer TSX market data (October 23, 2026 close; CAD), so they predate the October 30 drop. Peers are same-sector (Transportation): CN Rail and CPKC (the railways), Exchange Income (aviation and manufacturing), Mullen Group (Canadian trucking and logistics) and Cargojet (air cargo); Air Canada and Westshore Terminals were left out. Average rows include TFII and skip blank cells. Target 1Y is the MarketBeat TSE-page consensus in C$, pulled 2026-11-01 (TFII 4 analysts, thin and pre-results; CNR 21, CP 16, EIF 13, MTL 8, CJT 11). The U.S.-listing TFII consensus (US$167.94, 19 analysts, range US$130–263) is from MarketBeat's NYSE page, pulled 2026-11-01; its latest rating change is dated October 15. The post-drop forward P/E (~13x), market value (~C$10.7B) and yield (~2%) scale the screener values to the C$130.05 close. Q3 and outlook figures are from TFI's October 29 results release (US$); October 30 closes are from Yahoo Finance chart history.
 
 ## Sources
 
@@ -204,7 +204,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; O
 - The Canadian Press via BNN Bloomberg, "TFI reports US$105.7M Q3 profit, up from last year," October 30, 2026
 - FreightWaves, "TFI chief Bedard rips into its US LTL operations, promises change," October 30, 2026
 - MarketBeat — TFII consensus and broker target history (NYSE and TSE pages, pulled 2026-11-01); peer TSE-page consensus
-- TSX screener merge October 25, 2026 (2,532 rows)
+- StockSummarizer TSX market data (October 25, 2026)
 
 ## Media credits
 

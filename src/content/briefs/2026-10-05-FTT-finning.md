@@ -68,7 +68,7 @@ On the TSX screener, Finning sits in the **Distribution services** sector. The c
 | Wajax (WJX) | $39.18 | $849M | $2.06B | $66M |
 | *Average (incl. FTT)* | — | $9.99B | $6.03B | $337M |
 
-*Source: TSX screener (October 3, 2026, tsx-2026-10-03.csv) · CAD · LTM = last 12 months. Average includes FTT; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 3, 2026) · CAD · LTM = last 12 months. Average includes FTT; blank cells skipped.*
 
 Finning is the revenue giant of the group, with about **C$11.2B** of sales over the last twelve months — double Toromont's — and **C$550M** of net income. Yet Toromont is worth more (about C$19.3B vs C$14.6B), because it earns a higher margin (roughly 9% net vs about 5% for Finning) and the market pays up for that consistency.
 
@@ -84,7 +84,7 @@ Finning is the revenue giant of the group, with about **C$11.2B** of sales over 
 | Wajax (WJX) | +35.5% | +31.4% | +21.0% | +59.9% | +69.9% | +167% |
 | *Average (incl. FTT)* | +31.0% | +29.5% | +42.8% | +78.8% | +165% | +345% |
 
-*Source: TSX screener (October 3, 2026). Average includes FTT; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 3, 2026). Average includes FTT; blank cells skipped. Price change by window.*
 
 Over one month the whole group ran: Finning gained about **30%**, Toromont about 24%, and Russel Metals and Wajax about 35% each. Over one year Russel Metals leads at about **129%**, ahead of Finning's 73%. The takeaway is that this is a **sector-wide rerating**, not just a Finning story — which means some of Finning's gain is the tide, not the deal.
 
@@ -102,7 +102,7 @@ Over longer windows Finning is up about **257%** in five years and **357%** in t
 | Wajax (WJX) | <mark>13.33</mark> | <mark>11.81</mark> | <mark>0.16</mark> | <mark>0.41</mark> | <mark>1.53</mark> | <mark>5.18</mark> | 180 |
 | *Average (incl. FTT)* | 25.55 | 20.18 | 2.02 | 1.50 | 3.76 | 36.21 | 70.77 |
 
-*Source: TSX screener (October 3, 2026). Average includes FTT; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 3, 2026). Average includes FTT; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Finning trades near **27x trailing earnings** and about **22x forward**, close to the group average of about 26x trailing and well below Toromont's ~38x. On price to sales Finning is about **1.3x**, a little below the 1.5x average. **Wajax is the cheapest name on almost every column**, which reflects its small size and lower margins as much as any bargain.
 
@@ -120,7 +120,7 @@ The catch is **free cash flow**. At about **69x** P/FCF, Finning screens far mor
 | Wajax (WJX) | $1.40 | 3.57% | 46.5% |
 | *Average (incl. FTT)* | $1.60 | 1.88% | 38.6% |
 
-*Source: TSX screener (October 3, 2026). Average includes FTT; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 3, 2026). Average includes FTT; blank cells skipped. Yield = indicated.*
 
 Finning pays about **C$1.18** a year on the screener (trailing fiscal year; the current quarterly rate of C$0.325 annualizes to about C$1.30), for an indicated yield near **1.2%** and a payout of about **29%** of earnings. That is the lowest payout in the group, so the dividend is well covered. Toromont yields under 1%, Russel Metals about 1.9% and Wajax about 3.6%. At this price Finning is a growth-and-compounding holding, **not an income pick**.
 
@@ -187,14 +187,14 @@ Finning has earned its rerating: record revenue and EPS, a record backlog, a cre
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-03.csv`, 3,455 rows; October 2 close; CAD). Peers are same-sector (Distribution services) and business-comparable: Toromont (Cat dealer for Eastern Canada), Russel Metals (industrial/metals distribution) and Wajax (industrial equipment dealer); GRGD, GEI, PBH and MFI were skipped as not comparable, and DBM/ADEN as sub-C$1B. Average rows include FTT and skip blank cells. Target 1Y is MarketBeat consensus pulled 2026-10-05 (FTT 10, TIH 10, RUS 8, WJX 6 analysts). Q2 figures are from Finning's August 5, 2026 release.
+Table figures are StockSummarizer TSX market data (October 2 close; CAD). Peers are same-sector (Distribution services) and business-comparable: Toromont (Cat dealer for Eastern Canada), Russel Metals (industrial/metals distribution) and Wajax (industrial equipment dealer); GRGD, GEI, PBH and MFI were skipped as not comparable, and DBM/ADEN as sub-C$1B. Average rows include FTT and skip blank cells. Target 1Y is MarketBeat consensus pulled 2026-10-05 (FTT 10, TIH 10, RUS 8, WJX 6 analysts). Q2 figures are from Finning's August 5, 2026 release.
 
 ## Sources
 
 - Finning news release, October 1, 2026 — acquisition of John F Hunt Power Group Ltd.
 - Finning Q2 2026 results release, August 5, 2026
 - MarketBeat — FTT consensus and Stifel coverage (late September / October 2026); TIH, RUS, WJX consensus
-- TSX screener merge October 3, 2026 (3,455 rows)
+- StockSummarizer TSX market data (October 3, 2026)
 
 ## Media credits
 

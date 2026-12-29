@@ -91,7 +91,7 @@ Canadian banks publish a supplementary financial information package each quarte
 
 ## Live Big Six P/B, Forward P/E & Dividend Snapshot
 
-Here is how Canada's Big Six and EQB line up on the November 30, 2026 TSX screener (`tsx-2026-12-01.csv`):
+Here is how Canada's Big Six and EQB line up on the November 30, 2026 TSX market close:
 
 | Bank (Ticker) | P/B | Trailing P/E | Fwd P/E | Indicated Yield |
 |:--|--:|--:|--:|--:|

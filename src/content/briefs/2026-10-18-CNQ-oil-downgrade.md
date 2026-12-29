@@ -66,7 +66,7 @@ Canadian Natural is the largest company in this group by market value, at about 
 | Whitecap (WCP) | $18.08 | $21.9B | $7.24B | $1.42B |
 | *Average (incl. CNQ)* | — | $77.1B | $36.4B | $5.55B |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes CNQ; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes CNQ; blank cells skipped.*
 
 *Interpretation:* Canadian Natural earns about a fifth of the group's revenue but more than a third of its net income. Its scale and margins are why it trades as the sector's bellwether, and why a single day's move in CNQ can drive the TSX energy index.
 
@@ -86,7 +86,7 @@ Over the twelve months to October 8 Canadian Natural was up about **50%**. That 
 | Whitecap (WCP) | +1.0% | +17.0% | +26.0% | +66.5% | +147% | +57.5% |
 | *Average (incl. CNQ)* | −0.9% | +10.5% | +11.1% | +50.0% | +195% | +153% |
 
-*Source: TSX screener (October 8, 2026). Average includes CNQ; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes CNQ; blank cells skipped. Price change by window.*
 
 *Interpretation:* The table shows that this has been a sector rally, not a Canadian Natural story alone. Oil-weighted names have led and the gas producer has trailed. Over five and ten years Canadian Natural has compounded at roughly +182% and +218%, which sits in the middle of the pack. The October 16 close near C$76 adds about 12% on top of the October 8 price in the table.
 
@@ -108,7 +108,7 @@ On forward earnings Canadian Natural is about **11.9x**, close to the group aver
 | Whitecap (WCP) | 15.55 | 11.43 | — | 3.07 | 1.91 | 11.00 | — |
 | *Average (incl. CNQ)* | 23.01 | 11.27 | 0.19 | 2.62 | 2.42 | 30.15 | 32.59 |
 
-*Source: TSX screener (October 8, 2026). Average includes CNQ; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes CNQ; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 *Interpretation:* Canadian Natural is not expensive on earnings. Its trailing P/E is the lowest in the table, and its forward P/E is in line with the group. The real debate is the input: those earnings are being earned at high oil prices. If Brent at US$110 is a spike rather than a new level, forward earnings estimates would fall, and the stock would look less cheap than this table suggests.
 
@@ -128,7 +128,7 @@ Canadian Natural pays **C$0.625 a quarter**, or **C$2.50 a year**, and 2026 is i
 | Whitecap (WCP) | $0.73 | 4.04% | 62.3% |
 | *Average (incl. CNQ)* | $1.84 | 2.93% | 67.1% |
 
-*Source: TSX screener (October 8, 2026). Average includes CNQ; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes CNQ; blank cells skipped. Yield = indicated.*
 
 *Interpretation:* Canadian Natural combines the second-highest yield in the group with a moderate payout ratio, which leaves room for the planned step-up in shareholder returns once net debt reaches C$13 billion. Tourmaline's payout above 200% reflects special dividends paid against modest trailing net income, not a regular dividend at risk. Cenovus and Suncor have lower yields and lower payout ratios.
 
@@ -197,7 +197,7 @@ Canadian Natural has earned its premium reputation: record volumes, record cash 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 8 close; CAD). The October 16 closes quoted in the text (CNQ C$76.10; SU C$110.25; IMO C$189.48; CVE C$46.67; TOU C$66.17; WCP C$20.17) are from session reports and are not used in the tables; the ~13.5x trailing P/E at C$76 is the table P/E scaled by the price change. Peers are the five largest same-sector (Energy minerals) names by market cap: Suncor, Imperial Oil and Cenovus (oil sands and integrated peers), Tourmaline (largest gas producer) and Whitecap (light oil and condensate); smaller names under about C$10 billion were left out. Whitecap's price-to-cash value was distorted in the export and is shown as not available. Tourmaline's ~206% payout is kept as reported (special dividends against small trailing net income). Average rows include CNQ and skip blank cells. Target 1Y: MarketBeat consensus (TSE listings, CAD), pulled 2026-10-18 — CNQ C$68.75 (12 analysts; 6 Buy / 6 Hold; range C$50–C$90), SU (12), IMO (9), CVE (15), TOU (9), WCP (12). Second-quarter figures are from Canadian Natural's August 6, 2026 release; BOE/d = barrels of oil equivalent per day.
+Table figures are StockSummarizer TSX market data (October 8 close; CAD). The October 16 closes quoted in the text (CNQ C$76.10; SU C$110.25; IMO C$189.48; CVE C$46.67; TOU C$66.17; WCP C$20.17) are from session reports and are not used in the tables; the ~13.5x trailing P/E at C$76 is the table P/E scaled by the price change. Peers are the five largest same-sector (Energy minerals) names by market cap: Suncor, Imperial Oil and Cenovus (oil sands and integrated peers), Tourmaline (largest gas producer) and Whitecap (light oil and condensate); smaller names under about C$10 billion were left out. Whitecap's price-to-cash value was distorted in the snapshot and is shown as not available. Tourmaline's ~206% payout is kept as reported (special dividends against small trailing net income). Average rows include CNQ and skip blank cells. Target 1Y: MarketBeat consensus (TSE listings, CAD), pulled 2026-10-18 — CNQ C$68.75 (12 analysts; 6 Buy / 6 Hold; range C$50–C$90), SU (12), IMO (9), CVE (15), TOU (9), WCP (12). Second-quarter figures are from Canadian Natural's August 6, 2026 release; BOE/d = barrels of oil equivalent per day.
 
 ## Sources
 
@@ -207,7 +207,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - MarketScreener, October 13, 2026 — RBC raises Canadian Natural target to C$86
 - Reuters via MarketScreener and The Globe and Mail, October 16, 2026 — TSX close and Brent at US$110
 - TSX Daily Trading Report, October 16, 2026 — index contributors
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

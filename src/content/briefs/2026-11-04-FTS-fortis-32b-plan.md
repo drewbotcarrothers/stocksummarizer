@@ -73,7 +73,7 @@ On the TSX screener, Fortis sits in the **Utilities** sector. Hydro One (H) is O
 | Capital Power (CPX) | $63.41 | $9.96B | $3.77B | $25M |
 | *Average (incl. FTS)* | — | $23.1B | $8.78B | $842M |
 
-*Source: TSX screener (November 3, 2026, tsx-2026-11-03.csv) · CAD · LTM = last 12 months. Average includes FTS; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 3, 2026) · CAD · LTM = last 12 months. Average includes FTS; blank cells skipped.*
 
 Fortis is the biggest utility in the group, worth about C$42 billion, with Hydro One next at about C$34 billion. Fortis also earns the most, about C$1.8 billion over the last twelve months. AltaGas brings in more revenue, but its margins are much thinner because of its midstream business.
 
@@ -91,7 +91,7 @@ Fortis is the biggest utility in the group, worth about C$42 billion, with Hydro
 | Capital Power (CPX) | +2.4% | −4.8% | −3.7% | −10.1% | +53.6% | +207% |
 | *Average (incl. FTS)* | +5.1% | −2.9% | +1.1% | +14.3% | +61.2% | +96.6% |
 
-*Source: TSX screener (November 3, 2026). Average includes FTS; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes FTS; blank cells skipped. Price change by window.*
 
 Over the last year, Fortis rose about **17%**, a little ahead of the group average of 14%. AltaGas (+35%) and Canadian Utilities (+31%, helped by the Emera merger news) did better. Hydro One and Emera rose less than 10%, and Capital Power fell about 10%.
 
@@ -111,7 +111,7 @@ The last month is where Fortis stands out: up about **10%**, the best in the gro
 | Capital Power (CPX) | — | <mark>18.59</mark> | — | 2.64 | 2.10 | 67.55 | 66.65 |
 | *Average (incl. FTS)* | 24.47 | 21.14 | 2.34 | 2.82 | 2.13 | 65.70 | 64.84 |
 
-*Source: TSX screener (November 3, 2026). Average includes FTS; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes FTS; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At about **24.4 times trailing earnings**, Fortis trades right on the group average of 24.5. On next year's expected earnings it is about **22.5 times**, a little above the average of 21.1. Emera is the cheapest on both trailing earnings and book value, and Capital Power and Canadian Utilities are cheapest on next year's earnings. Fortis sits in the middle on most measures.
 
@@ -131,7 +131,7 @@ The price-to-free-cash-flow column is blank for Fortis because free cash flow is
 | Capital Power (CPX) | $2.69 | 4.45% | — |
 | *Average (incl. FTS)* | $2.08 | 3.37% | 72.6% |
 
-*Source: TSX screener (November 3, 2026). Average includes FTS; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes FTS; blank cells skipped. Yield = indicated.*
 
 Fortis paid about **C$2.48** a share over the last year, an indicated yield of about **3.1%**, just under the group average of 3.4%. With the new raise, the annual rate becomes **C$2.66**, about **3.2%** at the November 3 close. Capital Power (4.45%) and Emera (4.23%) yield the most; Hydro One and AltaGas yield under 2.5%.
 
@@ -203,7 +203,7 @@ Fortis has earned its reputation: 53 straight years of dividend raises, a mostly
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-03.csv`, 2,569 rows; November 2, 2026 closes; CAD). Peers are the largest liquid names in the same screener sector (Utilities): Hydro One, Emera, AltaGas, Canadian Utilities and Capital Power; Brookfield Renewable/Brookfield Infrastructure (partnership-style, US$ reporting) and ATCO (parent of Canadian Utilities) were skipped, and Algonquin, Northland Power and TransAlta were left out to keep six rows. Fortis's PEG is not meaningful and is excluded; Canadian Utilities' trailing P/E and payout and Capital Power's payout are blank because one-off items distort them. Averages include Fortis and skip blank cells. Target 1Y is the MarketBeat consensus for the TSX listings, pulled 2026-11-04 (FTS 10 analysts, H 10, EMA 9, ALA 8, CU 7, CPX 8; none under 5). The yield after the raise uses the November 3 close of C$83.58. Results, plan and dividend figures are from Fortis's November 3, 2026 release (C$ unless noted).
+Table figures are StockSummarizer TSX market data (November 2, 2026 closes; CAD). Peers are the largest liquid names in the same screener sector (Utilities): Hydro One, Emera, AltaGas, Canadian Utilities and Capital Power; Brookfield Renewable/Brookfield Infrastructure (partnership-style, US$ reporting) and ATCO (parent of Canadian Utilities) were skipped, and Algonquin, Northland Power and TransAlta were left out to keep six rows. Fortis's PEG is not meaningful and is excluded; Canadian Utilities' trailing P/E and payout and Capital Power's payout are blank because one-off items distort them. Averages include Fortis and skip blank cells. Target 1Y is the MarketBeat consensus for the TSX listings, pulled 2026-11-04 (FTS 10 analysts, H 10, EMA 9, ALA 8, CU 7, CPX 8; none under 5). The yield after the raise uses the November 3 close of C$83.58. Results, plan and dividend figures are from Fortis's November 3, 2026 release (C$ unless noted).
 
 ## Sources
 
@@ -212,7 +212,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-03.csv`, 2,569 rows; N
 - November 3 close and 52-week high: MarketBeat and pricetargets.com (November 3, 2026)
 - Broker moves: Rallies (Scotiabank, November 4, 2026); stockanalysis.com and ScanX (CIBC, JPMorgan, Desjardins, RBC, BMO, October 2026)
 - Analyst targets: MarketBeat consensus pages for FTS, H, EMA, ALA, CU and CPX, pulled 2026-11-04; S&P Global consensus via stockanalysis.com
-- TSX screener merge tsx-2026-11-03.csv (November 2, 2026 closes, 2,569 rows)
+- StockSummarizer TSX market data (November 2, 2026 closes)
 
 ## Media credits
 

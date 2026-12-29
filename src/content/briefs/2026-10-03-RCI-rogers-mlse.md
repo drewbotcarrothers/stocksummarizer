@@ -51,7 +51,7 @@ Put together, Rogers has spent roughly **C$9B** over about a year to move from p
 
 Rogers earns most of its money from **wireless** and **cable** (internet, TV and home phone), with a smaller **media** division that includes Sportsnet, the Blue Jays and now all of MLSE. Wireless and internet subscriptions are the steady, recurring core; media and sports are more volatile and capital-hungry, but they feed the content side of the bundle.
 
-On the TSX screener, Rogers sits in the **Communications** sector. The peers are the other liquid national and regional carriers: **Bell (BCE)**, the largest telecom by revenue and Rogers' main rival in wireless, internet and media; **TELUS (T)**, the third national carrier, with health and agriculture technology units; and **Quebecor (QBR.A)**, the owner of Vidéotron and Freedom Mobile. Smaller names in the sector were left out as microcaps. The table uses the Class A shares (RCI.A) because the more liquid Class B shares were not in this screener export.
+On the TSX screener, Rogers sits in the **Communications** sector. The peers are the other liquid national and regional carriers: **Bell (BCE)**, the largest telecom by revenue and Rogers' main rival in wireless, internet and media; **TELUS (T)**, the third national carrier, with health and agriculture technology units; and **Quebecor (QBR.A)**, the owner of Vidéotron and Freedom Mobile. Smaller names in the sector were left out as microcaps. The table uses the Class A shares (RCI.A) because the more liquid Class B shares were not in this TSX market snapshot.
 
 ### Overview table
 
@@ -63,7 +63,7 @@ On the TSX screener, Rogers sits in the **Communications** sector. The peers are
 | Quebecor (QBR.A) | $62.36 | $13.9B | $5.79B | $944M |
 | *Average (incl. RCI.A)* | — | $20.6B | $18.4B | $3.15B |
 
-*Source: TSX screener (October 3, 2026, tsx-2026-10-03.csv) · CAD · LTM = last 12 months. Average includes RCI.A; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 3, 2026) · CAD · LTM = last 12 months. Average includes RCI.A; blank cells skipped.*
 
 Rogers is about a **C$23.9B** company (Class A basis) on about **C$22.6B** of revenue and **C$6.17B** of net income over the last twelve months. Bell is a touch larger on market value and revenue, TELUS is smaller with a **net loss**, and Quebecor is the compact peer at about C$13.9B. Rogers' and Bell's net income figures are **unusually high relative to normal earnings power**, so treat their trailing earnings with care.
 
@@ -79,7 +79,7 @@ Rogers is about a **C$23.9B** company (Class A basis) on about **C$22.6B** of re
 | Quebecor (QBR.A) | +0.6% | −6.9% | +6.6% | +39.9% | +104% | +211% |
 | *Average (incl. RCI.A)* | −10.3% | −9.3% | −15.8% | −7.7% | −8.7% | +21.5% |
 
-*Source: TSX screener (October 3, 2026). Average includes RCI.A; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 3, 2026). Average includes RCI.A; blank cells skipped. Price change by window.*
 
 Over one month Rogers is down about **13.5%**, in line with Bell and TELUS, while Quebecor is roughly flat. Over one year Rogers is down about **9%**, Bell about 14% and TELUS about **48%**, while Quebecor is up about **40%**. The weakness is **sector-wide** among the three national carriers, so the MLSE close landed into a soft telecom tape rather than sparking a breakout.
 
@@ -97,7 +97,7 @@ The long windows are poor for the big three. Rogers is down about **25%** over f
 | Quebecor (QBR.A) | 15.27 | 13.71 | 0.67 | 2.48 | 5.09 | 9.16 | 115 |
 | *Average (incl. RCI.A)* | 7.80 | 12.52 | 0.23 | 1.38 | 2.30 | 9.05 | 49.30 |
 
-*Source: TSX screener (October 3, 2026). Average includes RCI.A; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 3, 2026). Average includes RCI.A; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Rogers' trailing P/E near **4x** looks cheap next to Quebecor's 15x, but the large trailing net income distorts it, and Bell's 4x has the same problem. TELUS has no trailing P/E because of its loss. On **forward earnings**, Rogers is about **9.5x**, still the lowest in the group, against about 11x for Bell, 14x for Quebecor and 16x for TELUS.
 
@@ -115,7 +115,7 @@ On sales and free cash flow, Rogers clusters with Bell and TELUS: about **1.1x s
 | Quebecor (QBR.A) | $1.40 | 2.89% | 36.1% |
 | *Average (incl. RCI.A)* | $1.84 | 5.02% | 26.5% |
 
-*Source: TSX screener (October 3, 2026). Average includes RCI.A; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 3, 2026). Average includes RCI.A; blank cells skipped. Yield = indicated.*
 
 Rogers pays **C$2.00** a share a year, an indicated yield of about **4.45%**, on a payout near **17.5%** of trailing earnings (higher on normalized earnings). Bell yields about **6.2%**, and TELUS about **6.5%** on its indicated rate after the dividend reset; its trailing yield of about 12% is stale and its payout ratio is blank because of the net loss. Quebecor yields about 2.9%. Rogers is the **lower-yield, lower-payout** name among the big three, which leaves room to keep paying while it absorbs the MLSE cost.
 
@@ -183,7 +183,7 @@ Rogers now owns all of MLSE, and with the Blue Jays and Sportsnet it controls on
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-03.csv`, 3,455 rows; October 2 close; CAD). Peers are same-sector (Communications) liquid carriers: Bell, TELUS and Quebecor; microcaps were dropped. The focus row uses RCI.A because RCI.B was absent from this export; the Target 1Y uses the RCI.B consensus (October 2 Class B close: CA$43.94). Average rows include RCI.A and skip blank cells. Rogers' and Bell's trailing P/E are distorted by elevated trailing net income, so the text leans on forward P/E. TELUS has no trailing P/E (net loss) and its payout ratio is blank (negative GAAP payout); its yield uses the indicated 6.54% rather than the stale trailing figure of about 12.4%. Target 1Y is S&P Global consensus via stockanalysis.com for RCI.B (18 analysts), BCE (19) and T (18), and MarketBeat for QBR.B (13), pulled 2026-10-03; none under 5. Deal details are from Rogers' October 1, 2026 release and Form 6-K.
+Table figures are StockSummarizer TSX market data (October 2 close; CAD). Peers are same-sector (Communications) liquid carriers: Bell, TELUS and Quebecor; microcaps were dropped. The focus row uses RCI.A because RCI.B was absent from this export; the Target 1Y uses the RCI.B consensus (October 2 Class B close: CA$43.94). Average rows include RCI.A and skip blank cells. Rogers' and Bell's trailing P/E are distorted by elevated trailing net income, so the text leans on forward P/E. TELUS has no trailing P/E (net loss) and its payout ratio is blank (negative GAAP payout); its yield uses the indicated 6.54% rather than the stale trailing figure of about 12.4%. Target 1Y is S&P Global consensus via stockanalysis.com for RCI.B (18 analysts), BCE (19) and T (18), and MarketBeat for QBR.B (13), pulled 2026-10-03; none under 5. Deal details are from Rogers' October 1, 2026 release and Form 6-K.
 
 ## Sources
 
@@ -191,7 +191,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-03.csv`, 3,455 rows; O
 - Rogers / BCE releases, 2025 — Rogers' purchase of Bell's 37.5% MLSE stake
 - Broker notes: Desjardins (September 14, 2026), National Bank (September 30, 2026)
 - stockanalysis.com — S&P Global consensus for RCI.B, BCE and T; MarketBeat consensus for QBR.B (pulled 2026-10-03)
-- TSX screener merge October 3, 2026 (3,455 rows)
+- StockSummarizer TSX market data (October 3, 2026)
 
 ## Media credits
 

@@ -71,7 +71,7 @@ On the TSX screener, Thomson Reuters sits in the **Technology services** sector,
 | Kinaxis (KXS) | $175.74 | $4.78B | $833M | $120M |
 | *Average (incl. TRI)* | — | $27.6B | $8.98B | $1.10B |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes TRI; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes TRI; blank cells skipped.*
 
 At about C$61 billion, Thomson Reuters and Constellation were neck and neck as the largest companies in the group in our table. Thomson Reuters earned the most: about C$2.3 billion of net income on C$10.8 billion of revenue. Constellation and CGI bring in more revenue, but keep less of it as profit, which is part of why investors have paid a premium for Thomson Reuters.
 
@@ -89,7 +89,7 @@ At about C$61 billion, Thomson Reuters and Constellation were neck and neck as t
 | Kinaxis (KXS) | +0.0% | +16.3% | +28.7% | −5.4% | −2.1% | +162% |
 | *Average (incl. TRI)* | −2.3% | +9.8% | +19.3% | −23.3% | −1.3% | +170% |
 
-*Source: TSX screener (October 8, 2026). Average includes TRI; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes TRI; blank cells skipped. Price change by window.*
 
 Every name in the group was down over the past year, which says this was a sector-wide derating as investors worried about AI, not a Thomson Reuters problem alone. Thomson Reuters fell about **33%**, worse than the group average of 23%; only OpenText did worse, at 39%, while Kinaxis held up best at −5%. Over the month to October 8, Thomson Reuters slipped almost 7%, and those figures were all taken before this week's jump.
 
@@ -109,7 +109,7 @@ The middle windows show the recovery had already started: the stock was up 14% o
 | Kinaxis (KXS) | 41.53 | 27.62 | <mark>0.16</mark> | 5.82 | 8.45 | 23.52 | 11.10 |
 | *Average (incl. TRI)* | 29.20 | 19.00 | 3.45 | 4.41 | 5.08 | 16.62 | 26.33 |
 
-*Source: TSX screener (October 8, 2026). Average includes TRI; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes TRI; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At the October 8 price, Thomson Reuters traded at about **27.5x trailing earnings**, a little below the group average of 29. It costs more on sales, at 5.7x against a 4.4x average, and on free cash flow, at about 20x against roughly 17x. Its PEG ratio looks high because trailing earnings growth has been uneven after asset sales, so we would not lean on it.
 
@@ -129,7 +129,7 @@ OpenText is the cheapest on almost every measure, but its revenue is expected to
 | Kinaxis (KXS) | — | — | — |
 | *Average (incl. TRI)* | $2.76 | 1.76% | 31.7% |
 
-*Source: TSX screener (October 8, 2026). Average includes TRI; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes TRI; blank cells skipped. Yield = indicated.*
 
 Thomson Reuters yielded about **2%** in our table, second only to OpenText's 4.1%; at Friday's higher price the yield is a bit lower. Its payout ratio of about 67% of earnings is the highest in the group, but free cash flow of roughly US$2 billion a year covers the dividend comfortably. In February, the company raised the dividend 10% to US$2.62 a share a year, its **33rd straight annual increase** and the fifth 10% raise in a row. Descartes and Kinaxis don't pay a dividend, and Constellation's and CGI's yields are small.
 
@@ -196,7 +196,7 @@ Thomson Reuters still runs a steady, subscription-heavy business that grew about
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 8 close; CAD). The October 23 TSX closes quoted in the text and used for the analyst upside column (TRI C$172.41, CSU C$3,395.00, GIB.A C$114.81, KXS C$199.55; Nasdaq DSGX US$93.96 and OTEX US$27.95) and the 52-week high (US$164.30 on the Nasdaq listing) are from session data and are not used in the other tables. Thomson Reuters reports in US dollars, so the company figures in What happened are US$. Peers are same-sector (Technology services) software and IT names; RB Global, Topicus, Lumine and sub-C$2B names were left out. Descartes and Kinaxis pay no dividend, so their dividend cells are blank. Average rows include TRI and skip blank cells. Target 1Y is the S&P Global consensus via stockanalysis.com, pulled 2026-10-25: TRI C$176.46 from 19 analysts (range C$151.79–199.09; US listing US$123.35), CSU C$3,954 (12), GIB.A C$120.69 (15), KXS C$211.12 (10), DSG US$102.62 (14) and OTEX US$27.95 (12). The ~26x forward multiple scales the screener's forward P/E (21.3x at C$141.76) to the C$172.41 close. The launch-day move (about +6.5% on the TSX, +6.9% to US$123.26 on Nasdaq) is from RTTNews and The Motley Fool Canada; the February 3, 2026 drop of nearly 18% is from Reuters.
+Table figures are StockSummarizer TSX market data (October 8 close; CAD). The October 23 TSX closes quoted in the text and used for the analyst upside column (TRI C$172.41, CSU C$3,395.00, GIB.A C$114.81, KXS C$199.55; Nasdaq DSGX US$93.96 and OTEX US$27.95) and the 52-week high (US$164.30 on the Nasdaq listing) are from session data and are not used in the other tables. Thomson Reuters reports in US dollars, so the company figures in What happened are US$. Peers are same-sector (Technology services) software and IT names; RB Global, Topicus, Lumine and sub-C$2B names were left out. Descartes and Kinaxis pay no dividend, so their dividend cells are blank. Average rows include TRI and skip blank cells. Target 1Y is the S&P Global consensus via stockanalysis.com, pulled 2026-10-25: TRI C$176.46 from 19 analysts (range C$151.79–199.09; US listing US$123.35), CSU C$3,954 (12), GIB.A C$120.69 (15), KXS C$211.12 (10), DSG US$102.62 (14) and OTEX US$27.95 (12). The ~26x forward multiple scales the screener's forward P/E (21.3x at C$141.76) to the C$172.41 close. The launch-day move (about +6.5% on the TSX, +6.9% to US$123.26 on Nasdaq) is from RTTNews and The Motley Fool Canada; the February 3, 2026 drop of nearly 18% is from Reuters.
 
 ## Sources
 
@@ -207,7 +207,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - The Motley Fool Canada, October 23, 2026 — TSX Today: top movers October 22
 - Reuters, February 3–4 and February 24, 2026 — AI-driven software selloff; CoCounsel reaches 1 million users
 - stockanalysis.com — TRI and peer consensus targets, broker actions (TipRanks) and October 23 closes (pulled October 25, 2026)
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

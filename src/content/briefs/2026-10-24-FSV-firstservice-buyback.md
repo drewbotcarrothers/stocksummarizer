@@ -66,7 +66,7 @@ On the screener, FirstService sits in the Finance sector, which is dominated by 
 | Altus Group (AIF) | $44.90 | $1.54B | $486M | −$26M |
 | *Average (incl. FSV)* | — | $4.78B | $5.36B | $90M |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes FSV; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes FSV; blank cells skipped.*
 
 FirstService is the largest company in the group by market value, just ahead of Colliers, although Colliers books slightly more revenue. FirstService also earns by far the most profit: about C$223M over twelve months, while Boyd barely broke even and Altus lost money.
 
@@ -82,7 +82,7 @@ FirstService is the largest company in the group by market value, just ahead of 
 | Altus Group (AIF) | −5.7% | −2.7% | −7.8% | −27.2% | −29.0% | +60.4% |
 | *Average (incl. FSV)* | −8.7% | −10.7% | −18.2% | −37.8% | −32.7% | +102% |
 
-*Source: TSX screener (October 8, 2026). Average includes FSV; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes FSV; blank cells skipped. Price change by window.*
 
 All four names were down over both the last month and the last year to October 8, so this was a sector-wide sell-off, not a FirstService-specific one. FirstService fell about 31% over the year, better than Colliers (−43%) and Boyd (−51%), with only Altus (−27%) holding up better. Over the month it was off almost 8%, in line with the group, and that was before this week's results-day bounce.
 
@@ -100,7 +100,7 @@ The long windows show what investors used to pay for: FirstService is still up a
 | Altus Group (AIF) | — | 16.15 | — | 3.35 | 4.76 | 22.00 | 26.41 |
 | *Average (incl. FSV)* | 84.31 | 16.59 | 5.29 | 1.45 | 3.37 | 18.32 | 40.16 |
 
-*Source: TSX screener (October 8, 2026). Average includes FSV; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes FSV; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 FirstService trades at about **37x trailing earnings**, the lowest P/E in the table; Boyd's depressed profits push its P/E to about 174 and drag the group average up to 84, so the average isn't a useful yardstick here. On sales, FirstService is about 1.1x, and on free cash flow about 17.6x, right at the group average of 18.3x. Boyd is the cheapest on most other measures (sales, book value and free cash flow), and Colliers has the lowest forward P/E at about 11x.
 
@@ -118,7 +118,7 @@ The forward view matters more than the trailing one. On the October 8 price, Fir
 | Altus Group (AIF) | $0.60 | 1.34% | — |
 | *Average (incl. FSV)* | $0.79 | 0.76% | 48.6% |
 
-*Source: TSX screener (October 8, 2026). Average includes FSV; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes FSV; blank cells skipped. Yield = indicated.*
 
 FirstService pays a small dividend: about C$1.53 a share a year in our table, for an indicated yield of about **0.8%**, close to the group average. The payout ratio is only about 33% of earnings, so the dividend is well covered, and it has been raised for 11 straight years. Altus yields the most in the group at 1.3%, while Boyd pays out almost all of its earnings. FirstService is not an income stock: buybacks, not dividends, are now the main way it returns cash to shareholders.
 
@@ -183,7 +183,7 @@ FirstService delivered a clean quarter in a tough market: organic growth ahead o
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 8 close; CAD). The October 22 and 23 TSX closes quoted in the text (FSV C$206.06 and C$200.92; CIGI C$130.12, BYD C$114.39 and AIF C$50.35 on October 23) and the 52-week high of C$266.83 are from session data and are not used in the tables. FirstService reports in US dollars, so the company figures in What happened are US$. Peers: Colliers and Altus Group are same-sector (Finance) property-services names; Boyd Group (Consumer services) is a documented closest-sector exception; banks, insurers, REITs and sub-C$1B names were left out. PEG and P/E are blank where the screener has no meaningful value, and Altus's negative payout ratio is blank. Average rows include FSV and skip blank cells. Target 1Y is the S&P Global consensus via stockanalysis.com: FSV US$173.25 from 10 analysts on the NASDAQ listing (range US$140–195, pulled 2026-10-23); CIGI C$195.63 (13), BYD C$222.30 (15) and AIF C$53.02 (6) on the TSX, pulled 2026-10-24. MarketBeat's FSV consensus was US$179.82 from 12 ratings. The ~22x forward multiple scales the screener's forward P/E (20.4x at C$180.95) to the C$200.92 close. Third-quarter figures and the buyback and leverage details are from FirstService's October 22, 2026 release and conference call; consensus estimates (revenue about US$1.50B, adjusted EPS US$1.87) are as reported by Investing.com.
+Table figures are StockSummarizer TSX market data (October 8 close; CAD). The October 22 and 23 TSX closes quoted in the text (FSV C$206.06 and C$200.92; CIGI C$130.12, BYD C$114.39 and AIF C$50.35 on October 23) and the 52-week high of C$266.83 are from session data and are not used in the tables. FirstService reports in US dollars, so the company figures in What happened are US$. Peers: Colliers and Altus Group are same-sector (Finance) property-services names; Boyd Group (Consumer services) is a documented closest-sector exception; banks, insurers, REITs and sub-C$1B names were left out. PEG and P/E are blank where the screener has no meaningful value, and Altus's negative payout ratio is blank. Average rows include FSV and skip blank cells. Target 1Y is the S&P Global consensus via stockanalysis.com: FSV US$173.25 from 10 analysts on the NASDAQ listing (range US$140–195, pulled 2026-10-23); CIGI C$195.63 (13), BYD C$222.30 (15) and AIF C$53.02 (6) on the TSX, pulled 2026-10-24. MarketBeat's FSV consensus was US$179.82 from 12 ratings. The ~22x forward multiple scales the screener's forward P/E (20.4x at C$180.95) to the C$200.92 close. Third-quarter figures and the buyback and leverage details are from FirstService's October 22, 2026 release and conference call; consensus estimates (revenue about US$1.50B, adjusted EPS US$1.87) are as reported by Investing.com.
 
 ## Sources
 
@@ -193,7 +193,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - TheFly / TipRanks and MarketBeat, October 23, 2026 — CIBC, Scotiabank, TD, Stifel, Raymond James and BMO target moves
 - Kalkine, October 22, 2026 — FSV TSX move after Q3 results
 - stockanalysis.com — FSV and peer consensus targets and October 23 closes (October 23–24, 2026)
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

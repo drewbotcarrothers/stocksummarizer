@@ -62,7 +62,7 @@ On the TSX screener, Celestica sits in the **Electronic technology** sector, but
 | Evertz (ET) | $14.85 | $1.12B | $516M | $64M |
 | *Average (incl. CLS)* | — | $29.9B | $12.6B | $1.11B |
 
-*Source: TSX screener (September 12, 2026, tsx-2026-09-12.csv) · CAD · LTM = last 12 months. Average includes CLS; blank cells skipped.*
+*Source: StockSummarizer TSX market data (September 12, 2026) · CAD · LTM = last 12 months. Average includes CLS; blank cells skipped.*
 
 Celestica is the largest company in the table by both market value (about **C$60.6B**, just ahead of Constellation) and revenue (about **C$21.6B**). But its **C$1.54B** of net income is below CGI's C$1.73B on lower revenue, which shows the margin gap: Celestica earns about 7 cents of profit per dollar of sales, against about 10.5 cents for CGI and more than 12 cents for OpenText and Evertz.
 
@@ -79,7 +79,7 @@ Celestica is the largest company in the table by both market value (about **C$60
 | Evertz (ET) | −10.6% | −8.8% | −6.0% | +22.7% | +11.1% | −13.5% |
 | *Average (incl. CLS)* | −4.6% | −3.7% | +6.7% | −7.0% | +836% | +755% |
 
-*Source: TSX screener (September 12, 2026). Average includes CLS; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (September 12, 2026). Average includes CLS; blank cells skipped. Price change by window.*
 
 Over twelve months Celestica is up about **38%**, the best in the table, with Evertz next at about 23%. The three large software and services names all fell — Constellation about 37%, OpenText about 35% and CGI about 24%. Over one month Celestica's **+8%** is the only gain in the group. This is **stock-specific and theme-driven**: the market has been paying up for AI hardware while selling Canadian software.
 
@@ -98,7 +98,7 @@ The long windows are extraordinary. Celestica is up about **4,200%** over five y
 | Evertz (ET) | 17.72 | 16.23 | 2.16 | 2.17 | 5.66 | 20.03 | 58.71 |
 | *Average (incl. CLS)* | 24.02 | 14.15 | 1.04 | 2.04 | 6.98 | 25.84 | 36.91 |
 
-*Source: TSX screener (September 12, 2026). Average includes CLS; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (September 12, 2026). Average includes CLS; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Celestica trades near **36x trailing earnings**, above the group average of about 24x but below Constellation's 45x. On **forward earnings** it is about **23x**, the highest in the table against a 14x average, and its price to book of about **15.7x** is also the highest. The trailing PEG of about **0.31** is low because EPS growth has been so steep — useful context, not a free pass. **OpenText is the cheapest name on every column**, which reflects its flat revenue and heavy debt more than a clear bargain.
 
@@ -152,11 +152,11 @@ Celestica has earned its re-rating: revenue up about 46%, EPS roughly doubled, a
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-09-12.csv`, 2,554 rows; CAD). This post has no video and no peer data file, so the tables were built from that merge. There is no other TSX-listed EMS company, and the sector's other large names (Bombardier, MDA Space, Magellan Aerospace) are aerospace businesses, so the peers are the large TSX technology names closest in scale or business — Constellation Software (similar market value), CGI (IT services, similar revenue) and OpenText (enterprise software) — plus Evertz, a same-sector (Electronic technology) hardware maker; Thomson Reuters was skipped as an information-services business. Average rows include CLS and skip blank cells. Celestica pays no dividend, so there is no Dividends table. No consensus price targets were pulled for this post and the screener has no target column, so Target 1Y, Upside and Analysts are blank. Fundamentals, estimates and technical readings are from the same screener merge.
+Table figures are StockSummarizer TSX market data (CAD). This post has no video and no peer data file, so the tables were built from that merge. There is no other TSX-listed EMS company, and the sector's other large names (Bombardier, MDA Space, Magellan Aerospace) are aerospace businesses, so the peers are the large TSX technology names closest in scale or business — Constellation Software (similar market value), CGI (IT services, similar revenue) and OpenText (enterprise software) — plus Evertz, a same-sector (Electronic technology) hardware maker; Thomson Reuters was skipped as an information-services business. Average rows include CLS and skip blank cells. Celestica pays no dividend, so there is no Dividends table. No consensus price targets were pulled for this post and the screener has no target column, so Target 1Y, Upside and Analysts are blank. Fundamentals, estimates and technical readings are from the same TSX market snapshot.
 
 ## Sources
 
-- TSX screener merge September 12, 2026 (2,554 rows): overview, performance, technicals, forecasts, valuation, profitability, income statement, balance sheet and cash flow data
+- StockSummarizer TSX market data (September 12, 2026)
 
 ## Media credits
 

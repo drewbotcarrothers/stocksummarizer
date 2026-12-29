@@ -75,7 +75,7 @@ The figures below are the screener's **November 20 close**, before the deal and 
 | Wajax (WJX) | $32.11 | $699M | $2.06B | $61M |
 | *Average (incl. ADEN)* | — | $1.45B | $3.01B | $113M |
 
-*Source: TSX screener (November 23, 2026, tsx-2026-11-23.csv) · CAD · LTM = last 12 months. Average includes ADEN; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 23, 2026) · CAD · LTM = last 12 months. Average includes ADEN; blank cells skipped.*
 
 Adentra had about **C$3.20B** of revenue and **C$102M** of profit over the last twelve months, at a market value of about **C$880M**. Only Russel Metals, the largest at about C$3.9B, has more revenue; Taiga is the smallest at about C$394M. Adentra's sales are close to Doman's, but it earns a little more on them.
 
@@ -93,7 +93,7 @@ Adentra had about **C$3.20B** of revenue and **C$102M** of profit over the last 
 | Wajax (WJX) | −11.0% | +8.8% | +14.2% | +18.9% | +23.1% | +35.2% |
 | *Average (incl. ADEN)* | −6.6% | −1.6% | +5.8% | +20.0% | +31.9% | +120% |
 
-*Source: TSX screener (November 23, 2026). Average includes ADEN; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes ADEN; blank cells skipped. Price change by window.*
 
 Before this week, Adentra was up about **12.5% over one year** and about **6.0% over one month** — the only gain in the group over the past month, when the peer average was about −6.6%. The November 24 jump comes on top of that, so the screener's one-month figure understates the recent move.
 
@@ -113,7 +113,7 @@ Russel Metals leads over the year at about **+76%**, but it gave back about **23
 | Wajax (WJX) | 11.77 | 9.71 | 0.41 | 0.37 | 1.24 | 5.49 | — |
 | *Average (incl. ADEN)* | 13.01 | 12.60 | 0.79 | 0.47 | 1.42 | 17.63 | 34.34 |
 
-*Source: TSX screener (November 23, 2026). Average includes ADEN; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes ADEN; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At the November 20 price of C$36.30, Adentra traded at about **8.7x trailing earnings**, the lowest in the group and well below the **13.0x average**. It is also the cheapest on forward P/E (9.7x), PEG, **price to book (0.88x — below book value)** and **price to free cash flow (4.9x)**. Even at the November 24 close of C$41.75, the trailing P/E is only about **10x**, still below every peer except Doman.
 
@@ -133,7 +133,7 @@ Richelieu is the most expensive at about **21.8x** earnings, which shows what th
 | Wajax (WJX) | $1.40 | 4.36% | 50.1% |
 | *Average (incl. ADEN)* | $0.98 | 3.28% | 38.2% |
 
-*Source: TSX screener (November 23, 2026). Average includes ADEN; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes ADEN; blank cells skipped. Yield = indicated.*
 
 Adentra's indicated yield is about **1.9%**, below the group average of about **3.3%**, but it pays out only about **15% of its profit**, the lowest here. The November raise lifts the quarterly dividend 6% to **C$0.17** (68 cents a year). Doman is the income pick of the group at about **6.0%**, with a payout of about 57%, and Wajax yields about 4.4%. Taiga shows no regular dividend in the screener.
 
@@ -202,7 +202,7 @@ Adentra bought a profitable, backlog-heavy commercial business for C$230M and ex
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; November 20, 2026 close; CAD; Adentra's US-dollar financials are converted to CAD by the screener). Peers are same-sector (Distribution services) building-products and industrial distributors — Doman Building Materials, Taiga Building Products, Russel Metals and Wajax — plus Richelieu Hardware (screener sector Producer manufacturing) as the closest business comparable. Average rows include ADEN and skip blank cells. Adentra's "about 10x" P/E at C$41.75 is the November 24 close divided by trailing diluted EPS of C$4.15 (StockSummarizer calculation); the ~CA$1.0B market cap in the header uses the same close. Target 1Y is S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-25 (ADEN 9, RCH 2, DBM 7, RUS 7, WJX 5 analysts; Taiga has no consensus; RCH is thin coverage). The Globe and Mail cited a C$51.28 Street average for Adentra on November 24. Deal terms, accretion, leverage and backlog are company estimates from the November 23, 2026 release; Q3 figures are from the November 9, 2026 release, in US dollars.
+Table figures are StockSummarizer TSX market data (November 20, 2026 close; CAD; Adentra's US-dollar financials are converted to CAD by the screener). Peers are same-sector (Distribution services) building-products and industrial distributors — Doman Building Materials, Taiga Building Products, Russel Metals and Wajax — plus Richelieu Hardware (screener sector Producer manufacturing) as the closest business comparable. Average rows include ADEN and skip blank cells. Adentra's "about 10x" P/E at C$41.75 is the November 24 close divided by trailing diluted EPS of C$4.15 (StockSummarizer calculation); the ~CA$1.0B market cap in the header uses the same close. Target 1Y is S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-25 (ADEN 9, RCH 2, DBM 7, RUS 7, WJX 5 analysts; Taiga has no consensus; RCH is thin coverage). The Globe and Mail cited a C$51.28 Street average for Adentra on November 24. Deal terms, accretion, leverage and backlog are company estimates from the November 23, 2026 release; Q3 figures are from the November 9, 2026 release, in US dollars.
 
 ## Sources
 
@@ -211,7 +211,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; N
 - The Globe and Mail, November 24, 2026 — Tuesday's analyst upgrades and downgrades (Stifel, Adentra)
 - MarketWatch, November 23, 2026 — Adentra Agrees to Acquire Canadian Door Supplier AccessSMT for C$230M
 - stockanalysis.com — ADEN, RCH, DBM, RUS and WJX forecast pages (S&P Global consensus; TipRanks broker actions), pulled 2026-11-25
-- TSX screener merge November 23, 2026 (2,448 rows)
+- StockSummarizer TSX market data (November 23, 2026)
 
 ## Media credits
 

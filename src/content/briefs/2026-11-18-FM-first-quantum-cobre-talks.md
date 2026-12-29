@@ -64,7 +64,7 @@ Management **narrowed 2026 copper guidance to 405,000–435,000 tonnes** (from 4
 
 First Quantum mines copper, plus gold and nickel by-products, mostly in Zambia (Kansanshi and Sentinel), with Cobre Panama in Panama on care and maintenance and smaller operations elsewhere. It does not currently pay a dividend, so returns depend on the share price.
 
-On the TSX screener First Quantum sits in the **Non-energy minerals** sector. The peers are liquid TSX-listed copper producers and developers: Lundin Mining (LUN), Hudbay Minerals (HBM), Capstone Copper (CS), Ivanhoe Mines (IVN) and Ero Copper (ERO). Teck's Class B shares are not in the screener merge, so Teck is left out.
+On the TSX screener First Quantum sits in the **Non-energy minerals** sector. The peers are liquid TSX-listed copper producers and developers: Lundin Mining (LUN), Hudbay Minerals (HBM), Capstone Copper (CS), Ivanhoe Mines (IVN) and Ero Copper (ERO). Teck's Class B shares are not in the TSX market snapshot, so Teck is left out.
 
 ### Overview table
 
@@ -78,7 +78,7 @@ On the TSX screener First Quantum sits in the **Non-energy minerals** sector. Th
 | Ero Copper (ERO) | $41.42 | $4.33B | $1.69B | $543M |
 | *Average (incl. FM)* | — | $14.7B | $4.27B | $748M |
 
-*Source: TSX screener (November 14, 2026, tsx-2026-11-14.csv) · CAD · LTM = last 12 months. Average includes FM; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 14, 2026) · CAD · LTM = last 12 months. Average includes FM; blank cells skipped.*
 
 At the November 13 close First Quantum was worth about **C$26.9 billion**, the largest company in this group, with about **C$9 billion of revenue** over the last twelve months but only **C$244 million of net income**. Lundin Mining is close in size, at about C$24.7 billion, yet earned about C$2.2 billion, roughly nine times as much. First Quantum has the biggest sales here but the thinnest profit for its size, which is why Cobre Panama matters so much to the story.
 
@@ -96,7 +96,7 @@ At the November 13 close First Quantum was worth about **C$26.9 billion**, the l
 | Ero Copper (ERO) | −18.4% | −14.1% | +5.6% | +30.0% | +76.0% | +742% |
 | *Average (incl. FM)* | −19.1% | −23.5% | −17.1% | +1.8% | +92.6% | +444% |
 
-*Source: TSX screener (November 14, 2026). Average includes FM; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes FM; blank cells skipped. Price change by window.*
 
 These returns run to the November 13 close, so they miss Monday's drop and Tuesday's rebound. **Every company in the group fell at least 14% over the last month**; First Quantum fell about 16%, and about 25% over three months. Over one year it is up about **5%**, behind Hudbay (about +27%) and Ero Copper (about +30%), while Ivanhoe Mines is the weakest, down about 42%. The pattern looks sector-wide rather than company-specific: copper fell to its lowest level since July on November 17.
 
@@ -114,7 +114,7 @@ These returns run to the November 13 close, so they miss Monday's drop and Tuesd
 | Ero Copper (ERO) | <mark>8.04</mark> | <mark>5.96</mark> | — | 2.66 | 2.29 | <mark>12.98</mark> | 27.11 |
 | *Average (incl. FM)* | 35.48 | 12.37 | 1.60 | 4.46 | 1.84 | 31.00 | 24.31 |
 
-*Source: TSX screener (November 14, 2026). Average includes FM; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes FM; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On **trailing earnings First Quantum looks very expensive, at about 110 times**, versus a group average of about 35. That is because profit over the last twelve months was small, after a weak first half that included hedging losses. On **forward earnings it is about 14 times**, a little above the group average of about 12. **Ero Copper is the cheapest on both trailing (about 8 times) and forward (about 6 times) earnings.** First Quantum trades at about **1.6 times book value**, a bit below the group average of about 1.8, and its price to free cash flow is blank because heavy spending has kept free cash flow near or below zero on the screener basis. Its PEG ratio is the lowest in the group, at 0.41, but that number leans on a large expected jump in earnings from a low base.
 
@@ -183,7 +183,7 @@ Panama's decision to open formal talks is the clearest path back for Cobre Panam
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; November 13 close; CAD), so the November 16 drop and November 17 rebound are not in the tables. Peers are same-sector (Non-energy minerals) TSX copper producers and developers: Lundin Mining, Hudbay Minerals, Capstone Copper, Ivanhoe Mines and Ero Copper; Teck Class B is not in the merge. Average rows include FM and skip blank cells. First Quantum's and Ivanhoe's price to free cash flow are blank (negative free cash flow); Lundin's and Ero's PEG are shown as not meaningful. First Quantum, Capstone, Ivanhoe and Ero pay no dividend, so there is no dividend table. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-18 (FM 22, LUN 24, HBM 23, CS 20, IVN 15, ERO 18 analysts; none below 5); broker actions via TipRanks; BMO's target and quote via Kalkine. Company figures are in US dollars from First Quantum's October 28, 2026 Q3 release; EBITDA, adjusted EPS, C1 cash cost and net debt are non-GAAP or supplementary measures. "About 40% below" and "about 68% above" compare the FM average target with the November 17 close of C$30.90.
+Table figures are StockSummarizer TSX market data (November 13 close; CAD), so the November 16 drop and November 17 rebound are not in the tables. Peers are same-sector (Non-energy minerals) TSX copper producers and developers: Lundin Mining, Hudbay Minerals, Capstone Copper, Ivanhoe Mines and Ero Copper; Teck Class B is not in the market snapshot. Average rows include FM and skip blank cells. First Quantum's and Ivanhoe's price to free cash flow are blank (negative free cash flow); Lundin's and Ero's PEG are shown as not meaningful. First Quantum, Capstone, Ivanhoe and Ero pay no dividend, so there is no dividend table. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-18 (FM 22, LUN 24, HBM 23, CS 20, IVN 15, ERO 18 analysts; none below 5); broker actions via TipRanks; BMO's target and quote via Kalkine. Company figures are in US dollars from First Quantum's October 28, 2026 Q3 release; EBITDA, adjusted EPS, C1 cash cost and net debt are non-GAAP or supplementary measures. "About 40% below" and "about 68% above" compare the FM average target with the November 17 close of C$30.90.
 
 ## Sources
 
@@ -195,7 +195,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; N
 - Investing.com — "Why is First Quantum Minerals stock rallying today?", November 17, 2026
 - Reuters via Business Recorder — "Copper falls to lowest since July as tech weakness saps risk appetite", November 17, 2026
 - stockanalysis.com — FM forecast and price targets (S&P Global consensus; JPMorgan, Scotiabank, Jefferies, RBC and Barclays actions), plus LUN, HBM, CS, IVN and ERO forecasts (pulled November 18, 2026)
-- TSX screener merge November 14, 2026 (2,561 rows)
+- StockSummarizer TSX market data (November 14, 2026)
 
 ## Media credits
 

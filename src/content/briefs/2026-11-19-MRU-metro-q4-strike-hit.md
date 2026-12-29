@@ -69,7 +69,7 @@ On the TSX screener Metro sits in the **Retail trade** sector. The peers are the
 | North West (NWC) | $58.47 | $2.78B | $2.62B | $142M |
 | *Average (incl. MRU)* | — | $41.8B | $43.9B | $1.55B |
 
-*Source: TSX screener (November 14, 2026, tsx-2026-11-14.csv) · CAD · LTM = last 12 months. Average includes MRU; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 14, 2026) · CAD · LTM = last 12 months. Average includes MRU; blank cells skipped.*
 
 At the November 13 close Metro was worth about **C$20.7B**, in the middle of this group, with about **C$22.5B of revenue** over the last twelve months and **C$899M of net income**. Loblaw is the giant, at about C$80.5B and C$2.79B of profit. Empire has more revenue than Metro (about C$32.2B) but earned only **C$219M**, so **Metro turns about 4.0% of sales into profit versus about 0.7% at Empire**, its closest pure grocery rival.
 
@@ -88,7 +88,7 @@ At the November 13 close Metro was worth about **C$20.7B**, in the middle of thi
 | North West (NWC) | +5.1% | +17.3% | +15.1% | +21.7% | +63.6% | +134% |
 | *Average (incl. MRU)* | +7.9% | +8.6% | +14.4% | +14.7% | +116% | +267% |
 
-*Source: TSX screener (November 14, 2026). Average includes MRU; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes MRU; blank cells skipped. Price change by window.*
 
 These returns run to the November 13 close, so they miss the November 18 drop. **Metro rose about 8.6% over the last month and about 11% over three months**, in line with a group that rallied broadly. Over **one year it is up only about 2.7%**, second-last in the group, well behind George Weston (about +25%), North West (about +22%) and Loblaw (about +20%); only Empire (about +1.4%) did worse. The strike year shows up clearly in the one-year column.
 
@@ -107,7 +107,7 @@ These returns run to the November 13 close, so they miss the November 18 drop. *
 | North West (NWC) | 20.01 | 16.84 | 7.61 | 1.08 | 3.32 | 21.72 | 27.73 |
 | *Average (incl. MRU)* | 33.06 | 22.59 | 3.55 | 1.79 | 10.10 | 18.92 | 53.14 |
 
-*Source: TSX screener (November 14, 2026). Average includes MRU; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes MRU; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Metro trades at about **24 times trailing earnings**, below the group average of about 33, and about **19.6 times forward earnings**, below the average of about 22.6. **Empire is the cheapest on forward earnings (about 14 times)**, sales, book value and free cash flow; Couche-Tard is cheapest on trailing P/E; Dollarama is the most expensive on almost every measure. On enterprise value to EBITDA Metro sits **right at the group average, about 12.7x**. Its price to cash is shown as not meaningful, because Metro holds very little cash relative to its size.
 
@@ -128,7 +128,7 @@ So Metro is not expensive against peers, but the multiple assumes **earnings bou
 | North West (NWC) | $1.62 | 2.87% | 55.1% |
 | *Average (incl. MRU)* | $0.99 | 1.38% | 40.4% |
 
-*Source: TSX screener (November 14, 2026). Average includes MRU; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes MRU; blank cells skipped. Yield = indicated.*
 
 Metro pays **C$0.4075 a share each quarter**, a yield of about **1.6%**, above the group average of about 1.4% but below North West at about 2.9%. It pays out about **38% of earnings**, so the dividend is well covered even after a weak year, unlike Empire's payout of about 92%. Metro's dividend per share has grown about **10% a year** over fiscal 2022–2026, and it has typically announced its annual increase with first-quarter results in late January.
 
@@ -200,7 +200,7 @@ The strike cost Metro about C$97M after tax and pushed fourth-quarter adjusted E
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; November 13 close; CAD), so the November 18 drop is not in the tables. Peers are same-sector (Retail trade) TSX food and everyday-essentials retailers: Loblaw, Empire, George Weston, Couche-Tard, Dollarama and North West; apparel, auto and furniture retailers are excluded. Average rows include MRU and skip blank cells. Metro's price to cash (423) is shown as not meaningful; PEG is blank where the screener has no value. Dividend yield is the indicated yield; dividends per share are the last full fiscal year; payout is on net income over the last 12 months. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-19 (MRU 11, L 11, EMP.A 8, WN 7, ATD 20, DOL 17, NWC 4 analysts; North West is below 5, so treat its target as thin coverage); broker actions via TipRanks; MarketBeat shows a C$104.89 MRU consensus from 9 analysts. Company figures are from Metro's November 18, 2026 Q4 release; adjusted net earnings, adjusted EPS, same-store sales and gross margin are non-GAAP or supplementary measures, and the strike impact is Metro's estimate (results are not adjusted for it). The fiscal 2027 EPS estimate (C$5.32) is the stockanalysis.com consensus. "About 5% above" compares the MRU average target with the November 18 close of C$97.58.
+Table figures are StockSummarizer TSX market data (November 13 close; CAD), so the November 18 drop is not in the tables. Peers are same-sector (Retail trade) TSX food and everyday-essentials retailers: Loblaw, Empire, George Weston, Couche-Tard, Dollarama and North West; apparel, auto and furniture retailers are excluded. Average rows include MRU and skip blank cells. Metro's price to cash (423) is shown as not meaningful; PEG is blank where the screener has no value. Dividend yield is the indicated yield; dividends per share are the last full fiscal year; payout is on net income over the last 12 months. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-19 (MRU 11, L 11, EMP.A 8, WN 7, ATD 20, DOL 17, NWC 4 analysts; North West is below 5, so treat its target as thin coverage); broker actions via TipRanks; MarketBeat shows a C$104.89 MRU consensus from 9 analysts. Company figures are from Metro's November 18, 2026 Q4 release; adjusted net earnings, adjusted EPS, same-store sales and gross margin are non-GAAP or supplementary measures, and the strike impact is Metro's estimate (results are not adjusted for it). The fiscal 2027 EPS estimate (C$5.32) is the stockanalysis.com consensus. "About 5% above" compares the MRU average target with the November 18 close of C$97.58.
 
 ## Sources
 
@@ -210,7 +210,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; N
 - stockanalysis.com — MRU forecast and price targets (S&P Global consensus; TD Cowen, Desjardins, RBC, CIBC and BMO actions), plus L, EMP.A, WN, ATD, DOL and NWC forecasts (pulled November 19, 2026)
 - MarketBeat — MRU analyst forecast, November 18, 2026
 - The Wall Street Journal — MRU quote and 52-week range, November 18, 2026
-- TSX screener merge November 14, 2026 (2,561 rows)
+- StockSummarizer TSX market data (November 14, 2026)
 
 ## Media credits
 

@@ -74,7 +74,7 @@ On the TSX screener, Constellation sits in the **Technology services** sector. T
 | OpenText (OTEX) | $39.14 | $9.48B | $7.25B | $889M |
 | *Average (incl. CSU)* | — | $33.2B | $9.30B | $1.09B |
 
-*Source: TSX screener (October 25, 2026, tsx-2026-10-25.csv) · CAD · LTM = last 12 months. Average includes CSU; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 25, 2026) · CAD · LTM = last 12 months. Average includes CSU; blank cells skipped.*
 
 Constellation is the **revenue leader** in the group, with about **C$17.5B** over the last twelve months, and at about **C$71.9B** it is second only to Thomson Reuters in market value. But net income of about **C$1.33B** trails both Thomson Reuters and CGI. That gap is mostly accounting: Constellation amortizes the intangible assets of every company it buys, which keeps reported profit low relative to the cash the businesses generate.
 
@@ -92,7 +92,7 @@ Constellation is the **revenue leader** in the group, with about **C$17.5B** ove
 | OpenText (OTEX) | +21.1% | +27.5% | +28.0% | −28.5% | −37.2% | −8.4% |
 | *Average (incl. CSU)* | +19.9% | +28.6% | +24.7% | −17.3% | +5.1% | +192% |
 
-*Source: TSX screener (October 25, 2026). Average includes CSU; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes CSU; blank cells skipped. Price change by window.*
 
 Software stocks have bounced hard. **Every name in the table rose over the last month**, and Constellation gained about **22%**, second only to Thomson Reuters at 28%. That makes the October move look sector-wide, with the AI appointment adding to a rally that was already under way.
 
@@ -112,7 +112,7 @@ Over the last year, Constellation is down about **9%**, a better result than Tho
 | OpenText (OTEX) | <mark>10.99</mark> | <mark>7.10</mark> | <mark>0.20</mark> | <mark>1.31</mark> | <mark>1.66</mark> | <mark>8.51</mark> | <mark>6.99</mark> |
 | *Average (incl. CSU)* | 31.43 | 20.43 | 5.01 | 4.87 | 5.84 | 17.86 | 33.17 |
 
-*Source: TSX screener (October 25, 2026). Average includes CSU; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes CSU; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On trailing earnings, Constellation looks expensive at about **54x**, against a group average of about 31x and the highest in the table. That number is distorted by acquisition amortization, a non-cash charge. On expected earnings for the next twelve months it is about **19x**, slightly below the 20.4x average and well below Descartes and Thomson Reuters. Price to sales of about 4.1x is also a little below the average.
 
@@ -132,7 +132,7 @@ The better lens for a cash compounder is free cash flow, and there Constellation
 | OpenText (OTEX) | $1.52 | 3.46% | 42.6% |
 | *Average (incl. CSU)* | $2.76 | 1.48% | 31.7% |
 
-*Source: TSX screener (October 25, 2026). Average includes CSU; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes CSU; blank cells skipped. Yield = indicated.*
 
 Constellation pays **US$1.00 a quarter**, about C$5.56 a share over the last year, for a yield of just **0.17%**. Its payout ratio is only about **9%** of earnings, because almost all of the cash goes into buying more businesses. OpenText yields the most in the group at about 3.5%, and Thomson Reuters about 1.7%. Topicus and Descartes don't pay a dividend. Nobody owns Constellation for income; the dividend is a small extra on top of a reinvestment story.
 
@@ -199,7 +199,7 @@ Constellation has earned its premium with three decades of disciplined acquisiti
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; October 23, 2026 closes; CAD). Constellation reports in US dollars, so the company figures in What happened are US$. Peers are same-sector (Technology services) software and IT names; Lumine, Kinaxis, RB Global and sub-C$2B names were left out. Topicus has no meaningful trailing P/E or PEG and pays no dividend, and Descartes pays no dividend, so those cells are blank. Average rows include CSU and skip blank cells. Target 1Y is the S&P Global consensus via stockanalysis.com, pulled 2026-10-25/26: CSU C$3,954 from 12 analysts (range C$3,320–5,533), TOI C$142.29 (3, thin; last updated August 6), TRI C$176.46 (19), GIB.A C$120.69 (15), DSG US$102.62 (14) and OTEX US$27.95 (12). MarketBeat (October 25) shows 10 brokerages at Moderate Buy with an average of C$3,931.27. The October 21–22 closes are from session data. The January–April 2026 software sell-off figures are from Crossroads Capital (October 8, 2026).
+Table figures are StockSummarizer TSX market data (October 23, 2026 closes; CAD). Constellation reports in US dollars, so the company figures in What happened are US$. Peers are same-sector (Technology services) software and IT names; Lumine, Kinaxis, RB Global and sub-C$2B names were left out. Topicus has no meaningful trailing P/E or PEG and pays no dividend, and Descartes pays no dividend, so those cells are blank. Average rows include CSU and skip blank cells. Target 1Y is the S&P Global consensus via stockanalysis.com, pulled 2026-10-25/26: CSU C$3,954 from 12 analysts (range C$3,320–5,533), TOI C$142.29 (3, thin; last updated August 6), TRI C$176.46 (19), GIB.A C$120.69 (15), DSG US$102.62 (14) and OTEX US$27.95 (12). MarketBeat (October 25) shows 10 brokerages at Moderate Buy with an average of C$3,931.27. The October 21–22 closes are from session data. The January–April 2026 software sell-off figures are from Crossroads Capital (October 8, 2026).
 
 ## Sources
 
@@ -211,7 +211,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; O
 - MarketBeat, October 23 and 25, 2026 — RBC target and broker consensus
 - stockanalysis.com — CSU, TOI and peer consensus targets (pulled October 25–26, 2026)
 - Crossroads Capital, October 8, 2026 — "Constellation Software (CSU): To Hit 'Em Where They Ain't" (software sell-off context)
-- TSX screener merge October 25, 2026 (2,532 rows)
+- StockSummarizer TSX market data (October 25, 2026)
 
 ## Media credits
 

@@ -66,7 +66,7 @@ South Bow is the Calgary-based liquids pipeline company that **TC Energy spun of
 | AltaGas (ALA) | $57.62 | $18.4B | $14.7B | $631M |
 | *Average (incl. SOBO)* | — | $49.7B | $21.9B | $2.07B |
 
-*Source: TSX screener (December 11, 2026, tsx-2026-12-14.csv) · CAD · LTM = last 12 months. Average includes SOBO; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 11, 2026) · CAD · LTM = last 12 months. Average includes SOBO; blank cells skipped.*
 
 **What stands out:** South Bow is a mid-sized specialist at **C$10.6 billion** in market cap — roughly a tenth the size of its former parent TC Energy (**C$99.4B**) and a fraction of Enbridge (**C$153.7B**), though nearly twice the size of Gibson Energy (**C$5.94B**). What jumps off the page is profitability: **C$647 million** of trailing net income on **C$2.31 billion** of revenue equals a **28.0% net margin**, the highest in the seven-stock peer group (ahead of Pembina at 25.1% and TC Energy at 24.7%). 
 
@@ -85,7 +85,7 @@ South Bow is the Calgary-based liquids pipeline company that **TC Energy spun of
 | AltaGas (ALA) | +2.7% | +10.3% | +5.4% | +38.4% | +131% | +72.8% |
 | *Average (incl. SOBO)* | +1.5% | +4.3% | −0.6% | +25.1% | +76.7% | +56.9% |
 
-*Source: TSX screener (December 11, 2026). Average includes SOBO; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 11, 2026). Average includes SOBO; blank cells skipped. Price change by window.*
 
 **What stands out:** South Bow gained **+29.5% over 12 months** (and **+29.7% YTD**), beating the 25.1% peer average, Enbridge (+3.0%), and TC Energy (+23.1%), while trailing only AltaGas (+38.4%) and Pembina (+32.7%). Shares cooled off over the past six months (**−6.5%**) before stabilizing over the past month (**+2.8%**). Because TC Energy completed the spin-off in October 2024, SOBO has no 5-year or 10-year standalone return history.
 
@@ -104,7 +104,7 @@ South Bow is the Calgary-based liquids pipeline company that **TC Energy spun of
 | AltaGas (ALA) | 29.01 | 23.41 | — | 1.25 | <mark>1.96</mark> | — | 82.09 |
 | *Average (incl. SOBO)* | 29.91 | 21.16 | 1.28 | 3.05 | 3.19 | 40.01 | 68.03 |
 
-*Source: TSX screener (December 11, 2026). Average includes SOBO; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 11, 2026). Average includes SOBO; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 **What stands out:** Valuation is the sharpest split in the entire sector. On equity multiples, South Bow screens as a clear bargain: the **lowest trailing P/E** at **15.8×** (versus a **29.9×** average), a **18.5× forward P/E** (below the **21.2×** average), and the **lowest P/FCF** at **9.4×** (versus **40.0×**). Yet once you bring debt into the denominator, the picture flips: South Bow trades at **19.6× trailing EV/EBITDA**, the **highest** in the seven-stock group and nearly three turns above the **16.7×** peer average (Enbridge 16.0×, TC Energy 16.5×, Pembina 16.5×, Gibson 15.3×). That enterprise-value premium is why the Grand Rapids buyout's ~8.5× EBITDA multiple matters — it helps pull blended EV/EBITDA down over time, provided debt stays on track.
 
@@ -123,7 +123,7 @@ South Bow is the Calgary-based liquids pipeline company that **TC Energy spun of
 | AltaGas (ALA) | $1.26 | 2.27% | 66.3% |
 | *Average (incl. SOBO)* | $2.55 | 4.36% | 103.7% |
 
-*Source: TSX screener (December 11, 2026). Average includes SOBO; blank cells skipped. Yield = indicated. Keyera trailing earnings payout (267%) blanked as n/m.*
+*Source: StockSummarizer TSX market data (December 11, 2026). Average includes SOBO; blank cells skipped. Yield = indicated. Keyera trailing earnings payout (267%) blanked as n/m.*
 
 **What stands out:** Income is central to the South Bow thesis. Its **5.59% indicated yield** (C$2.78 annualized; declared at US$2.00/year or US$0.50/quarter) is the **second-highest** in the peer group behind only Enbridge (**5.80%**) and more than 120 basis points above the **4.36%** peer average. Its **90.4% trailing earnings payout ratio** is below the **103.7%** group average (pipelines carry heavy depreciation, so distributable cash flow coverage is stronger than GAAP earnings payout). Adding roughly **US$60 million** of annual distributable cash flow from Grand Rapids gives management extra cushion to defend that dividend while chipping away at debt.
 
@@ -204,7 +204,7 @@ South Bow is paying about **C$920 million** for full control of Grand Rapids, a 
 
 ## Data notes
 
-- **Peer screener data:** TSX merged screener (`tsx-2026-12-14.csv`, December 11, 2026 TSX close, 2,563 rows, CAD). Peer set: same sector (*Industrial services*), liquid TSX oil & gas midstream/pipeline peers ENB, TRP, PPL, KEY, GEI, ALA. SOBO 5Y/10Y returns blanked (spun off from TC Energy in October 2024); KEY trailing earnings payout (267%) blanked as n/m.
+- **Peer market data:** StockSummarizer TSX market data (December 11, 2026 TSX close, CAD). Peer set: same sector (*Industrial services*), liquid TSX oil & gas midstream/pipeline peers ENB, TRP, PPL, KEY, GEI, ALA. SOBO 5Y/10Y returns blanked (spun off from TC Energy in October 2024); KEY trailing earnings payout (267%) blanked as n/m.
 - **Analyst consensus & 1Y price targets:** StockAnalysis TSX forecast pages (S&P Global consensus, CAD), pulled December 18, 2026 (~05:10 America/Toronto). All 7 names have 11–24 covering analysts.
 
 ## Sources

@@ -50,7 +50,7 @@ The stock fell to **C$29.97** on Friday morning, near the bottom of its one-year
 
 Ero runs two copper operations in Brazil: the **Caraíba Operations** in Bahia, its long-running underground and open-pit complex, and **Tucumã**, an open-pit mine in the Carajás mineral province that started commercial production in July 2025. Copper is the story, and Tucumã is the growth piece.
 
-On the TSX screener, Ero sits in the **Non-energy minerals** sector. We compare it with the other copper-focused TSX producers: **Lundin Mining (LUN)** and **First Quantum (FM)**, the two large diversified copper groups; **Hudbay Minerals (HBM)**, with copper operations in Peru and Canada; **Capstone Copper (CS)**, a mid-size Americas producer; and **Trekor Metals (TKO)**, a smaller producer close to Ero in size. Teck was left out because its class B shares are not in this screener export and it is far more diversified.
+On the TSX screener, Ero sits in the **Non-energy minerals** sector. We compare it with the other copper-focused TSX producers: **Lundin Mining (LUN)** and **First Quantum (FM)**, the two large diversified copper groups; **Hudbay Minerals (HBM)**, with copper operations in Peru and Canada; **Capstone Copper (CS)**, a mid-size Americas producer; and **Trekor Metals (TKO)**, a smaller producer close to Ero in size. Teck was left out because its class B shares are not in this TSX market snapshot and it is far more diversified.
 
 ### Overview table
 
@@ -64,7 +64,7 @@ On the TSX screener, Ero sits in the **Non-energy minerals** sector. We compare 
 | Trekor Metals (TKO) | $7.66 | $2.81B | $1.14B | $77M |
 | *Average (incl. ERO)* | — | $10.6B | $4.30B | $725M |
 
-*Source: TSX screener (November 23, 2026, tsx-2026-11-23.csv) · CAD · LTM = last 12 months. Average includes ERO; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 23, 2026) · CAD · LTM = last 12 months. Average includes ERO; blank cells skipped.*
 
 Ero is the second-smallest company here at about **C$3.2B** in market value; only Trekor is smaller. First Quantum is the largest at about **C$21.8B**. Ero's last-twelve-month net income of about **C$543M** is high relative to its **C$1.69B** of revenue, which is what produces its low earnings multiple below.
 
@@ -82,7 +82,7 @@ Ero is the second-smallest company here at about **C$3.2B** in market value; onl
 | Trekor Metals (TKO) | −31.6% | −38.3% | −17.5% | +20.3% | +206% | +979% |
 | *Average (incl. ERO)* | −31.5% | −42.2% | −29.5% | −5.3% | +94.3% | +459% |
 
-*Source: TSX screener (November 23, 2026). Average includes ERO; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes ERO; blank cells skipped. Price change by window.*
 
 The one-month column tells the story: every company in the group fell between about **28% and 34%** in the month to November 20, as copper prices pulled back sharply from their September record. Ero's **−34.0%** is at the bottom of that range, alongside Capstone, so the de-rating was mostly sector-wide, not Ero-specific, and it happened before the Tucumã news.
 
@@ -102,7 +102,7 @@ Over one year, Ero was roughly flat at **−0.8%**. Trekor leads at **+20.3%**, 
 | Trekor Metals (TKO) | 36.92 | 7.43 | — | 2.63 | 3.15 | 30.65 | 13.22 |
 | *Average (incl. ERO)* | 15.33 | 8.49 | 1.29 | 2.53 | 1.78 | 25.24 | 19.54 |
 
-*Source: TSX screener (November 23, 2026). Average includes ERO; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 23, 2026). Average includes ERO; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At C$30.76, Ero traded at about **5.97x trailing earnings**, the lowest in the group and well below the **15.33x** average. First Quantum's 89x P/E on thin earnings is shown as not meaningful and left out of that average. On forward earnings Ero is about **4.57x** versus an average of **8.49x**, and on enterprise value to EBITDA it is about **4.14x** versus about **6.18x**, again the lowest. Its price to free cash flow of **9.64x** is also the cheapest.
 
@@ -176,7 +176,7 @@ Ero Copper has built a second mine that was supposed to carry almost half of thi
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; November 20, 2026 close, before the Tucumã halt; CAD). No newer screener exports were available on November 28. Peers are same-sector (Non-energy minerals) copper-focused producers: Lundin Mining and First Quantum (large copper groups), Hudbay Minerals and Capstone Copper (mid-size Americas copper producers) and Trekor Metals (closest in size); Teck was left out (class B shares not in the export, diversified). First Quantum's 89x trailing P/E is shown as not meaningful and excluded from the P/E average; PEG values for Ero and Lundin are distorted and blanked. Ero pays no dividend, so there is no dividend table. Average rows include ERO and skip blank cells. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-28 (ERO 17, LUN 24, FM 22, HBM 24, CS 21, TKO 8 analysts); Ero's consensus was last updated November 19, before the halt. Halt details, fines and the restart condition are from Ero's November 26, 2026 release and the SEMAS notice; Tucumã guidance, production and cash costs from Ero's Q3 2026 results (November 2, 2026); analyst impact estimates (TD Securities, National Bank Financial, Jefferies) as reported by MINING.COM on November 27, 2026. C1 cash costs are a non-IFRS measure in US dollars.
+Table figures are StockSummarizer TSX market data (November 20, 2026 close, before the Tucumã halt; CAD). No newer TSX market snapshots were available on November 28. Peers are same-sector (Non-energy minerals) copper-focused producers: Lundin Mining and First Quantum (large copper groups), Hudbay Minerals and Capstone Copper (mid-size Americas copper producers) and Trekor Metals (closest in size); Teck was left out (class B shares not in the snapshot, diversified). First Quantum's 89x trailing P/E is shown as not meaningful and excluded from the P/E average; PEG values for Ero and Lundin are distorted and blanked. Ero pays no dividend, so there is no dividend table. Average rows include ERO and skip blank cells. Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-28 (ERO 17, LUN 24, FM 22, HBM 24, CS 21, TKO 8 analysts); Ero's consensus was last updated November 19, before the halt. Halt details, fines and the restart condition are from Ero's November 26, 2026 release and the SEMAS notice; Tucumã guidance, production and cash costs from Ero's Q3 2026 results (November 2, 2026); analyst impact estimates (TD Securities, National Bank Financial, Jefferies) as reported by MINING.COM on November 27, 2026. C1 cash costs are a non-IFRS measure in US dollars.
 
 ## Sources
 
@@ -186,7 +186,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-23.csv`, 2,448 rows; N
 - Ero Copper Q3 2026 results release, November 2, 2026
 - Investing.com, November 27, 2026 — S&P/TSX Composite close and session movers
 - stockanalysis.com — ERO consensus and broker coverage (TipRanks); LUN, FM, HBM, CS, TKO consensus (pulled 2026-11-28)
-- TSX screener merge November 23, 2026 (2,448 rows)
+- StockSummarizer TSX market data (November 23, 2026)
 
 ## Media credits
 

@@ -66,7 +66,7 @@ BlackBerry is based in Waterloo and runs two main businesses: **QNX**, embedded 
 | Lightspeed (LSPD) | $13.61 | $1.74B | $1.73B | −$95M |
 | *Average (incl. BB)* | — | $8.83B | $4.10B | $454M |
 
-*Source: TSX screener (December 11, 2026 close, tsx-2026-12-14.csv) · CAD · LTM = last 12 months. Average includes BB; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close) · CAD · LTM = last 12 months. Average includes BB; blank cells skipped.*
 
 **What stands out:** At **C$8.98 billion**, BlackBerry is a mid-sized name in this group: about a third of CGI (**C$25.2B**), a bit smaller than Descartes (**C$10.9B**), and well ahead of Docebo (**C$1.21B**) and Lightspeed (**C$1.74B**). Its trailing net margin is about **13%** (C$112M on C$851M), roughly in line with Open Text (about 12.5%) and CGI (about 10.9%), but about half of Descartes at about **24%**. Kinaxis, the closest peer by revenue (C$872M), earned C$125M, a similar profit on a similar revenue base, at a much lower multiple.
 
@@ -89,7 +89,7 @@ BlackBerry is based in Waterloo and runs two main businesses: **QNX**, embedded 
 | Lightspeed (LSPD) | −5.6% | −1.7% | +0.1% | −20.0% | −75.5% | −24.8% |
 | *Average (incl. BB)* | +0.0% | +22.8% | +31.1% | +27.8% | −9.6% | +134% |
 
-*Source: TSX screener (December 11, 2026 close). Average includes BB; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close). Average includes BB; blank cells skipped. Price change by window.*
 
 **What stands out:** BlackBerry's **+153%** one-year gain is more than double the best peer, Docebo at **+62.8%**. Kinaxis gained **36.1%**, while CGI (−2.1%), Descartes (−0.8%), Lightspeed (−20.0%) and Open Text (−34.4%) all fell. Most of the move is recent: **+44.3%** over three months and **+16.2%** over one month, and that is before Friday's 8.68% jump. Over five years, though, BlackBerry is up only **35.4%**, which shows how long the turnaround from the old handset business took.
 
@@ -112,7 +112,7 @@ BlackBerry is based in Waterloo and runs two main businesses: **QNX**, embedded 
 | Lightspeed (LSPD) | — | 11.86 | 1.02 | <mark>0.88</mark> | 49.24 | 54.96 |
 | *Average (incl. BB)* | 37.81 | 24.14 | 5.16 | 4.70 | 28.45 | 33.49 |
 
-*Source: TSX screener (December 11, 2026 close). Average includes BB; blank cells skipped. Highlighted = lowest (cheapest) positive value per column: Open Text on P/E, forward P/E, P/S, EV/EBITDA and P/FCF; Lightspeed on P/B. Lightspeed P/E blank (trailing loss); Docebo P/B blank (negative book value).*
+*Source: StockSummarizer TSX market data (December 11, 2026 close). Average includes BB; blank cells skipped. Highlighted = lowest (cheapest) positive value per column: Open Text on P/E, forward P/E, P/S, EV/EBITDA and P/FCF; Lightspeed on P/B. Lightspeed P/E blank (trailing loss); Docebo P/B blank (negative book value).*
 
 **What stands out:** BlackBerry is the **most expensive** stock in the group on trailing P/E (**83.8×** vs a **37.8×** average), forward P/E (**49.8×** vs **24.1×**), P/S (**11.7×** vs **5.2×**), EV/EBITDA (**55.3×** vs **28.4×**) and P/FCF (**77.0×** vs **33.5×**). The forward P/E is much lower than the trailing figure, which says analysts expect earnings to grow, but even on forward earnings BlackBerry is about twice the peer average. Open Text sits at the other end at **8.2×** trailing earnings.
 
@@ -197,7 +197,7 @@ BlackBerry delivered a strong quarter: revenue up 15%, QNX up 35%, and a third s
 
 ## Data notes
 
-- **Peer screener data:** TSX merged screener (`tsx-2026-12-14.csv`, December 11, 2026 TSX close, 2,563 rows; CAD). Andrew's Mac was offline on December 19, so this newest merge on the box was used. Peer set: same sector (*Technology services*), liquid TSX software peers CGI, Descartes, Open Text, Kinaxis, Docebo and Lightspeed. Constellation Software and Thomson Reuters were excluded because they were covered recently. Averages include BB and skip blank cells. Lightspeed P/E blank (trailing loss); Docebo P/B blank (negative book value). BlackBerry pays no dividend, so the Dividends table is omitted.
+- **Peer market data:** StockSummarizer TSX market data (December 11, 2026 TSX close, CAD). Andrew's Mac was offline on December 19, so this newest merge on the box was used. Peer set: same sector (*Technology services*), liquid TSX software peers CGI, Descartes, Open Text, Kinaxis, Docebo and Lightspeed. Constellation Software and Thomson Reuters were excluded because they were covered recently. Averages include BB and skip blank cells. Lightspeed P/E blank (trailing loss); Docebo P/B blank (negative book value). BlackBerry pays no dividend, so the Dividends table is omitted.
 - **Analyst consensus & 1Y price targets:** stockanalysis.com forecast pages (S&P Global consensus), pulled December 19, 2026 (~05:15 America/Toronto). BB C$14.37 (8 analysts, Hold), CGI C$128.75 (14, Buy), Kinaxis C$255.14 (10, Buy), Lightspeed C$16.20 (18, Hold); Descartes US$111.42 (14, Buy), Open Text US$28.05 (11, Hold) and Docebo US$37.95 (11, Buy) converted to CAD at 1.4445. All names have 8 or more analysts.
 - **Results and price moves:** BlackBerry Q3 FY2027 results release, December 17, 2026; earnings call coverage, December 18, 2026. Price history from StockAnalysis TSX history: December 18 close C$18.40 (+8.68%).
 
@@ -207,10 +207,10 @@ BlackBerry delivered a strong quarter: revenue up 15%, QNX up 35%, and a third s
 - Zacks, *BB Q3 Earnings Call Takeaways Highlight QNX Growth and Raised Outlook*, December 18, 2026: https://finance.yahoo.com/markets/stocks/articles/bb-q3-earnings-call-takeaways-140000930.html
 - StockAnalysis BB price history: https://stockanalysis.com/quote/tsx/BB/history/
 - StockAnalysis forecast pages (BB, GIB.A, KXS, LSPD; DSGX, OTEX, DCBO US listings): https://stockanalysis.com/quote/tsx/BB/forecast/
-- TSX screener merge December 14, 2026 (2,563 rows)
+- StockSummarizer TSX market data (December 14, 2026)
 
 ## Media credits
 
-Wikimedia Commons: BlackBerry logo (*File:Blackberry Logo.svg*, public domain); "BlackBerry Limited 1 2022-10-08.jpeg" by FASTILY (CC BY-SA 4.0); "Mercedes-Benz CLA45 AMG 4MATIC interior.jpg" by TTTNIS (public domain); "Uptown Waterloo (Aerial) - Waterloo, ON.jpg" by JFVoll (CC BY-SA 3.0); "Uptown Waterloo, Ontario.jpg" by Andre Recnik (CC BY-SA 3.0); "University of Waterloo (Waterloo Campus) - Waterloo, Ontario.jpg" by JFVoll (CC BY-SA 4.0); "360-degree surround-view parking camera display on an infotainment screen.jpg" by Tessa Bury (CC BY 4.0); "Clinchen audi.jpg" by Nestor Jarque (CC BY 3.0); "OTTO 1500 .jpg" by M P Hennessey (CC BY-SA 4.0). No AI-generated images were used.
+Wikimedia Commons: BlackBerry logo (*File:Blackberry Logo.svg*, public domain); "BlackBerry Limited 1 2022-10-08.jpeg" by FASTILY (CC BY-SA 4.0); "Mercedes-Benz CLA45 AMG 4MATIC interior.jpg" by TTTNIS (public domain); "Uptown Waterloo (Aerial) - Waterloo, ON.jpg" by JFVoll (CC BY-SA 3.0); "Uptown Waterloo, Ontario.jpg" by Andre Recnik (CC BY-SA 3.0); "University of Waterloo (Waterloo Campus) - Waterloo, Ontario.jpg" by JFVoll (CC BY-SA 4.0); "360-degree surround-view parking camera display on an infotainment screen.jpg" by Tessa Bury (CC BY 4.0); "Clinchen audi.jpg" by Nestor Jarque (CC BY 3.0); "OTTO 1500.jpg" by M P Hennessey (CC BY-SA 4.0). No AI-generated images were used.
 
 By **Andrew** · [stocksummarizer.com](https://stocksummarizer.com)

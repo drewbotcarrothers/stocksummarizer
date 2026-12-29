@@ -64,7 +64,7 @@ On the TSX screener, TC Energy sits in the **Industrial services** sector. The p
 | South Bow (SOBO) | $48.51 | $10.1B | $2.11B | $602M |
 | *Average (incl. TRP)* | — | $59.8B | $23.3B | $2.49B |
 
-*Source: TSX screener (September 25, 2026, tsx-2026-09-25.csv) · CAD · LTM = last 12 months. Average includes TRP; blank cells skipped.*
+*Source: StockSummarizer TSX market data (September 25, 2026) · CAD · LTM = last 12 months. Average includes TRP; blank cells skipped.*
 
 TC Energy is about an **C$84B** company, roughly half of Enbridge and more than twice Pembina. It reported about **C$16.0B** of revenue and **C$3.60B** of net income over the last twelve months, a net margin above **20%**, far richer than Enbridge's because TC Energy has little pass-through marketing revenue. South Bow is the smallest at about C$10B.
 
@@ -81,7 +81,7 @@ TC Energy is about an **C$84B** company, roughly half of Enbridge and more than 
 | South Bow (SOBO) | −5.6% | −6.4% | +2.9% | +24.7% | +73.2% | +73.2% |
 | *Average (incl. TRP)* | −4.9% | −10.0% | −2.7% | +13.3% | +53.6% | +42.0% |
 
-*Source: TSX screener (September 25, 2026). Average includes TRP; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes TRP; blank cells skipped. Price change by window.*
 
 Over three months TC Energy is down about **15%**, nearly matching Enbridge's slide, while Pembina is down only about 4%. Over one year TC Energy is up about **14.5%**, in line with Pembina and Keyera, while Enbridge is roughly flat and South Bow leads near **25%**. Keyera has the weakest one-month tape, down about 11%. The recent weakness looks **sector-wide**, concentrated in the two largest pipeline names.
 
@@ -100,7 +100,7 @@ The longer windows are modest. TC Energy is up about **35%** over five years and
 | South Bow (SOBO) | <mark>16.83</mark> | 18.86 | <mark>0.38</mark> | 4.78 | 2.68 | <mark>10.75</mark> | <mark>9.83</mark> |
 | *Average (incl. TRP)* | 25.57 | 20.43 | 0.38 | 3.76 | 2.80 | 28.15 | 78.33 |
 
-*Source: TSX screener (September 25, 2026). Average includes TRP; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes TRP; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 TC Energy trades at about **25x trailing earnings** and **22x forward**, close to the peer average of about 26x and 20x. It is the **richest name on price to sales**, near **5.5x**, because its high-margin gas pipelines book less revenue per dollar of profit than Enbridge or Keyera. **South Bow looks cheapest** on trailing P/E, PEG, free cash flow and cash, while Enbridge is cheapest on sales near 1.8x.
 
@@ -119,7 +119,7 @@ On free cash flow TC Energy is in the middle of the pack, at about **22x** again
 | South Bow (SOBO) | $2.78 | 5.88% | 96.8% |
 | *Average (incl. TRP)* | $2.98 | 4.93% | 119.9% |
 
-*Source: TSX screener (September 25, 2026). Average includes TRP; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes TRP; blank cells skipped. Yield = indicated.*
 
 TC Energy pays **C$3.40** a share a year, an indicated yield of about **4.2%**, the **lowest in this group**. The peer average is about 4.9%, with Enbridge near **5.8%** and South Bow near **5.9%**. Trailing GAAP payout ratios print above 100% for most of these names, including TC Energy near **104%**. That is common in midstream, where GAAP earnings sit below distributable cash flow, but it means the payout ratio alone isn't a reliable coverage signal. Income investors get a solid yield with a stronger one-year price record than Enbridge's.
 
@@ -185,14 +185,14 @@ TC Energy has earned its reputation as a disciplined gas pipeline operator: high
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-09-25.csv`, 929 rows; September 24 close; CAD); a later September 26 screener refresh was not available, so the tables use this merge. Peers are same-sector (Industrial services) midstream names: Enbridge, Pembina, Keyera and South Bow; Waste Connections was excluded as waste management. Average rows include TRP and skip blank cells. Payout ratios are trailing GAAP figures; values above 100% are common in midstream. Target 1Y is S&P Global consensus via stockanalysis.com, pulled 2026-10-01 (TRP 24, ENB 23, PPL 19, KEY 15, SOBO 15 analysts; none under 5); MarketBeat cited about C$95.64 from 15 analysts on September 26. The September 30 close of CA$82.39 (stockanalysis.com) is about 2.2% below the screener print. Deal figures are from TC Energy's September 21, 2026 release.
+Table figures are StockSummarizer TSX market data (September 24 close; CAD); a later September 26 screener refresh was not available, so the tables use this snapshot. Peers are same-sector (Industrial services) midstream names: Enbridge, Pembina, Keyera and South Bow; Waste Connections was excluded as waste management. Average rows include TRP and skip blank cells. Payout ratios are trailing GAAP figures; values above 100% are common in midstream. Target 1Y is S&P Global consensus via stockanalysis.com, pulled 2026-10-01 (TRP 24, ENB 23, PPL 19, KEY 15, SOBO 15 analysts; none under 5); MarketBeat cited about C$95.64 from 15 analysts on September 26. The September 30 close of CA$82.39 (stockanalysis.com) is about 2.2% below the screener print. Deal figures are from TC Energy's September 21, 2026 release.
 
 ## Sources
 
 - TC Energy news release (GlobeNewswire), September 21, 2026 — agreement to sell Energía Occidente de México to ESENTIA Energy Development affiliates
 - Broker notes: TD Cowen (September 14, 2026), Scotiabank (September 22, 2026), BMO, ATB, Raymond James and Morgan Stanley (September 2026)
 - stockanalysis.com — S&P Global consensus for TRP, ENB, PPL, KEY and SOBO (pulled 2026-10-01) and September 30 close; MarketBeat TRP consensus (September 26, 2026)
-- TSX screener merge September 25, 2026 (929 rows)
+- StockSummarizer TSX market data (September 25, 2026)
 
 ## Media credits
 

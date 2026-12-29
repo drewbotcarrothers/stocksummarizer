@@ -76,7 +76,7 @@ On the TSX screener, Curaleaf sits in the **Process industries** sector. Green T
 | TerrAscend (TSND) | $0.56 | $192M | $371M | −$31M |
 | *Average (incl. CURA)* | — | $1.23B | $956M | −$97M |
 
-*Source: TSX screener (December 11, 2026 close, tsx-2026-12-14.csv) · CAD · LTM = last 12 months. Average includes CURA; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close) · CAD · LTM = last 12 months. Average includes CURA; blank cells skipped.*
 
 **What stands out:** At **C$2.57 billion**, Curaleaf was the largest company in the group, ahead of Verano (**C$2.17B**) and Green Thumb (**C$1.83B**), and about twice the **C$1.23B** average. Its trailing revenue of **C$1.87B** is the biggest in the group. But Curaleaf lost **C$30M** over the last twelve months, while Green Thumb, on similar revenue of C$1.72B, earned **C$137M**. Scale has not yet translated into profit for Curaleaf, which is part of why taxes and cash flow matter so much.
 
@@ -96,7 +96,7 @@ On the TSX screener, Curaleaf sits in the **Process industries** sector. Green T
 | TerrAscend (TSND) | −6.7% | −35.6% | −39.8% | −43.4% | −92.5% | −58.5% |
 | *Average (incl. CURA)* | −14.0% | −25.1% | −24.7% | −36.1% | −86.5% | −68.3% |
 
-*Source: TSX screener (December 11, 2026 close). Average includes CURA; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close). Average includes CURA; blank cells skipped. Price change by window.*
 
 **What stands out:** Over the past year to December 11, Curaleaf fell **25.7%**, better than the **36.1%** group average but still a steep loss. Over the past month it fell **18.0%**, worse than the 14.0% average, with only Aurora (−23.2%) and Canopy Growth (−24.7%) falling more. The weakness was broad: every peer was down over one year, from Green Thumb at −21.2% to Canopy Growth at −67.9%.
 
@@ -118,7 +118,7 @@ Over three months Curaleaf fell 25.7%, while Aurora gained 4.8% amid the takeove
 | TerrAscend (TSND) | — | — | — | 0.43 | 1.67 | <mark>4.65</mark> | 2.86 |
 | *Average (incl. CURA)* | 14.81 | 21.65 | 0.11 | 0.88 | 1.01 | 13.84 | 5.11 |
 
-*Source: TSX screener (December 11, 2026 close). Average includes CURA; blank cells skipped. Highlighted = lowest (cheapest) positive value per column: Green Thumb on P/E, forward P/E and PEG; Verano on P/S; Canopy Growth on P/B and Price/Cash; TerrAscend on P/FCF. Trailing and forward P/E blank where a company lost money or no estimate is shown; PEG blank where not meaningful.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close). Average includes CURA; blank cells skipped. Highlighted = lowest (cheapest) positive value per column: Green Thumb on P/E, forward P/E and PEG; Verano on P/S; Canopy Growth on P/B and Price/Cash; TerrAscend on P/FCF. Trailing and forward P/E blank where a company lost money or no estimate is shown; PEG blank where not meaningful.*
 
 **What stands out:** Even before Friday, Curaleaf was the **most expensive** stock in the group on every multiple where it has a value. Its price to sales of **1.37×** compares with a **0.88×** average, price to book of **2.13×** with **1.01×**, price to free cash flow of **38.2×** with **13.8×**, and price to cash of **17.19×** with **5.11×**. On EV/EBITDA, a measure shown in the video, it was also the highest at **12.80×** against an **8.52×** average. Because Curaleaf lost money over the last twelve months, its trailing P/E is not meaningful; Green Thumb, the only peer with positive trailing earnings in the table, trades at 14.8×.
 
@@ -202,7 +202,7 @@ Curaleaf lost almost a quarter of its value on Friday, December 18, after a DEA 
 
 ## Data notes
 
-- **Peer screener data:** TSX merged screener (`tsx-2026-12-14.csv`, December 11, 2026 TSX close, 2,563 rows; CAD). No newer screener exports were in Andrew's Downloads on December 20, so this newest merge was used. Peer set: cannabis companies in the same sector (*Process industries*): Green Thumb Industries (GTII, CSE listing), Verano Holdings (VRNO, Cboe Canada listing), Aurora Cannabis (ACB), Canopy Growth (WEED) and TerrAscend (TSND). Organigram was excluded because of its pending Aurora deal; smaller names were skipped for liquidity. Averages include CURA and skip blank cells. Trailing P/E is blank for companies with trailing losses. Curaleaf pays no dividend, so the Dividends table is omitted.
+- **Peer market data:** StockSummarizer TSX market data (December 11, 2026 TSX close, CAD). No newer TSX market snapshots were in Andrew's Downloads on December 20, so this newest merge was used. Peer set: cannabis companies in the same sector (*Process industries*): Green Thumb Industries (GTII, CSE listing), Verano Holdings (VRNO, Cboe Canada listing), Aurora Cannabis (ACB), Canopy Growth (WEED) and TerrAscend (TSND). Organigram was excluded because of its pending Aurora deal; smaller names were skipped for liquidity. Averages include CURA and skip blank cells. Trailing P/E is blank for companies with trailing losses. Curaleaf pays no dividend, so the Dividends table is omitted.
 - **Analyst consensus & 1Y price targets:** stockanalysis.com forecast pages (S&P Global consensus), CAD, pulled December 20, 2026 (~05:20 America/Toronto): CURA C$19.98 (3 analysts, Strong Buy; low C$17.07, high C$25.17; targets last updated November 4, 2026), GTII C$21.63 (8, Strong Buy), VRNO C$25.69 (7, Strong Buy), WEED C$1.97 (8, Hold), TSND C$1.90 (3, Strong Buy). ACB C$6.60 (3, Hold) from MarketBeat TSE. Thin coverage (fewer than 5 analysts): CURA, ACB, TSND.
 - **News and price moves:** Dow Jones via Morningstar, December 18, 2026; Barron's via Dow Jones, December 18, 2026 (Section 280E, US$476 million potential tax liabilities, ETF −25%, Verano −38%). StockAnalysis TSX price history: December 18 close C$6.86 (−24.53%, volume 1,240,249); December 17 close C$9.09. Approximate market-value loss: about 265.8 million shares (screener market cap ÷ price) × C$2.23 ≈ C$590 million. Q3 2026 results (released November 3, 2026): revenue US$352.7 million (+10.9%), adjusted EBITDA US$77.6 million (22.0% margin), net loss from continuing operations US$37.4 million. Balance sheet (screener, CAD): net debt C$1.457 billion.
 
@@ -214,7 +214,7 @@ Curaleaf lost almost a quarter of its value on Friday, December 18, after a DEA 
 - Curaleaf, *Curaleaf Sends Letter to Aurora Shareholders*, September 15, 2026: https://www.prnewswire.com/news-releases/curaleaf-sends-letter-to-aurora-shareholders-302878534.html
 - Organigram and Aurora Cannabis, proxy voting deadline reminder, December 15, 2026: https://markets.ft.com/data/announce/detail?dockey=600-202612151630BIZWIRE_USPRX____20261215_BW132657-1
 - StockAnalysis CURA price history and forecast: https://stockanalysis.com/quote/tsx/CURA/history/ · https://stockanalysis.com/quote/tsx/CURA/forecast/
-- TSX screener merge December 14, 2026 (2,563 rows)
+- StockSummarizer TSX market data (December 14, 2026)
 
 ## Media credits
 

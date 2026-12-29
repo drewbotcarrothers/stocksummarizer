@@ -66,7 +66,7 @@ We compare Lundin Gold with five liquid **gold producers** from the same screene
 | Eldorado (ELD) | $52.28 | $13.7B | $2.81B | $839M |
 | *Average (incl. LUG)* | — | $52.5B | $11.5B | $4.22B |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes LUG; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes LUG; blank cells skipped.*
 
 
 Lundin Gold sits in the middle of this group on size: about **C$20.6B** of market value, next to Alamos (~C$19B) and well below Agnico and Barrick. On **C$2.8B** of last-twelve-months revenue it still posts about **C$1.3B** of net income — a reminder that Fruta del Norte's grade profile can punch above its revenue scale.
@@ -85,7 +85,7 @@ Lundin Gold sits in the middle of this group on size: about **C$20.6B** of marke
 | Eldorado (ELD) | −11.4% | +21.6% | +5.6% | +25.5% | +407% | +121% |
 | *Average (incl. LUG)* | −12.9% | +11.2% | −16.7% | +4.4% | +390% | +500% |
 
-*Source: TSX screener (October 8, 2026). Average includes LUG; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes LUG; blank cells skipped. Price change by window.*
 
 
 Through the October 8 screener window, Lundin Gold was down about **10%** over one year and about **14%** over one month — worse than Agnico and Barrick on the one-year tape, and in line with a soft month for most of the group. Eldorado led the one-year list at about **+25%**. Friday's **+10.5%** bounce is **not** in these performance columns (they end October 8), so the near-term chart looks better than the table after the print.
@@ -104,7 +104,7 @@ Through the October 8 screener window, Lundin Gold was down about **10%** over o
 | Eldorado (ELD) | 13.30 | <mark>7.99</mark> | 0.33 | 4.95 | <mark>1.40</mark> | — | 16.88 |
 | *Average (incl. LUG)* | 12.72 | 11.31 | 0.17 | 5.39 | 6.54 | 19.94 | 18.83 |
 
-*Source: TSX screener (October 8, 2026). Average includes LUG; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes LUG; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 
 On trailing earnings, Lundin Gold at about **16x** lines up with Agnico and sits above Barrick (~10x) and Kinross (~9x). Free-cash-flow multiple near **15x** is cheaper than Agnico and Alamos but richer than Kinross. The outlier is **price to book near 27x**: Fruta del Norte is a high-grade single asset with thin book equity, so the ratio is a reading aid more than a classic "cheap/expensive" signal. Forward earnings near **13x** still leave Lundin Gold above Barrick and Kinross.
@@ -123,7 +123,7 @@ On trailing earnings, Lundin Gold at about **16x** lines up with Agnico and sits
 | Eldorado (ELD) | — | 0.57% | 5.2% |
 | *Average (incl. LUG)* | $1.07 | 1.04% | 14.2% |
 
-*Source: TSX screener (October 8, 2026). Average includes LUG; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes LUG; blank cells skipped. Yield = indicated.*
 
 
 Lundin Gold pays about **C$1.65** per share annually for an indicated yield near **1.9%** at the October 8 price — above the peer average (~1.0%) and close to Barrick's lead yield. The payout sits near **31%** of trailing earnings, so the dividend has cover, but income is not the main thesis after a production print like this.
@@ -192,12 +192,12 @@ Lundin Gold just printed the strongest Fruta del Norte quarter on record and the
 
 ## Data notes
 
-Screener figures (price, performance, valuation, dividends, ratings) come from the TSX screener merge `tsx-2026-10-08.csv` (3,581 rows; LUG present). That file's prices predate the October 9 rally; the October 9 close of about C$95.82 is web-sourced for news context. Target 1Y figures: S&P Global consensus via stockanalysis.com for LUG, ABX, K, AGI and ELD (pulled 2026-10-12); AEM from MarketBeat TSE (9 analysts). Production and guidance figures are from Lundin Gold's October 8, 2026 news release.
+Screener figures (price, performance, valuation, dividends, ratings) come from StockSummarizer TSX market data. Those prices predate the October 9 rally; the October 9 close of about C$95.82 is web-sourced for news context. Target 1Y figures: S&P Global consensus via stockanalysis.com for LUG, ABX, K, AGI and ELD (pulled 2026-10-12); AEM from MarketBeat TSE (9 analysts). Production and guidance figures are from Lundin Gold's October 8, 2026 news release.
 
 ## Sources
 
 - Lundin Gold news release, October 8, 2026 — Q3 2026 production of 153,736 oz at Fruta del Norte
-- TSX screener merge `tsx-2026-10-08.csv`
+- StockSummarizer TSX market data
 - stockanalysis.com forecast pages (LUG, ABX, K, AGI, ELD) — S&P Global consensus targets
 - MarketBeat TSE AEM forecast — C$295.33 (9 analysts)
 - StreetInsider / Benzinga — UBS maintains Buy, raises Lundin Gold PT to C$98 (October 2026)

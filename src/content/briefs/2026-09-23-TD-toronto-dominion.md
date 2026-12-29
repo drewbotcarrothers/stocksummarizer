@@ -63,7 +63,7 @@ On the TSX screener, TD sits in the **Finance** sector, and the natural comparis
 | CIBC (CM) | $159.05 | $144.4B | $62.4B | $10.1B |
 | *Average (incl. TD)* | — | $231.7B | $93.0B | $13.6B |
 
-*Source: TSX screener (September 18, 2026, tsx-2026-09-18.csv) · CAD · LTM = last 12 months. Average includes TD; blank cells skipped.*
+*Source: StockSummarizer TSX market data (September 18, 2026) · CAD · LTM = last 12 months. Average includes TD; blank cells skipped.*
 
 TD is the **second-largest** bank in the group at about **C$288B** of market value, behind RBC's C$395B, with about **C$113B** of trailing revenue and **C$16.2B** of net income. BMO, Scotiabank and CIBC are each about half to three-fifths of TD's market value, so TD's scale is firmly Big Five core.
 
@@ -80,7 +80,7 @@ TD is the **second-largest** bank in the group at about **C$288B** of market val
 | CIBC (CM) | −7.1% | +0.3% | +21.4% | +44.0% | +116% | +213% |
 | *Average (incl. TD)* | −2.9% | +1.7% | +30.7% | +45.8% | +100% | +189% |
 
-*Source: TSX screener (September 18, 2026). Average includes TD; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (September 18, 2026). Average includes TD; blank cells skipped. Price change by window.*
 
 Over twelve months TD is up about **59%**, ahead of Scotiabank (about 48%), CIBC (44%), RBC (42%) and BMO (36%). The whole group re-rated, with every bank up more than a third, but TD's lead reflects the **recovery from its remediation discount** as much as the sector tide. Over the last month TD dipped about 1%; Scotiabank was the only bank in the green.
 
@@ -99,7 +99,7 @@ Over longer windows TD is up about **106%** in five years and **198%** in ten, c
 | CIBC (CM) | <mark>15.28</mark> | 14.44 | 0.59 | 4.57 | 2.44 | 4.99 | — |
 | *Average (incl. TD)* | 17.71 | 15.16 | 1.12 | 4.58 | 2.40 | 6.42 | — |
 
-*Source: TSX screener (September 18, 2026). Average includes TD; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (September 18, 2026). Average includes TD; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At about **18.3x trailing earnings** and **15.6x forward**, TD trades slightly above the group averages of about 17.7x and 15.2x. **CIBC screens cheapest** on trailing P/E (about 15.3x), and **Scotiabank is lowest** on forward P/E, PEG, price to sales and price to book. TD's price to book of about **2.45x** sits a little above the 2.40x average, which is the clearest sign that the discount the market used to apply to TD has closed.
 
@@ -118,7 +118,7 @@ Bank price-to-free-cash-flow figures swing with deposits and lending flows, so t
 | CIBC (CM) | $3.88 | 2.69% | 39.8% |
 | *Average (incl. TD)* | $4.98 | 2.80% | 47.9% |
 
-*Source: TSX screener (September 18, 2026). Average includes TD; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (September 18, 2026). Average includes TD; blank cells skipped. Yield = indicated.*
 
 TD pays **C$4.20** a year on the screener (trailing; the current quarterly rate of C$1.12 annualizes to about C$4.48), for an indicated yield near **2.6%** and a payout of about **46%** of earnings. That is close to the group averages of 2.8% and 48%. Scotiabank offers the highest yield at about 3.5%, with the highest payout near 58%. TD's dividend is well covered, but at this price the **total-return story is about buybacks** more than a big yield.
 
@@ -184,14 +184,14 @@ TD has earned its re-rating: record adjusted earnings, a fifth straight quarter 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-09-18.csv`, 2,566 rows; CAD). Peers are the rest of the Big Five banks in the Finance sector: RBC (largest bank), BMO (the other big U.S. footprint), Scotiabank (international) and CIBC (Canada-focused); insurers, smaller lenders and asset managers were skipped as not comparable. Average rows include TD and skip blank cells. Forward P/E comes from the same screener merge (it was not shown in the video's valuation still); PEG is blank for TD and Price/Cash is blank for all five banks in this merge. Target 1Y is MarketBeat / stockanalysis consensus pulled 2026-09-23 (TD about 11 analysts; peer analyst counts were not recorded, so those cells are blank). Q3 figures and the capital-return and branch commentary are from TD's August 27, 2026 release and earnings call. Video chapter times come from the rendered video's section timings.
+Table figures are StockSummarizer TSX market data (CAD). Peers are the rest of the Big Five banks in the Finance sector: RBC (largest bank), BMO (the other big U.S. footprint), Scotiabank (international) and CIBC (Canada-focused); insurers, smaller lenders and asset managers were skipped as not comparable. Average rows include TD and skip blank cells. Forward P/E comes from the same TSX market snapshot (it was not shown in the video's valuation still); PEG is blank for TD and Price/Cash is blank for all five banks in this snapshot. Target 1Y is MarketBeat / stockanalysis consensus pulled 2026-09-23 (TD about 11 analysts; peer analyst counts were not recorded, so those cells are blank). Q3 figures and the capital-return and branch commentary are from TD's August 27, 2026 release and earnings call. Video chapter times come from the rendered video's section timings.
 
 ## Sources
 
 - TD Bank Group Q3 2026 results release, August 27, 2026, and Q3 investor presentation
 - TD Q3 2026 earnings call — capital-return commentary (over C$13B in fiscal 2027) and the ~100 U.S. branch plan
 - MarketBeat and stockanalysis.com — TD consensus and broker targets (National Bank Financial, Canaccord, CIBC, Desjardins, Barclays); RY, BMO, BNS and CM consensus (pulled September 23, 2026)
-- TSX screener merge September 18, 2026 (2,566 rows)
+- StockSummarizer TSX market data (September 18, 2026)
 
 ## Media credits
 

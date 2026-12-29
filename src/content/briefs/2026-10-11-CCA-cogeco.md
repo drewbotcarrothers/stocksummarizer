@@ -55,7 +55,7 @@ The weak spot is the U.S. In the same quarter Cogeco recorded a **non-cash write
 
 Cogeco sells internet, video, home phone and, increasingly, wireless service to about 1.6 million residential and business customers. Canada (mostly Ontario and Quebec) is the steady part; the U.S. business is the part under pressure. The company is controlled by Cogeco Inc. (TSX: CGO), which held 28.4% of the equity and about 80% of the votes as of May 31.
 
-The TSX screener files Cogeco under **Consumer services**, next to restaurants, media and gaming names, with no cable or telecom peers. So we use a documented **closest-sector exception**: the four large, liquid names from the Communications sector. Bell (BCE), Rogers (RCI.A), TELUS (T) and Quebecor (QBR.A) all sell internet and TV in Canada, and Rogers and Quebecor compete with Cogeco directly in Ontario and Quebec. Sub-C$1B names and the parent Cogeco Inc. were left out.
+The TSX TSX market snapshots Cogeco under **Consumer services**, next to restaurants, media and gaming names, with no cable or telecom peers. So we use a documented **closest-sector exception**: the four large, liquid names from the Communications sector. Bell (BCE), Rogers (RCI.A), TELUS (T) and Quebecor (QBR.A) all sell internet and TV in Canada, and Rogers and Quebecor compete with Cogeco directly in Ontario and Quebec. Sub-C$1B names and the parent Cogeco Inc. were left out.
 
 ### Overview table
 
@@ -68,7 +68,7 @@ The TSX screener files Cogeco under **Consumer services**, next to restaurants, 
 | Quebecor (QBR.A) | $64.69 | $14.4B | $5.79B | $944M |
 | *Average (incl. CCA)* | — | $16.9B | $15.2B | $2.30B |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes CCA; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes CCA; blank cells skipped.*
 
 Cogeco is by far the smallest name here, at about **C$2.2B** of market value against C$14B to C$26B for the others, on **C$2.8B** of yearly revenue. Its **C$1.1B** net loss over the last 12 months is almost all the U.S. write-down; underlying cash generation is still positive.
 
@@ -85,7 +85,7 @@ Cogeco is by far the smallest name here, at about **C$2.2B** of market value aga
 | Quebecor (QBR.A) | +4.3% | −6.5% | +17.6% | +42.2% | +110% | +231% |
 | *Average (incl. CCA)* | −10.9% | −12.2% | −9.3% | −9.3% | −16.6% | +19.7% |
 
-*Source: TSX screener (October 8, 2026). Average includes CCA; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes CCA; blank cells skipped. Price change by window.*
 
 Over the last year Cogeco fell **18%**. Bell and Rogers lost 10% to 13%, TELUS lost almost half its value, and Quebecor gained **42%**, the only clear winner. The last month hurt the whole group except Quebecor: Cogeco fell **12.5%** to October 8, before Friday's 7% drop added to it. Over five years Cogeco is down by more than half, in line with Bell and TELUS, so this is a long sector de-rating as much as a Cogeco-specific problem.
 
@@ -102,7 +102,7 @@ Over the last year Cogeco fell **18%**. Bell and Rogers lost 10% to 13%, TELUS l
 | Quebecor (QBR.A) | 15.84 | 14.18 | <mark>0.70</mark> | 2.59 | 5.28 | 9.50 | 120 |
 | *Average (incl. CCA)* | 7.99 | 11.37 | 0.70 | 1.27 | 2.11 | 8.47 | 45.98 |
 
-*Source: TSX screener (October 8, 2026). Average includes CCA; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes CCA; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Cogeco is the cheapest stock in the table on most columns. It trades at **0.78x sales**, **1.2x book value** and **about 6x free cash flow**, all the lowest of the group, against averages of 1.27x, 2.11x and 8.47x. There is no trailing P/E because of the write-down; on forward earnings it trades near **6x**, against roughly 10x to 15x for the peers.
 
@@ -121,7 +121,7 @@ Bell and Rogers look even cheaper on trailing P/E, at about 4x, but those number
 | Quebecor (QBR.A) | $1.40 | 2.78% | 36.1% |
 | *Average (incl. CCA)* | $2.21 | 5.52% | 26.5% |
 
-*Source: TSX screener (October 8, 2026). Average includes CCA; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes CCA; blank cells skipped. Yield = indicated.*
 
 Cogeco pays **C$0.987 a quarter**, about C$3.95 a year at the current rate (the table shows the last fiscal year's C$3.69). That is an indicated yield of **7.52%** at the screener price and **closer to 8%** after Friday's drop, against a group average of about **5.5%**. The screener payout ratio is blank because of the net loss, so a better test is cash: dividends of about C$167M a year use **a bit under half** of the last year's C$373M of free cash flow, leaving the rest for debt repayment. TELUS cut its dividend this year, so we show its indicated yield; its trailing 12.9% is stale. The yield is the attraction, but it is only as safe as the cash flow behind it.
 
@@ -188,7 +188,7 @@ Cogeco has a steady Canadian business and still generates real free cash flow, e
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; prices from before the October 9 selloff; CAD). Cogeco closed at C$48.70 on October 9 (−7.1%), which is not yet in the tables. The screener files Cogeco under Consumer services, so peers are the four large Communications names (Bell, Rogers, TELUS, Quebecor; the screener carries the class A shares of Rogers and Quebecor); sub-C$1B names and parent Cogeco Inc. were skipped. Average rows include CCA and skip blank cells; payout is blank for CCA and TELUS because of net losses. Target 1Y is the S&P Global consensus via stockanalysis.com pulled October 11, 2026 (CCA 11, BCE 19, RCI.B 18, T 18 analysts) and MarketBeat for QBR.B (13); none under 5. The dividend-to-free-cash-flow ratio and net debt to EBITDA are derived from screener figures. Quarter figures are from Cogeco's July 15, 2026 release.
+Table figures are StockSummarizer TSX market data (prices from before the October 9 selloff; CAD). Cogeco closed at C$48.70 on October 9 (−7.1%), which is not yet in the tables. The TSX market snapshots Cogeco under Consumer services, so peers are the four large Communications names (Bell, Rogers, TELUS, Quebecor; the screener carries the class A shares of Rogers and Quebecor); sub-C$1B names and parent Cogeco Inc. were skipped. Average rows include CCA and skip blank cells; payout is blank for CCA and TELUS because of net losses. Target 1Y is the S&P Global consensus via stockanalysis.com pulled October 11, 2026 (CCA 11, BCE 19, RCI.B 18, T 18 analysts) and MarketBeat for QBR.B (13); none under 5. The dividend-to-free-cash-flow ratio and net debt to EBITDA are derived from screener figures. Quarter figures are from Cogeco's July 15, 2026 release.
 
 ## Sources
 
@@ -199,7 +199,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; p
 - The Globe and Mail / Investing.com — TSX close and biggest decliners, October 9, 2026
 - MarketBeat — Desjardins (October 7) and CIBC (October 8) target cuts on CCA
 - stockanalysis.com (S&P Global) and MarketBeat — consensus targets, pulled October 11, 2026
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

@@ -70,7 +70,7 @@ On the TSX screener, CIBC sits in the **Finance** sector. The natural peers are 
 | National Bank (NA) | $201.46 | $78.0B | $32.2B | $4.85B |
 | *Average (incl. CM)* | — | $195.3B | $82.9B | $12.2B |
 
-*Source: TSX screener (December 1, 2026, tsx-2026-12-01.csv) · CAD · LTM = last 12 months. Average includes CM; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 1, 2026) · CAD · LTM = last 12 months. Average includes CM; blank cells skipped.*
 
 CIBC is the fifth-largest of the six by market value, at about **C$135 billion**, with about C$62.4 billion of revenue and **C$10.1 billion of net income** over the last twelve months (to July 31). That profit is higher than BMO's (C$9.15 billion) and Scotiabank's (C$10.0 billion), even though both are worth more. Royal Bank is nearly three times its size at about C$373 billion; National Bank is the smallest at about C$78 billion.
 
@@ -88,7 +88,7 @@ CIBC is the fifth-largest of the six by market value, at about **C$135 billion**
 | National Bank (NA) | −4.9% | −5.0% | +0.6% | +19.8% | +99.7% | +299% |
 | *Average (incl. CM)* | −7.3% | −4.0% | +2.8% | +27.3% | +84.4% | +176% |
 
-*Source: TSX screener (December 1, 2026). Average includes CM; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 1, 2026). Average includes CM; blank cells skipped. Price change by window.*
 
 All six banks fell over the month to November 30, and CIBC dropped the most, about **10%**, against a group average of about 7%. Over one year it is still up about **24%**, in the middle of the pack and a little below the 27% average; TD leads at about +42% and National Bank trails at about +20%. The longer record is stronger: over five years CIBC has roughly **doubled (+105%)**, second only to Royal Bank (+108%). The December 3 gain of about 3.7% came on top of these figures.
 
@@ -106,7 +106,7 @@ All six banks fell over the month to November 30, and CIBC dropped the most, abo
 | National Bank (NA) | 16.85 | 14.48 | 0.96 | 5.17 | 2.46 | 2.63 | — |
 | *Average (incl. CM)* | 16.69 | 14.37 | 1.03 | 4.47 | 2.29 | 5.47 | — |
 
-*Source: TSX screener (December 1, 2026). Average includes CM; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 1, 2026). Average includes CM; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At CA$148.90, CIBC traded at about **14.3x trailing earnings**, the **lowest of the six**, against a group average of about **16.7x**; BMO is the most expensive at about 18.5x. On **forward earnings**, CIBC is about **13.7x**, below the **14.4x** average, and only Scotiabank (13.2x) is cheaper. On **price to book**, CIBC is about **2.3x**, right at the group average, because it earns a high return on that equity. So CIBC looks cheap on earnings, but not on book value. Price-to-free-cash-flow and price-to-cash ratios mean little for a bank and we put no weight on them. Even after the December 3 gain, the trailing multiple is roughly 14.9x on the screener's earnings, still below every peer's November 30 figure.
 
@@ -124,7 +124,7 @@ At CA$148.90, CIBC traded at about **14.3x trailing earnings**, the **lowest of 
 | National Bank (NA) | $4.64 | 2.62% | 41.1% |
 | *Average (incl. CM)* | $4.92 | 2.93% | 46.7% |
 
-*Source: TSX screener (December 1, 2026). Average includes CM; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (December 1, 2026). Average includes CM; blank cells skipped. Yield = indicated.*
 
 Before the raise, CIBC's indicated yield was about **2.9%**, right around the **2.9%** group average and well below Scotiabank's 3.8%. The new C$1.27 quarterly rate works out to **C$5.08 a year**, or about **3.4%** at the November 30 price and about **3.3%** at the December 3 close. CIBC pays out only about **40%** of trailing profit, the **lowest of the six**, against an average of about **47%**; that low payout is what gave it room for such a big raise. The C$3.88 in the table is the screener's dividends-per-share figure for fiscal 2025 (CIBC paid C$4.28 in fiscal 2026).
 
@@ -191,7 +191,7 @@ CIBC delivered the biggest dividend raise of the week, 17% higher quarterly EPS 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-01.csv`, 2,605 rows; November 30, 2026 close; CAD); they predate the December 3 results, and the trailing figures run to the July 31 quarter. No newer screener exports were available on December 4. The peer set is the other five big six banks, all in the screener's Finance sector. Average rows include CIBC and skip blank cells. Price-to-free-cash-flow and price-to-cash ratios are shown as generated but are not meaningful for banks; the video's valuation table omits them. Target 1Y and the Rating column are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled December 4, 2026 (CM 14, RY 14, TD 13, BMO 14, BNS 13, NA 11 analysts); the December 3 close (C$155.43, +3.67%) is from the same pages and Morningstar. Results are from CIBC's December 3, 2026 release; consensus estimates are as reported by Proactive Investors and Investing.com. Peer dividend raises are from each bank's December 2–3 releases as summarized by Best Canadian Stocks. Adjusted figures are non-GAAP measures as defined by CIBC.
+Table figures are StockSummarizer TSX market data (November 30, 2026 close; CAD); they predate the December 3 results, and the trailing figures run to the July 31 quarter. No newer TSX market snapshots were available on December 4. The peer set is the other five big six banks, all in the screener's Finance sector. Average rows include CIBC and skip blank cells. Price-to-free-cash-flow and price-to-cash ratios are shown as generated but are not meaningful for banks; the video's valuation table omits them. Target 1Y and the Rating column are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled December 4, 2026 (CM 14, RY 14, TD 13, BMO 14, BNS 13, NA 11 analysts); the December 3 close (C$155.43, +3.67%) is from the same pages and Morningstar. Results are from CIBC's December 3, 2026 release; consensus estimates are as reported by Proactive Investors and Investing.com. Peer dividend raises are from each bank's December 2–3 releases as summarized by Best Canadian Stocks. Adjusted figures are non-GAAP measures as defined by CIBC.
 
 ## Sources
 
@@ -202,7 +202,7 @@ Table figures are TSX screener values (merge `tsx-2026-12-01.csv`, 2,605 rows; N
 - Best Canadian Stocks, December 3, 2026 — TD Stock Fell 3.9% on Q4 Earnings: Why CIBC Rose Instead
 - Morningstar, December 3, 2026 — CM stock quote and earnings note
 - stockanalysis.com — CM, RY, TD, BMO, BNS and NA forecast pages (S&P Global Market Intelligence consensus, pulled 2026-12-04)
-- TSX screener merge December 1, 2026 (2,605 rows)
+- StockSummarizer TSX market data (December 1, 2026)
 
 ## Media credits
 

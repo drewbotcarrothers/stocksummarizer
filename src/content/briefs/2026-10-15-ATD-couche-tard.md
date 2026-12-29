@@ -73,7 +73,7 @@ On the TSX screener, Couche-Tard sits in the **Retail trade** sector. **Loblaw (
 | Empire (EMP.A) | $48.87 | $10.9B | $32.2B | $219M |
 | *Average (incl. ATD)* | — | $44.5B | $47.8B | $1.94B |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes ATD; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes ATD; blank cells skipped.*
 
 Couche-Tard and Loblaw are the **two giants**, each worth about **C$71B**. But Couche-Tard's revenue is in another league at about **C$112B** over the last twelve months, because fuel makes up most of its sales. Net income of about **C$4.4B** is the largest in the group, even though the net margin is only near **4%**.
 
@@ -90,7 +90,7 @@ Couche-Tard and Loblaw are the **two giants**, each worth about **C$71B**. But C
 | Empire (EMP.A) | +2.5% | +1.1% | −1.7% | +0.3% | +27.5% | +148% |
 | *Average (incl. ATD)* | +0.2% | −4.0% | −1.1% | +4.6% | +109% | +242% |
 
-*Source: TSX screener (October 8, 2026). Average includes ATD; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes ATD; blank cells skipped. Price change by window.*
 
 Over one year, Couche-Tard is up about **5%**, middle of the pack: **Loblaw** led at about **16%**, while Dollarama rose about 4%, Empire was flat and Metro slipped about 2%. The last month was rougher. Before the Irving deal, Couche-Tard fell about **6%**, the weakest of the five, and about **17%** over three months, a stretch that included the Żabka announcement. Dollarama rose about **5%** over the month. The weakness was stock-specific, not sector-wide.
 
@@ -109,7 +109,7 @@ Over longer windows, Couche-Tard is up about **61%** in five years and about **1
 | Empire (EMP.A) | 50.06 | <mark>13.44</mark> | — | <mark>0.34</mark> | <mark>2.14</mark> | <mark>8.38</mark> | 34.35 |
 | *Average (incl. ATD)* | 30.20 | 21.12 | 1.90 | 1.87 | 9.64 | 17.81 | 121 |
 
-*Source: TSX screener (October 8, 2026). Average includes ATD; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes ATD; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On trailing earnings, Couche-Tard has the **lowest P/E** on the table at about **16x**, against a group average near **30x**; Dollarama sits near **37x** and Loblaw near **26x**. Even after this week's rally, its P/E is closer to **17x**, still the lowest. The forward P/E of about **16.8x** is close to the trailing figure, so the low multiple is not flattered by a one-off gain. Its PEG of about **0.6** and price-to-cash ratio are also the lowest.
 
@@ -128,7 +128,7 @@ The price-to-sales ratio of about **0.6** looks very low, but that mostly reflec
 | Empire (EMP.A) | $0.88 | 1.98% | 92.0% |
 | *Average (incl. ATD)* | $0.83 | 1.24% | 36.2% |
 
-*Source: TSX screener (October 8, 2026). Average includes ATD; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes ATD; blank cells skipped. Yield = indicated.*
 
 Couche-Tard paid **C$0.84** a share over the last year, for an indicated yield of about **1.1%**, a little below the group average of about 1.2%. The quarterly rate is now **21.5¢**, or about C$0.86 a year. The payout ratio is only about **18%** of earnings, and the dividend has grown for **20 straight years**. **Metro** and **Empire** yield more, near **2%**, but Empire pays out more than **90%** of its trailing earnings. Couche-Tard is not an income pick at this yield; the dividend is a growth signal, with most cash left for deals and buybacks.
 
@@ -197,7 +197,7 @@ Couche-Tard has built one of the world's largest convenience networks through de
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 8 close; CAD), so ATD's C$77.11 predates the October 9 deal; the October 14 close of C$80.96 (+2.95%) and the TSX's 1.11% decline that day are market data used for news context. Peers are same-sector (Retail trade) everyday-essentials retailers: Loblaw (grocery and pharmacy), Dollarama (high-traffic discount retail), Metro (Québec and Ontario grocery) and Empire (grocery); George Weston (Loblaw's parent), Canadian Tire (only the voting class is in the screener), Aritzia (apparel) and sub-C$3B names were skipped. Average rows include ATD and skip blank cells (Metro and Empire have no PEG). Target 1Y is stockanalysis.com (S&P Global Market Intelligence) consensus pulled 2026-10-15 (ATD 19, L 10, DOL 17, MRU 10, EMP.A 7 analysts; none under 5). Couche-Tard reports in US dollars, so figures quoted from its releases (revenue, EPS, fuel margins, Żabka value) are in US$ unless stated.
+Table figures are StockSummarizer TSX market data (October 8 close; CAD), so ATD's C$77.11 predates the October 9 deal; the October 14 close of C$80.96 (+2.95%) and the TSX's 1.11% decline that day are market data used for news context. Peers are same-sector (Retail trade) everyday-essentials retailers: Loblaw (grocery and pharmacy), Dollarama (high-traffic discount retail), Metro (Québec and Ontario grocery) and Empire (grocery); George Weston (Loblaw's parent), Canadian Tire (only the voting class is in the screener), Aritzia (apparel) and sub-C$3B names were skipped. Average rows include ATD and skip blank cells (Metro and Empire have no PEG). Target 1Y is stockanalysis.com (S&P Global Market Intelligence) consensus pulled 2026-10-15 (ATD 19, L 10, DOL 17, MRU 10, EMP.A 7 analysts; none under 5). Couche-Tard reports in US dollars, so figures quoted from its releases (revenue, EPS, fuel margins, Żabka value) are in US$ unless stated.
 
 ## Sources
 
@@ -207,7 +207,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - The Globe and Mail / The Canadian Press, October 9, 2026 — "Couche-Tard buying fuel retail sites from Irving Oil in Quebec and Ontario"
 - stockanalysis.com — Couche-Tard, Loblaw, Dollarama, Metro and Empire forecast pages (S&P Global Market Intelligence consensus; TipRanks broker actions), pulled 2026-10-15; ATD October 14 close
 - Morningstar / Dow Jones Data Talk — S&P/TSX Composite close, October 14, 2026
-- TSX screener merge `tsx-2026-10-08.csv` (3,581 rows)
+- StockSummarizer TSX market data
 
 ## Media credits
 

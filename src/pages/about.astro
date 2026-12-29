@@ -76,9 +76,8 @@ const aboutLd = {
           notices filed on SEDAR+ and published on issuer investor-relations pages.
         </li>
         <li>
-          <strong>TSX screener snapshots:</strong> Structured market-cap, price-return, valuation-multiple, and dividend tables built
-          from weekly TradingView TSX screener exports (covering ~2,400–2,600 Toronto Stock Exchange listings), explicitly stamped with
-          the export file and market-close date.
+          <strong>TSX market snapshots:</strong> Structured market-cap, price-return, valuation-multiple, and dividend tables refreshed
+          weekly across Toronto Stock Exchange listings, explicitly stamped with the exact market-close date and currency (CAD).
         </li>
         <li>
           <strong>Consensus targets &amp; market closes:</strong> MarketBeat TSE consensus target pages (noting analyst counts and CAD vs. USD
@@ -90,7 +89,7 @@ const aboutLd = {
       <ul class="list-disc space-y-2 pl-6">
         <li><strong>Daily TSX Market Wraps:</strong> Published after the Toronto close each trading session with explicit Eastern Time timestamps.</li>
         <li><strong>Stock Summaries:</strong> Point-in-time single-company briefs triggered by earnings, M&amp;A, dividend changes, or major catalysts, paired with our <a href={YOUTUBE_URL} target="_blank" rel="noopener">YouTube coverage</a>.</li>
-        <li><strong>Sector Deep Dives &amp; Peer Tables:</strong> Living pages refreshed weekly from the latest TSX screener export; every table and dataset lists the exact market-close date and source file.</li>
+        <li><strong>Sector Deep Dives &amp; Peer Tables:</strong> Living pages refreshed weekly from our latest TSX market snapshot; every table and dataset lists the exact market-close date.</li>
         <li><strong>Investing Literacy Guides:</strong> Evergreen Canadian DIY reference articles updated when tax rules, account limits, or market conventions change.</li>
       </ul>
 
@@ -98,7 +97,7 @@ const aboutLd = {
       <ul class="list-disc space-y-2 pl-6">
         <li>Every metric distinguishes reported (GAAP/IFRS) figures from management’s adjusted or normalized metrics.</li>
         <li>Reporting currency (C$ vs. US$) is labelled explicitly, especially for dual-listed TSX energy, mining, and software issuers.</li>
-        <li>When an issuer is absent from a weekly export or lacks consensus coverage, cells are marked explicitly rather than estimated.</li>
+        <li>When an issuer is absent from a weekly market snapshot or lacks consensus coverage, cells are marked explicitly rather than estimated.</li>
       </ul>
 
       <h3 class="mt-6 font-display text-xl font-semibold">Corrections &amp; independence</h3>

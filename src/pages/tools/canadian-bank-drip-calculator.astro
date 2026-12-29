@@ -19,8 +19,7 @@ const avgYield = bigSix.length
 const avgPrice = bigSix.length
   ? bigSix.reduce((acc, b) => acc + (b.priceNum ?? 0), 0) / bigSix.length
   : 190;
-const asOfDate = banks[0]?.asOfDate ?? new Date('2026-11-30T12:00:00Z');
-const screenerFile = banks[0]?.screenerFile ?? 'tsx-2026-12-01.csv';
+const asOfDate = banks[0]?.asOfDate ?? new Date('2026-12-24T12:00:00Z');
 
 const bankPresets = [
   {
@@ -46,7 +45,7 @@ const bankPresets = [
 const pagePath = '/tools/canadian-bank-drip-calculator/';
 const title = 'Canadian Bank DRIP & Dividend Income Calculator';
 const description =
-  'Model Canadian bank DRIP compounding and future dividend income with live RY, TD, BMO, BNS, CM, NA, and EQB yields from our weekly TSX screener.';
+  'Model Canadian bank DRIP compounding and future dividend income with live RY, TD, BMO, BNS, CM, NA, and EQB yields from our weekly TSX market data.';
 
 const faqs = [
   {
@@ -63,7 +62,7 @@ const faqs = [
   },
   {
     q: 'Where do the pre-loaded Big Six bank yields come from?',
-    a: `All pre-loaded RY, TD, BMO, BNS, CM, NA, and EQB prices, indicated yields, and payout ratios are pulled directly from StockSummarizer’s weekly TSX screener (${screenerFile}, ${fmtLong(asOfDate)} close). You can also override any input to model custom TSX dividend stocks.`,
+    a: `All pre-loaded RY, TD, BMO, BNS, CM, NA, and EQB prices, indicated yields, and payout ratios are pulled from StockSummarizer’s weekly TSX market snapshot (${fmtLong(asOfDate)} close). You can also override any input to model custom TSX dividend stocks.`,
   },
 ];
 
@@ -151,7 +150,7 @@ const faqJsonLd = {
         <div class="flex items-center justify-between gap-2">
           <div>
             <h2 id="drip-active-name" class="font-display text-xl font-semibold">Equal-Weight Big Six Basket</h2>
-            <p id="drip-active-meta" class="text-xs text-ink-muted">Pre-loaded from {screenerFile}</p>
+            <p id="drip-active-meta" class="text-xs text-ink-muted">Pre-loaded from {fmtLong(asOfDate)} TSX close</p>
           </div>
           <a id="drip-hub-link" href="/sectors/banks/" class="text-xs font-semibold text-accent-dark no-underline hover:underline">
             Sector hub →
@@ -286,7 +285,7 @@ const faqJsonLd = {
         <div>
           <h2 id="bank-bench-heading" class="font-display text-2xl font-semibold">Live Big Six &amp; EQB Dividend Benchmark</h2>
           <p class="mt-1 text-xs text-ink-muted">
-            Source: TSX screener {screenerFile} ({fmtLong(asOfDate)} close · CAD). Click any ticker to inspect its full stock hub.
+            Source: StockSummarizer TSX market data ({fmtLong(asOfDate)} close · CAD). Click any ticker to inspect its full stock hub.
           </p>
         </div>
         <a href="/peer-tables/banks/" class="text-sm font-semibold text-accent-dark no-underline hover:underline">Full Banks Peer Tables →</a>

@@ -62,7 +62,7 @@ Imperial is an integrated company: it mines and drills for heavy oil at Kearl, C
 | Whitecap (WCP) | $20.43 | $24.8B | $7.24B | $1.42B |
 | *Average (incl. IMO)* | — | $85.7B | $36.4B | $5.55B |
 
-*Source: TSX screener (October 25, 2026, tsx-2026-10-25.csv) · CAD · LTM = last 12 months. Average includes IMO; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 25, 2026) · CAD · LTM = last 12 months. Average includes IMO; blank cells skipped.*
 
 Imperial is the fourth-largest company in the group at **C$91.3B** of market value, behind Canadian Natural (C$159.0B) and Suncor (C$130.0B). Its **C$50.4B** of trailing revenue is in line with Suncor and Cenovus, but its **C$4.16B** of trailing net income is less than half of Suncor's or Canadian Natural's. Those trailing figures end before the record third quarter, so Imperial's earnings line will step up when the screener next updates.
 
@@ -80,7 +80,7 @@ Imperial is the fourth-largest company in the group at **C$91.3B** of market val
 | Whitecap (WCP) | +11.5% | +23.1% | +36.5% | +95.5% | +171% | +76.9% |
 | *Average (incl. IMO)* | +10.3% | +12.8% | +22.8% | +70.5% | +213% | +176% |
 
-*Source: TSX screener (October 25, 2026). Average includes IMO; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes IMO; blank cells skipped. Price change by window.*
 
 Over one year, Imperial is up **50.7%**, a strong run, but behind Suncor (**+99.1%**), Whitecap (+95.5%) and Cenovus (+92.3%), and below the group average of 70.5%. Only gas-weighted Tourmaline (+7.3%) did worse. Over one month, Imperial gained **7.2%**, while Suncor led at **16.8%**. These windows end on October 23, before the 5.4% jump on results day.
 
@@ -100,7 +100,7 @@ The long view is different. Over five years, Imperial is up **343%**, the best i
 | Whitecap (WCP) | 17.57 | 11.15 | — | 3.42 | 2.16 | 12.43 | — |
 | *Average (incl. IMO)* | 25.09 | 10.52 | 0.21 | 2.83 | 2.68 | 32.60 | 36.33 |
 
-*Source: TSX screener (October 25, 2026). Average includes IMO; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes IMO; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Imperial trades at about **22x trailing earnings**, well above Suncor (**14.83**), Canadian Natural (13.72) and Cenovus (**12.84**, the cheapest). The group average of 25.09 is pulled up by Tourmaline's 69x, so the fairer comparison is with the three big oil sands names, which all trade between about 13x and 15x. On expected earnings, the gap closes: Imperial is about **10.8x**, close to the group average of 10.52, while Cenovus is the cheapest at **7.70**.
 
@@ -120,7 +120,7 @@ Imperial also has the highest price to book in the group at **3.72**. Investors 
 | Whitecap (WCP) | $0.73 | 3.57% | 62.3% |
 | *Average (incl. IMO)* | $1.84 | 2.65% | 67.1% |
 
-*Source: TSX screener (October 25, 2026). Average includes IMO; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes IMO; blank cells skipped. Yield = indicated.*
 
 Imperial yields about **1.84%**, below the group average of **2.65%** and well behind Whitecap (3.57%) and Canadian Natural (3.24%). The payout ratio of **37.5%** of trailing earnings is on the low side, only above Suncor and Cenovus. The current dividend is 87 cents a quarter (the table's C$2.88 is the trailing annual amount). Imperial's main way of returning cash is the buyback: in the third quarter it spent about five times as much on repurchases as on dividends.
 
@@ -189,7 +189,7 @@ Imperial's third quarter was the best in its history: record profit, record refi
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; October 23, 2026 closes; CAD). Peers are the five largest liquid names in the same screener sector, Energy minerals (same set as our October 18 Canadian Natural video); no sector exception. Average rows include Imperial and skip blank cells; Whitecap's and Tourmaline's Price/Cash are blank (tiny or missing cash balances). Trailing figures predate the Q3 2026 results. Target 1Y is the MarketBeat TSX-listing consensus in CAD, pulled 2026-10-31: Imperial C$152.83 (10 analysts), Suncor C$103.06 (12), Canadian Natural C$70.00 (12), Cenovus C$46.75 (15), Tourmaline C$70.80 (8) and Whitecap C$20.50 (11). October 30 closes are from MarketBeat and stockanalysis.com. Quarterly figures are from Imperial's Q3 2026 release (CAD); the EPS estimate is the LSEG average cited by Reuters/BNN Bloomberg.
+Table figures are StockSummarizer TSX market data (October 23, 2026 closes; CAD). Peers are the five largest liquid names in the same screener sector, Energy minerals (same set as our October 18 Canadian Natural video); no sector exception. Average rows include Imperial and skip blank cells; Whitecap's and Tourmaline's Price/Cash are blank (tiny or missing cash balances). Trailing figures predate the Q3 2026 results. Target 1Y is the MarketBeat TSX-listing consensus in CAD, pulled 2026-10-31: Imperial C$152.83 (10 analysts), Suncor C$103.06 (12), Canadian Natural C$70.00 (12), Cenovus C$46.75 (15), Tourmaline C$70.80 (8) and Whitecap C$20.50 (11). October 30 closes are from MarketBeat and stockanalysis.com. Quarterly figures are from Imperial's Q3 2026 release (CAD); the EPS estimate is the LSEG average cited by Reuters/BNN Bloomberg.
 
 ## Sources
 
@@ -200,7 +200,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; O
 - MarketBeat — Imperial Oil TSX forecast page (consensus and target changes) and peer TSX forecast pages, pulled October 31, 2026
 - Business Insider / TipRanks, October 2026 — J.P. Morgan Sell rating and C$167 target
 - stockanalysis.com — Imperial Oil TSX price history, October 2026
-- TSX screener merge October 25, 2026 (2,532 rows)
+- StockSummarizer TSX market data (October 25, 2026)
 
 ## Media credits
 

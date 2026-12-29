@@ -70,7 +70,7 @@ On the TSX screener, National Bank sits in the **Finance** sector. The natural p
 | CIBC (CM) | $148.90 | $135.2B | $62.4B | $10.1B |
 | *Average (incl. NA)* | — | $195.3B | $82.9B | $12.2B |
 
-*Source: TSX screener (December 1, 2026, tsx-2026-12-01.csv) · CAD · LTM = last 12 months. Average includes NA; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 1, 2026) · CAD · LTM = last 12 months. Average includes NA; blank cells skipped.*
 
 National Bank is the smallest of the six by market value, at about **C$78 billion**, with about C$32.2 billion of revenue and **C$4.85 billion of net income** over the last twelve months (to July 31). Royal Bank is nearly **five times** its size at about C$373 billion, and even CIBC, the fifth-largest, is worth about 1.7 times as much. (The screener's revenue figure is a gross measure that includes interest income, so it is larger than the C$15.8 billion of net revenue National Bank reports.)
 
@@ -88,7 +88,7 @@ National Bank is the smallest of the six by market value, at about **C$78 billio
 | CIBC (CM) | −10.0% | −5.2% | −0.5% | +23.9% | +105% | +181% |
 | *Average (incl. NA)* | −7.3% | −4.0% | +2.8% | +27.3% | +84.4% | +176% |
 
-*Source: TSX screener (December 1, 2026). Average includes NA; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 1, 2026). Average includes NA; blank cells skipped. Price change by window.*
 
 All six banks fell over the month to November 30, but National Bank fell the least, about **5%**, against a group average of about 7%. Over one year it is up about **20%**, the **weakest of the group** and well below the 27% average; TD leads at about +42%. The long record tells a different story: over ten years National Bank is up about **299%**, far ahead of Royal Bank (+202%) in second place and almost double the group average. The December 4 gain of about 2.4% came on top of these figures.
 
@@ -106,7 +106,7 @@ All six banks fell over the month to November 30, but National Bank fell the lea
 | CIBC (CM) | <mark>14.30</mark> | 13.68 | 0.55 | 4.27 | 2.29 | 4.68 | — |
 | *Average (incl. NA)* | 16.69 | 14.37 | 1.03 | 4.47 | 2.29 | 5.47 | — |
 
-*Source: TSX screener (December 1, 2026). Average includes NA; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 1, 2026). Average includes NA; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At CA$201.46, National Bank traded at about **16.9x trailing earnings**, close to the group average of about **16.7x** and in the middle of the pack (CIBC is cheapest at 14.3x, BMO the most expensive at 18.5x). On **forward earnings**, it is about **14.5x**, almost exactly the 14.4x average. On **price to book**, it is about **2.5x**, above the **2.3x** average, and only Royal Bank (2.8x) is higher. So National Bank is not cheap, but investors have paid that book-value premium for its higher returns on equity. Its price-to-sales ratio is also near the top, at 5.2x. Price-to-free-cash-flow and price-to-cash ratios mean little for a bank and we put no weight on them. At the December 4 close, the trailing multiple is closer to 17.3x on the screener's earnings.
 
@@ -124,7 +124,7 @@ At CA$201.46, National Bank traded at about **16.9x trailing earnings**, close t
 | CIBC (CM) | $3.88 | 2.87% | 39.8% |
 | *Average (incl. NA)* | $4.92 | 2.93% | 46.7% |
 
-*Source: TSX screener (December 1, 2026). Average includes NA; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (December 1, 2026). Average includes NA; blank cells skipped. Yield = indicated.*
 
 Before the raise, National Bank's indicated yield was about **2.6%**, tied with Royal Bank for the **lowest of the six** and well below Scotiabank's 3.8%. The new C$1.43 quarterly rate works out to **C$5.72 a year**, or about **2.8%** at the December 4 close. National Bank pays out about **41%** of trailing profit against a group average of about **47%**; only CIBC (about 40%) pays out less, so there is room for more raises if earnings grow as planned. The C$4.64 in the table is the screener's dividends-per-share figure for the last full fiscal year.
 
@@ -191,7 +191,7 @@ National Bank capped the big-bank earnings season with a 17% rise in quarterly a
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-01.csv`, 2,605 rows; November 30, 2026 close; CAD); they predate the December 4 results, and the trailing figures run to the July 31 quarter. Andrew's newest screener exports on December 5 and 6 were still the December 1 set, so no newer merge was available. The peer set is the other five big six banks, all in the screener's Finance sector. Average rows include National Bank and skip blank cells. Price-to-free-cash-flow and price-to-cash ratios are shown as generated but are not meaningful for banks; the video's valuation table omits them. Target 1Y and the Rating column are the S&P Global Market Intelligence consensus via stockanalysis.com (NA pulled December 5, 2026: C$223.41 from 11 analysts, low C$168, high C$247; peers pulled December 4, 2026: RY 14, TD 13, BMO 14, BNS 13, CM 14 analysts); the December 4 close (C$206.93, +2.41%) is from the same page. Results and targets are from National Bank's December 4, 2026 release and strategic update; consensus estimates are as reported by BNN Bloomberg/The Canadian Press (LSEG, C$3.26) and The Globe and Mail (S&P Capital IQ, C$3.25). Adjusted figures are non-GAAP measures as defined by National Bank.
+Table figures are StockSummarizer TSX market data (November 30, 2026 close; CAD); they predate the December 4 results, and the trailing figures run to the July 31 quarter. Andrew's newest TSX market snapshots on December 5 and 6 were still the December 1 set, so no newer merge was available. The peer set is the other five big six banks, all in the screener's Finance sector. Average rows include National Bank and skip blank cells. Price-to-free-cash-flow and price-to-cash ratios are shown as generated but are not meaningful for banks; the video's valuation table omits them. Target 1Y and the Rating column are the S&P Global Market Intelligence consensus via stockanalysis.com (NA pulled December 5, 2026: C$223.41 from 11 analysts, low C$168, high C$247; peers pulled December 4, 2026: RY 14, TD 13, BMO 14, BNS 13, CM 14 analysts); the December 4 close (C$206.93, +2.41%) is from the same page. Results and targets are from National Bank's December 4, 2026 release and strategic update; consensus estimates are as reported by BNN Bloomberg/The Canadian Press (LSEG, C$3.26) and The Globe and Mail (S&P Capital IQ, C$3.25). Adjusted figures are non-GAAP measures as defined by National Bank.
 
 ## Sources
 
@@ -202,7 +202,7 @@ Table figures are TSX screener values (merge `tsx-2026-12-01.csv`, 2,605 rows; N
 - Morningstar, December 4, 2026 — National Bank of Canada Earnings: Strong Results and Medium-Term Targets Raised
 - Baystreet.ca, December 4, 2026 — TSX Flat by Close
 - stockanalysis.com — NA, RY, TD, BMO, BNS and CM forecast pages (S&P Global Market Intelligence consensus, pulled 2026-12-04/05)
-- TSX screener merge December 1, 2026 (2,605 rows)
+- StockSummarizer TSX market data (December 1, 2026)
 
 ## Media credits
 

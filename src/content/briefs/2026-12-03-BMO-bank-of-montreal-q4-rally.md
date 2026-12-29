@@ -70,7 +70,7 @@ On the TSX screener, BMO sits in the **Finance** sector. The natural peers are t
 | National Bank (NA) | $201.46 | $78.0B | $32.2B | $4.85B |
 | *Average (incl. BMO)* | — | $195.3B | $82.9B | $12.2B |
 
-*Source: TSX screener (December 1, 2026, tsx-2026-12-01.csv) · CAD · LTM = last 12 months. Average includes BMO; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 1, 2026) · CAD · LTM = last 12 months. Average includes BMO; blank cells skipped.*
 
 BMO is the third-largest of the six by market value, at about **C$157 billion**, just ahead of Scotiabank, with about C$77.6 billion of revenue and C$9.15 billion of net income over the last twelve months (to July 31). Royal Bank is more than twice its size at about C$373 billion; National Bank is the smallest at about C$78 billion.
 
@@ -88,7 +88,7 @@ BMO is the third-largest of the six by market value, at about **C$157 billion**,
 | National Bank (NA) | −4.9% | −5.0% | +0.6% | +19.8% | +99.7% | +299% |
 | *Average (incl. BMO)* | −7.3% | −4.0% | +2.8% | +27.3% | +84.4% | +176% |
 
-*Source: TSX screener (December 1, 2026). Average includes BMO; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 1, 2026). Average includes BMO; blank cells skipped. Price change by window.*
 
 All six banks fell over the month to November 30, and BMO dropped about **7%**, close to the group average. Over one year, BMO is up about **29%**, second only to TD (about +42%) and ahead of the 27% group average; National Bank trails at about +20%. The longer record is weaker: over five years BMO is up about 66%, behind every peer except Scotiabank, while Royal Bank is up about 108%. The December 2 jump of about 4% came on top of these figures.
 
@@ -106,7 +106,7 @@ All six banks fell over the month to November 30, and BMO dropped about **7%**, 
 | National Bank (NA) | 16.85 | 14.48 | 0.96 | 5.17 | 2.46 | 2.63 | — |
 | *Average (incl. BMO)* | 16.69 | 14.37 | 1.03 | 4.47 | 2.29 | 5.47 | — |
 
-*Source: TSX screener (December 1, 2026). Average includes BMO; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 1, 2026). Average includes BMO; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At CA$227.09, BMO traded at about **18.5x trailing earnings**, the **highest of the six**, against a group average of about **16.7x**; CIBC is cheapest at about 14.3x. Part of the gap is accounting: BMO's reported profit for fiscal 2026 was about **C$1.5 billion below its adjusted profit** (C$9.39 billion vs C$10.90 billion) because of items BMO excludes from its adjusted results, so trailing earnings understate what the bank earns on its own adjusted basis. On **forward earnings**, BMO is about **14.1x**, a touch below the **14.4x** average, and on **price to book** it is about **2.0x** versus 2.3x for the group, second only to Scotiabank. The price-to-free-cash-flow figure, which looks cheapest at 1.9x, means little for a bank and we put no weight on it. The PEG ratio of about 2.5, the highest here, reflects slower trailing earnings growth on the screener's measure.
 
@@ -124,7 +124,7 @@ At CA$227.09, BMO traded at about **18.5x trailing earnings**, the **highest of 
 | National Bank (NA) | $4.64 | 2.62% | 41.1% |
 | *Average (incl. BMO)* | $4.92 | 2.93% | 46.7% |
 
-*Source: TSX screener (December 1, 2026). Average includes BMO; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (December 1, 2026). Average includes BMO; blank cells skipped. Yield = indicated.*
 
 Before the raise, BMO's indicated yield was about **3.0%**, second only to Scotiabank's 3.8% and above the **2.9%** group average. The new C$1.77 quarterly rate works out to **C$7.08 a year**, or about **3.1%** at the November 30 price (about 3.05% at the December 2 close). The payout ratio is about **54%** of trailing profit, above the group average of about **47%** but below Scotiabank's 58%; on adjusted earnings of C$14.85, the new annual dividend is under half of profit. The C$6.44 in the table is the screener's dividends-per-share figure for the last full fiscal year.
 
@@ -193,7 +193,7 @@ BMO delivered the growth investors wanted: 14% higher quarterly EPS, a dividend 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-01.csv`, 2,605 rows; November 30, 2026 close; CAD); they predate the December 2 results, and the trailing figures run to the July 31 quarter. No newer screener exports were available on December 3. The peer set is the other five big six banks, all in the screener's Finance sector. Average rows include BMO and skip blank cells. Price-to-free-cash-flow and price-to-cash ratios are shown as generated but are not meaningful for banks; the video's valuation table omits them along with EV/EBITDA. Target 1Y and the Rating column are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled December 3, 2026 (BMO 14, RY 14, TD 13, BNS 13, CM 14, NA 11 analysts); the screener's own rating labels differ and were not used. The December 2 close (about C$231.90, +4.06%) is derived from the same pages and Investing.com. Results are from BMO's December 2, 2026 releases; consensus estimates are as reported by Investing.com and LSEG via The Canadian Press. Adjusted figures are non-GAAP measures as defined by BMO.
+Table figures are StockSummarizer TSX market data (November 30, 2026 close; CAD); they predate the December 2 results, and the trailing figures run to the July 31 quarter. No newer TSX market snapshots were available on December 3. The peer set is the other five big six banks, all in the screener's Finance sector. Average rows include BMO and skip blank cells. Price-to-free-cash-flow and price-to-cash ratios are shown as generated but are not meaningful for banks; the video's valuation table omits them along with EV/EBITDA. Target 1Y and the Rating column are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled December 3, 2026 (BMO 14, RY 14, TD 13, BNS 13, CM 14, NA 11 analysts); the screener's own rating labels differ and were not used. The December 2 close (about C$231.90, +4.06%) is derived from the same pages and Investing.com. Results are from BMO's December 2, 2026 releases; consensus estimates are as reported by Investing.com and LSEG via The Canadian Press. Adjusted figures are non-GAAP measures as defined by BMO.
 
 ## Sources
 
@@ -202,7 +202,7 @@ Table figures are TSX screener values (merge `tsx-2026-12-01.csv`, 2,605 rows; N
 - The Canadian Press via BNN Bloomberg, December 2, 2026 — BMO Financial Group reports Q4 profit up from year ago, raises dividend
 - Investing.com, December 2, 2026 — BMO, Scotiabank earnings show diverging performance as investors weigh results
 - stockanalysis.com — BMO, RY, TD, BNS, CM and NA forecast pages (S&P Global Market Intelligence consensus, pulled 2026-12-03)
-- TSX screener merge December 1, 2026 (2,605 rows)
+- StockSummarizer TSX market data (December 1, 2026)
 
 ## Media credits
 

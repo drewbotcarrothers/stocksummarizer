@@ -56,7 +56,7 @@ The cash flow was steadier. Operations generated **C$146M**, enough to **repay C
 
 Precision runs one of the largest land drilling fleets in North America, with its Super Series rigs working in Canada, the United States and a few international markets, plus a smaller completion and production services business (well servicing and rentals). Day rates and utilization rise and fall with oil and gas drilling budgets, so earnings are cyclical, while long-term contracts and the Alpha automation software add some stability.
 
-The screener puts Precision in the **Industrial services** sector, which is dominated by pipelines, waste and engineering firms. The two same-sector oilfield names are **Ensign Energy (ESI)**, another driller, and **Total Energy (TOT)**, which combines drilling with compression and rentals. We added the closest Canadian energy-services names that the screener files elsewhere and that TD Cowen compared in its report: **Trican Well (TCW)** (pressure pumping), **CES Energy (CEU)** (drilling fluids and production chemicals), **Enerflex (EFX)** (compression and processing) and **Pason Systems (PSI)** (drilling data and instrumentation).
+The screener puts Precision in the **Industrial services** sector, which is dominated by pipelines, waste and engineering firms. The two same-sector oilfield names are **Ensign Energy (ESI)**, another driller, and **Total Energy (TOT)**, which combines drilling with compression and rentals. We added the closest Canadian energy-services names that the TSX market snapshots elsewhere and that TD Cowen compared in its report: **Trican Well (TCW)** (pressure pumping), **CES Energy (CEU)** (drilling fluids and production chemicals), **Enerflex (EFX)** (compression and processing) and **Pason Systems (PSI)** (drilling data and instrumentation).
 
 ### Overview table
 
@@ -71,7 +71,7 @@ The screener puts Precision in the **Industrial services** sector, which is domi
 | Pason Systems (PSI) | $14.08 | $1.09B | $413M | $48M |
 | *Average (incl. PD)* | — | $1.96B | $1.80B | $60M |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes PD; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes PD; blank cells skipped.*
 
 Precision is worth about **C$1.5B**, a mid-sized name here; **Enerflex and CES** are the biggest at about C$4B each. Precision booked about **C$1.9B of revenue** over the last twelve months, third in the table, but it posted a **net loss of about C$33M**, one of only two money-losers along with Ensign. Earnings are thin, but cash flow is not: operating cash flow was about **C$411M** over the same period, and free cash flow about C$119M.
 
@@ -90,7 +90,7 @@ Precision is worth about **C$1.5B**, a mid-sized name here; **Enerflex and CES**
 | Pason Systems (PSI) | −6.0% | +8.3% | +8.0% | +16.8% | +62.2% | −16.0% |
 | *Average (incl. PD)* | −0.9% | +9.3% | +9.1% | +63.1% | +292% | +75.6% |
 
-*Source: TSX screener (October 8, 2026). Average includes PD; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes PD; blank cells skipped. Price change by window.*
 
 Over the last year Precision is up about **48%**, ahead of Ensign (39%) and Pason (17%), while Trican is roughly flat. But the **premium names ran much harder**: Total Energy is up about 135%, Enerflex about 112% and CES about 91%. Over the last month most of the group slipped, Precision by about 5% before Tuesday's jump; only Total Energy and Enerflex gained.
 
@@ -111,7 +111,7 @@ The long windows show how hard the last decade was for drillers. Precision is up
 | Pason Systems (PSI) | 23.03 | 15.42 | — | 2.69 | 2.19 | 21.85 | <mark>16.04</mark> |
 | *Average (incl. PD)* | 25.79 | 20.43 | 0.88 | 1.25 | 2.04 | 20.67 | 38.60 |
 
-*Source: TSX screener (October 8, 2026). Average includes PD; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes PD; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Precision has **no trailing P/E** because of its small loss over the last twelve months, so the other columns do the work. It trades at about **0.96x book value**, well under the group average of about 2x; only Ensign is cheaper. On **forward earnings** Precision is about **12x**, against a group average near 20x (pulled up by Ensign's 64x), and its **price to sales of about 0.8x** is below the 1.25x average. At the October 20 close of C$128.46, price to book is closer to 1.0x, still the second-lowest.
 
@@ -180,7 +180,7 @@ Precision has done the hard work of the last cycle: it has cut debt, shrunk its 
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 8 close; CAD). The October 20 closes quoted in the text (PD C$128.46; ESI C$4.22; TCW C$6.70; TOT C$38.76; CEU C$20.30; EFX C$33.96; PSI C$13.79) are from session data and are not used in the tables; the ~1.0x price to book at C$128.46 is the table value scaled by the price change. The screener files Precision under Industrial services; Ensign and Total Energy share that sector, while Trican, CES Energy, Enerflex and Pason are a documented closest-sector exception (classified as Producer manufacturing, Process industries and Technology services) chosen because they are the Canadian energy-services names TD Cowen compared. Pipelines, waste and engineering firms in the same sector were left out as not comparable. Precision pays no dividend, so there is no dividend table. Trailing P/E is blank for Precision and Ensign (net losses); PEG is shown only where the export has a meaningful value. EV/EBITDA figures in the text are screener trailing values (PD 4.6x, CEU 11.1x, EFX 8.0x); the 8.6x and 4.6x group multiples and the 91% premium are TD Cowen's figures. Average rows include PD and skip blank cells. Target 1Y: Street averages quoted by The Globe and Mail on October 20, 2026 (PD C$153.03, ESI C$4.00, TCW C$7.88, CEU C$21.79, EFX C$48.91, PSI C$16.38); PD analyst count (10) from stockanalysis.com; TOT C$41.50 from MarketBeat (2 analysts, thin coverage). Second-quarter figures are from Precision's July 28, 2026 release.
+Table figures are StockSummarizer TSX market data (October 8 close; CAD). The October 20 closes quoted in the text (PD C$128.46; ESI C$4.22; TCW C$6.70; TOT C$38.76; CEU C$20.30; EFX C$33.96; PSI C$13.79) are from session data and are not used in the tables; the ~1.0x price to book at C$128.46 is the table value scaled by the price change. The TSX market snapshots Precision under Industrial services; Ensign and Total Energy share that sector, while Trican, CES Energy, Enerflex and Pason are a documented closest-sector exception (classified as Producer manufacturing, Process industries and Technology services) chosen because they are the Canadian energy-services names TD Cowen compared. Pipelines, waste and engineering firms in the same sector were left out as not comparable. Precision pays no dividend, so there is no dividend table. Trailing P/E is blank for Precision and Ensign (net losses); PEG is shown only where the export has a meaningful value. EV/EBITDA figures in the text are screener trailing values (PD 4.6x, CEU 11.1x, EFX 8.0x); the 8.6x and 4.6x group multiples and the 91% premium are TD Cowen's figures. Average rows include PD and skip blank cells. Target 1Y: Street averages quoted by The Globe and Mail on October 20, 2026 (PD C$153.03, ESI C$4.00, TCW C$7.88, CEU C$21.79, EFX C$48.91, PSI C$16.38); PD analyst count (10) from stockanalysis.com; TOT C$41.50 from MarketBeat (2 analysts, thin coverage). Second-quarter figures are from Precision's July 28, 2026 release.
 
 ## Sources
 
@@ -190,7 +190,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - stockanalysis.com — PD analyst count and average target (October 20, 2026)
 - MarketBeat — TOT forecast page (October 20, 2026)
 - Market data, October 20, 2026 — TSX closes
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

@@ -75,7 +75,7 @@ On the TSX screener Keyera sits in the **Industrial services** sector. For peers
 | Gibson Energy (GEI) | $31.44 | $5.60B | $13.6B | $200M |
 | *Average (incl. KEY)* | — | $47.6B | $20.7B | $1.90B |
 
-*Source: TSX screener (November 9, 2026, tsx-2026-11-09.csv) · CAD · LTM = last 12 months. Average includes KEY; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 9, 2026) · CAD · LTM = last 12 months. Average includes KEY; blank cells skipped.*
 
 Keyera is mid-sized here at about **C$15.4B** of market cap, well below Enbridge (C$154B), TC Energy (C$91B) and Pembina (C$40B) and close to AltaGas (C$17B). Over the last twelve months it booked **C$7.2B of revenue but only C$361M of net income**, a net margin near **5%**. Pembina, TC Energy and South Bow all convert more than 20% of revenue into profit; Keyera's figure is weighed down by deal costs and hedging marks, and by a marketing business with high revenue and thin margins.
 
@@ -94,7 +94,7 @@ Keyera is mid-sized here at about **C$15.4B** of market cap, well below Enbridge
 | Gibson Energy (GEI) | −1.2% | +0.3% | +13.2% | +38.1% | +34.4% | +95.5% |
 | *Average (incl. KEY)* | −1.9% | −4.7% | +0.9% | +24.0% | +55.8% | +56.9% |
 
-*Source: TSX screener (November 9, 2026). Average includes KEY; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes KEY; blank cells skipped. Price change by window.*
 
 Over **one year** Keyera is up about **24%**, in line with TC Energy (+25%) and Pembina (+28%) and the group average. Gibson Energy leads at +38% and AltaGas is up 31%, while Enbridge is roughly flat (+1%). The more recent columns tell a different story: Keyera fell about **4% over the last month**, and only South Bow (−10%) did worse; its **three-month drop of about 14%** is the worst in the table, reflecting an early-September marketing guidance cut and growing AEF worries before the Q3 release.
 
@@ -113,7 +113,7 @@ Over **one year** Keyera is up about **24%**, in line with TC Energy (+25%) and 
 | Gibson Energy (GEI) | 27.01 | 19.46 | 1.05 | <mark>0.43</mark> | 5.29 | 18.06 | 58.91 |
 | *Average (incl. KEY)* | 25.76 | 20.46 | 0.72 | 3.03 | 2.99 | 26.16 | 77.11 |
 
-*Source: TSX screener (November 9, 2026). Average includes KEY; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes KEY; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On **trailing earnings Keyera looks expensive**: a P/E of about **36**, the highest in the group, against an average near **26**. That multiple is distorted by acquisition costs and the unrealized hedging losses that produced a quarterly net loss. On **expected earnings** the picture flips: Keyera trades near **17x forward earnings**, below the group average of about **20x**, and only South Bow is cheaper. Price to sales (about 2.0x) and price to book (about 2.8x) are also below the group averages. Price to free cash flow and PEG are blank for Keyera because heavy acquisition and growth spending left trailing free cash flow and earnings growth negative.
 
@@ -132,7 +132,7 @@ On **trailing earnings Keyera looks expensive**: a P/E of about **36**, the high
 | Gibson Energy (GEI) | $1.72 | 5.54% | 152.0% |
 | *Average (incl. KEY)* | $2.55 | 4.61% | 116.8% |
 
-*Source: TSX screener (November 9, 2026). Average includes KEY; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes KEY; blank cells skipped. Yield = indicated.*
 
 Keyera pays **C$0.56 a quarter** and has paid a dividend for **23 years** in a row. The table shows an indicated yield near **4.3%**, a little below the group average of **4.6%**; South Bow, Enbridge and Gibson all yield more than 5.5%, while AltaGas yields about 2.4%. Payout ratios measured on net income look high across midstream (Keyera, Enbridge and Gibson are all above 140%) because depreciation and non-cash marks depress reported earnings. On the measure Keyera itself uses, **distributable cash flow, its payout was a steadier 68%** in the third quarter.
 
@@ -198,7 +198,7 @@ Keyera's core business is growing fast: the Plains acquisition lifted adjusted E
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-09.csv`, 2,564 rows; prices as of the November 6, 2026 close; CAD). Peers: same-sector (Industrial services) midstream companies Pembina, Enbridge, TC Energy and South Bow, plus AltaGas (screener sector Utilities) and Gibson Energy (screener sector Distribution services) as a documented closest-sector exception. Average rows include KEY and skip blank cells. Keyera's P/FCF and PEG are blank in the screener (negative trailing free cash flow and earnings growth). Payout ratios in the table are on trailing net income; Keyera's 68% payout on distributable cash flow is from its Q3 release. The dividend per share column is the screener's annual figure (C$2.12); the current quarterly dividend is C$0.56. Target 1Y is the stockanalysis.com consensus (S&P Global Market Intelligence) pulled 2026-11-11: KEY 15 analysts, PPL 19, ENB 24, TRP 24, SOBO 19, ALA 11, GEI 14; none under 5. Broker target changes after the Q3 release are from TipRanks/TheFly and Stock Target Advisor. Q3 figures, guidance, the AEF timeline and the ~C$85M 2027 impact are company figures from the November 10, 2026 release; the November 10 trading range and close are from stockanalysis.com.
+Table figures are StockSummarizer TSX market data (prices as of the November 6, 2026 close; CAD). Peers: same-sector (Industrial services) midstream companies Pembina, Enbridge, TC Energy and South Bow, plus AltaGas (screener sector Utilities) and Gibson Energy (screener sector Distribution services) as a documented closest-sector exception. Average rows include KEY and skip blank cells. Keyera's P/FCF and PEG are blank in the screener (negative trailing free cash flow and earnings growth). Payout ratios in the table are on trailing net income; Keyera's 68% payout on distributable cash flow is from its Q3 release. The dividend per share column is the screener's annual figure (C$2.12); the current quarterly dividend is C$0.56. Target 1Y is the stockanalysis.com consensus (S&P Global Market Intelligence) pulled 2026-11-11: KEY 15 analysts, PPL 19, ENB 24, TRP 24, SOBO 19, ALA 11, GEI 14; none under 5. Broker target changes after the Q3 release are from TipRanks/TheFly and Stock Target Advisor. Q3 figures, guidance, the AEF timeline and the ~C$85M 2027 impact are company figures from the November 10, 2026 release; the November 10 trading range and close are from stockanalysis.com.
 
 ## Sources
 
@@ -209,7 +209,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-09.csv`, 2,564 rows; p
 - Stock Target Advisor, November 10, 2026 — Canadian Analyst Updates
 - MarketBeat, September 4, 2026 — Keyera price target cut to C$67 by analysts at TD
 - stockanalysis.com — KEY, PPL, ENB, TRP, SOBO, ALA and GEI quote pages (S&P Global Market Intelligence consensus), pulled 2026-11-11
-- TSX screener merge November 9, 2026 (2,564 rows)
+- StockSummarizer TSX market data (November 9, 2026)
 
 ## Media credits
 

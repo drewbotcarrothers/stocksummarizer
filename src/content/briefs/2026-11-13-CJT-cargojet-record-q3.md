@@ -66,7 +66,7 @@ On the TSX screener, Cargojet sits in the **Transportation** sector. **Air Canad
 | Mullen Group (MTL) | $28.74 | $2.85B | $2.34B | $123M |
 | *Average (incl. CJT)* | — | $4.82B | $7.47B | $204M |
 
-*Source: TSX screener (November 9, 2026, tsx-2026-11-09.csv) · CAD · LTM = last 12 months. Average includes CJT; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 9, 2026) · CAD · LTM = last 12 months. Average includes CJT; blank cells skipped.*
 
 Cargojet is one of the **smaller names here at about C$1.4B** in market value, above only Chorus. **TFI is the largest at C$11.5B**, and **Air Canada has by far the most revenue, about C$24.8B**. Cargojet's last-twelve-months revenue of about **C$1.04B** produced only **C$46.5M of net income**, a thin profit for its size, so the earnings recovery shown in the third quarter matters a lot for the valuation below.
 
@@ -84,7 +84,7 @@ Cargojet is one of the **smaller names here at about C$1.4B** in market value, a
 | Mullen Group (MTL) | +7.3% | +6.2% | +35.3% | +103% | +123% | +57.7% |
 | *Average (incl. CJT)* | −1.3% | −4.7% | +13.4% | +42.0% | +38.7% | +137% |
 
-*Source: TSX screener (November 9, 2026). Average includes CJT; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes CJT; blank cells skipped. Price change by window.*
 
 Over **one year** Cargojet is up about **38%**, but **Mullen more than doubled (+103%)** and **Exchange Income gained about 54%**, while TFI rose only about 7%. Over the **last month** Cargojet gained about **10%**, against falls of more than **14% for Air Canada** and **16% for TFI**, and that was before the 10% jump on November 12.
 
@@ -104,7 +104,7 @@ The long windows tell a different story. Over **five years Cargojet is down abou
 | Mullen Group (MTL) | 22.55 | 18.17 | 1.04 | 1.19 | 2.31 | 17.37 | 13.15 |
 | *Average (incl. CJT)* | 24.32 | 18.72 | 1.17 | 1.00 | 2.45 | 14.20 | 86.74 |
 
-*Source: TSX screener (November 9, 2026). Average includes CJT; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes CJT; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On **trailing earnings**, Cargojet trades at about **31x**, above the group average of about **24x**; only Exchange Income is higher. On **forward earnings** it drops to about **23x**, still above the 19x average. Its **price to book of 1.9x is below the 2.5x average**, and its price to free cash flow of about 17x is close to Air Canada and Mullen. **Chorus is the cheapest on most measures**, at about 16x trailing and 13x forward earnings and 6x free cash flow.
 
@@ -124,7 +124,7 @@ Cargojet's Price/Cash figure (354) is distorted by its small cash balance and al
 | Mullen Group (MTL) | $0.84 | 2.84% | 65.2% |
 | *Average (incl. CJT)* | $1.54 | 2.00% | 49.8% |
 
-*Source: TSX screener (November 9, 2026). Average includes CJT; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 9, 2026). Average includes CJT; blank cells skipped. Yield = indicated.*
 
 Cargojet's indicated yield is about **1.6%**, below the group average of **2.0%**, on a trailing annual dividend of C$1.40 a share. Its **payout ratio of about 48%** of trailing net income is close to the 50% average. **Mullen offers the highest yield, near 2.8%**, and **Air Canada pays no dividend**. Management said it expects to keep raising the dividend, as it has done in most years, alongside buybacks under the renewed issuer bid. This is a growth-and-cash-flow story with a small dividend, not an income pick.
 
@@ -191,7 +191,7 @@ Cargojet's third quarter was the cleanest in a while: record revenue and adjuste
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-09.csv`, 2,564 rows; CAD), taken before Cargojet's November 11 report, so the table price (C$95.12) is below the November 12 close of C$108.77 (stockanalysis.com). Peers are same-sector (Transportation) comparables: Air Canada (airline with a cargo arm), Chorus Aviation (regional aviation and aircraft services), Exchange Income (aviation including cargo and charter airlines) and the trucking and logistics carriers TFI International and Mullen Group; CN and CPKC were excluded as far larger railways, and StorageVault, Westshore Terminals and Algoma Central as non-freight or marine niches. Average rows include CJT and skip blank cells. Air Canada pays no dividend; its payout cell is blank. Payout ratios are on trailing net income. Adjusted EBITDA, adjusted earnings per share, free cash flow and net leverage are company non-GAAP measures from the Q3 2026 release; segment figures, the fuel effect, the UPS outlook and the Miami launch are from the November 12 earnings call. The roughly C$0.81 consensus EPS estimate is from Investing.com. Target 1Y is the stockanalysis.com consensus (S&P Global Market Intelligence) pulled 2026-11-13: CJT 13 analysts, AC 15, CHR 7, EIF 11, TFII 19, MTL 11; none under 5. Broker actions are from TipRanks via stockanalysis.com.
+Table figures are StockSummarizer TSX market data (CAD), taken before Cargojet's November 11 report, so the table price (C$95.12) is below the November 12 close of C$108.77 (stockanalysis.com). Peers are same-sector (Transportation) comparables: Air Canada (airline with a cargo arm), Chorus Aviation (regional aviation and aircraft services), Exchange Income (aviation including cargo and charter airlines) and the trucking and logistics carriers TFI International and Mullen Group; CN and CPKC were excluded as far larger railways, and StorageVault, Westshore Terminals and Algoma Central as non-freight or marine niches. Average rows include CJT and skip blank cells. Air Canada pays no dividend; its payout cell is blank. Payout ratios are on trailing net income. Adjusted EBITDA, adjusted earnings per share, free cash flow and net leverage are company non-GAAP measures from the Q3 2026 release; segment figures, the fuel effect, the UPS outlook and the Miami launch are from the November 12 earnings call. The roughly C$0.81 consensus EPS estimate is from Investing.com. Target 1Y is the stockanalysis.com consensus (S&P Global Market Intelligence) pulled 2026-11-13: CJT 13 analysts, AC 15, CHR 7, EIF 11, TFII 19, MTL 11; none under 5. Broker actions are from TipRanks via stockanalysis.com.
 
 ## Sources
 
@@ -199,7 +199,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-09.csv`, 2,564 rows; C
 - Investing.com — Earnings call transcript: Cargojet beats Q3 2026 estimates, November 12, 2026 (https://www.investing.com/news/transcripts/earnings-call-transcript-cargojet-beats-q3-2026-estimates-as-stock-jumps-935-93CH-5022507)
 - stockanalysis.com — CJT, AC, CHR, EIF, TFII and MTL forecast pages (S&P Global Market Intelligence consensus; TipRanks broker actions), pulled 2026-11-13
 - The Motley Fool Canada / StockSummarizer Market Wrap — TSX movers, November 12, 2026
-- TSX screener merge November 9, 2026 (2,564 rows)
+- StockSummarizer TSX market data (November 9, 2026)
 
 ## Media credits
 

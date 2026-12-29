@@ -76,7 +76,7 @@ Liquid same-sector apparel names are thin: **Canada Goose (GOOS)** is the other 
 | Dollarama (DOL) | $212.00 | $56.9B | $7.88B | $1.37B |
 | *Average (incl. GIL)* | — | $17.3B | $6.90B | $461M |
 
-*Source: TSX screener (November 3, 2026, tsx-2026-11-03.csv) · CAD · LTM = last 12 months. Average includes GIL; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 3, 2026) · CAD · LTM = last 12 months. Average includes GIL; blank cells skipped.*
 
 ### Performance
 
@@ -90,7 +90,7 @@ Liquid same-sector apparel names are thin: **Canada Goose (GOOS)** is the other 
 | Dollarama (DOL) | +15.6% | +10.6% | +21.9% | +17.0% | +276% | +529% |
 | *Average (incl. GIL)* | +9.9% | +0.8% | −2.4% | +8.3% | +86.1% | +218% |
 
-*Source: TSX screener (November 3, 2026). Average includes GIL; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes GIL; blank cells skipped. Price change by window.*
 
 ### Valuation
 
@@ -104,7 +104,7 @@ Liquid same-sector apparel names are thin: **Canada Goose (GOOS)** is the other 
 | Dollarama (DOL) | 42.51 | 39.62 | 3.95 | 7.15 | 38.64 | 38.65 | 120 |
 | *Average (incl. GIL)* | 27.76 | 21.25 | 1.41 | 2.53 | 9.72 | 19.57 | 79.23 |
 
-*Source: TSX screener (November 3, 2026). Average includes GIL; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes GIL; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 ### Dividends
 
@@ -118,7 +118,7 @@ Liquid same-sector apparel names are thin: **Canada Goose (GOOS)** is the other 
 | Dollarama (DOL) | $0.42 | 0.23% | 9.0% |
 | *Average (incl. GIL)* | $1.72 | 1.60% | 31.3% |
 
-*Source: TSX screener (November 3, 2026). Average includes GIL; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes GIL; blank cells skipped. Yield = indicated.*
 
 ### Analyst
 
@@ -178,20 +178,20 @@ Gildan’s story used to be a clean blank-apparel compounder. Now it is a **post
 
 ## Chapters
 
-0:00 Hook — 19% crash after the guide cut  
-0:22 What happened — Q3 print  
-1:12 FY guide cut + roadmap withdrawn  
-2:32 Overview vs peers  
-3:02 Performance  
-3:32 Valuation  
-4:13 Dividends  
-4:40 Analyst targets  
-5:12 Why it matters / bull / bear  
-6:23 What to watch + close  
+0:00 Hook — 19% crash after the guide cut 
+0:22 What happened — Q3 print 
+1:12 FY guide cut + roadmap withdrawn 
+2:32 Overview vs peers 
+3:02 Performance 
+3:32 Valuation 
+4:13 Dividends 
+4:40 Analyst targets 
+5:12 Why it matters / bull / bear 
+6:23 What to watch + close 
 
 ## Data notes
 
-- **Screener:** `tsx-2026-11-03.csv` (2,569 rows). GIL present. Mac offline Saturday 2026-11-07 — no Saturday ingest; peer tables use this **pre-crash** merge (GIL C$57.27). Headline crash ~19% to C$49.04 is from Motley Fool Canada (Nov 6) and is used in the title, hook and thumbnail; it is **not** the screener close.
+- **Market snapshot:** Pre-selloff TSX market data. GIL present. Mac offline Saturday 2026-11-07 — peer tables use the **pre-selloff** market snapshot (GIL C$57.27). Headline crash ~19% to C$49.04 is from Motley Fool Canada (Nov 6) and is used in the title, hook and thumbnail; it is **not** the screener close.
 - **Peer set:** GIL, GOOS, SAP, LAS.A, ATZ, DOL. Closest-sector note: ATZ and DOL are Retail trade (apparel/discretionary); SAP and LAS.A are same-sector food/beverage for liquid Consumer non-durables context.
 - **GIL trailing P/E** blanked as n/m (Hanes purchase accounting / thin GAAP EPS). Forward P/E ~7.9 used instead.
 - **Targets:** stockanalysis.com / S&P Global pulled 2026-11-07 ~05:15 America/Toronto, except GIL table uses mean of five named Nov 6 post-print cuts (C$65.20) because the broader S&P average (~C$104.49, 12) looked stale. LAS.A thin coverage (~3).
@@ -201,7 +201,7 @@ Gildan’s story used to be a clean blank-apparel compounder. Now it is a **post
 - Gildan Activewear Inc., Q3 2026 earnings press release, November 5, 2026: https://gildancorp.com/media/uploads/news/2026-11/bgildan_q3_2026_earnings_press_release.pdf
 - Motley Fool Canada, “TSX Today… November 6,” November 6, 2026 (≈19% to C$49.04): https://www.fool.ca/2026/11/06/tsx-today-what-to-watch-for-in-stocks-on-friday-november-6/
 - stockanalysis.com / S&P Global Market Intelligence analyst consensus pages for GIL, GOOS, SAP, ATZ, DOL (pulled 2026-11-07); TipRanks/WebSearch for LAS.A (~C$282)
-- TSX screener merge `tsx-2026-11-03.csv` (2,569 rows)
+- StockSummarizer TSX market data
 
 ## Media credits
 

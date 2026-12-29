@@ -64,7 +64,7 @@ On the TSX screener, Toromont sits in **Distribution services**. **Finning (FTT)
 | ADENTRA (ADEN) | $36.33 | $881M | $3.15B | $94M |
 | *Average (incl. TIH)* | — | $6.84B | $5.45B | $288M |
 
-*Source: TSX screener (November 3, 2026, tsx-2026-11-03.csv) · CAD · LTM = last 12 months. Average includes TIH; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 3, 2026) · CAD · LTM = last 12 months. Average includes TIH; blank cells skipped.*
 
 Toromont is the largest name in this group, worth about **C$15.7 billion**; Finning is next at about **C$12 billion**. Over the last twelve months Toromont brought in about **C$5.6 billion** of revenue and earned about **C$515 million**. Finning is larger on sales (~C$11 billion) but Toromont earns almost as much net income on a smaller top line — a higher-margin Caterpillar dealer with a growing enclosure business.
 
@@ -81,7 +81,7 @@ Toromont is the largest name in this group, worth about **C$15.7 billion**; Finn
 | ADENTRA (ADEN) | −0.9% | +3.8% | +5.3% | +6.8% | −13.0% | +95.0% |
 | *Average (incl. TIH)* | −9.8% | +4.5% | +10.5% | +38.9% | +82.0% | +236% |
 
-*Source: TSX screener (November 3, 2026). Average includes TIH; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes TIH; blank cells skipped. Price change by window.*
 
 Over the last year Toromont rose about **21%**. Finning rose about **26%**, Wajax about **38%**, and Russel Metals more than doubled. Over the last month Toromont fell about **15%**, in line with Finning's roughly **17%** drop; Wajax fell about **11%**, and ADENTRA was almost flat. The pullback looks sector-wide for the Cat dealers, not Toromont-specific.
 
@@ -100,7 +100,7 @@ Over longer windows Toromont still looks solid: about **+75%** over five years a
 | ADENTRA (ADEN) | <mark>9.55</mark> | <mark>9.35</mark> | 0.18 | <mark>0.28</mark> | <mark>0.90</mark> | <mark>4.39</mark> | 138 |
 | *Average (incl. TIH)* | 19.26 | 15.13 | 1.43 | 1.10 | 2.72 | 25.24 | 76.19 |
 
-*Source: TSX screener (November 3, 2026). Average includes TIH; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes TIH; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Toromont trades at about **30.7 times** trailing earnings, well above the group average of about **19.3x**, and it is also the richest here on book value at about **4.6 times** versus a group average near **2.7**. On next year's expected earnings it is about **22 times**, still above the average of about **15**. ADENTRA and Wajax look cheapest on trailing earnings. Finning, the closest Caterpillar peer, sits near **22 times** — still a clear discount to Toromont. So the pullback has **not** erased Toromont's premium. The one place Toromont looks cheaper is price-to-cash (about **13x**), reflecting its net-cash balance sheet.
 
@@ -117,7 +117,7 @@ Toromont trades at about **30.7 times** trailing earnings, well above the group 
 | ADENTRA (ADEN) | $0.61 | 1.76% | 16.3% |
 | *Average (incl. TIH)* | $1.40 | 2.10% | 34.2% |
 
-*Source: TSX screener (November 3, 2026). Average includes TIH; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes TIH; blank cells skipped. Yield = indicated.*
 
 Toromont pays about **C$2.08** a share a year (C$0.56 quarterly), a yield of about **1.16%** — the **lowest** in this group (average ~2.1%). Only Wajax yields clearly more, at about **4.2%**; Finning yields about **1.4%**. Toromont pays out about **34%** of earnings, leaving room to reinvest in the power and rental fleets. This is not an income pick at this price; the story is growth and backlog, not yield.
 
@@ -183,13 +183,13 @@ Toromont delivered a strong third quarter and a backlog that stretches into 2027
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-03.csv`, 2,569 rows; November 2, 2026 closes; CAD). Peers come from the same screener sector (Distribution services), using Finning, Wajax, Russel Metals and ADENTRA. Averages include Toromont and skip blank cells. Target 1Y is the MarketBeat consensus pulled 2026-11-06 ~05:20 America/Toronto (TIH C$246.60 from 10 analysts; ADEN mean of 6 recent targets because MarketBeat consensus was N/A). Company results are from Toromont's November 2, 2026 release.
+Table figures are StockSummarizer TSX market data (November 2, 2026 closes; CAD). Peers come from the same screener sector (Distribution services), using Finning, Wajax, Russel Metals and ADENTRA. Averages include Toromont and skip blank cells. Target 1Y is the MarketBeat consensus pulled 2026-11-06 ~05:20 America/Toronto (TIH C$246.60 from 10 analysts; ADEN mean of 6 recent targets because MarketBeat consensus was N/A). Company results are from Toromont's November 2, 2026 release.
 
 ## Sources
 
 - Toromont Industries Ltd.: Q3 2026 results release and MD&A (November 2, 2026)
 - MarketBeat: consensus price targets and broker notes for TIH, FTT, WJX, RUS and ADEN (pulled 2026-11-06)
-- TSX screener merge tsx-2026-11-03.csv (November 2, 2026 closes, 2,569 rows)
+- StockSummarizer TSX market data (November 2, 2026 closes)
 
 ## Media credits
 

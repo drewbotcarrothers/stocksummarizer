@@ -70,7 +70,7 @@ On the TSX screener, Shopify sits in the **Commercial services** sector, but its
 | Lightspeed (LSPD) | $13.70 | $1.82B | $1.72B | −$134M |
 | *Average (incl. SHOP)* | — | $58.1B | $7.78B | $857M |
 
-*Source: TSX screener (September 25, 2026, tsx-2026-09-25.csv) · CAD · LTM = last 12 months. Average includes SHOP; blank cells skipped.*
+*Source: StockSummarizer TSX market data (September 25, 2026) · CAD · LTM = last 12 months. Average includes SHOP; blank cells skipped.*
 
 Shopify is worth about **C$264B**, roughly **three times the five peers combined** (about C$84B), even though its **C$18.3B** of trailing revenue is similar to Constellation Software's C$17.5B. Net income of about C$2.7B is inflated by investment gains, so the cleaner contrast is growth: Shopify's revenue rose about **31%** over the trailing year, against **17% or less** for every peer. Lightspeed is the only name in the group with a trailing loss.
 
@@ -88,7 +88,7 @@ Shopify is worth about **C$264B**, roughly **three times the five peers combined
 | Lightspeed (LSPD) | −5.6% | +2.2% | +14.5% | −19.0% | −91.2% | −24.3% |
 | *Average (incl. SHOP)* | −3.1% | +13.1% | +18.3% | −18.4% | −17.6% | +710% |
 
-*Source: TSX screener (September 25, 2026). Average includes SHOP; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes SHOP; blank cells skipped. Price change by window.*
 
 Over one year, Shopify is down about **2%**, which is still **narrowly the best tape in the group**, just ahead of Kinaxis (−2.1%). Descartes and Lightspeed are down about 19%, Constellation about 29% and OpenText about 40%, so Canadian software as a whole had a hard twelve months. Over one month Shopify slipped about 1% after the early-September sell-off; Descartes is the only peer up on that window. The three-month gain of about **29%** is the biggest in the table.
 
@@ -108,7 +108,7 @@ Over longer windows, Shopify's ten-year gain of about **3,400%** dwarfs everythi
 | Lightspeed (LSPD) | — | 13.73 | — | <mark>1.09</mark> | <mark>0.90</mark> | 23.87 | <mark>3.57</mark> |
 | *Average (incl. SHOP)* | 46.76 | 27.62 | 0.65 | 5.79 | 6.66 | 29.41 | 15.11 |
 
-*Source: TSX screener (September 25, 2026). Average includes SHOP; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes SHOP; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Shopify trades at about **100x trailing earnings** (99.56) and about **70x forward**, against peer averages near 47x and 28x. It is also the priciest name on price to sales (about **14x** vs a 5.8x average), price to book and price to free cash flow (about **82x** vs 29x). **OpenText screens cheapest** on P/E, forward P/E and P/FCF, and Lightspeed on price to sales, price to book and price to cash — but both are slow growers or loss-makers, which is why they are cheap. Constellation, another high-quality compounder, trades near 16x forward earnings.
 
@@ -176,7 +176,7 @@ Shopify has earned its premium more than most: growth above 30%, operating incom
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-09-25.csv`, 929 rows; September 24 close; CAD). The screener classes Shopify as Commercial services; same-sector names (CAE plus sub-C$1B microcaps) are not business-comparable, so the peers are Canadian software and commerce names from Technology services: Constellation Software (scale), Descartes (logistics software), OpenText (enterprise software), Kinaxis (supply-chain planning) and Lightspeed (commerce/point of sale). Average rows include SHOP and skip blank cells; the Valuation average is the one shown in the video. Shopify's PEG is blank because trailing EPS growth is negative. Target 1Y is MarketBeat TSX consensus pulled 2026-09-25 (SHOP 4, CSU 9, OTEX 2, KXS 7, LSPD 5 analysts; SHOP and OTEX are thin, under 5; Descartes has no TSX consensus). Q2 figures are from Shopify's August 5, 2026 release, in US dollars.
+Table figures are StockSummarizer TSX market data (September 24 close; CAD). The screener classes Shopify as Commercial services; same-sector names (CAE plus sub-C$1B microcaps) are not business-comparable, so the peers are Canadian software and commerce names from Technology services: Constellation Software (scale), Descartes (logistics software), OpenText (enterprise software), Kinaxis (supply-chain planning) and Lightspeed (commerce/point of sale). Average rows include SHOP and skip blank cells; the Valuation average is the one shown in the video. Shopify's PEG is blank because trailing EPS growth is negative. Target 1Y is MarketBeat TSX consensus pulled 2026-09-25 (SHOP 4, CSU 9, OTEX 2, KXS 7, LSPD 5 analysts; SHOP and OTEX are thin, under 5; Descartes has no TSX consensus). Q2 figures are from Shopify's August 5, 2026 release, in US dollars.
 
 ## Sources
 
@@ -186,7 +186,7 @@ Table figures are TSX screener values (merge `tsx-2026-09-25.csv`, 929 rows; Sep
 - Google AI Mode / Gemini native checkout reporting (PPC Land, September 2026)
 - Shopify Form 144 filing summary (September 4, 2026)
 - MarketBeat — TSX consensus targets (pulled September 25, 2026); S&P Global consensus via stockanalysis.com; Piper Sandler, Bernstein, RBC and Rosenblatt target changes (August–September 2026)
-- TSX screener merge September 25, 2026 (929 rows)
+- StockSummarizer TSX market data (September 25, 2026)
 
 ## Media credits
 

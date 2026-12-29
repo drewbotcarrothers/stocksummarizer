@@ -72,7 +72,7 @@ On the TSX screener, Waste Connections sits in the **Industrial services** secto
 | Aecon (ARE) | $54.11 | $3.71B | $5.96B | −$65M |
 | *Average (incl. WCN)* | — | $16.2B | $9.14B | $487M |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes WCN; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes WCN; blank cells skipped.*
 
 Waste Connections is the **heavyweight**: at about **C$55.8B** it is worth more than twice WSP, the next largest. It booked about **C$13.5B of revenue** over the last twelve months, second only to WSP's C$19.3B, and its **net income of about C$1.47B is the highest in the group**. That profitability gap is a big part of why the market pays a higher multiple for it.
 
@@ -91,7 +91,7 @@ Waste Connections is the **heavyweight**: at about **C$55.8B** it is worth more 
 | Aecon (ARE) | +24.1% | +9.3% | +18.3% | +113% | +182% | +194% |
 | *Average (incl. WCN)* | +5.2% | +1.1% | +12.7% | +31.5% | +192% | +267% |
 
-*Source: TSX screener (October 8, 2026). Average includes WCN; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes WCN; blank cells skipped. Price change by window.*
 
 Over the last year Waste Connections is down about **9%**. That is far better than **WSP and Stantec, both down almost 40%**, but the construction names ran far ahead: **Bird Construction is up about 162%** and **Aecon about 113%**, with Badger up about 50%. Over the last month Waste Connections slipped about 3.5%, while Badger, Bird and Aecon all gained double digits. The shares then recovered to C$236.45 by the October 21 close, before the results.
 
@@ -112,7 +112,7 @@ The long windows show the compounding story. Waste Connections is up about **39%
 | Aecon (ARE) | — | 29.45 | — | <mark>0.66</mark> | 3.88 | <mark>12.66</mark> | <mark>5.89</mark> |
 | *Average (incl. WCN)* | 38.32 | 21.88 | 1.86 | 1.76 | 4.83 | 20.17 | 117 |
 
-*Source: TSX screener (October 8, 2026). Average includes WCN; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes WCN; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Waste Connections trades at about **39x trailing earnings**, right at the group average of about 38x, but that average is pulled up by Bird Construction at about 77x. On **forward earnings** it is about **27x**, against a group average near 22x, and well above WSP and Stantec at about 13x to 15x. Its **price to sales of about 4.1x is the highest in the table**, more than double the 1.76x average, and its price to book of about 5x is above average too. At the October 21 close of C$236.45, every multiple is about 7% higher than the table shows.
 
@@ -133,7 +133,7 @@ The one exception is the **PEG ratio**, about **0.58**, the lowest in the group,
 | Aecon (ARE) | $0.76 | 1.42% | — |
 | *Average (incl. WCN)* | $0.95 | 0.88% | 31.2% |
 
-*Source: TSX screener (October 8, 2026). Average includes WCN; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes WCN; blank cells skipped. Yield = indicated.*
 
 Waste Connections is **not an income stock**. Its indicated yield is about **0.8%**, close to the group average of 0.9%, and its trailing **payout ratio of about 33%** leaves plenty of room for future raises. The trailing dividend per share of C$1.82 in the table predates the increase: the new rate of **US$1.54 a year** is about C$2.16 at current exchange rates, a yield of roughly **0.9%** at the October 21 close. The appeal is growth, not yield: sixteen straight double-digit raises, funded by free cash flow.
 
@@ -203,7 +203,7 @@ Waste Connections has earned its reputation: steady price increases, landfills t
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 8 close; CAD). The October 21 closes quoted in the text (WCN C$236.45 and US$168.28 on the NYSE; WSP C$174.15; ATRL C$85.81; STN C$98.57; BDGI C$87.96; BDT C$73.78; ARE C$48.86) are from session data and are not used in the tables. The screener files Waste Connections under Industrial services; GFL Environmental and Secure Waste Infrastructure are not in the October 8 export, so peers are the largest same-sector non-energy names (engineering, infrastructure services and construction). Pipelines and oilfield service firms in the same sector were left out as not comparable. Aecon's payout ratio is blank (negative trailing earnings) and Badger's price to free cash flow is blank (not meaningful). Average rows include WCN and skip blank cells. Target 1Y: WCN is the NYSE-listing consensus of US$198.61 from 18 analysts (MarketBeat, retrieved October 22, 2026), used because Toronto coverage is thin; peer targets (CAD) are S&P Global averages via stockanalysis.com retrieved October 22, 2026 (WSP 14, ATRL 15, STN 11, BDGI 8, BDT 8, ARE 10 analysts). Third-quarter figures, outlook, dividend and debt figures are from Waste Connections' October 21, 2026 releases and are in U.S. dollars; the C$2.16 annualized dividend uses a USD/CAD rate of about 1.40. Consensus estimates (revenue about US$2.61B, adjusted EPS US$1.52) are as reported by StockStory/Yahoo Finance and MarketBeat.
+Table figures are StockSummarizer TSX market data (October 8 close; CAD). The October 21 closes quoted in the text (WCN C$236.45 and US$168.28 on the NYSE; WSP C$174.15; ATRL C$85.81; STN C$98.57; BDGI C$87.96; BDT C$73.78; ARE C$48.86) are from session data and are not used in the tables. The TSX market snapshots Waste Connections under Industrial services; GFL Environmental and Secure Waste Infrastructure are not in the October 8 market snapshot, so peers are the largest same-sector non-energy names (engineering, infrastructure services and construction). Pipelines and oilfield service firms in the same sector were left out as not comparable. Aecon's payout ratio is blank (negative trailing earnings) and Badger's price to free cash flow is blank (not meaningful). Average rows include WCN and skip blank cells. Target 1Y: WCN is the NYSE-listing consensus of US$198.61 from 18 analysts (MarketBeat, retrieved October 22, 2026), used because Toronto coverage is thin; peer targets (CAD) are S&P Global averages via stockanalysis.com retrieved October 22, 2026 (WSP 14, ATRL 15, STN 11, BDGI 8, BDT 8, ARE 10 analysts). Third-quarter figures, outlook, dividend and debt figures are from Waste Connections' October 21, 2026 releases and are in U.S. dollars; the C$2.16 annualized dividend uses a USD/CAD rate of about 1.40. Consensus estimates (revenue about US$2.61B, adjusted EPS US$1.52) are as reported by StockStory/Yahoo Finance and MarketBeat.
 
 ## Sources
 
@@ -212,7 +212,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - Yahoo Finance (StockStory), October 21, 2026 — Waste Connections Q3 2026 vs estimates
 - MarketBeat — WCN forecast pages, NYSE and TSX listings (October 22, 2026)
 - stockanalysis.com — peer consensus targets and October 21 closes (October 22, 2026)
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

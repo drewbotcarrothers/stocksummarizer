@@ -65,7 +65,7 @@ On the TSX screener, WSP sits in the **Industrial services** sector, which is do
 | Aecon (ARE) | $52.22 | $3.58B | $5.96B | −$65M |
 | *Average (incl. WSP)* | — | $9.99B | $8.41B | $324M |
 
-*Source: TSX screener (September 25, 2026, tsx-2026-09-25.csv) · CAD · LTM = last 12 months. Average includes WSP; blank cells skipped.*
+*Source: StockSummarizer TSX market data (September 25, 2026) · CAD · LTM = last 12 months. Average includes WSP; blank cells skipped.*
 
 WSP is the **largest name in the group**, at about **C$24.2B** in market value, ahead of AtkinsRéalis near C$14B and Stantec near C$11B. It reported about **C$19.3B** of revenue and **C$931M** of net income over the last twelve months, nearly as much profit as AtkinsRéalis and Stantec combined. Bird, Badger and Aecon are the smaller construction and infrastructure names.
 
@@ -83,7 +83,7 @@ WSP is the **largest name in the group**, at about **C$24.2B** in market value, 
 | Aecon (ARE) | +17.9% | +13.3% | +25.3% | +132% | +158% | +188% |
 | *Average (incl. WSP)* | +5.1% | +7.7% | +23.3% | +48.0% | +204% | +267% |
 
-*Source: TSX screener (September 25, 2026). Average includes WSP; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes WSP; blank cells skipped. Price change by window.*
 
 Over one year WSP is down about **34%**, nearly matching Stantec's slide, while AtkinsRéalis is down about 11%. The contractors went the other way: **Bird is up about 178%** and **Aecon about 132%**. Over one month WSP is down about 6.5%, while Bird and Aecon are up in the mid-to-high teens. The pattern is **sector-wide among the consultancies**, not specific to WSP: the market has rotated from engineering firms toward contractors with growing backlogs.
 
@@ -103,7 +103,7 @@ The long view still favours WSP. It is up about **317%** over ten years, second 
 | Aecon (ARE) | — | 28.47 | — | <mark>0.61</mark> | 3.75 | <mark>12.22</mark> | <mark>5.68</mark> |
 | *Average (incl. WSP)* | 38.35 | 21.00 | 2.29 | 1.36 | 4.77 | 175 | 68.52 |
 
-*Source: TSX screener (September 25, 2026). Average includes WSP; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes WSP; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 WSP trades at about **26x trailing earnings**, cheaper than AtkinsRéalis (33x) and well below the group average near 38x, which is inflated by Bird's ~74x. On forward earnings WSP is the **cheapest in the group at about 15x**, essentially tied with Stantec, and it is also cheapest on **price to book (2.3x)**. **Aecon is cheapest on price to sales, free cash flow and cash**, reflecting its thin margins. Badger's free-cash-flow multiple near 1,000x is distorted and inflates the average.
 
@@ -123,7 +123,7 @@ The gap between trailing and forward P/E says analysts expect **earnings to grow
 | Aecon (ARE) | $0.76 | 1.47% | — |
 | *Average (incl. WSP)* | $0.81 | 0.89% | 30.9% |
 
-*Source: TSX screener (September 25, 2026). Average includes WSP; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (September 25, 2026). Average includes WSP; blank cells skipped. Yield = indicated.*
 
 WSP pays **C$1.50** a share a year, an indicated yield of about **0.83%**, slightly below the group average near 0.9%. Aecon has the highest yield near 1.5%, and AtkinsRéalis pays a token yield near 0.1%. WSP's payout ratio is about **21%**, in line with Stantec, so the dividend is well covered, but this is **not an income-first stock**. Cash flow goes mainly to acquisitions like GCM.
 
@@ -190,14 +190,14 @@ WSP has built a global engineering franchise of about 83,000 people, earns nearl
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-09-25.csv`, 929 rows; September 24 close; CAD); a later screener refresh was not available, so the tables use this merge. Peers follow a documented sector exception: the Industrial services sector is dominated by midstream and waste names, so the set uses business-comparable engineering and industrial-services peers (AtkinsRéalis, Stantec, Bird, Badger and Aecon), excluding midstream and Waste Connections. Average rows include WSP and skip blank cells. Aecon's trailing P/E and payout are blank (trailing loss), and Badger's P/FCF of 964 is distorted. Target 1Y is S&P Global consensus via stockanalysis.com, pulled 2026-10-02 (WSP 14, ATRL 15, STN 11, BDT 8, BDGI 8, ARE 10 analysts; none under 5). The October 1 close of CA$171.04 (stockanalysis.com) is about 4.8% below the screener print. Deal details are from WSP's October 1, 2026 release, which does not disclose a purchase price.
+Table figures are StockSummarizer TSX market data (September 24 close; CAD); a later screener refresh was not available, so the tables use this snapshot. Peers follow a documented sector exception: the Industrial services sector is dominated by midstream and waste names, so the set uses business-comparable engineering and industrial-services peers (AtkinsRéalis, Stantec, Bird, Badger and Aecon), excluding midstream and Waste Connections. Average rows include WSP and skip blank cells. Aecon's trailing P/E and payout are blank (trailing loss), and Badger's P/FCF of 964 is distorted. Target 1Y is S&P Global consensus via stockanalysis.com, pulled 2026-10-02 (WSP 14, ATRL 15, STN 11, BDT 8, BDGI 8, ARE 10 analysts; none under 5). The October 1 close of CA$171.04 (stockanalysis.com) is about 4.8% below the screener print. Deal details are from WSP's October 1, 2026 release, which does not disclose a purchase price.
 
 ## Sources
 
 - WSP Global news release (GlobeNewswire), October 1, 2026 — agreement to acquire GCM Corpo Inc.
 - Broker notes: National Bank, BMO, CIBC, Stifel and RBC (late September 2026)
 - stockanalysis.com — S&P Global consensus for WSP, ATRL, STN, BDT, BDGI and ARE (pulled 2026-10-02) and October 1 close
-- TSX screener merge September 25, 2026 (929 rows)
+- StockSummarizer TSX market data (September 25, 2026)
 
 ## Media credits
 

@@ -72,7 +72,7 @@ On the TSX screener, MDA Space sits in **Electronic technology**. **Bombardier (
 | Magellan (MAL) | $31.99 | $1.83B | $1.12B | $60M |
 | *Average (incl. MDA)* | — | $21.4B | $7.63B | $613M |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes MDA; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes MDA; blank cells skipped.*
 
 MDA Space is the **mid-cap** in this set at about **C$6.7B**. Celestica is an order of magnitude larger at about **C$67B**, and Bombardier is next near **C$30B**. Kraken and Magellan sit near **C$1.8B** each. Over the last twelve months MDA Space booked about **C$1.87B** of revenue and about **C$106M** of net income, with a light **0.2×** debt-to-equity ratio — useful context when free cash flow is temporarily negative, and one reason the market can tolerate a growth multiple if backlog converts.
 
@@ -89,7 +89,7 @@ MDA Space is the **mid-cap** in this set at about **C$6.7B**. Celestica is an or
 | Magellan (MAL) | +0.8% | −10.0% | +27.2% | +84.3% | +215% | +98.8% |
 | *Average (incl. MDA)* | +4.4% | −12.2% | +2.4% | +38.3% | +1,293% | +1,769% |
 
-*Source: TSX screener (October 8, 2026). Average includes MDA; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes MDA; blank cells skipped. Price change by window.*
 
 Over twelve months MDA Space is up about **15%**, and year to date about **54%**. The last **three months** were softer at about **−19%**, while Celestica and Bombardier still show much hotter one-year runs. Magellan leads the group over one year at about **+84%**. Kraken has been the volatile name on shorter windows. The CSG stake hits after a pullback, not at a fresh high.
 
@@ -108,7 +108,7 @@ On longer windows the gap widens. Celestica's five- and ten-year runs dwarf the 
 | Magellan (MAL) | 30.67 | — | 0.55 | <mark>1.67</mark> | <mark>2.11</mark> | — | 44.76 |
 | *Average (incl. MDA)* | 36.28 | 29.12 | 0.38 | 4.76 | 7.26 | 47.99 | 31.65 |
 
-*Source: TSX screener (October 8, 2026). Average includes MDA; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes MDA; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At about **52x** trailing earnings, MDA Space sits above the peer average near **36x**. Forward earnings cut that to about **29x**, closer to Celestica's forward multiple and almost on top of the group forward average. On **sales** (~**3.3x**) it screens cheaper than Celestica on that lens, and **price to book** near **3.0** is mid-pack. Magellan screens cheapest on sales and book; Bombardier is cheapest on trailing P/E, PEG and P/FCF — helped by scale and cash generation, not necessarily a bargain on growth.
 
@@ -175,7 +175,7 @@ MDA Space has earned attention: **34%** Q2 revenue growth, a **C$4.0B** backlog,
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 8 close; CAD). Peers are same-sector (Electronic technology) and business-comparable: Bombardier (aerospace/defence), Celestica (EMS), Kraken Robotics (marine robotics) and Magellan Aerospace (aerostructures); Evertz, Firan and microcaps were skipped, and CAE sits in Commercial services. Average rows include MDA and skip blank cells. Target 1Y is MarketBeat CAD consensus pulled 2026-10-16 (MDA 12, BBD.A 1 — thin, CLS 9, PNG 7, MAL 3 — thin). Oct 15 MDA close C$40.59 (MarketBeat) is noted in the Analyst caption only; headline price remains the October 8 screener value. CSG stake figures are from the October 13, 2026 CSG release and Schedule 13D settlement details; Q2 figures are from MDA Space's August 7, 2026 results release. MDA pays no dividend, so there is no Dividends table.
+Table figures are StockSummarizer TSX market data (October 8 close; CAD). Peers are same-sector (Electronic technology) and business-comparable: Bombardier (aerospace/defence), Celestica (EMS), Kraken Robotics (marine robotics) and Magellan Aerospace (aerostructures); Evertz, Firan and microcaps were skipped, and CAE sits in Commercial services. Average rows include MDA and skip blank cells. Target 1Y is MarketBeat CAD consensus pulled 2026-10-16 (MDA 12, BBD.A 1 — thin, CLS 9, PNG 7, MAL 3 — thin). Oct 15 MDA close C$40.59 (MarketBeat) is noted in the Analyst caption only; headline price remains the October 8 screener value. CSG stake figures are from the October 13, 2026 CSG release and Schedule 13D settlement details; Q2 figures are from MDA Space's August 7, 2026 results release. MDA pays no dividend, so there is no Dividends table.
 
 ## Sources
 
@@ -183,7 +183,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - MDA Space Schedule 13D / Mariselle settlement details, October 2026
 - MDA Space Q2 2026 results release, August 7, 2026
 - MarketBeat — MDA consensus and broker coverage (pulled 2026-10-16); BBD.A, CLS, PNG, MAL consensus
-- TSX screener merge October 8, 2026 (3,581 rows)
+- StockSummarizer TSX market data (October 8, 2026)
 
 ## Media credits
 

@@ -67,7 +67,7 @@ In the TSX screener Enerflex sits in **Producer manufacturing**, so the peers co
 | Trican (TCW) | $6.14 | $1.29B | $1.17B | $89M |
 | *Average (incl. EFX)* | — | $2.76B | $2.09B | $72M |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes EFX; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes EFX; blank cells skipped.*
 
 Before the jump, Enerflex was the **largest company** on the table at about **C$4.1B** of market value, just ahead of Hammond Power, and it has by far the most revenue at about **C$3.6B**. But last-twelve-months net income was only about **C$72M**, a net margin near **2%**, against roughly 6% for Hammond and 8% for Trican. That thin profit line is what makes its trailing valuation look stretched.
 
@@ -84,7 +84,7 @@ Before the jump, Enerflex was the **largest company** on the table at about **C$
 | Trican (TCW) | −4.4% | −7.0% | −14.1% | −0.3% | +94.9% | +91.3% |
 | *Average (incl. EFX)* | +4.6% | −11.3% | −3.6% | +34.8% | +653% | +1,187% |
 
-*Source: TSX screener (October 8, 2026). Average includes EFX; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes EFX; blank cells skipped. Price change by window.*
 
 Over one year, Enerflex **more than doubled**, up about **112%**, and only **Hammond Power** did better at about **117%**, also riding data center power demand. Over the last month Enerflex rose about **12%** before the award, and Hammond about **28%**, while TerraVest, ATS and Trican all slipped. The split is stock-specific, not sector-wide: TerraVest and ATS are down over one year and Trican is flat. Over five years, Enerflex is up about **252%**, well behind Hammond's extraordinary run but ahead of every other name here. The October 13 jump is **not** in these columns.
 
@@ -101,7 +101,7 @@ Over one year, Enerflex **more than doubled**, up about **112%**, and only **Ham
 | Trican (TCW) | <mark>14.27</mark> | <mark>9.44</mark> | — | 1.11 | 1.88 | <mark>8.05</mark> | 83.91 |
 | *Average (incl. EFX)* | 41.59 | 19.47 | 3.91 | 1.59 | 3.58 | 13.27 | 70.20 |
 
-*Source: TSX screener (October 8, 2026). Average includes EFX; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes EFX; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On trailing earnings Enerflex looks expensive at about **58x**, above the group average near **42x**, and closer to **67x** after the jump. The reason is a thin trailing profit: diluted earnings per share over the last twelve months were only about **C$0.59**, down about 59% from a year earlier. Analysts expect adjusted earnings to **nearly double** this year, which is why the **forward P/E** of about **17x** (roughly **20x** at C$39.11) sits below the group average of about 19x and far below Hammond Power and TerraVest.
 
@@ -120,7 +120,7 @@ On other measures Enerflex is middle of the pack: about **1.2x** sales and **2.5
 | Trican (TCW) | $0.21 | 3.58% | 50.6% |
 | *Average (incl. EFX)* | $0.54 | 1.30% | 29.5% |
 
-*Source: TSX screener (October 8, 2026). Average includes EFX; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes EFX; blank cells skipped. Yield = indicated.*
 
 Enerflex pays about **C$0.155** a share a year, an indicated yield near **0.5%** before the jump (lower after it). The payout ratio is about **28%** of trailing earnings, so the dividend is comfortably covered even on thin profits, and the annual dividend per share is up about 38% from a year earlier. That said, this is not an income stock: **Trican** is the income name in the group at about **3.6%**, Hammond and TerraVest yield under 1%, and **ATS** pays no dividend.
 
@@ -188,7 +188,7 @@ Enerflex has earned its re-rating with two data center awards in two weeks and a
 
 ## Data notes
 
-Screener figures (price, performance, valuation, dividends, ratings) come from the TSX screener merge `tsx-2026-10-08.csv` (3,581 rows; EFX present), in Canadian dollars; the EFX price of C$33.82 predates the October 13 jump, and the October 13 close of C$39.11 (+14.2%) is from market data for news context. Peers are from the same screener sector, Producer manufacturing, chosen for industrial, energy and power-equipment exposure; auto/vehicle makers, Richelieu and sub-C$1B or loss-making names were left out. Averages include EFX and skip blank cells; ATS pays no dividend and is excluded from the dividend averages. Target 1Y figures are consensus targets from stockanalysis.com (S&P Global Market Intelligence), pulled 2026-10-14, with analyst counts in the table caption; none has fewer than 5 analysts. Enerflex reports in U.S. dollars, so company figures quoted from its releases (backlog, EBITDA, the ~$100M expansion) are in US$.
+Screener figures (price, performance, valuation, dividends, ratings) come from StockSummarizer TSX market data, in Canadian dollars; the EFX price of C$33.82 predates the October 13 jump, and the October 13 close of C$39.11 (+14.2%) is from market data for news context. Peers are from the same screener sector, Producer manufacturing, chosen for industrial, energy and power-equipment exposure; auto/vehicle makers, Richelieu and sub-C$1B or loss-making names were left out. Averages include EFX and skip blank cells; ATS pays no dividend and is excluded from the dividend averages. Target 1Y figures are consensus targets from stockanalysis.com (S&P Global Market Intelligence), pulled 2026-10-14, with analyst counts in the table caption; none has fewer than 5 analysts. Enerflex reports in U.S. dollars, so company figures quoted from its releases (backlog, EBITDA, the ~$100M expansion) are in US$.
 
 ## Sources
 
@@ -200,7 +200,7 @@ Screener figures (price, performance, valuation, dividends, ratings) come from t
 - The Globe and Mail and The Core Quant — TSX market wrap, October 13, 2026 (EFX +14.16% to C$39.11)
 - stockanalysis.com — Enerflex, Hammond Power, TerraVest, ATS and Trican forecast pages (S&P Global Market Intelligence consensus, pulled 2026-10-14)
 - MarketBeat — Enerflex analyst target changes (Raymond James, ATB Cormark, Acumen, October 2, 2026)
-- TSX screener merge `tsx-2026-10-08.csv` (3,581 rows)
+- StockSummarizer TSX market data
 
 ## Media credits
 

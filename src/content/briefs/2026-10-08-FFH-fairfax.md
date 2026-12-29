@@ -74,7 +74,7 @@ On the TSX screener, Fairfax sits in the **Finance** sector. Banks were left out
 | Sun Life (SLF) | $108.21 | $60.2B | $44.2B | $3.38B |
 | *Average (incl. FFH)* | — | $55.9B | $45.2B | $3.89B |
 
-*Source: TSX screener (October 8, 2026, tsx-2026-10-08.csv) · CAD · LTM = last 12 months. Average includes FFH; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 8, 2026) · CAD · LTM = last 12 months. Average includes FFH; blank cells skipped.*
 
 Fairfax is mid-pack on market value at about **C$49.2B**, behind Manulife, Great-West, Sun Life and Power Corp. On business size, though, it is near the top: about **C$61.7B of revenue** over the last twelve months, close to Manulife's C$65.7B, and **C$6.19B of net income**, second only to Manulife and nearly double Intact. Put simply, the market values Fairfax well below the size of its earnings.
 
@@ -93,7 +93,7 @@ Fairfax is mid-pack on market value at about **C$49.2B**, behind Manulife, Great
 | Sun Life (SLF) | −2.8% | −4.0% | +18.3% | +26.9% | +57.3% | +149% |
 | *Average (incl. FFH)* | −5.9% | −7.5% | +11.5% | +18.4% | +136% | +176% |
 
-*Source: TSX screener (October 8, 2026). Average includes FFH; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes FFH; blank cells skipped. Price change by window.*
 
 Over the past month, Fairfax fell about **4.9%**, a smaller drop than Intact (**−11.2%**) and Definity (**−8.6%**); in fact every stock in the group fell over the month, for an average of about **−5.9%**. Over one year, Fairfax is down about **10.7%**, almost exactly in line with Intact, while the life insurers ran hard: Great-West Lifeco gained about **52%**, Power Corp about **44%**, Manulife about **32%** and Sun Life about **27%**.
 
@@ -114,7 +114,7 @@ The longer view is very different. Over five years, Fairfax is up about **335%**
 | Sun Life (SLF) | 18.36 | 13.09 | 3.80 | 1.40 | 2.55 | 3.50 | — |
 | *Average (incl. FFH)* | 16.06 | 13.10 | 1.67 | 1.28 | 2.17 | 13.86 | — |
 
-*Source: TSX screener (October 8, 2026). Average includes FFH; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes FFH; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Fairfax is the cheapest name here on **trailing P/E at 7.79**, against a group average of about **16.1**, and on **forward P/E at 8.31**. It is also cheapest on **price to sales (0.79)** and **price to book (1.19)**, where the average is about 2.2. Book value matters most for insurers, and Fairfax trades at roughly half the group's multiple.
 
@@ -135,7 +135,7 @@ There are two ways to read that gap. Either the market expects Fairfax's earning
 | Sun Life (SLF) | $3.52 | 3.55% | 62.1% |
 | *Average (incl. FFH)* | $5.30 | 2.52% | 46.5% |
 
-*Source: TSX screener (October 8, 2026). Average includes FFH; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (October 8, 2026). Average includes FFH; blank cells skipped. Yield = indicated.*
 
 Fairfax pays a single annual dividend of **US$15 per share** (about C$20.84 in the screener), for an indicated yield of about **0.98%**, the lowest in the group against a 2.52% average. The screener shows its payout ratio as zero, which is a data gap, so the cell is blank and left out of the average. Using the screener's own price and P/E, the dividend works out to well under 10% of trailing earnings.
 
@@ -207,7 +207,7 @@ Fairfax's Boots deal is a characteristic Prem Watsa move: a large, long-term sta
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; October 7 close, the day of the Boots announcement; CAD). Fairfax reports in US dollars; the screener converts its revenue, net income and dividend to CAD. Peers are Canada's large listed insurers in the screener's Finance sector (banks excluded): Intact and Definity (property and casualty), and Power Corp, Great-West Lifeco, Manulife and Sun Life (life insurers and insurance holding companies). Average rows include FFH and skip blank cells. The screener's 0% payout for Fairfax is a data gap and is shown blank; "well under 10%" is our estimate from the screener's dividend, price and P/E. No peer has a price-to-cash value in the screener. Target 1Y is the MarketBeat consensus (TSE listings) pulled 2026-10-08 (FFH 7, IFC 11, DFY 8, POW 10, GWO 12, MFC 12, SLF 13 analysts; none under 5); the FFH targets predate October 7. Deal terms come from Fairfax's October 7, 2026 release; the C$12.7B price and Boots' scope from The Canadian Press via BNN Bloomberg; "under 7% of market value" converts US$2.3B at the same exchange rate. Holding company cash, earnings, book value, combined ratio and buybacks are from Fairfax's second-quarter 2026 release (US$).
+Table figures are StockSummarizer TSX market data (October 7 close, the day of the Boots announcement; CAD). Fairfax reports in US dollars; the screener converts its revenue, net income and dividend to CAD. Peers are Canada's large listed insurers in the screener's Finance sector (banks excluded): Intact and Definity (property and casualty), and Power Corp, Great-West Lifeco, Manulife and Sun Life (life insurers and insurance holding companies). Average rows include FFH and skip blank cells. The screener's 0% payout for Fairfax is a data gap and is shown blank; "well under 10%" is our estimate from the screener's dividend, price and P/E. No peer has a price-to-cash value in the screener. Target 1Y is the MarketBeat consensus (TSE listings) pulled 2026-10-08 (FFH 7, IFC 11, DFY 8, POW 10, GWO 12, MFC 12, SLF 13 analysts; none under 5); the FFH targets predate October 7. Deal terms come from Fairfax's October 7, 2026 release; the C$12.7B price and Boots' scope from The Canadian Press via BNN Bloomberg; "under 7% of market value" converts US$2.3B at the same exchange rate. Holding company cash, earnings, book value, combined ratio and buybacks are from Fairfax's second-quarter 2026 release (US$).
 
 ## Sources
 
@@ -216,7 +216,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-08.csv`, 3,581 rows; O
 - The Canadian Press via BNN Bloomberg — Family behind Canada's biggest grocery chains buys U.K. drugstore Boots (October 7, 2026)
 - MarketBeat — FFH consensus target and broker moves (National Bank July 27, CIBC June 26); FFH October 7 close; IFC, DFY, POW, GWO, MFC and SLF consensus (pulled 2026-10-08)
 - TSX Daily Trading Report, October 7, 2026 (S&P/TSX Composite −1.70%)
-- TSX screener merge October 8, 2026 (3,581 rows; October 7 close)
+- StockSummarizer TSX market data (October 7 close)
 
 ## Media credits
 

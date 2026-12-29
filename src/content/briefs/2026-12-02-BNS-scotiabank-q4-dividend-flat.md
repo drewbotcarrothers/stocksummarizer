@@ -66,7 +66,7 @@ On the TSX screener, Scotiabank sits in the **Finance** sector. The natural peer
 | National Bank (NA) | $201.46 | $78.0B | $32.2B | $4.85B |
 | *Average (incl. BNS)* | — | $195.3B | $82.9B | $12.2B |
 
-*Source: TSX screener (December 1, 2026, tsx-2026-12-01.csv) · CAD · LTM = last 12 months. Average includes BNS; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 1, 2026) · CAD · LTM = last 12 months. Average includes BNS; blank cells skipped.*
 
 Scotiabank is the fourth-largest of the six by market value, at about C$149 billion, with about C$70.5 billion of revenue and C$10.0 billion of net income over the last twelve months (to July 31). Royal Bank is more than twice its size, at about C$373 billion, while National Bank is the smallest at about C$78 billion.
 
@@ -84,7 +84,7 @@ Scotiabank is the fourth-largest of the six by market value, at about C$149 bill
 | National Bank (NA) | −4.9% | −5.0% | +0.6% | +19.8% | +99.7% | +299% |
 | *Average (incl. BNS)* | −7.3% | −4.0% | +2.8% | +27.3% | +84.4% | +176% |
 
-*Source: TSX screener (December 1, 2026). Average includes BNS; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 1, 2026). Average includes BNS; blank cells skipped. Price change by window.*
 
 All six banks fell over the month to November 30. Scotiabank dropped about **9%**, and only CIBC fell more, about 10%. Over one year, Scotiabank is up about **25%**, close to the group average of about 27%; TD leads with about +42%, and National Bank trails at about +20%. Over five and ten years Scotiabank is the clear laggard, up about 49% and 63%, versus about 66% to 108% and 155% to 299% for the peers, which is the record the current turnaround is trying to fix.
 
@@ -102,7 +102,7 @@ All six banks fell over the month to November 30. Scotiabank dropped about **9%*
 | National Bank (NA) | 16.85 | 14.48 | 0.96 | 5.17 | 2.46 | 2.63 | — |
 | *Average (incl. BNS)* | 16.69 | 14.37 | 1.03 | 4.47 | 2.29 | 5.47 | — |
 
-*Source: TSX screener (December 1, 2026). Average includes BNS; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 1, 2026). Average includes BNS; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 At CA$120.89, Scotiabank traded at about **15.8x trailing earnings**, below the group average of about **16.7x**; only CIBC is cheaper on that measure, at about 14.3x. On **forward earnings** it is the cheapest of the six, at about **13.2x** versus a **14.4x** average, and it also has the lowest **price to book (about 1.86x vs 2.29x)** and the lowest price to sales. Price-to-free-cash-flow and price-to-cash figures mean little for banks, so we put no weight on those columns. The discount is real; the bear case below explains why it exists.
 
@@ -120,7 +120,7 @@ At CA$120.89, Scotiabank traded at about **15.8x trailing earnings**, below the 
 | National Bank (NA) | $4.64 | 2.62% | 41.1% |
 | *Average (incl. BNS)* | $4.92 | 2.93% | 46.7% |
 
-*Source: TSX screener (December 1, 2026). Average includes BNS; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (December 1, 2026). Average includes BNS; blank cells skipped. Yield = indicated.*
 
 Scotiabank paid **C$4.32 a share** in fiscal 2025, for an indicated yield of about **3.8%**, the highest of the big six; the group average is about **2.9%**. The catch is the payout ratio: Scotiabank pays out about **58%** of its trailing profit, also the highest in the group, against about **47%** on average. The December 2 declaration kept the quarterly rate at **C$1.14**, so income investors did not get an increase with these results.
 
@@ -189,7 +189,7 @@ Scotiabank is the cheapest of Canada's big six banks on forward earnings and boo
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-01.csv`, 2,605 rows; November 30, 2026 close; CAD); they predate the December 2 results, and the trailing figures run to the July 31 quarter. No newer screener exports than the December 1 merge were available on December 2. The peer set is the other five big six banks, all in the screener's Finance sector. Average rows include BNS and skip blank cells. Price-to-free-cash-flow and price-to-cash ratios are shown as generated but are not meaningful for banks; the video's valuation table omits them along with EV/EBITDA. Target 1Y and the Rating column are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled December 2, 2026 before the release (BNS 13, RY 14, TD 13, BMO 14, CM 14, NA 11 analysts); the screener's own rating labels differ and were not used. December 1 prices are TSX closes. Results are from Scotiabank's December 2, 2026 releases; pre-release EPS and revenue expectations are as reported by TipRanks and Investing.com. Adjusted figures are non-GAAP measures as defined by Scotiabank.
+Table figures are StockSummarizer TSX market data (November 30, 2026 close; CAD); they predate the December 2 results, and the trailing figures run to the July 31 quarter. No newer TSX market snapshots than the December 1 snapshot were available on December 2. The peer set is the other five big six banks, all in the screener's Finance sector. Average rows include BNS and skip blank cells. Price-to-free-cash-flow and price-to-cash ratios are shown as generated but are not meaningful for banks; the video's valuation table omits them along with EV/EBITDA. Target 1Y and the Rating column are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled December 2, 2026 before the release (BNS 13, RY 14, TD 13, BMO 14, CM 14, NA 11 analysts); the screener's own rating labels differ and were not used. December 1 prices are TSX closes. Results are from Scotiabank's December 2, 2026 releases; pre-release EPS and revenue expectations are as reported by TipRanks and Investing.com. Adjusted figures are non-GAAP measures as defined by Scotiabank.
 
 ## Sources
 
@@ -199,7 +199,7 @@ Table figures are TSX screener values (merge `tsx-2026-12-01.csv`, 2,605 rows; N
 - Investing.com, December 1, 2026 — Bank of Nova Scotia earnings on deck: turnaround pace in focus
 - TipRanks — BNS Q4 2026 earnings consensus page
 - stockanalysis.com — BNS, RY, TD, BMO, CM and NA forecast pages (S&P Global Market Intelligence consensus, pulled 2026-12-02)
-- TSX screener merge December 1, 2026 (2,605 rows)
+- StockSummarizer TSX market data (December 1, 2026)
 
 ## Media credits
 

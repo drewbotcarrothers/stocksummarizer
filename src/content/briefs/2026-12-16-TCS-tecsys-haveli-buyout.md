@@ -70,7 +70,7 @@ Tecsys sells warehouse management, distribution and point-of-use software, incre
 | Docebo (DCBO) | $49.29 | $1.21B | $371M | $52M |
 | *Average (incl. TCS)* | — | $4.57B | $1.71B | $238M |
 
-*Source: TSX screener (December 11, 2026 close, tsx-2026-12-14.csv) · CAD · LTM = last 12 months. Average includes TCS; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close) · CAD · LTM = last 12 months. Average includes TCS; blank cells skipped.*
 
 Tecsys is by far the smallest of the six, at about **C$557 million** before the offer, against roughly C$10.9 billion for Descartes. It is also the least profitable: about C$8 million of net income on C$203 million of revenue is a net margin near **4%**, the thinnest in the group, while Descartes converts about 24% of revenue into profit. Even at C$897 million, Tecsys would remain the smallest name here.
 
@@ -88,7 +88,7 @@ Tecsys is by far the smallest of the six, at about **C$557 million** before the 
 | Docebo (DCBO) | +5.1% | +45.4% | +93.4% | +62.8% | −43.0% | +208% |
 | *Average (incl. TCS)* | −3.6% | +19.8% | +30.8% | +10.4% | −20.5% | +177% |
 
-*Source: TSX screener (December 11, 2026 close). Average includes TCS; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close). Average includes TCS; blank cells skipped. Price change by window.*
 
 Going into the offer, Tecsys was up about **15.3% over one year**, roughly flat over one month, and still **down about 18% over five years**. Over twelve months, **Docebo (+62.8%)** led the group and **OpenText (−34.4%)** lagged, with Enghouse also down. Including Tuesday's jump, Tecsys is now up roughly **80% over the past year**, which puts it ahead of every peer in this table. The ten-year column (+280%) shows how much the company had grown before the long middle stretch of flat returns.
 
@@ -106,7 +106,7 @@ Going into the offer, Tecsys was up about **15.3% over one year**, roughly flat 
 | Docebo (DCBO) | 27.00 | 20.18 | 0.35 | 3.37 | — | 29.18 | 20.94 |
 | *Average (incl. TCS)* | 34.84 | 24.63 | 0.76 | 4.43 | 5.35 | 20.62 | 14.72 |
 
-*Source: TSX screener (December 11, 2026 close). Average includes TCS; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close). Average includes TCS; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Before the offer, Tecsys was already the most expensive name on trailing earnings, at about **67x**, nearly double the group average of about **35x**, and it had the highest forward P/E (40x). That reflects thin current profits rather than a huge business. At the C$60 offer, the trailing P/E rises to roughly **106x**, and enterprise value to trailing EBITDA to about **48x**, more than double the 20x group average.
 
@@ -126,7 +126,7 @@ On sales, though, the price looks much less extreme. At C$60, Tecsys trades at a
 | Docebo (DCBO) | — | — | — |
 | *Average (incl. TCS)* | $1.02 | 4.01% | 66.9% |
 
-*Source: TSX screener (December 11, 2026 close). Average includes TCS; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (December 11, 2026 close). Average includes TCS; blank cells skipped. Yield = indicated.*
 
 Tecsys pays **C$0.095 a quarter**; the table shows the last full fiscal year (C$0.35). At the December 11 price, the indicated yield was about **1%**, with a payout ratio of about **63%**. Among the three dividend payers here, **Enghouse** yields about 7.35% and **OpenText** about 3.69%. Under the agreement, Tecsys can keep paying its regular quarterly dividend of up to C$0.095 until closing, including the dividend declared on December 2, payable **January 6, 2027** to holders of record on **December 16, 2026**. For income investors, that is a small sweetener while they wait, not a reason to own the stock.
 
@@ -193,7 +193,7 @@ Tecsys spent nearly three decades as a public company building a growing softwar
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; **December 11, 2026 close**, before the December 15 offer; CAD). The December 14 merge was the newest available when this post was built. Tecsys is classed Commercial services in the screener; the peer set is the closest Canadian enterprise and supply chain software names from the Technology services sector. Constellation Software and Lumine were left out as serial acquirers of a very different scale. Average rows include Tecsys and skip blank cells. Descartes, Kinaxis and Docebo pay no dividend. Deal-price multiples are our calculations from screener values: trailing P/E 67.13 × 60/38 ≈ 106x; P/S 2.75 × 60/38 ≈ 4.3x; EV/EBITDA ≈ 48x (C$897M equity less about C$33M net cash, over trailing EBITDA of about C$17.9M implied by the screener's EV and EV/EBITDA). The ≈80% one-year figure scales the screener's +15.3% to the December 15 close of CA$59.26. Target 1Y and the Rating column are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled December 16, 2026 (TCS C$56.33 from 6 analysts, last updated December 5; KXS and ENGH from TSX pages in C$; DSG, OTEX and DCBO from their US listings in US$, converted at 1 USD = 1.4418 CAD). Upside in the analyst table is measured against the December 11 price. Adjusted EBITDA, ARR and RPO are non-IFRS measures or key indicators as defined by Tecsys.
+Table figures are StockSummarizer TSX market data (**December 11, 2026 close**, before the December 15 offer; CAD). The December 14 market snapshot was the newest available. Tecsys is classed Commercial services in the screener; the peer set is the closest Canadian enterprise and supply chain software names from the Technology services sector. Constellation Software and Lumine were left out as serial acquirers of a very different scale. Average rows include Tecsys and skip blank cells. Descartes, Kinaxis and Docebo pay no dividend. Deal-price multiples are our calculations from screener values: trailing P/E 67.13 × 60/38 ≈ 106x; P/S 2.75 × 60/38 ≈ 4.3x; EV/EBITDA ≈ 48x (C$897M equity less about C$33M net cash, over trailing EBITDA of about C$17.9M implied by the screener's EV and EV/EBITDA). The ≈80% one-year figure scales the screener's +15.3% to the December 15 close of CA$59.26. Target 1Y and the Rating column are the S&P Global Market Intelligence consensus via stockanalysis.com, pulled December 16, 2026 (TCS C$56.33 from 6 analysts, last updated December 5; KXS and ENGH from TSX pages in C$; DSG, OTEX and DCBO from their US listings in US$, converted at 1 USD = 1.4418 CAD). Upside in the analyst table is measured against the December 11 price. Adjusted EBITDA, ARR and RPO are non-IFRS measures or key indicators as defined by Tecsys.
 
 ## Sources
 
@@ -203,7 +203,7 @@ Table figures are TSX screener values (merge `tsx-2026-12-14.csv`, 2,563 rows; *
 - BetaKit, December 15, 2026 — TSX-listed supply chain software firm Tecsys to go private in $897-million deal
 - Baystreet.ca, December 15, 2026 — Stocks Take it on Chin (market close; Tecsys +54% to $59.26)
 - stockanalysis.com — TCS, KXS and ENGH TSX forecast pages; DSGX, OTEX and DCBO US forecast pages (S&P Global Market Intelligence consensus, pulled 2026-12-16)
-- TSX screener merge December 14, 2026 (2,563 rows; December 11 close)
+- StockSummarizer TSX market data (December 11 close)
 
 ## Media credits
 

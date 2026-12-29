@@ -66,7 +66,7 @@ On the TSX screener, Nutrien sits in the **Process industries** sector. There is
 | CES Energy (CEU) | $20.13 | $4.24B | $2.68B | $198M |
 | *Average (incl. NTR)* | — | $15.4B | $11.6B | $991M |
 
-*Source: TSX screener (November 3, 2026, tsx-2026-11-03.csv) · CAD · LTM = last 12 months. Average includes NTR; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 3, 2026) · CAD · LTM = last 12 months. Average includes NTR; blank cells skipped.*
 
 Nutrien is by far the biggest company in this group, worth about C$47 billion; CCL Industries is next at about C$17 billion. Over the last twelve months Nutrien brought in about C$39 billion of revenue and earned about C$3.3 billion, more than the other four combined. That scale is a strength in a downturn, but it also means a single weak segment such as phosphate moves real money.
 
@@ -83,7 +83,7 @@ Nutrien is by far the biggest company in this group, worth about C$47 billion; C
 | CES Energy (CEU) | +12.3% | +26.5% | +7.5% | +110% | +906% | +288% |
 | *Average (incl. NTR)* | +6.2% | +10.3% | +2.1% | +53.9% | +222% | +103% |
 
-*Source: TSX screener (November 3, 2026). Average includes NTR; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes NTR; blank cells skipped. Price change by window.*
 
 Nutrien rose about **29%** over the last year, a solid gain but behind the group's two stars: CES Energy more than doubled and Methanex nearly doubled. CCL rose about 25% and Chemtrade about 10%. Over the last month, Nutrien was **flat**, the weakest in the group, while Methanex and CES gained more than 12%. In other words, the market was already cooling on fertilizer names before this report, which lowers the bar somewhat.
 
@@ -102,7 +102,7 @@ Over longer windows the gap is clearer. Nutrien is up only about **9%** over fiv
 | CES Energy (CEU) | 21.92 | 15.18 | 1.58 | 1.66 | 4.79 | 21.25 | — |
 | *Average (incl. NTR)* | 16.98 | 12.58 | 1.37 | 1.38 | 2.56 | 14.04 | 24.01 |
 
-*Source: TSX screener (November 3, 2026). Average includes NTR; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes NTR; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Nutrien trades at about **14.4 times** trailing earnings, below the group average of about **17x**, and it is the **cheapest stock here on book value** at about **1.3 times**. Its very low PEG is flattered by a big jump in trailing earnings and is not a reliable signal on its own. On next year's expected earnings, Nutrien is about **13 times**, close to the group average, because Methanex looks very cheap on that measure after its methanol windfall. Chemtrade is the cheapest on trailing earnings and sales.
 
@@ -121,7 +121,7 @@ The catch is cash flow. Nutrien sits near the group average on free cash flow, a
 | CES Energy (CEU) | $0.17 | 1.09% | 21.0% |
 | *Average (incl. NTR)* | $1.24 | 2.34% | 32.8% |
 
-*Source: TSX screener (November 3, 2026). Average includes NTR; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 3, 2026). Average includes NTR; blank cells skipped. Yield = indicated.*
 
 Nutrien pays about **C$3.03** a share a year (its quarterly dividend is **US$0.55**), for an indicated yield of about **3.2%**, above the group average of about 2.3%. Only Chemtrade yields more, at about 4.9%. Nutrien pays out about **45%** of its earnings, which leaves room for both the dividend and continued buybacks even after a weaker quarter. The bigger question for income investors is not the dividend's safety this year, but whether earnings recover enough to keep raising it.
 
@@ -188,7 +188,7 @@ Nutrien's third quarter was a clear miss, driven by a phosphate business that su
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-03.csv`, 2,569 rows; November 2, 2026 closes; CAD). Peers come from the same screener sector (Process industries), using its chemicals and materials names: Methanex, CCL Industries (Class A listing), Chemtrade Logistics and CES Energy Solutions; cannabis producers were skipped, and Winpak, Cascades and Neo Performance Materials were left out to keep the table chemicals-focused. Averages include Nutrien and skip blank cells. Target 1Y is the MarketBeat consensus (NTR and MX from their U.S. listings, in US$; the rest TSX, in C$), pulled 2026-11-03/04; CCL.A has only one analyst. Company results are in US$ from Nutrien's November 4, 2026 release; the EPS consensus differs by provider (MarketBeat US$0.74, LSEG US$0.80). The NYSE close and after-hours move are for November 4, 2026.
+Table figures are StockSummarizer TSX market data (November 2, 2026 closes; CAD). Peers come from the same screener sector (Process industries), using its chemicals and materials names: Methanex, CCL Industries (Class A listing), Chemtrade Logistics and CES Energy Solutions; cannabis producers were skipped, and Winpak, Cascades and Neo Performance Materials were left out to keep the table chemicals-focused. Averages include Nutrien and skip blank cells. Target 1Y is the MarketBeat consensus (NTR and MX from their U.S. listings, in US$; the rest TSX, in C$), pulled 2026-11-03/04; CCL.A has only one analyst. Company results are in US$ from Nutrien's November 4, 2026 release; the EPS consensus differs by provider (MarketBeat US$0.74, LSEG US$0.80). The NYSE close and after-hours move are for November 4, 2026.
 
 ## Sources
 
@@ -197,7 +197,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-03.csv`, 2,569 rows; N
 - MarketBeat: Nutrien earnings page (EPS consensus) and consensus price target alert (November 4, 2026); consensus pages for MX, CCL.A, CHE.UN and CEU, pulled 2026-11-03
 - stockanalysis.com: NYSE close and after-hours price (November 4, 2026); S&P Global consensus and broker actions (UBS, Oppenheimer, Bank of America, October 2026)
 - TipRanks / The Fly: Oppenheimer target change (October 2026)
-- TSX screener merge tsx-2026-11-03.csv (November 2, 2026 closes, 2,569 rows)
+- StockSummarizer TSX market data (November 2, 2026 closes)
 
 ## Media credits
 

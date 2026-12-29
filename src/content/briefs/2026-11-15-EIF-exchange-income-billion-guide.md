@@ -69,7 +69,7 @@ On the TSX screener, Exchange Income sits in the **Transportation** sector. TFI 
 | Chorus Aviation (CHR) | $36.20 | $817M | $1.34B | $53M |
 | *Average (incl. EIF)* | — | $4.91B | $7.51B | $211M |
 
-*Source: TSX screener (November 14, 2026, tsx-2026-11-14.csv) · CAD · LTM = last 12 months. Average includes EIF; blank cells skipped.*
+*Source: StockSummarizer TSX market data (November 14, 2026) · CAD · LTM = last 12 months. Average includes EIF; blank cells skipped.*
 
 Exchange Income is the second biggest name here at about C$7.2 billion, behind TFI International. Over the last twelve months it brought in about C$3.8 billion of revenue and C$232 million of net income. Air Canada has more than six times the revenue but only a bit more profit, which shows how much more Exchange Income earns on each dollar of sales.
 
@@ -87,7 +87,7 @@ Exchange Income is the second biggest name here at about C$7.2 billion, behind T
 | Chorus Aviation (CHR) | +23.2% | +20.1% | +52.0% | +51.0% | +20.0% | −16.6% |
 | *Average (incl. EIF)* | +8.9% | −2.1% | +22.8% | +52.2% | +47.5% | +134% |
 
-*Source: TSX screener (November 14, 2026). Average includes EIF; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes EIF; blank cells skipped. Price change by window.*
 
 Over the last year, Exchange Income gained about **68%**. Only Mullen Group did better, more than doubling. Cargojet and Chorus each rose about 50%, while TFI International (+12%) and Air Canada (+19%) lagged.
 
@@ -107,7 +107,7 @@ Over the last month, Exchange Income rose about 10%, while Cargojet and Chorus j
 | Chorus Aviation (CHR) | <mark>16.17</mark> | <mark>12.93</mark> | — | 0.62 | <mark>1.60</mark> | <mark>6.41</mark> | 30.43 |
 | *Average (incl. EIF)* | 24.14 | 18.60 | 1.17 | 1.08 | 2.59 | 17.31 | 39.06 |
 
-*Source: TSX screener (November 14, 2026). Average includes EIF; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes EIF; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 Exchange Income is not cheap on trailing earnings: about **31 times**, versus a group average of about 24 and well above Chorus at 16. On forward earnings it is about 24 times, also above the 18.6 average. The one multiple where it is the cheapest is the **price to earnings to growth (PEG) ratio, at 0.56**, because trailing earnings per share grew about 55% over the year.
 
@@ -127,7 +127,7 @@ Enterprise value to EBITDA tells a similar story. On the screener, Exchange Inco
 | Chorus Aviation (CHR) | $0.27 | 1.22% | — |
 | *Average (incl. EIF)* | $1.54 | 1.91% | 53.9% |
 
-*Source: TSX screener (November 14, 2026). Average includes EIF; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (November 14, 2026). Average includes EIF; blank cells skipped. Yield = indicated.*
 
 Exchange Income yields about **2.3%** on the indicated dividend, above the group average of about 1.9%. The dividend per share in the table (C$2.66) is the last full year; in the third quarter the company raised the annual rate to **C$2.88 from C$2.76**, about 4.3%. The payout ratio on net income is about 67%, but on the company's own adjusted net earnings it fell to a **record low of 60%**, and on free cash flow less maintenance capital spending it was 52%. Mullen pays the highest yield here, near 2.8%, and Air Canada pays no dividend.
 
@@ -195,7 +195,7 @@ Exchange Income has earned its premium: a record quarter, a fourth guidance rais
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; November 13 close; CAD). Peers are same-sector (Transportation) and business-comparable: TFI International (acquisitive trucking and logistics), Air Canada (airline), Mullen Group (acquisition-driven logistics), Cargojet (air cargo) and Chorus Aviation (regional aviation and leasing); CP and CNR (C$100B+ railways), Westshore Terminals, StorageVault and Algoma Central are excluded as less comparable. Average rows include EIF and skip blank cells. EIF's price to free cash flow is blank because screener free cash flow (after all capital spending) over the last twelve months is negative (about −C$86 million); Air Canada pays no dividend and Chorus's payout ratio is not available. The dividend per share column is the last full fiscal year (EIF C$2.66); the indicated yield uses the current C$2.88 annual rate. The 9.4 times EV/EBITDA on 2027 guidance divides the screener enterprise value (C$9.72 billion) by the C$1.03 billion guidance midpoint (company adjusted EBITDA, a non-IFRS measure). Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-15 (EIF 11, TFII 19, AC 15, MTL 11, CJT 13, CHR 7 analysts; none below 5); EIF's consensus was last updated November 4, before the Q3 report. Quarterly figures, guidance, leverage and liquidity are from the company's November 12, 2026 release; adjusted EBITDA, adjusted net earnings and free cash flow are non-IFRS measures. The November 13 intraday high (about C$134) is from EODData.
+Table figures are StockSummarizer TSX market data (November 13 close; CAD). Peers are same-sector (Transportation) and business-comparable: TFI International (acquisitive trucking and logistics), Air Canada (airline), Mullen Group (acquisition-driven logistics), Cargojet (air cargo) and Chorus Aviation (regional aviation and leasing); CP and CNR (C$100B+ railways), Westshore Terminals, StorageVault and Algoma Central are excluded as less comparable. Average rows include EIF and skip blank cells. EIF's price to free cash flow is blank because screener free cash flow (after all capital spending) over the last twelve months is negative (about −C$86 million); Air Canada pays no dividend and Chorus's payout ratio is not available. The dividend per share column is the last full fiscal year (EIF C$2.66); the indicated yield uses the current C$2.88 annual rate. The 9.4 times EV/EBITDA on 2027 guidance divides the screener enterprise value (C$9.72 billion) by the C$1.03 billion guidance midpoint (company adjusted EBITDA, a non-IFRS measure). Target 1Y is the S&P Global Market Intelligence consensus via stockanalysis.com, pulled 2026-11-15 (EIF 11, TFII 19, AC 15, MTL 11, CJT 13, CHR 7 analysts; none below 5); EIF's consensus was last updated November 4, before the Q3 report. Quarterly figures, guidance, leverage and liquidity are from the company's November 12, 2026 release; adjusted EBITDA, adjusted net earnings and free cash flow are non-IFRS measures. The November 13 intraday high (about C$134) is from EODData.
 
 ## Sources
 
@@ -204,7 +204,7 @@ Table figures are TSX screener values (merge `tsx-2026-11-14.csv`, 2,561 rows; N
 - stockanalysis.com — EIF forecast and price targets (S&P Global consensus; RBC, National Bank, Ventum, CIBC, TD Cowen actions), plus TFII, AC, MTL, CJT and CHR forecasts (pulled November 15, 2026)
 - MarketBeat — "Exchange Income Co. (EIF.TO) — What Are Investment Firms Thinking About This Stock?", November 12, 2026
 - EODData — TSX: EIF end-of-day data, November 13, 2026
-- TSX screener merge November 14, 2026 (2,561 rows)
+- StockSummarizer TSX market data (November 14, 2026)
 
 ## Media credits
 

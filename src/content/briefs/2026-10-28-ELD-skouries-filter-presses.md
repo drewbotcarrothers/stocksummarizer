@@ -74,7 +74,7 @@ For peers we used liquid TSX gold producers from the same screener sector (Non-e
 | Lundin Gold (LUG) | $84.52 | $20.4B | $2.79B | $1.29B |
 | *Average (incl. ELD)* | — | $49.8B | $11.5B | $4.22B |
 
-*Source: TSX screener (October 25, 2026, tsx-2026-10-25.csv) · CAD · LTM = last 12 months. Average includes ELD; blank cells skipped.*
+*Source: StockSummarizer TSX market data (October 25, 2026) · CAD · LTM = last 12 months. Average includes ELD; blank cells skipped.*
 
 Eldorado is the **smallest company in the group**, worth about **C$11.6B**, with about **C$2.8B** of revenue and **C$839M** of net income over the last twelve months. That is a healthy margin on the revenue line, helped by the gold price. Agnico Eagle is the giant at about **C$124B**, and Barrick has the most revenue at about **C$28.6B**. Eldorado's revenue is close to Lundin Gold's and Alamos's, but its market value is well below both.
 
@@ -92,7 +92,7 @@ Eldorado is the **smallest company in the group**, worth about **C$11.6B**, with
 | Lundin Gold (LUG) | −8.9% | +6.0% | −17.4% | −13.7% | +631% | +1,335% |
 | *Average (incl. ELD)* | −16.2% | +2.8% | −15.3% | +2.0% | +312% | +434% |
 
-*Source: TSX screener (October 25, 2026). Average includes ELD; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes ELD; blank cells skipped. Price change by window.*
 
 Over the last year, Eldorado is up about **18%**, roughly tied with Barrick for the best return in the group. Kinross, Alamos and Lundin Gold are all down over the same window. The last month is a different story: Eldorado fell about **28%**, the worst in the group, as gold prices pulled back. Lundin Gold fell the least, about 9%.
 
@@ -112,7 +112,7 @@ Every name here is red over the month, so the drop was sector-wide. Eldorado's w
 | Lundin Gold (LUG) | 15.88 | 13.71 | 0.32 | 7.48 | 26.49 | 14.74 | 28.52 |
 | *Average (incl. ELD)* | 11.94 | 11.31 | 0.18 | 5.00 | 6.38 | 18.93 | 17.75 |
 
-*Source: TSX screener (October 25, 2026). Average includes ELD; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes ELD; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 On trailing earnings, Eldorado trades at about **11x**, close to the group average of about 12x; Kinross is the cheapest at under 9x. On expected earnings for the next year, Eldorado drops to about **7x**, the **lowest in the group**, because analysts expect Skouries and higher gold prices to lift profit. It also has the **lowest price to book**, at about **1.2x**, against an average pulled up by Lundin Gold's 26x.
 
@@ -132,7 +132,7 @@ There is no price-to-free-cash-flow figure for Eldorado, because heavy cap-ex on
 | Lundin Gold (LUG) | $1.65 | 1.96% | — |
 | *Average (incl. ELD)* | $0.96 | 1.14% | 10.9% |
 
-*Source: TSX screener (October 25, 2026). Average includes ELD; blank cells skipped. Yield = indicated. Eldorado's dividend per share and yield are annualized from its US$0.075 quarterly dividend (about C$0.104); Lundin Gold's dividend per share is its indicated yield times price.*
+*Source: StockSummarizer TSX market data (October 25, 2026). Average includes ELD; blank cells skipped. Yield = indicated. Eldorado's dividend per share and yield are annualized from its US$0.075 quarterly dividend (about C$0.104); Lundin Gold's dividend per share is its indicated yield times price.*
 
 Eldorado started paying a dividend in **January 2026**, at **US$0.075 a quarter**, or about **C$0.41 a year**. That is a yield near **0.9%** on the October 23 price, below the group average of about 1.1%, and it uses only about **5% of earnings**. Barrick has the highest yield here at about **2.2%**, with Lundin Gold close behind. The dividend is a signal of confidence more than an income case; the bigger lever is what happens to free cash flow once Skouries is running.
 
@@ -201,7 +201,7 @@ Eldorado has spent years building Skouries, and the October 26 filter-press upda
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; October 23, 2026 closes; CAD). Peers are liquid TSX gold producers from Eldorado's screener sector (Non-energy minerals); streaming and royalty companies, silver names and base-metal miners were left out. Average rows include Eldorado and skip blank cells. Eldorado's annual dividend field is blank because the program started in January 2026, so the dividend per share is annualized from the quarterly field (C$0.1037, equal to US$0.075) and the yield recomputed at about 0.94%; the screener's indicated yield of 0.68% reflects only the three payments made so far. Lundin Gold's annual dividend field is blank, so its dividend per share is the indicated yield times price, and its payout ratio is blank. Alamos Gold's PEG (0.05) is shown as not meaningful and excluded from the average. Eldorado has no price-to-free-cash-flow figure because trailing free cash flow is negative. Target 1Y is the MarketBeat consensus pulled October 27, 2026: Eldorado C$60.50 (11 analysts), Agnico Eagle C$292.71 (11), Barrick C$66.27 (15), Kinross C$48.58 (8) and Lundin Gold C$108.40 (2, thin), all TSX listings in CAD; Alamos Gold uses its NYSE consensus of US$47.50 (9 analysts) because its TSX page has only 3 analysts. The October 27 close (C$48.03) is from Yahoo Finance chart history. Company operating and financial figures are in US dollars, from Eldorado's Q2 2026 release and the October 26, 2026 Skouries update.
+Table figures are StockSummarizer TSX market data (October 23, 2026 closes; CAD). Peers are liquid TSX gold producers from Eldorado's screener sector (Non-energy minerals); streaming and royalty companies, silver names and base-metal miners were left out. Average rows include Eldorado and skip blank cells. Eldorado's annual dividend field is blank because the program started in January 2026, so the dividend per share is annualized from the quarterly field (C$0.1037, equal to US$0.075) and the yield recomputed at about 0.94%; the screener's indicated yield of 0.68% reflects only the three payments made so far. Lundin Gold's annual dividend field is blank, so its dividend per share is the indicated yield times price, and its payout ratio is blank. Alamos Gold's PEG (0.05) is shown as not meaningful and excluded from the average. Eldorado has no price-to-free-cash-flow figure because trailing free cash flow is negative. Target 1Y is the MarketBeat consensus pulled October 27, 2026: Eldorado C$60.50 (11 analysts), Agnico Eagle C$292.71 (11), Barrick C$66.27 (15), Kinross C$48.58 (8) and Lundin Gold C$108.40 (2, thin), all TSX listings in CAD; Alamos Gold uses its NYSE consensus of US$47.50 (9 analysts) because its TSX page has only 3 analysts. The October 27 close (C$48.03) is from Yahoo Finance chart history. Company operating and financial figures are in US dollars, from Eldorado's Q2 2026 release and the October 26, 2026 Skouries update.
 
 ## Sources
 
@@ -214,7 +214,7 @@ Table figures are TSX screener values (merge `tsx-2026-10-25.csv`, 2,532 rows; O
 - MarketBeat, October 23, 2026 — Canaccord Genuity upgrade and Eldorado consensus; MarketBeat forecast pages pulled October 27, 2026
 - Jefferies target change on EGO, October 9, 2026 (via Rallies.ai)
 - Yahoo Finance chart history — TSX closes, October 21–27, 2026
-- TSX screener merge October 25, 2026 (2,532 rows)
+- StockSummarizer TSX market data (October 25, 2026)
 
 ## Media credits
 
