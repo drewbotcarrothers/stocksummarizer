@@ -12,7 +12,7 @@ author: "Andrew"
 monetization: "ebook"
 ---
 
-A 4% dividend yield and a 4% GIC rate look identical on a screen. In a taxable account they are not. Eligible Canadian dividends come with the **dividend tax credit**, which can leave you with noticeably more after tax than the same amount of interest or foreign dividend income. If you compare yields across stocks, bonds and US payers without adjusting for that, you are comparing the wrong numbers.
+A 4% dividend yield and a 4% GIC rate look identical on a screen. In a taxable account they are not. Eligible Canadian dividends come with the **[dividend tax credit](/tools/canadian-dividend-tax-calculator/)**, which can leave you with noticeably more after tax than the same amount of interest or foreign dividend income. If you compare yields across stocks, bonds and US payers without adjusting for that, you are comparing the wrong numbers.
 
 What "eligible" and "non-eligible" mean, and how the gross-up shows up on your return, is covered in [eligible dividends vs ordinary dividends](/investing/dividends/eligible-vs-ordinary-dividends/). This post shows how to turn a **pre-tax yield into an after-tax yield** and when that changes a decision. It is educational, not tax advice; rates below are illustrative.
 

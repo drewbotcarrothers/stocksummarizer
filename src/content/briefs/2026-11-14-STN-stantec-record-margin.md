@@ -28,7 +28,7 @@ Quick version: [60-second Short](https://youtube.com/shorts/X8HXGY_AZAI)
 
 Stantec (TSX: STN), the Edmonton-based engineering and design firm behind water systems, buildings, energy projects and infrastructure, reported a **record 20.2% adjusted EBITDA margin** for the third quarter on November 12, 2026, and **raised its 2026 profit targets**. The stock jumped about **14% on November 13** to **C$122.20**, one of the biggest gains on the TSX that day.
 
-The jump came after a hard year. On the November 9 screener, Stantec was **down about 34% over twelve months** at C$105.02, with WSP Global down almost as much. Before the jump it also had the **lowest trailing P/E in its peer group, about 24x**, against a group average of about 35x. The question for a new buyer is whether this quarter marks the turning point, or whether the good news is now in the price. Below we go through the quarter, the backlog, and how Stantec compares with WSP Global, AtkinsRéalis, Aecon, Bird Construction and Badger Infrastructure on size, returns, valuation, dividends and analyst targets.
+The jump came after a hard year. On the November 9 screener, Stantec was **down about 34% over twelve months** at C$105.02, with WSP Global down almost as much. Before the jump it also had the **lowest trailing P/E in its peer group, about 24x**, against a group average of about 35x. The question for a new buyer is whether this quarter marks the turning point, or whether the good news is now in the price. Below we go through the quarter, the backlog, and how [Stantec](/stocks/tsx/stn/) compares with WSP Global, AtkinsRéalis, Aecon, Bird Construction and Badger Infrastructure on size, returns, valuation, dividends and analyst targets.
 
 ## What happened: Q3 results on November 12
 

@@ -18,7 +18,7 @@ Educational only — not tax advice. Rates below are the federal rules in effect
 
 ## Direct answer
 
-**Eligible dividends** are generally paid by public Canadian companies (and some private ones) out of income taxed at the general corporate rate. **Non-eligible dividends** generally come from income taxed at the lower small-business rate, so they're mostly paid by private Canadian-controlled companies. Both are "grossed up" and then reduced by a **dividend tax credit**, which credits you for tax the corporation already paid. Eligible dividends get the bigger gross-up and the bigger credit, so they're usually taxed less. Most large TSX-listed companies designate their dividends as eligible.
+**Eligible dividends** are generally paid by public Canadian companies (and some private ones) out of income taxed at the general corporate rate. **Non-eligible dividends** generally come from income taxed at the lower small-business rate, so they're mostly paid by private Canadian-controlled companies. Both are "grossed up" and then reduced by a **[dividend tax credit](/tools/)**, which credits you for tax the corporation already paid. Eligible dividends get the bigger gross-up and the bigger credit, so they're usually taxed less. Most large TSX-listed companies designate their dividends as eligible.
 
 ## The mechanics in one picture
 
@@ -69,7 +69,7 @@ Exact after-tax results depend on province and bracket, so here's a direction-on
 
 ## When the distinction should change a decision
 
-1. **Account location.** In a taxable account, eligible Canadian dividends are generally more tax-efficient than US dividends or interest. That's one reason many DIY investors keep Canadian dividend payers in taxable accounts and higher-yield US payers in RRSPs — a portfolio-level choice, not a rule.
+1. **[Account location](/investing/accounts/account-location-canadian-dividend-stocks/).** In a taxable account, eligible Canadian dividends are generally more tax-efficient than US dividends or interest. That's one reason many DIY investors keep Canadian dividend payers in taxable accounts and higher-yield US payers in RRSPs — a portfolio-level choice, not a rule.
 2. **Income-tested benefits.** The gross-up raises net income. Retirees near the OAS recovery threshold should model it.
 3. **Comparing yields.** A 5% REIT distribution and a 5% bank dividend don't leave the same after-tax amount in a taxable account. Neither does a US dividend.
 

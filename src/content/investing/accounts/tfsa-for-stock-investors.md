@@ -30,7 +30,7 @@ Versus ETF-only holders, stock investors in a TFSA add **idiosyncratic risk**, m
 
 ### 1. Behavioural risk rises
 
-Commission-free trading plus a “tax-free” mental account can create overtrading. Frequent business-like trading inside a TFSA is an educational risk topic — see process hubs on TFSA trading risk. Keep an investment policy, not a dopamine loop.
+Commission-free trading plus a “tax-free” mental account can create overtrading. Frequent business-like trading inside a TFSA is an educational risk topic — see process hubs on [TFSA trading risk](/investing/accounts/tfsa-business-like-trading-risk/). Keep an investment policy, not a dopamine loop.
 
 ### 2. US dividends and withholding
 

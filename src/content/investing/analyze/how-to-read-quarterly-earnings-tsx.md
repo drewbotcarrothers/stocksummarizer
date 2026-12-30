@@ -100,7 +100,7 @@ Feed the result into your [bull / bear / watch brief](/investing/analyze/stock-b
 
 ## Tools
 
-Most Canadian discount brokers provide earnings calendars and basic estimates; compare them in [how to compare Canadian discount brokers](/investing/brokers-tools/compare-canadian-discount-brokers/). Primary documents still live on SEDAR+ and the issuer's investor-relations site.
+Most Canadian discount brokers provide [earnings calendars](/earnings/) and basic estimates; compare them in [how to compare Canadian discount brokers](/investing/brokers-tools/compare-canadian-discount-brokers/). Primary documents still live on SEDAR+ and the issuer's investor-relations site.
 
 ## Media credits
 

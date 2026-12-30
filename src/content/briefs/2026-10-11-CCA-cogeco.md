@@ -26,7 +26,7 @@ Quick version: [60-second Short](https://youtube.com/shorts/jdU_xkstkk4)
 
 ## The short version: a cheap telecom caught in a U.S. scare
 
-Cogeco Communications (TSX: CCA), the Montreal-based cable and internet company behind the Cogeco and oxio brands in Canada and Breezeline in the United States, hit a **52-week low** on **October 9, 2026**. The stock fell **7.1%** to **C$48.70** as SpaceX's purchase of U.S. wireless spectrum knocked telecom stocks lower on both sides of the border. It was already down **12.5%** over the month to October 8 and **18%** over the year. The new story is that Cogeco is **a cheap, high-yield stock with a shrinking U.S. business and a lot of debt**.
+[Cogeco Communications](/stocks/tsx/cca/) (TSX: CCA), the Montreal-based cable and internet company behind the Cogeco and oxio brands in Canada and Breezeline in the United States, hit a **52-week low** on **October 9, 2026**. The stock fell **7.1%** to **C$48.70** as SpaceX's purchase of U.S. wireless spectrum knocked telecom stocks lower on both sides of the border. It was already down **12.5%** over the month to October 8 and **18%** over the year. The new story is that Cogeco is **a cheap, high-yield stock with a shrinking U.S. business and a lot of debt**.
 
 On the October 8 screener data, Cogeco pays an indicated dividend yield of **about 7.5%** and trades at **about 6x free cash flow**, the lowest in its peer group. The question for a new buyer is whether that is value or a trap: can cash flow keep covering the dividend while the U.S. side shrinks? Below we go through the selloff, the target cuts, and how Cogeco compares with Bell, Rogers, TELUS and Quebecor on size, returns, valuation, dividends and analyst targets.
 

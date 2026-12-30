@@ -16,7 +16,7 @@ draft: false
 author: "Andrew"
 ---
 
-Nine liquid names — Shopify, Thomson Reuters, Constellation Software, Celestica, CGI, Descartes, OpenText, Topicus and Kinaxis — are about **CA$525 billion** of market value on the November 20, 2026 close. Shopify’s row is carried from an earlier export because Shopify is missing from the newest file, so that sum uses its older market cap. Over the past month the peer median is about **+0.6%**, against an S&P/TSX Composite at about **−8.1%**. Over one year the median is about **−7%**, against a Composite near **+11%**. Celestica is the outlier: down about **34%** over one month after its November 20 drop to a 52-week low. Setup for this living note: an AI unwind that hit hardware hardest, a one-year hole that got deeper, and a target column that has to stay in Canadian dollars.
+Nine liquid names — Shopify, Thomson Reuters, [Constellation Software](/stocks/tsx/csu/), Celestica, CGI, Descartes, OpenText, Topicus and Kinaxis — are about **CA$525 billion** of market value on the November 20, 2026 close. Shopify’s row is carried from an earlier export because Shopify is missing from the newest file, so that sum uses its older market cap. Over the past month the peer median is about **+0.6%**, against an S&P/TSX Composite at about **−8.1%**. Over one year the median is about **−7%**, against a Composite near **+11%**. Celestica is the outlier: down about **34%** over one month after its November 20 drop to a 52-week low. Setup for this living note: an AI unwind that hit hardware hardest, a one-year hole that got deeper, and a target column that has to stay in Canadian dollars.
 
 ## Canadian software snapshot: market cap, P/E, yield and returns vs the TSX
 
