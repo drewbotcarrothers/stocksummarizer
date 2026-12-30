@@ -289,7 +289,7 @@ export const ETF_COMPARISONS: EtfComparison[] = [
     relatedToolHref: '/tools/canadian-dividend-tax-calculator/',
     relatedToolLabel: 'Calculate Eligible Dividend Tax on XIU / XIC',
     relatedLinks: [
-      { href: '/stocks/tsx/', label: 'Browse All 134 TSX Stock Hubs' },
+      { href: '/stocks/tsx/', label: 'Browse All TSX Stock Profiles' },
       { href: '/compare/vdy-vs-xei/', label: 'VDY vs XEI (Canadian Dividends)' },
       { href: '/compare/zwb-vs-zeb/', label: 'ZWB vs ZEB (Canadian Banks)' },
       { href: '/compare/xeqt-vs-veqt/', label: 'XEQT vs VEQT' },

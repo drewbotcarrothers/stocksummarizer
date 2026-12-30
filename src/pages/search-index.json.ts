@@ -106,7 +106,7 @@ export const GET: APIRoute = async () => {
         s.r1y ? `1Y ${s.r1y}` : null,
       ]
         .filter(Boolean)
-        .join(' · ') || `${s.company} TSX stock hub`,
+        .join(' · ') || `${s.displayCompany ?? s.company} TSX stock profile`,
       u: `/stocks/tsx/${s.slug}/`,
       dt: iso(s.asOfDate),
     })),

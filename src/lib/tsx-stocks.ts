@@ -40,6 +40,8 @@ export interface TsxStock {
   ticker: string;
   slug: string;
   company: string;
+  /** Shortened display name (strips verbose legal/share-class suffixes for clean <title> and headings). */
+  displayCompany?: string;
   market: string;
   sectorName: string;
   sectorSlug?: string;
@@ -55,6 +57,7 @@ export interface TsxStock {
   marketCap?: string;
   revenue?: string;
   netIncome?: string;
+  r1w?: string;
   r1m?: string;
   r3m?: string;
   r6m?: string;
@@ -62,6 +65,7 @@ export interface TsxStock {
   r1y?: string;
   r5y?: string;
   r10y?: string;
+  rAllTime?: string;
   pe?: string;
   fwdPe?: string;
   peg?: string;
@@ -76,10 +80,70 @@ export interface TsxStock {
   upsidePct?: string;
   analysts?: string;
 
+  // Deep 3-statement fundamentals, cash flow, balance sheet, enterprise multiples & dividend streaks
+  fiscalPeriod?: string;
+  fiscalPeriodEnd?: string;
+  revenueGrowthYoY?: string;
+  grossProfit?: string;
+  operatingIncome?: string;
+  ebitda?: string;
+  epsDiluted?: string;
+  epsGrowthYoY?: string;
+  epsEstimateAnnual?: string;
+
+  grossMargin?: string;
+  operatingMargin?: string;
+  pretaxMargin?: string;
+  netMargin?: string;
+  fcfMargin?: string;
+  roe?: string;
+  roa?: string;
+  roic?: string;
+
+  totalAssets?: string;
+  totalLiabilities?: string;
+  totalEquity?: string;
+  cashAndShortTerm?: string;
+  totalDebt?: string;
+  netDebt?: string;
+  currentRatio?: string;
+  quickRatio?: string;
+  debtToEquity?: string;
+  cashToDebt?: string;
+  bookValuePerShare?: string;
+  cashPerShare?: string;
+
+  operatingCashFlow?: string;
+  capex?: string;
+  freeCashFlow?: string;
+  ocfPerShare?: string;
+  fcfPerShare?: string;
+
+  enterpriseValue?: string;
+  evToRevenue?: string;
+  evToEbit?: string;
+  evToEbitda?: string;
+  priceToCashFlow?: string;
+  priceToCash?: string;
+
+  dpsQuarterly?: string;
+  dpsNext12m?: string;
+  trailingYieldPct?: string;
+  divGrowthYoY?: string;
+  divPayoutYears?: number;
+  divGrowthYears?: number;
+
+  vol1w?: string;
+  vol1m?: string;
+  dayChangePct?: string;
+
   // Parsed numeric helpers for sorting, screening, and comparison winners
   priceNum?: number;
   marketCapB?: number;
+  r1wNum?: number;
   r1mNum?: number;
+  r3mNum?: number;
+  r6mNum?: number;
   rYtdNum?: number;
   r1yNum?: number;
   r5yNum?: number;
@@ -93,6 +157,24 @@ export interface TsxStock {
   payoutNum?: number;
   upsideNum?: number;
   analystsNum?: number;
+  revenueGrowthNum?: number;
+  epsGrowthNum?: number;
+  grossMarginNum?: number;
+  operatingMarginNum?: number;
+  netMarginNum?: number;
+  fcfMarginNum?: number;
+  roeNum?: number;
+  roaNum?: number;
+  roicNum?: number;
+  currentRatioNum?: number;
+  debtToEquityNum?: number;
+  evToEbitdaNum?: number;
+  ocfB?: number;
+  fcfB?: number;
+  netDebtB?: number;
+  ebitdaB?: number;
+  divGrowthYoYNum?: number;
+  vol1mNum?: number;
 
   // Linked editorial assets
   briefs: StockBriefRef[];
@@ -117,6 +199,22 @@ export function tickerToSlug(ticker: string): string {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
+}
+
+/** Produce a clean, human-readable company name without verbose share-class / corporate suffixes. */
+export function cleanDisplayCompany(name: string): string {
+  let s = name.trim();
+  // Remove trailing share-class or trust boilerplate
+  s = s
+    .replace(/,?\s*\b(?:Subordinate|Multiple|Restricted)\s+Voting\s+Shares?\b/gi, '')
+    .replace(/,?\s*\b(?:Common|Ordinary)\s+Shares?\b/gi, '')
+    .replace(/,?\s*\bClass\s+[A-Z0-9]+\b/gi, '')
+    .replace(/,?\s*\bSeries\s+[A-Z0-9]+\b/gi, '')
+    .replace(/,?\s*\b(?:Limited|Ltd\.?|Incorporated|Inc\.?|Corporation|Corp\.?|Company|Co\.?|LP|L\.P\.?|PLC|N\.V\.?|S\.A\.?)\b\.?/gi, '')
+    .replace(/\s{2,}/g, ' ')
+    .replace(/[,\s-]+$/g, '')
+    .trim();
+  return s.length >= 2 ? s : name.trim();
 }
 
 function stripMd(s?: string): string {
@@ -279,9 +377,13 @@ function extractBriefFocusMetrics(body: string | undefined, ticker: string): Par
 }
 
 function hydrateNumerics(s: TsxStock): TsxStock {
+  s.displayCompany = cleanDisplayCompany(s.company);
   s.priceNum = parseNum(s.price);
   s.marketCapB = parseMarketCapB(s.marketCap);
+  s.r1wNum = parseNum(s.r1w);
   s.r1mNum = parseNum(s.r1m);
+  s.r3mNum = parseNum(s.r3m);
+  s.r6mNum = parseNum(s.r6m);
   s.rYtdNum = parseNum(s.rYtd);
   s.r1yNum = parseNum(s.r1y);
   s.r5yNum = parseNum(s.r5y);
@@ -295,6 +397,24 @@ function hydrateNumerics(s: TsxStock): TsxStock {
   s.payoutNum = parseNum(s.payoutPct);
   s.upsideNum = parseNum(s.upsidePct);
   s.analystsNum = parseNum(s.analysts);
+  s.revenueGrowthNum = parseNum(s.revenueGrowthYoY);
+  s.epsGrowthNum = parseNum(s.epsGrowthYoY);
+  s.grossMarginNum = parseNum(s.grossMargin);
+  s.operatingMarginNum = parseNum(s.operatingMargin);
+  s.netMarginNum = parseNum(s.netMargin);
+  s.fcfMarginNum = parseNum(s.fcfMargin);
+  s.roeNum = parseNum(s.roe);
+  s.roaNum = parseNum(s.roa);
+  s.roicNum = parseNum(s.roic);
+  s.currentRatioNum = parseNum(s.currentRatio);
+  s.debtToEquityNum = parseNum(s.debtToEquity);
+  s.evToEbitdaNum = parseNum(s.evToEbitda);
+  s.ocfB = parseMarketCapB(s.operatingCashFlow);
+  s.fcfB = parseMarketCapB(s.freeCashFlow);
+  s.netDebtB = parseMarketCapB(s.netDebt);
+  s.ebitdaB = parseMarketCapB(s.ebitda);
+  s.divGrowthYoYNum = parseNum(s.divGrowthYoY);
+  s.vol1mNum = parseNum(s.vol1m);
   return s;
 }
 
@@ -605,6 +725,27 @@ async function buildStocks(): Promise<TsxStock[]> {
     if (!v || /^no rating$/i.test(v)) return undefined;
     return v;
   };
+  const fmtSignedDollars = (raw?: string): string | undefined => {
+    const n = parseNum(cleanCell(raw));
+    if (n === undefined || !Number.isFinite(n)) return undefined;
+    return `${n < 0 ? '−' : ''}$${Math.abs(n).toFixed(2)}`;
+  };
+  const fmtMarginPct = (raw?: string): string | undefined => {
+    const n = parseNum(cleanCell(raw));
+    if (n === undefined || !Number.isFinite(n)) return undefined;
+    if (Math.abs(n) > 500) return undefined; // guard extreme denominator artifacts
+    return `${n.toFixed(1)}%`;
+  };
+  const fmtRatio = (raw?: string): string | undefined => {
+    const n = parseNum(cleanCell(raw));
+    if (n === undefined || !Number.isFinite(n) || n < 0 || n > 1000) return undefined;
+    return `${n.toFixed(2)}x`;
+  };
+  const fmtPosInt = (raw?: string): number | undefined => {
+    const n = parseNum(cleanCell(raw));
+    if (n === undefined || !Number.isFinite(n) || n < 1) return undefined;
+    return Math.round(n);
+  };
 
   for (const row of csvRows) {
     const tk = (row.symbol || row.Symbol || row.Ticker || '').replace(/^(TSX|TSE):/i, '').trim().toUpperCase();
@@ -628,6 +769,8 @@ async function buildStocks(): Promise<TsxStock[]> {
     const dpsVal = parseNum(
       cleanCell(row['dividends__Dividends per share, Annual'] || row['Dividends per Share (Annual)'] || row.DPS),
     );
+    const dpsQVal = parseNum(cleanCell(row['dividends__Dividends per share, Quarterly']));
+    const dpsNextVal = parseNum(cleanCell(row['forecasts__Dividends per share estimate, Next 12 months']));
     const targetVal = parseNum(cleanCell(row['Target 1Y'] || row.Target1Y || row['Analyst Target']));
 
     const hydrated: Partial<TsxStock> = {
@@ -635,6 +778,7 @@ async function buildStocks(): Promise<TsxStock[]> {
       marketCap: mcapB >= 1 ? `$${mcapB.toFixed(1)}B` : `$${Math.round(mcapB * 1000)}M`,
       revenue: fmtBillions(row['income_statement__Total revenue, Trailing 12 months']) ?? cleanCell(row['Total Revenue (TTM)'] || row.Revenue),
       netIncome: fmtBillions(row['income_statement__Net income, Trailing 12 months']) ?? cleanCell(row['Net Income (TTM)'] || row.NetIncome),
+      r1w: fmtPctCell(row['performance__Performance %, 1 week']),
       r1m: fmtPctCell(row['performance__Performance %, 1 month'] || row['Performance % 1M'] || row['1M']),
       r3m: fmtPctCell(row['performance__Performance %, 3 months']),
       r6m: fmtPctCell(row['performance__Performance %, 6 months']),
@@ -642,6 +786,7 @@ async function buildStocks(): Promise<TsxStock[]> {
       r1y: fmtPctCell(row['performance__Performance %, 1 year'] || row['Performance % 1Y'] || row['1Y']),
       r5y: fmtPctCell(row['performance__Performance %, 5 years'] || row['Performance % 5Y'] || row['5Y']),
       r10y: fmtPctCell(row['performance__Performance %, 10 years']),
+      rAllTime: fmtPctCell(row['performance__Performance %, All Time']),
       pe: fmtMultCell(row['valuation__Price to earnings ratio'] || row['overview__Price to earnings ratio'] || row['Price to Earnings Ratio (TTM)'] || row.PE),
       fwdPe: fmtMultCell(row['forecasts__Price to earnings ratio forward'] || row['Forward P/E'] || row.FwdPE),
       peg: fmtMultCell(row['valuation__Price to earning to growth, Trailing 12 months']),
@@ -663,13 +808,68 @@ async function buildStocks(): Promise<TsxStock[]> {
           ? `${(((targetVal - priceVal) / priceVal) * 100 >= 0 ? '+' : '')}${(((targetVal - priceVal) / priceVal) * 100).toFixed(1)}%`
           : undefined,
       analysts: cleanCell(row.Analysts),
+
+      // Deep 3-statement fundamentals
+      fiscalPeriod: cleanCell(row['income_statement__Recent fiscal period, Current'] || row['balance_sheet__Recent fiscal period, Current']),
+      fiscalPeriodEnd: cleanCell(row['income_statement__Fiscal period end date, Current'] || row['balance_sheet__Fiscal period end date, Current']),
+      revenueGrowthYoY: fmtPctCell(row['income_statement__Revenue growth %, TTM YoY']),
+      grossProfit: fmtBillions(row['income_statement__Gross profit, Trailing 12 months']),
+      operatingIncome: fmtBillions(row['income_statement__Operating income, Trailing 12 months']),
+      ebitda: fmtBillions(row['income_statement__EBITDA, Trailing 12 months']),
+      epsDiluted: fmtSignedDollars(row['income_statement__Earnings per share diluted, Trailing 12 months'] || row['overview__Earnings per share diluted, Trailing 12 months']),
+      epsGrowthYoY: fmtPctCell(row['income_statement__Earnings per share diluted growth %, TTM YoY']),
+      epsEstimateAnnual: fmtSignedDollars(row['forecasts__Earnings per share estimate, Annual']),
+
+      grossMargin: fmtMarginPct(row['profitability__Gross margin %, Trailing 12 months']),
+      operatingMargin: fmtMarginPct(row['profitability__Operating margin %, Trailing 12 months']),
+      pretaxMargin: fmtMarginPct(row['profitability__Pretax margin %, Trailing 12 months']),
+      netMargin: fmtMarginPct(row['profitability__Net margin %, Trailing 12 months']),
+      fcfMargin: fmtMarginPct(row['profitability__Free cash flow margin %, Trailing 12 months']),
+      roe: fmtMarginPct(row['profitability__Return on equity %, Trailing 12 months']),
+      roa: fmtMarginPct(row['profitability__Return on assets %, Trailing 12 months']),
+      roic: fmtMarginPct(row['profitability__Return on invested capital %, Trailing 12 months']),
+
+      totalAssets: fmtBillions(row['balance_sheet__Total assets, Quarterly']),
+      totalLiabilities: fmtBillions(row['balance_sheet__Total liabilities, Quarterly']),
+      totalEquity: fmtBillions(row['balance_sheet__Total equity, Quarterly']),
+      cashAndShortTerm: fmtBillions(row['balance_sheet__Cash and short-term investments, Quarterly']),
+      totalDebt: fmtBillions(row['balance_sheet__Total debt, Quarterly']),
+      netDebt: fmtBillions(row['balance_sheet__Net debt, Quarterly']),
+      currentRatio: fmtRatio(row['balance_sheet__Current ratio, Quarterly']),
+      quickRatio: fmtRatio(row['balance_sheet__Quick ratio, Quarterly']),
+      debtToEquity: fmtRatio(row['balance_sheet__Debt to equity ratio, Quarterly']),
+      cashToDebt: fmtRatio(row['balance_sheet__Cash to debt ratio, Quarterly']),
+      bookValuePerShare: fmtSignedDollars(row['per_share__Book value per share, Quarterly']),
+      cashPerShare: fmtSignedDollars(row['per_share__Cash per share, Quarterly']),
+
+      operatingCashFlow: fmtBillions(row['cash_flow__Cash flow from operating activities, Trailing 12 months']),
+      capex: fmtBillions(row['cash_flow__Capital expenditures, Trailing 12 months']),
+      freeCashFlow: fmtBillions(row['cash_flow__Free cash flow, Trailing 12 months']),
+      ocfPerShare: fmtSignedDollars(row['per_share__Operating cash flow per share, Trailing 12 months']),
+      fcfPerShare: fmtSignedDollars(row['per_share__Free cash flow per share, Trailing 12 months']),
+
+      enterpriseValue: fmtBillions(row['valuation__Enterprise value']),
+      evToRevenue: fmtMultCell(row['valuation__Enterprise value to revenue ratio, Trailing 12 months']),
+      evToEbit: fmtMultCell(row['valuation__Enterprise value to EBIT ratio, Trailing 12 months']),
+      evToEbitda: fmtMultCell(row['valuation__Enterprise value to EBITDA ratio, Trailing 12 months']),
+      priceToCashFlow: fmtMultCell(row['valuation__Price to cash flow ratio']),
+      priceToCash: fmtMultCell(row['valuation__Price to cash ratio']),
+
+      dpsQuarterly: dpsQVal && dpsQVal > 0 ? `$${dpsQVal.toFixed(2)}` : undefined,
+      dpsNext12m: dpsNextVal && dpsNextVal > 0 ? `$${dpsNextVal.toFixed(2)}` : undefined,
+      trailingYieldPct: fmtYieldCell(row['dividends__Dividend yield %, Trailing 12 months']),
+      divGrowthYoY: fmtPctCell(row['dividends__Dividends per share growth %, Annual YoY']),
+      divPayoutYears: fmtPosInt(row['dividends__Continuous dividend payout']),
+      divGrowthYears: fmtPosInt(row['dividends__Continuous dividend growth']),
+
+      vol1w: fmtYieldCell(row['performance__Volatility, 1 week']),
+      vol1m: fmtYieldCell(row['performance__Volatility, 1 month']),
+      dayChangePct: fmtPctCell(row['overview__Price change %, 1 day']),
     };
 
     if (existing) {
-      // For brief-only stocks not in the 12 sector peer tables: if the weekly screener CSV
-      // is strictly newer than the brief, refresh live snapshot metrics from the CSV;
-      // otherwise only backfill missing fields.
       if (!existing.hasFullScreener) {
+        // Brief-only stocks not in the 12 sector peer tables: refresh live metrics when CSV is newer
         const csvIsNewer = csvAsOfDate > existing.asOfDate;
         existing.hasFullScreener = true;
         existing.screenerFile = csvSourceName;
@@ -685,6 +885,13 @@ async function buildStocks(): Promise<TsxStock[]> {
           if (tNum && tNum > 0 && priceVal > 0) {
             const up = ((tNum - priceVal) / priceVal) * 100;
             existing.upsidePct = `${up >= 0 ? '+' : ''}${up.toFixed(1)}%`;
+          }
+        }
+      } else {
+        // Sector-table leaders: preserve curated peer-table numbers, backfill deep 3-statement fields
+        for (const [k, v] of Object.entries(hydrated)) {
+          if (v !== undefined && (existing as unknown as Record<string, unknown>)[k] === undefined) {
+            (existing as unknown as Record<string, unknown>)[k] = v;
           }
         }
       }

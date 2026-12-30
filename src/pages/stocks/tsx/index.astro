@@ -34,11 +34,11 @@ const collectionLd = collectionPageLd({
   <JsonLd slot="head" data={[collectionLd, breadcrumbLd([{ name: 'Home', url: '/' }, { name: 'TSX Stocks', url: '/stocks/tsx/' }])]} />
 
   <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-    <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">Canonical Ticker Hubs</p>
-    <h1 class="mt-2 font-display text-4xl font-bold leading-tight">TSX Stock Analysis &amp; Valuation Hubs</h1>
+    <p class="text-sm font-semibold uppercase tracking-wider text-accent-dark">TSX Stock Directory</p>
+    <h1 class="mt-2 font-display text-4xl font-bold leading-tight">TSX Stock Analysis, Financials &amp; Dividends</h1>
     <p class="mt-3 max-w-3xl text-lg text-ink-muted">
-      {stocks.length} evergreen Canadian stock pages combining weekly TSX screener metrics (as of {fmtLong(latestAsOf)}),
-      sector peer comparisons, dividend yields, analyst targets, and our historical earnings briefs.
+      {stocks.length} Canadian stock profiles with 3-statement financials, valuation multiples, dividend streaks, and peer comparisons (as of {fmtLong(latestAsOf)}),
+      paired with our published stock briefs and video coverage.
     </p>
 
     <div class="mt-6 flex flex-wrap gap-3 text-sm">

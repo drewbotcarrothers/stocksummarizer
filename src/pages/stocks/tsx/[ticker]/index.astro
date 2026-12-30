@@ -4,82 +4,49 @@ import JsonLd from '../../../../components/JsonLd.astro';
 import ShareBar from '../../../../components/ShareBar.astro';
 import NewsletterSignup from '../../../../components/NewsletterSignup.astro';
 import AuthorBox from '../../../../components/AuthorBox.astro';
-import { getAllTsxStocks, getSectorPeers, median, type TsxStock } from '../../../../lib/tsx-stocks';
+import TsxStockCharts from '../../../../components/TsxStockCharts.astro';
+import { getAllTsxStocks, getSectorPeers, type TsxStock } from '../../../../lib/tsx-stocks';
+import { buildStockDossier } from '../../../../lib/tsx-stock-analysis';
+import { getStockEditorialPhotos } from '../../../../lib/tsx-stock-media';
+import { getCompanyProfile } from '../../../../data/tsx-company-profiles';
 import { getComparisonsForTicker } from '../../../../lib/comparisons';
 import { LOGO_URL, SITE, breadcrumbLd, fmtLong } from '../../../../lib/seo';
 
 export async function getStaticPaths() {
   const stocks = await getAllTsxStocks();
+  const indexable = stocks.filter((s) => s.indexable);
   return stocks.map((stock) => ({
     params: { ticker: stock.slug },
-    props: { stock },
+    props: { stock, allIndexable: indexable },
   }));
 }
 
-const { stock } = Astro.props as { stock: TsxStock };
+const { stock, allIndexable } = Astro.props as { stock: TsxStock; allIndexable: TsxStock[] };
 const peers = await getSectorPeers(stock);
 const comparisons = await getComparisonsForTicker(stock.ticker);
 const pageUrl = `/stocks/tsx/${stock.slug}/`;
 const asOfLabel = fmtLong(stock.asOfDate);
 
-// Sector medians for peer-relative context (never guessed; computed directly from peer set)
-const peerMedPe = median(peers.map((p) => (p.peNum && p.peNum > 0 ? p.peNum : undefined)));
-const peerMedFwdPe = median(peers.map((p) => (p.fwdPeNum && p.fwdPeNum > 0 ? p.fwdPeNum : undefined)));
-const peerMedYield = median(peers.map((p) => p.yieldNum));
-const peerMed1y = median(peers.map((p) => p.r1yNum));
+const dossier = buildStockDossier(stock, peers, allIndexable, asOfLabel);
+const profile = getCompanyProfile(stock);
+const shortName = dossier.shortName;
 
-// Compact SEO title (<=60 chars) & meta description (<=155 chars)
-const seoTitle = `${stock.company} (TSX: ${stock.ticker}) Valuation & Dividend`;
-const descParts: string[] = [`${stock.company} (TSX: ${stock.ticker}) stock analysis as of ${asOfLabel}:`];
+// Compact SEO title (<=60 chars, using clean display name to avoid ellipsis clipping)
+const seoTitle = `${shortName} (TSX: ${stock.ticker}) Valuation & Dividend`;
+const descParts: string[] = [`${shortName} (TSX: ${stock.ticker}) analysis (${asOfLabel}):`];
 if (stock.price) descParts.push(`price ${stock.price}`);
 if (stock.pe) descParts.push(`P/E ${stock.pe}x`);
 if (stock.yieldPct) descParts.push(`yield ${stock.yieldPct}`);
 if (stock.target1y) descParts.push(`target ${stock.target1y}`);
-descParts.push('peer valuation table & Bull/Bear takeaways.');
+descParts.push('balance sheet, cash flow, peer table & TFSA/RRSP guide.');
 const metaDescription = descParts.join(', ').replace(':,', ':');
 
-// Factual FAQPage questions grounded strictly in verified metrics
-const faqs: { q: string; a: string }[] = [];
-if (stock.pe || stock.fwdPe || stock.pb) {
-  const mults = [
-    stock.pe ? `a trailing P/E of ${stock.pe}x` : null,
-    stock.fwdPe ? `a forward P/E of ${stock.fwdPe}x` : null,
-    stock.pb ? `a price-to-book ratio of ${stock.pb}x` : null,
-  ].filter(Boolean);
-  const peerCmp =
-    peerMedPe !== undefined && stock.peNum && stock.peNum > 0
-      ? ` The ${stock.sectorName} peer median trailing P/E is ${peerMedPe.toFixed(1)}x.`
-      : '';
-  faqs.push({
-    q: `How is ${stock.company} (TSX: ${stock.ticker}) valued compared with TSX peers?`,
-    a: `As of ${asOfLabel}, ${stock.company} (${stock.ticker}) trades at ${mults.join(', ')}.${peerCmp}`,
-  });
-}
-if (stock.yieldPct || stock.dps) {
-  faqs.push({
-    q: `What is ${stock.company} (${stock.ticker})'s dividend yield and payout ratio?`,
-    a: `${stock.company} (TSX: ${stock.ticker}) has an indicated dividend yield of ${stock.yieldPct ?? 'n/a'}${stock.dps ? ` (${stock.dps} annualized per share)` : ''}${stock.payoutPct ? ` with a trailing payout ratio of ${stock.payoutPct}` : ''} as of ${asOfLabel}.`,
-  });
-}
-if (stock.target1y) {
-  faqs.push({
-    q: `What is the 1-year analyst price target for ${stock.company} (TSX: ${stock.ticker})?`,
-    a: `The MarketBeat TSE 1-year consensus target for ${stock.company} (${stock.ticker}) is ${stock.target1y}${stock.analysts ? ` across ${stock.analysts} covering analysts` : ''}${stock.upsidePct ? `, representing ${stock.upsidePct} implied upside versus the ${stock.price ?? ''} close` : ''}.`,
-  });
-}
-if (stock.r1y) {
-  faqs.push({
-    q: `How has ${stock.company} (${stock.ticker}) stock performed over the past year?`,
-    a: `${stock.company} (${stock.ticker}) has a 1-year price return of ${stock.r1y}${stock.rYtd ? ` (${stock.rYtd} year-to-date)` : ''}${peerMed1y !== undefined ? `, compared with the ${stock.sectorName} peer median of ${peerMed1y >= 0 ? '+' : ''}${peerMed1y.toFixed(1)}%` : ''} as of ${asOfLabel}.`,
-  });
-}
-
 const faqSchema =
-  faqs.length > 0
+  dossier.faqs.length > 0
     ? {
         '@context': 'https://schema.org',
         '@type': 'FAQPage',
-        mainEntity: faqs.map((f) => ({
+        mainEntity: dossier.faqs.map((f) => ({
           '@type': 'Question',
           name: f.q,
           acceptedAnswer: { '@type': 'Answer', text: f.a },
@@ -119,6 +86,7 @@ const webPageSchema = {
   about: {
     '@type': 'Corporation',
     name: stock.company,
+    description: profile.summary,
     tickerSymbol: `TSX:${stock.ticker}`,
   },
 };
@@ -132,10 +100,109 @@ const snapshotItems = [
   { label: 'Dividend Yield', value: stock.yieldPct },
   { label: '1Y Return', value: stock.r1y },
   {
-    label: '1Y Consensus Target',
-    value: stock.target1y ? `${stock.target1y}${stock.upsidePct ? ` (${stock.upsidePct})` : ''}` : undefined,
+    label: stock.target1y ? '1Y Consensus Target' : 'Consensus Rating',
+    value: stock.target1y
+      ? `${stock.target1y}${stock.upsidePct ? ` (${stock.upsidePct})` : ''}`
+      : stock.rating,
   },
 ].filter((x) => x.value);
+
+const performanceTiles = [
+  { label: '1W', value: stock.r1w, num: stock.r1wNum },
+  { label: '1M', value: stock.r1m, num: stock.r1mNum },
+  { label: '3M', value: stock.r3m, num: stock.r3mNum },
+  { label: '6M', value: stock.r6m, num: stock.r6mNum },
+  { label: 'YTD', value: stock.rYtd, num: stock.rYtdNum },
+  { label: '1Y', value: stock.r1y, num: stock.r1yNum },
+  { label: '5Y', value: stock.r5y, num: stock.r5yNum },
+  { label: '10Y', value: stock.r10y, num: stock.r10yNum },
+].filter((t) => t.value);
+
+const profitabilityRows = [
+  ['Revenue (LTM)', stock.revenue],
+  ['Revenue Growth (YoY)', stock.revenueGrowthYoY],
+  ['Gross Profit / Margin', stock.grossProfit && stock.grossMargin ? `${stock.grossProfit} (${stock.grossMargin})` : stock.grossMargin ?? stock.grossProfit],
+  ['Operating Income / Margin', stock.operatingIncome && stock.operatingMargin ? `${stock.operatingIncome} (${stock.operatingMargin})` : stock.operatingMargin ?? stock.operatingIncome],
+  ['EBITDA (LTM)', stock.ebitda],
+  ['Net Income / Margin', stock.netIncome && stock.netMargin ? `${stock.netIncome} (${stock.netMargin})` : stock.netIncome ?? stock.netMargin],
+  ['Diluted EPS (LTM / YoY)', stock.epsDiluted ? `${stock.epsDiluted}${stock.epsGrowthYoY ? ` (${stock.epsGrowthYoY})` : ''}` : undefined],
+  ['Annual EPS Estimate', stock.epsEstimateAnnual],
+  ['Return on Equity (ROE)', stock.roe],
+  ['ROA / ROIC', stock.roa && stock.roic ? `${stock.roa} / ${stock.roic}` : stock.roic ?? stock.roa],
+].filter(([, v]) => v) as [string, string][];
+
+const cashFlowRows = [
+  ['Operating Cash Flow (LTM)', stock.operatingCashFlow],
+  ['Capital Expenditures (LTM)', stock.capex],
+  ['Free Cash Flow (LTM)', stock.freeCashFlow],
+  ['FCF Margin (LTM)', stock.fcfMargin],
+  ['Operating Cash Flow / Share', stock.ocfPerShare],
+  ['Free Cash Flow / Share', stock.fcfPerShare],
+  ['Price / Cash Flow', stock.priceToCashFlow ? `${stock.priceToCashFlow}x` : undefined],
+  ['Price / FCF', stock.pfcf ? `${stock.pfcf}x` : undefined],
+].filter(([, v]) => v) as [string, string][];
+
+const balanceSheetRows = [
+  ['Total Assets', stock.totalAssets],
+  ['Total Liabilities', stock.totalLiabilities],
+  ['Total Equity', stock.totalEquity],
+  ['Cash & Short-Term Inv.', stock.cashAndShortTerm],
+  ['Total Debt', stock.totalDebt],
+  ['Net Debt', stock.netDebt],
+  ['Net Debt / EBITDA', dossier.netDebtToEbitda],
+  ['Debt / Equity', stock.debtToEquity],
+  ['Current / Quick Ratio', stock.currentRatio && stock.quickRatio ? `${stock.currentRatio} / ${stock.quickRatio}` : stock.currentRatio],
+  ['Book Value / Cash per Share', stock.bookValuePerShare ? `${stock.bookValuePerShare}${stock.cashPerShare ? ` · ${stock.cashPerShare} cash` : ''}` : stock.cashPerShare],
+].filter(([, v]) => v) as [string, string][];
+
+const valuationRows = [
+  ['Enterprise Value (EV)', stock.enterpriseValue],
+  ['Trailing P/E (Earnings Yield)', stock.pe ? `${stock.pe}x${dossier.earningsYield ? ` (${dossier.earningsYield})` : ''}` : undefined],
+  ['Forward P/E (Fwd Yield)', stock.fwdPe ? `${stock.fwdPe}x${dossier.fwdEarningsYield ? ` (${dossier.fwdEarningsYield})` : ''}` : undefined],
+  ['PEG Ratio (LTM)', stock.peg],
+  ['EV / EBITDA', stock.evToEbitda ? `${stock.evToEbitda}x` : undefined],
+  ['EV / EBIT', stock.evToEbit ? `${stock.evToEbit}x` : undefined],
+  ['EV / Revenue', stock.evToRevenue ? `${stock.evToRevenue}x` : undefined],
+  ['Price / Sales', stock.ps ? `${stock.ps}x` : undefined],
+  ['Price / Book', stock.pb ? `${stock.pb}x` : undefined],
+  ['Price / Cash', stock.priceToCash ? `${stock.priceToCash}x` : undefined],
+  ['Analyst Rating / Target', stock.target1y ? `${stock.rating ?? 'Consensus'} · ${stock.target1y}${stock.analysts ? ` (${stock.analysts} analysts)` : ''}` : stock.rating],
+].filter(([, v]) => v) as [string, string][];
+
+const dividendRows = [
+  ['Indicated Yield', stock.yieldPct],
+  ['Trailing 12M Yield', stock.trailingYieldPct],
+  ['Annual Dividend / Share', stock.dps],
+  ['Quarterly Dividend / Share', stock.dpsQuarterly],
+  ['Next-12M DPS Estimate', stock.dpsNext12m],
+  ['Payout Ratio (LTM)', stock.payoutPct],
+  ['1Y Dividend Growth', stock.divGrowthYoY],
+  ['Continuous Payout Streak', stock.divPayoutYears ? `${stock.divPayoutYears} consecutive years` : undefined],
+  ['Continuous Growth Streak', stock.divGrowthYears && stock.divGrowthYears >= 2 ? `${stock.divGrowthYears} consecutive years` : undefined],
+].filter(([, v]) => v) as [string, string][];
+
+const photos = getStockEditorialPhotos(stock);
+
+const marginChartPoints = [
+  { label: 'Gross Margin', valueText: stock.grossMargin, num: stock.grossMarginNum },
+  { label: 'Operating Margin', valueText: stock.operatingMargin, num: stock.operatingMarginNum },
+  { label: 'Net Margin', valueText: stock.netMargin, num: stock.netMarginNum },
+  { label: 'FCF Margin', valueText: stock.fcfMargin, num: stock.fcfMarginNum },
+].filter((p): p is { label: string; valueText: string; num: number } => Boolean(p.valueText) && p.num !== undefined);
+
+const returnChartPoints = performanceTiles.filter(
+  (t): t is { label: string; value: string; num: number } => Boolean(t.value) && t.num !== undefined,
+).map((t) => ({ label: t.label, valueText: t.value, num: t.num }));
+
+const hasDeepFinancials =
+  profitabilityRows.length > 0 || cashFlowRows.length > 0 || balanceSheetRows.length > 0 || valuationRows.length > 0;
+
+const verdictBadgeClass = (v: string) =>
+  v === 'Strong fit'
+    ? 'bg-accent-soft text-accent-dark'
+    : v === 'Good fit'
+      ? 'bg-surface-soft text-ink border border-border'
+      : 'bg-amber-50 text-amber-800 border border-amber-200';
 ---
 
 <Layout
@@ -143,8 +210,8 @@ const snapshotItems = [
   description={metaDescription}
   canonicalPath={pageUrl}
   noindex={!stock.indexable}
-  image={stock.briefs[0]?.image}
-  imageAlt={stock.briefs[0]?.imageAlt ?? `${stock.company} (TSX: ${stock.ticker}) stock analysis`}
+  image={photos.hero.jpg}
+  imageAlt={photos.hero.alt}
 >
   <JsonLd
     slot="head"
@@ -153,7 +220,7 @@ const snapshotItems = [
       breadcrumbLd([
         { name: 'Home', url: '/' },
         { name: 'TSX Stocks', url: '/stocks/tsx/' },
-        { name: `${stock.company} (${stock.ticker})`, url: pageUrl },
+        { name: `${shortName} (${stock.ticker})`, url: pageUrl },
       ]),
       faqSchema,
       videoSchema,
@@ -177,27 +244,35 @@ const snapshotItems = [
       <div class="flex flex-wrap items-center gap-3">
         {stock.logo && (
           <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-border bg-white p-1.5">
-            <img src={stock.logo} alt={`${stock.company} logo`} width="40" height="40" class="h-full w-full object-contain" />
+            <img src={stock.logo} alt={`${shortName} logo`} width="40" height="40" class="h-full w-full object-contain" />
           </span>
         )}
         <div class="flex flex-wrap items-center gap-2 text-xs font-medium uppercase tracking-wide text-ink-muted">
           <span class="rounded bg-accent-soft px-2 py-0.5 font-bold text-accent-dark">{stock.market}: {stock.ticker}</span>
           <span>{stock.sectorName}</span>
+          {dossier.sectorRank && (
+            <>
+              <span aria-hidden="true">·</span>
+              <span>#{dossier.sectorRank.rank} of {dossier.sectorRank.total} peers by market cap</span>
+            </>
+          )}
           <span aria-hidden="true">·</span>
-          <span>Data as of <time datetime={stock.asOfDate.toISOString().slice(0, 10)}>{asOfLabel}</time></span>
+          <span>As of <time datetime={stock.asOfDate.toISOString().slice(0, 10)}>{asOfLabel}</time></span>
         </div>
       </div>
 
       <h1 class="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">
-        {stock.company} ({stock.market}: {stock.ticker}): Valuation, Dividend &amp; Peer Analysis
+        {shortName} ({stock.market}: {stock.ticker}): Valuation, Financials &amp; Dividend Analysis
       </h1>
+      {stock.company !== shortName && (
+        <p class="mt-1 text-xs font-medium text-ink-muted">Legal issuer name: {stock.company}</p>
+      )}
 
       <p class="mt-3 text-lg leading-7 text-ink-muted">
-        {stock.latestTakeaways?.shortVersion ??
-          `Canonical TSX stock hub for ${stock.company} (${stock.ticker}) in Canadian ${stock.sectorName.toLowerCase()}. Compare valuation multiples, dividend yield, multi-year returns, and analyst targets against direct TSX peers.`}
+        {dossier.executiveLead}
       </p>
 
-      <ShareBar title={`${stock.company} (TSX: ${stock.ticker}) Valuation & Peer Analysis`} path={pageUrl} ticker={stock.ticker} />
+      <ShareBar title={`${shortName} (TSX: ${stock.ticker}) Valuation, Financials & Dividend`} path={pageUrl} ticker={stock.ticker} />
 
       {snapshotItems.length > 0 && (
         <dl class="mt-6 grid grid-cols-2 gap-3 rounded-xl border border-border bg-surface-soft p-4 text-sm sm:grid-cols-4">
@@ -209,12 +284,85 @@ const snapshotItems = [
           ))}
         </dl>
       )}
+
+      {/* Hero Editorial Photograph (16:9 WebP/JPG) */}
+      <figure class="mt-6 overflow-hidden rounded-xl border border-border bg-surface-soft">
+        <picture>
+          {photos.hero.webp && (
+            <source
+              type="image/webp"
+              srcset={photos.hero.webp640 ? `${photos.hero.webp640} 640w, ${photos.hero.webp} 1280w` : photos.hero.webp}
+              sizes="(min-width: 896px) 848px, calc(100vw - 2rem)"
+            />
+          )}
+          <img
+            src={photos.hero.jpg}
+            srcset={photos.hero.jpg640 ? `${photos.hero.jpg640} 640w, ${photos.hero.jpg} 1280w` : undefined}
+            sizes="(min-width: 896px) 848px, calc(100vw - 2rem)"
+            alt={photos.hero.alt}
+            width="1280"
+            height="720"
+            loading="eager"
+            decoding="async"
+            class="aspect-video w-full object-cover"
+          />
+        </picture>
+        <figcaption class="px-4 py-2.5 text-xs leading-5 text-ink-muted">
+          {photos.hero.caption} <span class="opacity-80">{photos.hero.credit}</span>
+        </figcaption>
+      </figure>
+
+      {/* Quick In-Page Section Nav */}
+      <nav aria-label="On this page" class="mt-5 flex flex-wrap gap-2 text-xs font-semibold">
+        <a href="#overview-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">Business Overview</a>
+        <a href="#analysis-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">Thesis &amp; Risks</a>
+        {dossier.benchmarks.length > 0 && (
+          <a href="#benchmarks-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">Peer Benchmarks</a>
+        )}
+        {hasDeepFinancials && (
+          <a href="#fundamentals-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">3-Statement Health</a>
+        )}
+        {performanceTiles.length > 0 && (
+          <a href="#performance-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">Returns</a>
+        )}
+        <a href="#tax-account-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">TFSA / RRSP Tax</a>
+        {peers.length > 1 && (
+          <a href="#peers-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">Peers</a>
+        )}
+        <a href="#checklist-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">Due Diligence</a>
+        <a href="#faq-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">FAQ</a>
+      </nav>
     </header>
 
-    {/* Analytical Takeaways / Bull-Bear-Watch */}
+    {/* Company Description / Business Overview */}
+    <section class="mt-10 rounded-2xl border border-border bg-surface p-6" aria-labelledby="overview-heading">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 id="overview-heading" class="font-display text-2xl font-semibold">
+          About {shortName} ({stock.market}: {stock.ticker})
+        </h2>
+        <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
+          <span class="rounded-full bg-accent-soft px-2.5 py-0.5 text-accent-dark">{profile.businessModel}</span>
+          {profile.hq && (
+            <span class="rounded-full border border-border bg-surface-soft px-2.5 py-0.5 text-ink-muted">HQ: {profile.hq}</span>
+          )}
+          <span class="rounded-full border border-border bg-surface-soft px-2.5 py-0.5 text-ink-muted">TSX · CAD</span>
+        </div>
+      </div>
+      <p class="mt-3 text-base leading-7 text-ink-muted">{profile.summary}</p>
+      {profile.segments.length > 0 && (
+        <div class="mt-4 flex flex-wrap items-center gap-2 text-xs">
+          <span class="font-bold uppercase tracking-wider text-ink-muted">Core segments / drivers:</span>
+          {profile.segments.map((seg) => (
+            <span class="rounded-md border border-border bg-surface-soft px-2.5 py-1 font-medium text-ink">{seg}</span>
+          ))}
+        </div>
+      )}
+    </section>
+
+    {/* Analytical Takeaways: Brief Bull/Bear/Watch OR Data-Driven Strengths & Risk Watchlist */}
     <section class="mt-10" aria-labelledby="analysis-heading">
       <h2 id="analysis-heading" class="font-display text-2xl font-semibold">
-        {stock.latestTakeaways ? `Latest Bull / Bear / Watch Takeaways` : `Peer-Relative Snapshot: How ${stock.ticker} Stacks Up`}
+        {stock.latestTakeaways ? `Latest Bull / Bear / Watch Takeaways` : `What the Numbers Say: ${stock.ticker} Strengths & Risks`}
       </h2>
 
       {stock.latestTakeaways ? (
@@ -260,80 +408,272 @@ const snapshotItems = [
           )}
         </div>
       ) : (
-        <div class="mt-4 grid gap-4 sm:grid-cols-2">
-          <div class="rounded-xl border border-border bg-surface p-5 text-sm leading-6">
-            <h3 class="font-display text-base font-semibold text-ink">Valuation vs. {stock.sectorName} peers</h3>
-            <p class="mt-2 text-ink-muted">
-              {stock.pe
-                ? `${stock.company} trades at ${stock.pe}x trailing earnings${stock.fwdPe ? ` and ${stock.fwdPe}x forward earnings` : ''}.`
-                : `${stock.company} does not print a positive trailing P/E${stock.fwdPe ? `, trading at ${stock.fwdPe}x forward earnings` : ''}.`}
-              {peerMedPe !== undefined && ` Across our ${peers.length}-stock ${stock.sectorName} peer set, the median trailing P/E is ${peerMedPe.toFixed(1)}x`}
-              {peerMedFwdPe !== undefined && ` (forward median ${peerMedFwdPe.toFixed(1)}x).`}
-            </p>
+        <div class="mt-4 grid gap-4 md:grid-cols-2">
+          <div class="rounded-xl border border-border bg-surface p-5">
+            <h3 class="text-sm font-bold uppercase tracking-wide text-accent-dark">What the numbers support</h3>
+            <ul class="mt-3 list-disc space-y-2.5 pl-4 text-sm leading-6 text-ink-muted">
+              {dossier.strengths.map((item) => <li>{item}</li>)}
+            </ul>
           </div>
-          <div class="rounded-xl border border-border bg-surface p-5 text-sm leading-6">
-            <h3 class="font-display text-base font-semibold text-ink">Income, momentum &amp; Street targets</h3>
-            <p class="mt-2 text-ink-muted">
-              {stock.yieldPct
-                ? `Indicated dividend yield is ${stock.yieldPct}${stock.payoutPct ? ` on a ${stock.payoutPct} trailing payout` : ''}`
-                : `${stock.company} is a non-dividend or minimal-yield name`}
-              {peerMedYield !== undefined ? ` (sector median ${peerMedYield.toFixed(2)}%).` : '.'}
-              {stock.target1y && ` MarketBeat 1-year consensus target sits at ${stock.target1y}${stock.upsidePct ? ` (${stock.upsidePct} implied upside)` : ''}.`}
-            </p>
+          <div class="rounded-xl border border-border bg-surface p-5">
+            <h3 class="text-sm font-bold uppercase tracking-wide text-danger">Key risks &amp; watch items</h3>
+            <ul class="mt-3 list-disc space-y-2.5 pl-4 text-sm leading-6 text-ink-muted">
+              {dossier.risks.map((item) => <li>{item}</li>)}
+            </ul>
           </div>
         </div>
       )}
     </section>
 
-    {/* Full Valuation, Returns & Dividend Metrics Grid */}
-    {(stock.revenue || stock.r5y || stock.dps || stock.rating) && (
-      <section class="mt-10" aria-labelledby="fundamentals-heading">
-        <h2 id="fundamentals-heading" class="font-display text-2xl font-semibold">Key Fundamentals, Returns &amp; Analyst View</h2>
-        <div class="mt-4 grid gap-4 md:grid-cols-2">
-          <div class="rounded-xl border border-border bg-surface p-5">
-            <h3 class="text-xs font-bold uppercase tracking-wider text-ink-muted">Scale &amp; Multiples</h3>
-            <dl class="mt-3 divide-y divide-border text-sm" style="font-variant-numeric: tabular-nums;">
-              {[
-                ['Revenue (LTM)', stock.revenue],
-                ['Net Income (LTM)', stock.netIncome],
-                ['Trailing P/E', stock.pe ? `${stock.pe}x` : undefined],
-                ['Forward P/E', stock.fwdPe ? `${stock.fwdPe}x` : undefined],
-                ['PEG Ratio', stock.peg],
-                ['Price / Sales', stock.ps ? `${stock.ps}x` : undefined],
-                ['Price / Book', stock.pb ? `${stock.pb}x` : undefined],
-                ['Price / FCF', stock.pfcf ? `${stock.pfcf}x` : undefined],
-              ].filter(([, v]) => v).map(([k, v]) => (
-                <div class="flex justify-between py-2">
-                  <dt class="text-ink-muted">{k}</dt>
-                  <dd class="font-semibold text-ink">{v}</dd>
-                </div>
-              ))}
-            </dl>
+    {/* Visual Peer-Relative Benchmarks */}
+    {dossier.benchmarks.length > 0 && (
+      <section class="mt-12" aria-labelledby="benchmarks-heading">
+        <div class="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <h2 id="benchmarks-heading" class="font-display text-2xl font-semibold">
+              {stock.ticker} vs. {stock.sectorName} Peer Medians
+            </h2>
+            <p class="mt-1 text-sm text-ink-muted">
+              How {shortName} compares against the median of our {peers.length}-stock Canadian {stock.sectorName.toLowerCase()} peer group.
+            </p>
           </div>
+        </div>
+        <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {dossier.benchmarks.map((bm) => (
+            <div class="rounded-xl border border-border bg-surface p-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wide text-ink-muted">{bm.label}</span>
+                <span
+                  class:list={[
+                    'rounded-full px-2 py-0.5 text-[11px] font-semibold',
+                    bm.tone === 'favorable'
+                      ? 'bg-accent-soft text-accent-dark'
+                      : bm.tone === 'caution'
+                        ? 'bg-amber-50 text-amber-800'
+                        : 'bg-surface-soft text-ink-muted',
+                  ]}
+                >
+                  {bm.deltaText}
+                </span>
+              </div>
+              <div class="mt-3 space-y-2 text-xs" style="font-variant-numeric: tabular-nums;">
+                <div>
+                  <div class="flex justify-between font-semibold text-ink">
+                    <span>{stock.ticker}</span>
+                    <span>{bm.stockValue}</span>
+                  </div>
+                  <div class="mt-1 h-2 w-full overflow-hidden rounded-full bg-surface-soft">
+                    <div class="h-full rounded-full bg-accent" style={`width: ${bm.stockBarPct}%`} />
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-ink-muted">
+                    <span>Peer median</span>
+                    <span>{bm.peerMedian}</span>
+                  </div>
+                  <div class="mt-1 h-2 w-full overflow-hidden rounded-full bg-surface-soft">
+                    <div class="h-full rounded-full bg-ink/30" style={`width: ${bm.peerBarPct}%`} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
 
-          <div class="rounded-xl border border-border bg-surface p-5">
-            <h3 class="text-xs font-bold uppercase tracking-wider text-ink-muted">Returns, Dividend &amp; Consensus</h3>
+    {/* 3-Statement Financial Health & Enterprise Valuation */}
+    {hasDeepFinancials && (
+      <section class="mt-12" aria-labelledby="fundamentals-heading">
+        <div class="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <h2 id="fundamentals-heading" class="font-display text-2xl font-semibold">
+              3-Statement Financial Health &amp; Valuation
+            </h2>
+            <p class="mt-1 text-sm text-ink-muted">
+              Trailing 12-month profitability, cash generation, and quarterly balance-sheet metrics in CAD
+              {stock.fiscalPeriod ? ` (latest reported period: ${stock.fiscalPeriod}${stock.fiscalPeriodEnd ? `, ended ${stock.fiscalPeriodEnd}` : ''})` : ''}.
+            </p>
+          </div>
+        </div>
+
+        {marginChartPoints.length >= 2 && (
+          <div class="mt-4">
+            <TsxStockCharts variant="margins" ticker={stock.ticker} points={marginChartPoints} />
+          </div>
+        )}
+
+        <div class="mt-4 grid gap-4 md:grid-cols-2">
+          {profitabilityRows.length > 0 && (
+            <div class="rounded-xl border border-border bg-surface p-5">
+              <h3 class="text-xs font-bold uppercase tracking-wider text-ink-muted">Profitability &amp; Earnings Scale</h3>
+              {dossier.profitabilityNote && (
+                <p class="mt-2 text-xs leading-5 text-ink-muted">{dossier.profitabilityNote}</p>
+              )}
+              <dl class="mt-3 divide-y divide-border text-sm" style="font-variant-numeric: tabular-nums;">
+                {profitabilityRows.map(([k, v]) => (
+                  <div class="flex justify-between gap-3 py-2">
+                    <dt class="text-ink-muted">{k}</dt>
+                    <dd class="text-right font-semibold text-ink">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
+
+          {valuationRows.length > 0 && (
+            <div class="rounded-xl border border-border bg-surface p-5">
+              <h3 class="text-xs font-bold uppercase tracking-wider text-ink-muted">Valuation &amp; Enterprise Multiples</h3>
+              <p class="mt-2 text-xs leading-5 text-ink-muted">
+                Equity and enterprise multiples compare {stock.ticker}’s market value and net debt against earnings, cash flow, and book value.
+              </p>
+              <dl class="mt-3 divide-y divide-border text-sm" style="font-variant-numeric: tabular-nums;">
+                {valuationRows.map(([k, v]) => (
+                  <div class="flex justify-between gap-3 py-2">
+                    <dt class="text-ink-muted">{k}</dt>
+                    <dd class="text-right font-semibold text-ink">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
+
+          {balanceSheetRows.length > 0 && (
+            <div class="rounded-xl border border-border bg-surface p-5">
+              <h3 class="text-xs font-bold uppercase tracking-wider text-ink-muted">Balance Sheet &amp; Solvency</h3>
+              {dossier.balanceSheetNote && (
+                <p class="mt-2 text-xs leading-5 text-ink-muted">{dossier.balanceSheetNote}</p>
+              )}
+              <dl class="mt-3 divide-y divide-border text-sm" style="font-variant-numeric: tabular-nums;">
+                {balanceSheetRows.map(([k, v]) => (
+                  <div class="flex justify-between gap-3 py-2">
+                    <dt class="text-ink-muted">{k}</dt>
+                    <dd class="text-right font-semibold text-ink">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
+
+          {cashFlowRows.length > 0 && (
+            <div class="rounded-xl border border-border bg-surface p-5">
+              <h3 class="text-xs font-bold uppercase tracking-wider text-ink-muted">Cash Flow Engine (LTM)</h3>
+              {dossier.cashFlowNote && (
+                <p class="mt-2 text-xs leading-5 text-ink-muted">{dossier.cashFlowNote}</p>
+              )}
+              <dl class="mt-3 divide-y divide-border text-sm" style="font-variant-numeric: tabular-nums;">
+                {cashFlowRows.map(([k, v]) => (
+                  <div class="flex justify-between gap-3 py-2">
+                    <dt class="text-ink-muted">{k}</dt>
+                    <dd class="text-right font-semibold text-ink">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
+        </div>
+      </section>
+    )}
+
+    {/* Multi-Horizon Performance & Volatility Strip */}
+    {performanceTiles.length > 0 && (
+      <section class="mt-12" aria-labelledby="performance-heading">
+        <div class="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <h2 id="performance-heading" class="font-display text-2xl font-semibold">
+              Multi-Horizon Price Performance &amp; Volatility
+            </h2>
+            <p class="mt-1 text-sm text-ink-muted">
+              Price returns in CAD through {asOfLabel} (excluding reinvested dividends).
+              {stock.rAllTime ? ` All-time price gain: ${stock.rAllTime}.` : ''}
+            </p>
+          </div>
+          {(stock.vol1w || stock.vol1m) && (
+            <p class="text-xs font-medium text-ink-muted">
+              Realized volatility: {stock.vol1w ? `${stock.vol1w} (1W)` : ''}{stock.vol1w && stock.vol1m ? ' · ' : ''}{stock.vol1m ? `${stock.vol1m} (1M)` : ''}
+            </p>
+          )}
+        </div>
+        {returnChartPoints.length >= 3 && (
+          <div class="mt-4">
+            <TsxStockCharts variant="returns" ticker={stock.ticker} points={returnChartPoints} />
+          </div>
+        )}
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
+          {performanceTiles.map((tile) => {
+            const isPos = tile.num !== undefined && tile.num > 0;
+            const isNeg = tile.num !== undefined && tile.num < 0;
+            return (
+              <div class="rounded-xl border border-border bg-surface p-3 text-center">
+                <span class="block text-xs font-semibold uppercase tracking-wide text-ink-muted">{tile.label}</span>
+                <span
+                  class:list={[
+                    'mt-1 block font-mono text-sm font-bold',
+                    isPos ? 'text-accent-dark' : isNeg ? 'text-danger' : 'text-ink',
+                  ]}
+                  style="font-variant-numeric: tabular-nums;"
+                >
+                  {tile.value}
+                </span>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+    )}
+
+    {/* Dividend Profile & Canadian Tax-Account Playbook */}
+    <section class="mt-12" aria-labelledby="tax-account-heading">
+      <h2 id="tax-account-heading" class="font-display text-2xl font-semibold">
+        Dividend Profile &amp; Canadian Account Playbook (TFSA vs. RRSP vs. Taxable)
+      </h2>
+      <p class="mt-2 rounded-xl border border-accent/25 bg-accent-soft/35 p-4 text-sm leading-6 text-ink">
+        <strong class="text-accent-dark">{dossier.accountHeadline}:</strong> {dossier.accountSummary}
+      </p>
+
+      <div class:list={['mt-4 grid gap-4', dividendRows.length > 0 ? 'lg:grid-cols-12' : '']}>
+        {dividendRows.length > 0 && (
+          <div class="rounded-xl border border-border bg-surface p-5 lg:col-span-5">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-ink-muted">Dividend Scorecard</h3>
             <dl class="mt-3 divide-y divide-border text-sm" style="font-variant-numeric: tabular-nums;">
-              {[
-                ['1-Month Return', stock.r1m],
-                ['Year-to-Date Return', stock.rYtd],
-                ['1-Year Return', stock.r1y],
-                ['5-Year Return', stock.r5y],
-                ['10-Year Return', stock.r10y],
-                ['Annual Dividend / Share', stock.dps],
-                ['Indicated Yield / Payout', stock.yieldPct ? `${stock.yieldPct}${stock.payoutPct ? ` (${stock.payoutPct} payout)` : ''}` : undefined],
-                ['Analyst Rating / Target', stock.target1y ? `${stock.rating ?? 'Consensus'} · ${stock.target1y}${stock.analysts ? ` (${stock.analysts} analysts)` : ''}` : stock.rating],
-              ].filter(([, v]) => v).map(([k, v]) => (
-                <div class="flex justify-between gap-4 py-2">
+              {dividendRows.map(([k, v]) => (
+                <div class="flex justify-between gap-3 py-2">
                   <dt class="text-ink-muted">{k}</dt>
                   <dd class="text-right font-semibold text-ink">{v}</dd>
                 </div>
               ))}
             </dl>
           </div>
+        )}
+
+        <div class:list={['space-y-3', dividendRows.length > 0 ? 'lg:col-span-7' : 'grid gap-3 md:grid-cols-3 md:space-y-0']}>
+          {dossier.accountRows.map((row) => (
+            <div class="rounded-xl border border-border bg-surface p-4">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-display text-base font-semibold text-ink">{row.account}</h3>
+                <span class:list={['rounded-full px-2.5 py-0.5 text-xs font-semibold', verdictBadgeClass(row.verdict)]}>
+                  {row.verdict}
+                </span>
+              </div>
+              <p class="mt-2 text-sm leading-6 text-ink-muted">{row.rationale}</p>
+            </div>
+          ))}
         </div>
-      </section>
-    )}
+      </div>
+
+      {/* Contextual Interactive Calculator Strip */}
+      <div class="mt-4 flex flex-wrap gap-2.5 text-xs font-semibold">
+        <a href="/tools/canadian-dividend-tax-calculator/" class="rounded-lg border border-border bg-surface-soft px-3.5 py-2 text-ink no-underline hover:border-accent hover:text-accent-dark">
+          Model {stock.ticker} Dividend Tax Credit (2026) →
+        </a>
+        <a href="/tools/tfsa-vs-rrsp-vs-fhsa-calculator/" class="rounded-lg border border-border bg-surface-soft px-3.5 py-2 text-ink no-underline hover:border-accent hover:text-accent-dark">
+          Compare TFSA vs. RRSP vs. FHSA →
+        </a>
+        <a href="/tools/reverse-dcf-fair-value-calculator/" class="rounded-lg border border-border bg-surface-soft px-3.5 py-2 text-ink no-underline hover:border-accent hover:text-accent-dark">
+          Run Reverse DCF Fair Value →
+        </a>
+      </div>
+    </section>
 
     {/* Valuation vs. Sector Peers Table */}
     {peers.length > 1 && (
@@ -372,14 +712,15 @@ const snapshotItems = [
             <tbody class="divide-y divide-border">
               {peers.map((p) => {
                 const isFocus = p.ticker === stock.ticker;
+                const pName = p.displayCompany ?? p.company;
                 return (
                   <tr class:list={[isFocus ? 'bg-accent-soft/45 font-semibold' : 'hover:bg-surface-soft']}>
                     <td class:list={['whitespace-nowrap px-3 py-2.5', isFocus ? 'border-l-4 border-accent' : '']}>
                       {isFocus ? (
-                        <span class="text-ink">{p.company} ({p.ticker})</span>
+                        <span class="text-ink">{pName} ({p.ticker})</span>
                       ) : (
                         <a href={`/stocks/tsx/${p.slug}/`} class="text-accent-dark no-underline hover:underline">
-                          {p.company} ({p.ticker})
+                          {pName} ({p.ticker})
                         </a>
                       )}
                     </td>
@@ -403,11 +744,11 @@ const snapshotItems = [
     {/* Embedded YouTube Video */}
     {stock.videoEmbedId && (
       <section class="mt-12" aria-labelledby="video-heading">
-        <h2 id="video-heading" class="font-display text-2xl font-semibold">Watch: {stock.company} ({stock.ticker}) Video Brief</h2>
+        <h2 id="video-heading" class="font-display text-2xl font-semibold">Watch: {shortName} ({stock.ticker}) Video Brief</h2>
         <div class="mt-4 overflow-hidden rounded-xl border border-border bg-ink shadow-sm" style="aspect-ratio: 16 / 9;">
           <iframe
             src={`https://www.youtube.com/embed/${stock.videoEmbedId}`}
-            title={stock.video?.title ?? `${stock.company} (${stock.ticker}) StockSummarizer video brief`}
+            title={stock.video?.title ?? `${shortName} (${stock.ticker}) StockSummarizer video brief`}
             loading="lazy"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowfullscreen
@@ -422,7 +763,7 @@ const snapshotItems = [
     {stock.briefs.length > 0 && (
       <section class="mt-12" aria-labelledby="briefs-timeline-heading">
         <h2 id="briefs-timeline-heading" class="font-display text-2xl font-semibold">
-          {stock.company} ({stock.ticker}) Coverage Timeline
+          {shortName} ({stock.ticker}) Coverage Timeline
         </h2>
         <ul class="mt-4 space-y-3">
           {stock.briefs.map((b) => (
@@ -450,6 +791,7 @@ const snapshotItems = [
         <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {comparisons.map((pair) => {
             const other = pair.a.ticker === stock.ticker ? pair.b : pair.a;
+            const otherName = other.displayCompany ?? other.company;
             return (
               <li>
                 <a
@@ -460,7 +802,7 @@ const snapshotItems = [
                     {pair.a.ticker} vs {pair.b.ticker}
                   </span>
                   <span class="mt-1 block text-sm font-semibold text-ink">
-                    {stock.ticker} vs. {other.company} ({other.ticker})
+                    {stock.ticker} vs. {otherName} ({other.ticker})
                   </span>
                   <span class="mt-1 block text-xs text-ink-muted">Valuation, dividend &amp; returns →</span>
                 </a>
@@ -471,12 +813,62 @@ const snapshotItems = [
       </section>
     )}
 
-    {/* Factual FAQ Section */}
-    {faqs.length > 0 && (
+    {/* Secondary Contextual Editorial Photograph */}
+    <figure class="mt-12 overflow-hidden rounded-xl border border-border bg-surface-soft">
+      <picture>
+        {photos.secondary.webp && (
+          <source
+            type="image/webp"
+            srcset={photos.secondary.webp640 ? `${photos.secondary.webp640} 640w, ${photos.secondary.webp} 1280w` : photos.secondary.webp}
+            sizes="(min-width: 896px) 848px, calc(100vw - 2rem)"
+          />
+        )}
+        <img
+          src={photos.secondary.jpg}
+          srcset={photos.secondary.jpg640 ? `${photos.secondary.jpg640} 640w, ${photos.secondary.jpg} 1280w` : undefined}
+          sizes="(min-width: 896px) 848px, calc(100vw - 2rem)"
+          alt={photos.secondary.alt}
+          width="1280"
+          height="720"
+          loading="lazy"
+          decoding="async"
+          class="aspect-video w-full object-cover"
+        />
+      </picture>
+      <figcaption class="px-4 py-2.5 text-xs leading-5 text-ink-muted">
+        {photos.secondary.caption} <span class="opacity-80">{photos.secondary.credit}</span>
+      </figcaption>
+    </figure>
+
+    {/* Tailored SEDAR+ Due-Diligence Checklist */}
+    <section class="mt-12" aria-labelledby="checklist-heading">
+      <h2 id="checklist-heading" class="font-display text-2xl font-semibold">
+        5 Things to Check on SEDAR+ Before Buying {stock.ticker}
+      </h2>
+      <p class="mt-1 text-sm text-ink-muted">
+        A practical Canadian DIY verification checklist tailored to {shortName}’s current financial profile.
+      </p>
+      <ol class="mt-4 space-y-3">
+        {dossier.dueDiligence.map((item, idx) => (
+          <li class="flex gap-3.5 rounded-xl border border-border bg-surface p-4">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent-soft font-mono text-xs font-bold text-accent-dark">
+              {idx + 1}
+            </span>
+            <div>
+              <h3 class="font-display text-sm font-semibold text-ink">{item.title}</h3>
+              <p class="mt-1 text-sm leading-6 text-ink-muted">{item.detail}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    {/* Expanded Factual FAQ Section */}
+    {dossier.faqs.length > 0 && (
       <section class="mt-12" aria-labelledby="faq-heading">
         <h2 id="faq-heading" class="font-display text-2xl font-semibold">Frequently asked questions about {stock.ticker}</h2>
         <div class="mt-4 space-y-4">
-          {faqs.map((f) => (
+          {dossier.faqs.map((f) => (
             <div class="rounded-xl border border-border bg-surface-soft p-5">
               <h3 class="font-display text-base font-semibold text-ink">{f.q}</h3>
               <p class="mt-2 text-sm leading-6 text-ink-muted">{f.a}</p>
@@ -489,7 +881,7 @@ const snapshotItems = [
     <NewsletterSignup
       variant="inline"
       source={`ticker-hub-${stock.slug}`}
-      heading={`Follow ${stock.company} (${stock.ticker}) & TSX earnings`}
+      heading={`Follow ${shortName} (${stock.ticker}) & TSX earnings`}
       subheading="Get the free weekday 4:30 PM ET TSX Close & Earnings Brief plus weekly sector peer-table updates."
     />
 

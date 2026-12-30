@@ -1,0 +1,167 @@
+---
+/**
+ * Crisp, accessible, zero-JS inline SVG charts for /stocks/tsx/[ticker]/ hubs:
+ *  - variant="margins": Horizontal diverging bar chart of Gross / Operating / Pretax / Net / FCF margins
+ *  - variant="returns": Vertical diverging bar chart of 1W / 1M / 3M / 6M / YTD / 1Y / 5Y / 10Y price returns
+ */
+interface DataPoint {
+  label: string;
+  valueText: string;
+  num: number;
+}
+
+interface Props {
+  variant: 'margins' | 'returns';
+  ticker: string;
+  points: DataPoint[];
+}
+
+const { variant, ticker, points } = Astro.props;
+
+// Margins chart geometry (horizontal bars)
+const mRowH = 34;
+const mPadTop = 12;
+const mPadBot = 16;
+const mW = 640;
+const mH = mPadTop + points.length * mRowH + mPadBot;
+const mLabelW = 132;
+const mValW = 68;
+const mChartX = mLabelW;
+const mChartW = mW - mLabelW - mValW - 12;
+const mHasNeg = points.some((p) => p.num < 0);
+const mMaxAbs = Math.max(25, ...points.map((p) => Math.min(Math.abs(p.num), 120)));
+const mZeroX = mHasNeg ? mChartX + Math.round(mChartW * 0.34) : mChartX;
+const mPosSpan = mChartX + mChartW - mZeroX;
+const mNegSpan = mZeroX - mChartX;
+
+// Returns chart geometry (vertical diverging bars with square-root dampening for extreme 5Y/10Y outliers)
+const rW = 640;
+const rH = 220;
+const rPadX = 22;
+const rPadTop = 28;
+const rPadBot = 34;
+const rUsableH = rH - rPadTop - rPadBot;
+const rHasNeg = points.some((p) => p.num < 0);
+const rHasPos = points.some((p) => p.num > 0);
+const damp = (v: number) => Math.sign(v) * Math.sqrt(Math.abs(v));
+const rMaxPosD = Math.max(2, ...points.filter((p) => p.num > 0).map((p) => damp(p.num)));
+const rMaxNegD = Math.max(2, ...points.filter((p) => p.num < 0).map((p) => Math.abs(damp(p.num))));
+const rZeroY =
+  rHasPos && rHasNeg
+    ? rPadTop + Math.round(rUsableH * (rMaxPosD / (rMaxPosD + rMaxNegD)))
+    : rHasNeg
+      ? rPadTop + 14
+      : rPadTop + rUsableH;
+const rPosH = Math.max(20, rZeroY - rPadTop);
+const rNegH = Math.max(20, rPadTop + rUsableH - rZeroY);
+const rSlotW = points.length > 0 ? (rW - rPadX * 2) / points.length : 60;
+const rBarW = Math.min(44, Math.max(20, Math.round(rSlotW * 0.56)));
+---
+
+{variant === 'margins' && points.length >= 2 && (
+  <figure class="rounded-xl border border-border bg-surface p-4">
+    <div class="flex flex-wrap items-center justify-between gap-2 pb-2">
+      <span class="text-xs font-bold uppercase tracking-wider text-ink-muted">
+        {ticker} Profitability &amp; Cash-Flow Margin Profile (LTM)
+      </span>
+      <span class="text-[11px] text-ink-muted">Trailing 12 months (%)</span>
+    </div>
+    <svg
+      viewBox={`0 0 ${mW} ${mH}`}
+      class="h-auto w-full"
+      role="img"
+      aria-label={`${ticker} margin breakdown chart showing ${points.map((p) => `${p.label} ${p.valueText}`).join(', ')}`}
+    >
+      {/* Zero axis */}
+      <line x1={mZeroX} y1={mPadTop - 4} x2={mZeroX} y2={mH - mPadBot + 4} stroke="currentColor" stroke-opacity="0.25" stroke-width="1" />
+      {points.map((p, i) => {
+        const y = mPadTop + i * mRowH;
+        const clamped = Math.min(Math.abs(p.num), mMaxAbs);
+        const isPos = p.num >= 0;
+        const w = Math.max(4, Math.round((clamped / mMaxAbs) * (isPos ? mPosSpan : mNegSpan)));
+        const x = isPos ? mZeroX : mZeroX - w;
+        const fill = isPos ? '#0f766e' : '#b91c1c';
+        return (
+          <g>
+            <text x={mLabelW - 10} y={y + 18} text-anchor="end" fill="currentColor" fill-opacity="0.78" font-size="12" font-family="system-ui, sans-serif">
+              {p.label}
+            </text>
+            <rect x={mChartX} y={y + 5} width={mChartW} height="18" rx="4" fill="currentColor" fill-opacity="0.06" />
+            <rect x={x} y={y + 5} width={w} height="18" rx="4" fill={fill} fill-opacity="0.88" />
+            <text
+              x={mW - 6}
+              y={y + 18}
+              text-anchor="end"
+              fill={isPos ? '#0f766e' : '#b91c1c'}
+              font-size="12"
+              font-weight="700"
+              font-family="ui-monospace, SFMono-Regular, monospace"
+            >
+              {p.valueText}
+            </text>
+          </g>
+        );
+      })}
+    </svg>
+  </figure>
+)}
+
+{variant === 'returns' && points.length >= 3 && (
+  <figure class="rounded-xl border border-border bg-surface p-4">
+    <div class="flex flex-wrap items-center justify-between gap-2 pb-2">
+      <span class="text-xs font-bold uppercase tracking-wider text-ink-muted">
+        {ticker} Multi-Horizon Price Return Chart (CAD)
+      </span>
+      <span class="text-[11px] text-ink-muted">Square-root scaled so short &amp; 10Y horizons stay legible</span>
+    </div>
+    <svg
+      viewBox={`0 0 ${rW} ${rH}`}
+      class="h-auto w-full"
+      role="img"
+      aria-label={`${ticker} multi-horizon price returns chart: ${points.map((p) => `${p.label} ${p.valueText}`).join(', ')}`}
+    >
+      {/* Baseline 0% */}
+      <line x1={rPadX - 6} y1={rZeroY} x2={rW - rPadX + 6} y2={rZeroY} stroke="currentColor" stroke-opacity="0.3" stroke-width="1" />
+      {points.map((p, i) => {
+        const cx = rPadX + i * rSlotW + rSlotW / 2;
+        const x = Math.round(cx - rBarW / 2);
+        const isPos = p.num >= 0;
+        const dVal = Math.abs(damp(p.num));
+        const h = isPos
+          ? Math.max(4, Math.round((dVal / rMaxPosD) * (rPosH - 6)))
+          : Math.max(4, Math.round((dVal / rMaxNegD) * (rNegH - 6)));
+        const y = isPos ? rZeroY - h : rZeroY;
+        const fill = isPos ? '#0f766e' : '#b91c1c';
+        const valY = isPos ? Math.max(14, y - 6) : Math.min(rH - rPadBot + 12, y + h + 13);
+        return (
+          <g>
+            <rect x={x} y={y} width={rBarW} height={h} rx="4" fill={fill} fill-opacity="0.86" />
+            <text
+              x={cx}
+              y={valY}
+              text-anchor="middle"
+              fill={fill}
+              font-size="11"
+              font-weight="700"
+              font-family="ui-monospace, SFMono-Regular, monospace"
+            >
+              {p.valueText}
+            </text>
+            <text
+              x={cx}
+              y={rH - 8}
+              text-anchor="middle"
+              fill="currentColor"
+              fill-opacity="0.72"
+              font-size="11"
+              font-weight="600"
+              font-family="system-ui, sans-serif"
+            >
+              {p.label}
+            </text>
+          </g>
+        );
+      })}
+    </svg>
+  </figure>
+)}
