@@ -23,6 +23,40 @@ export interface AccountFitRow {
   rationale: string;
 }
 
+export interface PillarScore {
+  id: 'valuation' | 'profitability' | 'balance' | 'growth' | 'dividend';
+  label: string;
+  shortLabel: string;
+  score: number; // 0-100
+  grade: string; // A, B+, B, C+, C, D
+  summary: string;
+}
+
+export interface ValuationScenario {
+  caseLabel: 'Bear (−20% Multiple)' | 'Peer Median Multiple' | 'Bull (+20% Multiple)';
+  basisLabel: string;
+  multipleLabel: string;
+  impliedPrice: string;
+  deltaPct: string;
+  deltaNum: number;
+}
+
+export interface CapitalStructure {
+  equityB: number;
+  debtB: number;
+  cashB: number;
+  evB: number;
+  equitySharePct: number;
+  debtSharePct: number;
+  cashOffsetPct: number;
+}
+
+export interface InvestorFit {
+  bestFor: string[];
+  passIf: string[];
+  archetype: string;
+}
+
 export interface StockDossier {
   shortName: string;
   sectorRank?: { rank: number; total: number };
@@ -34,6 +68,13 @@ export interface StockDossier {
   strengths: string[];
   risks: string[];
   benchmarks: PeerBenchmark[];
+  pillars: PillarScore[];
+  overallScore: number;
+  overallGrade: string;
+  valuationScenarios: ValuationScenario[];
+  scenarioBasisNote?: string;
+  capitalStructure?: CapitalStructure;
+  investorFit: InvestorFit;
   profitabilityNote?: string;
   cashFlowNote?: string;
   balanceSheetNote?: string;
@@ -572,6 +613,255 @@ export function buildStockDossier(
     });
   }
 
+  // 8. Transparent 5-Pillar Fundamental Scorecard (0–100 per pillar, formula-driven from verified metrics)
+  const clampScore = (v: number) => Math.max(20, Math.min(96, Math.round(v)));
+  const toGrade = (sc: number) =>
+    sc >= 86 ? 'A' : sc >= 78 ? 'A−' : sc >= 70 ? 'B+' : sc >= 62 ? 'B' : sc >= 54 ? 'C+' : sc >= 44 ? 'C' : 'D';
+
+  // Pillar 1: Valuation vs. Sector Peers
+  let valScore = 58;
+  const valReasons: string[] = [];
+  if (stock.fwdPeNum && stock.fwdPeNum > 0 && peerMedFwdPe) {
+    const ratio = stock.fwdPeNum / peerMedFwdPe;
+    valScore += ratio <= 0.8 ? 22 : ratio <= 0.95 ? 12 : ratio <= 1.1 ? 4 : ratio <= 1.3 ? -10 : -20;
+    valReasons.push(`${stock.fwdPe}x fwd P/E vs. ${peerMedFwdPe.toFixed(1)}x median`);
+  } else if (stock.peNum && stock.peNum > 0 && peerMedPe) {
+    const ratio = stock.peNum / peerMedPe;
+    valScore += ratio <= 0.8 ? 20 : ratio <= 0.95 ? 10 : ratio <= 1.15 ? 2 : -14;
+    valReasons.push(`${stock.pe}x P/E vs. ${peerMedPe.toFixed(1)}x median`);
+  }
+  if (stock.pbNum && stock.pbNum > 0 && peerMedPb) {
+    valScore += stock.pbNum < peerMedPb * 0.9 ? 8 : stock.pbNum > peerMedPb * 1.4 ? -8 : 0;
+  }
+  if (stock.peNum && stock.fwdPeNum && stock.fwdPeNum > 0 && stock.fwdPeNum < stock.peNum * 0.78) {
+    valScore += 8;
+    valReasons.push('sharp forward P/E compression');
+  }
+  if (stock.upsideNum && stock.upsideNum >= 12) valScore += 6;
+  valScore = clampScore(valScore);
+
+  // Pillar 2: Profitability & Capital Efficiency
+  let profScore = 54;
+  const profReasons: string[] = [];
+  if (stock.operatingMarginNum !== undefined) {
+    profScore += stock.operatingMarginNum >= 25 ? 20 : stock.operatingMarginNum >= 15 ? 12 : stock.operatingMarginNum >= 8 ? 5 : stock.operatingMarginNum < 0 ? -22 : -4;
+    profReasons.push(`${stock.operatingMargin} op. margin`);
+  }
+  if (stock.roeNum !== undefined) {
+    profScore += stock.roeNum >= 18 ? 16 : stock.roeNum >= 11 ? 9 : stock.roeNum >= 5 ? 2 : stock.roeNum < 0 ? -18 : -6;
+    profReasons.push(`${stock.roe} ROE`);
+  }
+  if (stock.netMarginNum !== undefined) {
+    profScore += stock.netMarginNum >= 15 ? 8 : stock.netMarginNum < 0 ? -12 : 0;
+  }
+  profScore = clampScore(profScore);
+
+  // Pillar 3: Balance Sheet & Solvency (sector-aware for Finance/Utilities/REITs)
+  let balScore = 62;
+  const balReasons: string[] = [];
+  const capInt = isCapitalIntensiveFinance(stock);
+  if (stock.netDebtB !== undefined && stock.netDebtB <= 0) {
+    balScore += 26;
+    balReasons.push('net-cash balance sheet');
+  } else {
+    if (stock.debtToEquityNum !== undefined) {
+      const hiThresh = capInt ? 3.5 : 1.5;
+      const modThresh = capInt ? 1.8 : 0.75;
+      balScore += stock.debtToEquityNum <= modThresh ? 14 : stock.debtToEquityNum <= hiThresh ? 0 : -20;
+      balReasons.push(`${stock.debtToEquity} D/E`);
+    }
+    if (stock.currentRatioNum !== undefined) {
+      balScore += stock.currentRatioNum >= 1.5 ? 10 : stock.currentRatioNum >= 1.0 ? 3 : capInt ? -6 : -14;
+      balReasons.push(`${stock.currentRatio} current ratio`);
+    }
+    if (stock.netDebtB && stock.ebitdaB && stock.ebitdaB > 0) {
+      const ndE = stock.netDebtB / stock.ebitdaB;
+      balScore += ndE <= 2.0 ? 10 : ndE <= 4.0 ? 0 : -12;
+    }
+  }
+  balScore = clampScore(balScore);
+
+  // Pillar 4: Cash Flow & Growth Momentum
+  let groScore = 54;
+  const groReasons: string[] = [];
+  if (stock.revenueGrowthNum !== undefined) {
+    groScore += stock.revenueGrowthNum >= 12 ? 18 : stock.revenueGrowthNum >= 4 ? 10 : stock.revenueGrowthNum >= 0 ? 3 : -14;
+    groReasons.push(`${stock.revenueGrowthYoY} rev. YoY`);
+  }
+  if (stock.epsGrowthNum !== undefined) {
+    groScore += stock.epsGrowthNum >= 15 ? 14 : stock.epsGrowthNum >= 3 ? 6 : stock.epsGrowthNum < -10 ? -12 : 0;
+  }
+  if (stock.fcfB !== undefined) {
+    if (stock.fcfB > 0) {
+      groScore += stock.fcfMarginNum && stock.fcfMarginNum >= 10 ? 14 : 8;
+      groReasons.push(`${stock.freeCashFlow} LTM FCF`);
+    } else {
+      groScore -= 12;
+      groReasons.push(`${stock.freeCashFlow} LTM FCF`);
+    }
+  } else if (stock.ocfB !== undefined && stock.ocfB > 0) {
+    groScore += 6;
+    groReasons.push(`${stock.operatingCashFlow} LTM OCF`);
+  }
+  groScore = clampScore(groScore);
+
+  // Pillar 5: Dividend & Multi-Year Track Record
+  let divScore = 52;
+  const divReasons: string[] = [];
+  if (stock.yieldNum && stock.yieldNum > 0) {
+    divScore += stock.yieldNum >= 3.0 ? 12 : 6;
+    divReasons.push(`${stock.yieldPct} yield`);
+    if (stock.divPayoutYears && stock.divPayoutYears >= 15) {
+      divScore += 14;
+      divReasons.push(`${stock.divPayoutYears}Y streak`);
+    } else if (stock.divPayoutYears && stock.divPayoutYears >= 5) {
+      divScore += 8;
+    }
+    if (stock.divGrowthYoYNum && stock.divGrowthYoYNum >= 5) divScore += 8;
+    if (stock.payoutNum && stock.payoutNum > 95) divScore -= 14;
+  }
+  if (stock.r10yNum && stock.r10yNum >= 150) {
+    divScore += 16;
+    divReasons.push(`${stock.r10y} 10Y return`);
+  } else if (stock.r5yNum && stock.r5yNum >= 60) {
+    divScore += 12;
+    divReasons.push(`${stock.r5y} 5Y return`);
+  } else if (stock.r1yNum && stock.r1yNum >= 15) {
+    divScore += 8;
+    divReasons.push(`${stock.r1y} 1Y return`);
+  } else if (stock.r1yNum && stock.r1yNum <= -20) {
+    divScore -= 10;
+  }
+  divScore = clampScore(divScore);
+
+  const pillars: PillarScore[] = [
+    { id: 'valuation', label: 'Valuation', shortLabel: 'Value', score: valScore, grade: toGrade(valScore), summary: valReasons.join(' · ') || 'Peer multiple check' },
+    { id: 'profitability', label: 'Profitability', shortLabel: 'Profit', score: profScore, grade: toGrade(profScore), summary: profReasons.join(' · ') || 'Trailing margin profile' },
+    { id: 'balance', label: 'Balance Sheet', shortLabel: 'Balance', score: balScore, grade: toGrade(balScore), summary: balReasons.join(' · ') || 'Quarterly solvency check' },
+    { id: 'growth', label: 'Cash Flow & Growth', shortLabel: 'Cash/Growth', score: groScore, grade: toGrade(groScore), summary: groReasons.join(' · ') || 'Operating cash trajectory' },
+    { id: 'dividend', label: 'Dividend & Record', shortLabel: 'Track Record', score: divScore, grade: toGrade(divScore), summary: divReasons.join(' · ') || 'Total-return history' },
+  ];
+  const overallScore = Math.round(pillars.reduce((acc, p) => acc + p.score, 0) / pillars.length);
+  const overallGrade = toGrade(overallScore);
+
+  // 9. Mechanical Multiple Sensitivity Scenarios (Bear / Peer Median / Bull — strictly illustrative math)
+  const valuationScenarios: ValuationScenario[] = [];
+  let scenarioBasisNote: string | undefined;
+  const priceNow = stock.priceNum;
+
+  if (priceNow && priceNow > 0) {
+    let baseMetric: number | undefined;
+    let baseMult: number | undefined;
+    let basisLabel = '';
+    let multUnit = 'x';
+
+    // Prefer Forward EPS × Sector Forward P/E median; fallback to Trailing EPS × Peer P/E; fallback to BVPS × Peer P/B
+    if (stock.epsEstNum && stock.epsEstNum > 0 && peerMedFwdPe && peerMedFwdPe >= 4 && peerMedFwdPe <= 60) {
+      baseMetric = stock.epsEstNum;
+      baseMult = peerMedFwdPe;
+      basisLabel = `Forward EPS (${stock.epsEstimateAnnual})`;
+      scenarioBasisNote = `Illustrative sensitivity applying ±20% around the ${stock.sectorName} median forward P/E (${peerMedFwdPe.toFixed(1)}x) to consensus annual EPS (${stock.epsEstimateAnnual}). Mechanical math only — not a price target.`;
+    } else if (stock.epsNum && stock.epsNum > 0 && peerMedPe && peerMedPe >= 4 && peerMedPe <= 60) {
+      baseMetric = stock.epsNum;
+      baseMult = peerMedPe;
+      basisLabel = `Trailing EPS (${stock.epsDiluted})`;
+      scenarioBasisNote = `Illustrative sensitivity applying ±20% around the ${stock.sectorName} median trailing P/E (${peerMedPe.toFixed(1)}x) to diluted LTM EPS (${stock.epsDiluted}). Mechanical math only — not a price target.`;
+    } else if (stock.bvpsNum && stock.bvpsNum > 0 && peerMedPb && peerMedPb >= 0.4 && peerMedPb <= 15) {
+      baseMetric = stock.bvpsNum;
+      baseMult = peerMedPb;
+      basisLabel = `Book Value/Sh (${stock.bookValuePerShare})`;
+      scenarioBasisNote = `Illustrative sensitivity applying ±20% around the ${stock.sectorName} median P/B (${peerMedPb.toFixed(1)}x) to quarterly book value per share (${stock.bookValuePerShare}). Mechanical math only — not a price target.`;
+    }
+
+    if (baseMetric && baseMult) {
+      const cases: ['Bear (−20% Multiple)' | 'Peer Median Multiple' | 'Bull (+20% Multiple)', number][] = [
+        ['Bear (−20% Multiple)', baseMult * 0.8],
+        ['Peer Median Multiple', baseMult],
+        ['Bull (+20% Multiple)', baseMult * 1.2],
+      ];
+      for (const [caseLabel, mult] of cases) {
+        const implied = baseMetric * mult;
+        const deltaNum = ((implied - priceNow) / priceNow) * 100;
+        // Skip extreme outlier distortions (e.g., unconsolidated vs consolidated EPS mismatch > +300% or < -85%)
+        if (deltaNum > 300 || deltaNum < -85) {
+          valuationScenarios.length = 0;
+          scenarioBasisNote = undefined;
+          break;
+        }
+        valuationScenarios.push({
+          caseLabel,
+          basisLabel,
+          multipleLabel: `${mult.toFixed(1)}${multUnit}`,
+          impliedPrice: `$${implied.toFixed(2)}`,
+          deltaPct: fmtSignedPct(deltaNum),
+          deltaNum,
+        });
+      }
+    }
+  }
+
+  // 10. Capital Structure Breakdown (for EV stacked SVG)
+  let capitalStructure: CapitalStructure | undefined;
+  if (stock.marketCapB && stock.marketCapB > 0 && stock.totalDebtB !== undefined && stock.totalDebtB >= 0) {
+    const cashB = Math.max(0, stock.cashB ?? 0);
+    const grossTotal = stock.marketCapB + stock.totalDebtB;
+    if (grossTotal > 0) {
+      capitalStructure = {
+        equityB: stock.marketCapB,
+        debtB: stock.totalDebtB,
+        cashB,
+        evB: stock.evB && stock.evB > 0 ? stock.evB : Math.max(0.01, stock.marketCapB + stock.totalDebtB - cashB),
+        equitySharePct: Math.round((stock.marketCapB / grossTotal) * 100),
+        debtSharePct: Math.round((stock.totalDebtB / grossTotal) * 100),
+        cashOffsetPct: Math.min(100, Math.round((cashB / grossTotal) * 100)),
+      };
+    }
+  }
+
+  // 11. "Who Should Consider vs. Pass" Investor-Fit Matrix
+  let archetype = `Canadian ${stock.sectorName} Equity`;
+  if (trust) archetype = 'Canadian Income Trust / REIT';
+  else if (y >= 4.0) archetype = 'Canadian High-Yield Dividend Payer';
+  else if (stock.r10yNum && stock.r10yNum >= 150 && y > 0) archetype = 'Long-Term Total-Return Compounder';
+  else if (y === 0 && (stock.revenueGrowthNum ?? 0) >= 10) archetype = 'Reinvesting Growth Equity';
+  else if (stock.peNum && peerMedPe && stock.peNum < peerMedPe * 0.85) archetype = 'Relative Value Opportunity';
+
+  const bestFor: string[] = [];
+  const passIf: string[] = [];
+
+  if (y >= 3.5) {
+    bestFor.push(`Income-focused Canadian investors seeking a ${stock.yieldPct} CAD payout${!trust ? ' eligible for the Dividend Tax Credit' : ' inside a TFSA or RRSP'}.`);
+  } else if (stock.divPayoutYears && stock.divPayoutYears >= 15) {
+    bestFor.push(`Long-term compounder portfolios valuing a ${stock.divPayoutYears}-year continuous dividend record${stock.divGrowthYoY ? ` (${stock.divGrowthYoY} YoY growth)` : ''}.`);
+  } else if ((stock.revenueGrowthNum ?? 0) >= 8) {
+    bestFor.push(`Growth-oriented TFSA investors targeting top-line expansion (${stock.revenueGrowthYoY} YoY revenue growth) over immediate yield.`);
+  }
+  if (stock.r10yNum && stock.r10yNum >= 100) {
+    bestFor.push(`Buy-and-hold investors comfortable holding through short-term volatility for multi-year compounding (${stock.r10y} over 10Y).`);
+  }
+  if (stock.fwdPeNum && peerMedFwdPe && stock.fwdPeNum <= peerMedFwdPe * 1.02) {
+    bestFor.push(`Value-conscious investors looking for ${stock.sectorName} exposure at or below peer forward multiples (${stock.fwdPe}x vs. ${peerMedFwdPe.toFixed(1)}x median).`);
+  }
+  if (bestFor.length < 2) {
+    bestFor.push(`Canadian DIY investors seeking direct CAD exposure to ${shortName}’s ${stock.sectorName.toLowerCase()} footprint without US FX conversion drag.`);
+  }
+
+  if (y < 1.5) {
+    passIf.push(`You need high immediate quarterly cash income today (${stock.yieldPct ? `current yield is ${stock.yieldPct}` : 'no regular dividend'}).`);
+  }
+  if (stock.debtToEquityNum && stock.debtToEquityNum >= 2.0) {
+    passIf.push(`You prefer ultra-simple, debt-free balance sheets (reported debt-to-equity is ${stock.debtToEquity} with ${stock.netDebt ?? stock.totalDebt} net debt).`);
+  }
+  if (stock.fcfB !== undefined && stock.fcfB < 0) {
+    passIf.push(`You require positive trailing free cash flow before buying (${stock.freeCashFlow} LTM FCF due to ${stock.capex ?? 'elevated'} CapEx).`);
+  }
+  if (stock.peNum && stock.fwdPeNum && stock.peNum > 28 && stock.fwdPeNum < stock.peNum * 0.8) {
+    passIf.push(`You are uncomfortable underwriting forward consensus estimates (${stock.pe}x trailing requires execution toward ${stock.fwdPe}x forward).`);
+  }
+  if (passIf.length < 2) {
+    passIf.push(`You want broad single-ticket diversification instead of single-company ${stock.sectorName.toLowerCase()} risk (compare XEQT/VEQT or XIC first).`);
+  }
+
   return {
     shortName,
     sectorRank,
@@ -583,6 +873,17 @@ export function buildStockDossier(
     strengths: strengths.slice(0, 4),
     risks: risks.slice(0, 4),
     benchmarks,
+    pillars,
+    overallScore,
+    overallGrade,
+    valuationScenarios,
+    scenarioBasisNote,
+    capitalStructure,
+    investorFit: {
+      bestFor: bestFor.slice(0, 3),
+      passIf: passIf.slice(0, 3),
+      archetype,
+    },
     profitabilityNote,
     cashFlowNote,
     balanceSheetNote,

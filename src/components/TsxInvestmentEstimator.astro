@@ -1,0 +1,268 @@
+---
+/**
+ * Interactive CAD Investment, Dividend Income & Historical Value Estimator
+ * embedded directly on every /stocks/tsx/[ticker]/ hub.
+ */
+interface Props {
+  ticker: string;
+  shortName: string;
+  priceNum: number;
+  yieldNum?: number;
+  dpsNum?: number;
+  r1yNum?: number;
+  r5yNum?: number;
+  r10yNum?: number;
+  isTrust: boolean;
+  asOfLabel: string;
+}
+
+const {
+  ticker,
+  shortName,
+  priceNum,
+  yieldNum = 0,
+  dpsNum = 0,
+  r1yNum,
+  r5yNum,
+  r10yNum,
+  isTrust,
+  asOfLabel,
+} = Astro.props;
+
+const effectiveYield = yieldNum > 0 ? yieldNum : dpsNum > 0 && priceNum > 0 ? (dpsNum / priceNum) * 100 : 0;
+const defaultAmt = 10000;
+const defaultShares = defaultAmt / priceNum;
+const defaultAnnDiv = defaultAmt * (effectiveYield / 100);
+const fmtCad = (n: number) =>
+  new Intl.NumberFormat('en-CA', { style: 'currency', currency: 'CAD', maximumFractionDigits: n >= 1000 ? 0 : 2 }).format(n);
+---
+
+<section
+  id="estimator-section"
+  aria-labelledby="estimator-heading"
+  class="mt-12 overflow-hidden rounded-2xl border border-accent/30 bg-gradient-to-br from-surface via-surface to-accent-soft/25 p-6 shadow-sm"
+  data-tsx-estimator
+  data-price={String(priceNum)}
+  data-yield={String(effectiveYield)}
+  data-r1y={r1yNum !== undefined ? String(r1yNum) : ''}
+  data-r5y={r5yNum !== undefined ? String(r5yNum) : ''}
+  data-r10y={r10yNum !== undefined ? String(r10yNum) : ''}
+  data-trust={isTrust ? '1' : '0'}
+>
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <p class="text-xs font-bold uppercase tracking-wider text-accent-dark">Interactive Position &amp; Income Calculator</p>
+      <h2 id="estimator-heading" class="mt-1 font-display text-2xl font-semibold text-ink">
+        What Would a CAD Investment in {shortName} ({ticker}) Look Like?
+      </h2>
+    </div>
+    <span class="rounded-full border border-border bg-surface px-3 py-1 font-mono text-xs font-semibold text-ink-muted">
+      Ref. price: ${priceNum.toFixed(2)} CAD ({asOfLabel})
+    </span>
+  </div>
+
+  {/* Controls */}
+  <div class="mt-5 grid gap-4 md:grid-cols-12">
+    <div class="md:col-span-7">
+      <label for="est-amount" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+        Investment Amount (CAD)
+      </label>
+      <div class="mt-1.5 flex flex-wrap items-center gap-2">
+        <div class="relative min-w-[150px] flex-1">
+          <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 font-mono text-sm font-semibold text-ink-muted">$</span>
+          <input
+            id="est-amount"
+            type="number"
+            min="100"
+            max="10000000"
+            step="500"
+            value="10000"
+            class="w-full rounded-lg border border-border bg-surface py-2 pl-7 pr-3 font-mono text-sm font-semibold text-ink focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+          />
+        </div>
+        {[5000, 10000, 25000, 50000].map((preset) => (
+          <button
+            type="button"
+            data-est-preset={String(preset)}
+            class:list={[
+              'est-preset-btn cursor-pointer rounded-lg border px-2.5 py-2 font-mono text-xs font-semibold transition',
+              preset === 10000
+                ? 'border-accent bg-accent text-white'
+                : 'border-border bg-surface text-ink hover:border-accent/60 hover:text-accent-dark',
+            ]}
+          >
+            ${(preset / 1000).toFixed(0)}k
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <div class="md:col-span-5">
+      <label for="est-account" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+        Canadian Account Type
+      </label>
+      <select
+        id="est-account"
+        class="mt-1.5 w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm font-medium text-ink focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+      >
+        <option value="tfsa">TFSA (0% tax on dividends &amp; gains)</option>
+        <option value="rrsp">RRSP / FHSA (0% ongoing drag; deferred)</option>
+        <option value="tax-mid">Non-Registered — Mid Bracket (~$80k ON)</option>
+        <option value="tax-high">Non-Registered — High Bracket (~$180k ON)</option>
+      </select>
+    </div>
+  </div>
+
+  {/* Live Output Cards */}
+  <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4" style="font-variant-numeric: tabular-nums;">
+    <div class="rounded-xl border border-border bg-surface p-4">
+      <p class="text-xs font-medium text-ink-muted">Shares Purchased</p>
+      <p id="est-shares" class="mt-1 font-mono text-xl font-bold text-ink">{defaultShares.toFixed(1)}</p>
+      <p class="mt-0.5 text-[11px] text-ink-muted">At ${priceNum.toFixed(2)} CAD / share</p>
+    </div>
+
+    <div class="rounded-xl border border-border bg-surface p-4">
+      <p class="text-xs font-medium text-ink-muted">Est. Annual Dividend</p>
+      <p id="est-div-gross" class="mt-1 font-mono text-xl font-bold text-accent-dark">
+        {effectiveYield > 0 ? fmtCad(defaultAnnDiv) : '$0'}
+      </p>
+      <p id="est-div-qtr" class="mt-0.5 text-[11px] text-ink-muted">
+        {effectiveYield > 0 ? `~${fmtCad(defaultAnnDiv / 4)} / quarter (${effectiveYield.toFixed(2)}%)` : 'No regular dividend'}
+      </p>
+    </div>
+
+    <div class="rounded-xl border border-border bg-surface p-4">
+      <p class="text-xs font-medium text-ink-muted">Est. After-Tax Income</p>
+      <p id="est-div-net" class="mt-1 font-mono text-xl font-bold text-ink">
+        {effectiveYield > 0 ? fmtCad(defaultAnnDiv) : '$0'}
+      </p>
+      <p id="est-tax-note" class="mt-0.5 text-[11px] text-ink-muted">
+        {effectiveYield > 0 ? '0% tax inside TFSA' : '100% capital-gains return'}
+      </p>
+    </div>
+
+    <div class="rounded-xl border border-border bg-surface p-4">
+      <p class="text-xs font-medium text-ink-muted">
+        {r10yNum !== undefined ? 'If Invested 10Y Ago' : r5yNum !== undefined ? 'If Invested 5Y Ago' : 'If Invested 1Y Ago'}
+      </p>
+      <p id="est-hist-val" class="mt-1 font-mono text-xl font-bold text-ink">
+        {r10yNum !== undefined
+          ? fmtCad(defaultAmt * (1 + r10yNum / 100))
+          : r5yNum !== undefined
+            ? fmtCad(defaultAmt * (1 + r5yNum / 100))
+            : r1yNum !== undefined
+              ? fmtCad(defaultAmt * (1 + r1yNum / 100))
+              : '—'}
+      </p>
+      <p id="est-hist-sub" class="mt-0.5 text-[11px] text-ink-muted">
+        {r10yNum !== undefined
+          ? `10Y price return (${r10yNum >= 0 ? '+' : '−'}${Math.abs(r10yNum).toFixed(1)}%)`
+          : r5yNum !== undefined
+            ? `5Y price return (${r5yNum >= 0 ? '+' : '−'}${Math.abs(r5yNum).toFixed(1)}%)`
+            : r1yNum !== undefined
+              ? `1Y price return (${r1yNum >= 0 ? '+' : '−'}${Math.abs(r1yNum).toFixed(1)}%)`
+              : 'Historical return unavailable'}
+      </p>
+    </div>
+  </div>
+
+  {(r1yNum !== undefined || r5yNum !== undefined || r10yNum !== undefined) && (
+    <div class="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-border/80 bg-surface/80 px-4 py-2.5 text-xs text-ink-muted">
+      <span>
+        Historical price-only value of <strong id="est-amt-echo" class="font-mono text-ink">$10,000</strong>:
+        {r1yNum !== undefined && (
+          <span class="ml-2">1Y: <strong id="est-h1y" class="font-mono text-ink">{fmtCad(defaultAmt * (1 + r1yNum / 100))}</strong></span>
+        )}
+        {r5yNum !== undefined && (
+          <span class="ml-2">· 5Y: <strong id="est-h5y" class="font-mono text-ink">{fmtCad(defaultAmt * (1 + r5yNum / 100))}</strong></span>
+        )}
+        {r10yNum !== undefined && (
+          <span class="ml-2">· 10Y: <strong id="est-h10y" class="font-mono text-ink">{fmtCad(defaultAmt * (1 + r10yNum / 100))}</strong></span>
+        )}
+      </span>
+      <span class="text-[11px]">Excludes reinvested dividends · Educational estimate</span>
+    </div>
+  )}
+</section>
+
+<script is:inline>
+  (() => {
+    const root = document.querySelector('[data-tsx-estimator]');
+    if (!root) return;
+    const price = Number(root.dataset.price || 0);
+    const yld = Number(root.dataset.yield || 0);
+    const isTrust = root.dataset.trust === '1';
+    const r1y = root.dataset.r1y !== '' ? Number(root.dataset.r1y) : null;
+    const r5y = root.dataset.r5y !== '' ? Number(root.dataset.r5y) : null;
+    const r10y = root.dataset.r10y !== '' ? Number(root.dataset.r10y) : null;
+
+    const amtInput = document.getElementById('est-amount');
+    const acctSel = document.getElementById('est-account');
+    const presets = root.querySelectorAll('[data-est-preset]');
+
+    const fmt = (n) =>
+      new Intl.NumberFormat('en-CA', {
+        style: 'currency',
+        currency: 'CAD',
+        maximumFractionDigits: Math.abs(n) >= 1000 ? 0 : 2,
+      }).format(n);
+
+    function update() {
+      const amt = Math.max(0, Number(amtInput.value) || 0);
+      const acct = acctSel.value;
+      const shares = price > 0 ? amt / price : 0;
+      const grossDiv = amt * (yld / 100);
+
+      // Approximate 2026 Ontario marginal dividend tax rates (Eligible DTC vs ordinary REIT income)
+      let taxRate = 0;
+      let taxNote = yld > 0 ? '0% tax inside TFSA' : '100% capital-gains return';
+      if (acct === 'rrsp') {
+        taxRate = 0;
+        taxNote = yld > 0 ? 'Tax-deferred inside RRSP/FHSA' : 'Tax-deferred compounding';
+      } else if (acct === 'tax-mid') {
+        taxRate = isTrust ? 0.2965 : 0.064;
+        taxNote = yld > 0 ? (isTrust ? '~29.7% est. trust tax (excl. ROC)' : '~6.4% net tax after 2026 Eligible DTC') : 'Capital gains taxed only on sale';
+      } else if (acct === 'tax-high') {
+        taxRate = isTrust ? 0.48 : 0.31;
+        taxNote = yld > 0 ? (isTrust ? '~48% est. trust tax (excl. ROC)' : '~31% net tax after 2026 Eligible DTC') : 'Capital gains taxed only on sale';
+      }
+
+      const netDiv = grossDiv * (1 - taxRate);
+
+      const setTxt = (id, v) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = v;
+      };
+      setTxt('est-shares', shares.toFixed(shares >= 100 ? 1 : 2));
+      setTxt('est-div-gross', yld > 0 ? fmt(grossDiv) : '$0');
+      setTxt('est-div-qtr', yld > 0 ? `~${fmt(grossDiv / 4)} / quarter (${yld.toFixed(2)}%)` : 'No regular dividend');
+      setTxt('est-div-net', yld > 0 ? fmt(netDiv) : '$0');
+      setTxt('est-tax-note', taxNote);
+      setTxt('est-amt-echo', fmt(amt));
+
+      const primaryRet = r10y !== null ? r10y : r5y !== null ? r5y : r1y;
+      if (primaryRet !== null) {
+        setTxt('est-hist-val', fmt(amt * (1 + primaryRet / 100)));
+      }
+      if (r1y !== null) setTxt('est-h1y', fmt(amt * (1 + r1y / 100)));
+      if (r5y !== null) setTxt('est-h5y', fmt(amt * (1 + r5y / 100)));
+      if (r10y !== null) setTxt('est-h10y', fmt(amt * (1 + r10y / 100)));
+
+      presets.forEach((btn) => {
+        const active = Number(btn.dataset.estPreset) === amt;
+        btn.className = active
+          ? 'est-preset-btn cursor-pointer rounded-lg border border-accent bg-accent px-2.5 py-2 font-mono text-xs font-semibold text-white transition'
+          : 'est-preset-btn cursor-pointer rounded-lg border border-border bg-surface px-2.5 py-2 font-mono text-xs font-semibold text-ink transition hover:border-accent/60 hover:text-accent-dark';
+      });
+    }
+
+    amtInput.addEventListener('input', update);
+    acctSel.addEventListener('change', update);
+    presets.forEach((btn) =>
+      btn.addEventListener('click', () => {
+        amtInput.value = btn.dataset.estPreset;
+        update();
+      }),
+    );
+  })();
+</script>

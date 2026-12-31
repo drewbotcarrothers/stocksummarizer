@@ -1,9 +1,13 @@
 ---
 /**
  * Crisp, accessible, zero-JS inline SVG charts for /stocks/tsx/[ticker]/ hubs:
- *  - variant="margins": Horizontal diverging bar chart of Gross / Operating / Pretax / Net / FCF margins
- *  - variant="returns": Vertical diverging bar chart of 1W / 1M / 3M / 6M / YTD / 1Y / 5Y / 10Y price returns
+ *  - variant="radar":   5-pillar fundamental health radar pentagon (0-100 per pillar)
+ *  - variant="capital": Capital structure & Enterprise Value visual stack (Equity vs Debt vs Cash)
+ *  - variant="margins": Horizontal diverging bar chart of Gross / Operating / Net / FCF margins
+ *  - variant="returns": Vertical diverging bar chart of 1W / 1M / 3M / 6M / YTD / 1Y / 5Y / 10Y returns
  */
+import type { CapitalStructure, PillarScore } from '../lib/tsx-stock-analysis';
+
 interface DataPoint {
   label: string;
   valueText: string;
@@ -11,14 +15,51 @@ interface DataPoint {
 }
 
 interface Props {
-  variant: 'margins' | 'returns';
+  variant: 'radar' | 'capital' | 'margins' | 'returns';
   ticker: string;
-  points: DataPoint[];
+  points?: DataPoint[];
+  pillars?: PillarScore[];
+  capital?: CapitalStructure;
+  marketCapLabel?: string;
+  totalDebtLabel?: string;
+  cashLabel?: string;
+  evLabel?: string;
 }
 
-const { variant, ticker, points } = Astro.props;
+const {
+  variant,
+  ticker,
+  points = [],
+  pillars = [],
+  capital,
+  marketCapLabel,
+  totalDebtLabel,
+  cashLabel,
+  evLabel,
+} = Astro.props;
 
-// Margins chart geometry (horizontal bars)
+// === 1. Radar Pentagon Geometry ===
+const radCx = 160;
+const radCy = 132;
+const radR = 86;
+const radN = pillars.length || 5;
+const radAngle = (i: number) => (-Math.PI / 2) + (i * 2 * Math.PI) / radN;
+const radPt = (i: number, frac: number) => {
+  const a = radAngle(i);
+  return {
+    x: Number((radCx + Math.cos(a) * radR * frac).toFixed(1)),
+    y: Number((radCy + Math.sin(a) * radR * frac).toFixed(1)),
+  };
+};
+const radRingPoints = (frac: number) =>
+  Array.from({ length: radN }, (_, i) => {
+    const p = radPt(i, frac);
+    return `${p.x},${p.y}`;
+  }).join(' ');
+const radDataCoords = pillars.map((p, i) => radPt(i, Math.max(0.12, p.score / 100)));
+const radDataPoly = radDataCoords.map((p) => `${p.x},${p.y}`).join(' ');
+
+// === 2. Margins Chart Geometry ===
 const mRowH = 34;
 const mPadTop = 12;
 const mPadBot = 16;
@@ -34,9 +75,9 @@ const mZeroX = mHasNeg ? mChartX + Math.round(mChartW * 0.34) : mChartX;
 const mPosSpan = mChartX + mChartW - mZeroX;
 const mNegSpan = mZeroX - mChartX;
 
-// Returns chart geometry (vertical diverging bars with square-root dampening for extreme 5Y/10Y outliers)
+// === 3. Returns Chart Geometry ===
 const rW = 640;
-const rH = 220;
+const rH = 224;
 const rPadX = 22;
 const rPadTop = 28;
 const rPadBot = 34;
@@ -58,6 +99,124 @@ const rSlotW = points.length > 0 ? (rW - rPadX * 2) / points.length : 60;
 const rBarW = Math.min(44, Math.max(20, Math.round(rSlotW * 0.56)));
 ---
 
+{variant === 'radar' && pillars.length === 5 && (
+  <svg
+    viewBox="0 0 320 262"
+    class="mx-auto h-auto w-full max-w-[300px]"
+    role="img"
+    aria-label={`${ticker} 5-pillar fundamental scorecard: ${pillars.map((p) => `${p.label} ${p.score}/100`).join(', ')}`}
+  >
+    {/* Concentric pentagon rings */}
+    {[0.25, 0.5, 0.75, 1.0].map((f) => (
+      <polygon
+        points={radRingPoints(f)}
+        fill={f === 1 ? 'rgba(15, 23, 42, 0.03)' : 'none'}
+        stroke="currentColor"
+        stroke-opacity={f === 1 ? '0.2' : '0.1'}
+        stroke-width="1"
+      />
+    ))}
+    {/* Spokes */}
+    {pillars.map((_, i) => {
+      const end = radPt(i, 1);
+      return <line x1={radCx} y1={radCy} x2={end.x} y2={end.y} stroke="currentColor" stroke-opacity="0.12" stroke-width="1" />;
+    })}
+    {/* Filled data polygon */}
+    <polygon
+      points={radDataPoly}
+      fill="#0d9488"
+      fill-opacity="0.22"
+      stroke="#0f766e"
+      stroke-width="2.2"
+      stroke-linejoin="round"
+    />
+    {/* Vertex dots & outer labels */}
+    {pillars.map((p, i) => {
+      const pt = radDataCoords[i];
+      const lbl = radPt(i, 1.24);
+      const anchor = i === 0 ? 'middle' : i === 1 || i === 2 ? 'start' : 'end';
+      const adjX = i === 1 || i === 2 ? lbl.x - 6 : i === 3 || i === 4 ? lbl.x + 6 : lbl.x;
+      const adjY = i === 0 ? lbl.y + 4 : lbl.y + 3;
+      return (
+        <g>
+          <circle cx={pt.x} cy={pt.y} r="4.2" fill="#0f766e" stroke="#ffffff" stroke-width="1.5" />
+          <text
+            x={adjX}
+            y={adjY}
+            text-anchor={anchor}
+            fill="currentColor"
+            font-size="11"
+            font-weight="700"
+            font-family="system-ui, sans-serif"
+          >
+            {p.shortLabel}
+          </text>
+          <text
+            x={adjX}
+            y={adjY + 13}
+            text-anchor={anchor}
+            fill="#0f766e"
+            font-size="10.5"
+            font-weight="700"
+            font-family="ui-monospace, SFMono-Regular, monospace"
+          >
+            {p.score}/100
+          </text>
+        </g>
+      );
+    })}
+  </svg>
+)}
+
+{variant === 'capital' && capital && (
+  <figure class="rounded-xl border border-border bg-surface p-4">
+    <div class="flex flex-wrap items-center justify-between gap-2 pb-3">
+      <span class="text-xs font-bold uppercase tracking-wider text-ink-muted">
+        {ticker} Capital Structure &amp; Enterprise Value Mix
+      </span>
+      {evLabel && (
+        <span class="rounded-full bg-surface-soft px-2.5 py-0.5 font-mono text-xs font-bold text-ink">
+          Enterprise Value: {evLabel}
+        </span>
+      )}
+    </div>
+    <div class="space-y-3 text-xs">
+      {/* Equity vs Debt Bar */}
+      <div>
+        <div class="mb-1.5 flex flex-wrap justify-between gap-2 font-medium">
+          <span class="flex items-center gap-1.5 text-ink">
+            <span class="inline-block h-2.5 w-2.5 rounded-sm bg-accent" />
+            Equity Market Cap: <strong class="font-mono">{marketCapLabel ?? `$${capital.equityB.toFixed(1)}B`}</strong> ({capital.equitySharePct}%)
+          </span>
+          <span class="flex items-center gap-1.5 text-ink">
+            <span class="inline-block h-2.5 w-2.5 rounded-sm bg-ink/80" />
+            Total Debt: <strong class="font-mono">{totalDebtLabel ?? `$${capital.debtB.toFixed(1)}B`}</strong> ({capital.debtSharePct}%)
+          </span>
+        </div>
+        <div class="flex h-5 w-full overflow-hidden rounded-lg bg-surface-soft">
+          <div class="h-full bg-accent transition-all" style={`width: ${Math.max(4, capital.equitySharePct)}%`} />
+          <div class="h-full bg-ink/80 transition-all" style={`width: ${Math.max(capital.debtSharePct > 0 ? 4 : 0, capital.debtSharePct)}%`} />
+        </div>
+      </div>
+      {/* Cash Cushion Bar */}
+      {capital.cashB > 0 && (
+        <div>
+          <div class="mb-1 flex justify-between text-ink-muted">
+            <span class="flex items-center gap-1.5">
+              <span class="inline-block h-2.5 w-2.5 rounded-sm bg-emerald-500" />
+              Cash &amp; Short-Term Investments offset
+            </span>
+            <strong class="font-mono text-ink">{cashLabel ?? `$${capital.cashB.toFixed(1)}B`}</strong>
+          </div>
+          <div class="h-2.5 w-full overflow-hidden rounded-full bg-surface-soft">
+            <div class="h-full rounded-full bg-emerald-500" style={`width: ${Math.max(3, capital.cashOffsetPct)}%`} />
+          </div>
+        </div>
+      )}
+    </div>
+  </figure>
+)}
+
 {variant === 'margins' && points.length >= 2 && (
   <figure class="rounded-xl border border-border bg-surface p-4">
     <div class="flex flex-wrap items-center justify-between gap-2 pb-2">
@@ -72,8 +231,7 @@ const rBarW = Math.min(44, Math.max(20, Math.round(rSlotW * 0.56)));
       role="img"
       aria-label={`${ticker} margin breakdown chart showing ${points.map((p) => `${p.label} ${p.valueText}`).join(', ')}`}
     >
-      {/* Zero axis */}
-      <line x1={mZeroX} y1={mPadTop - 4} x2={mZeroX} y2={mH - mPadBot + 4} stroke="currentColor" stroke-opacity="0.25" stroke-width="1" />
+      <line x1={mZeroX} y1={mPadTop - 4} x2={mZeroX} y2={mH - mPadBot + 4} stroke="currentColor" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="3 3" />
       {points.map((p, i) => {
         const y = mPadTop + i * mRowH;
         const clamped = Math.min(Math.abs(p.num), mMaxAbs);
@@ -120,7 +278,6 @@ const rBarW = Math.min(44, Math.max(20, Math.round(rSlotW * 0.56)));
       role="img"
       aria-label={`${ticker} multi-horizon price returns chart: ${points.map((p) => `${p.label} ${p.valueText}`).join(', ')}`}
     >
-      {/* Baseline 0% */}
       <line x1={rPadX - 6} y1={rZeroY} x2={rW - rPadX + 6} y2={rZeroY} stroke="currentColor" stroke-opacity="0.3" stroke-width="1" />
       {points.map((p, i) => {
         const cx = rPadX + i * rSlotW + rSlotW / 2;

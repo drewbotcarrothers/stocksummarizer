@@ -112,6 +112,9 @@ export interface TsxStock {
   cashToDebt?: string;
   bookValuePerShare?: string;
   cashPerShare?: string;
+  revenuePerShare?: string;
+  ebitdaPerShare?: string;
+  totalDebtPerShare?: string;
 
   operatingCashFlow?: string;
   capex?: string;
@@ -172,7 +175,14 @@ export interface TsxStock {
   ocfB?: number;
   fcfB?: number;
   netDebtB?: number;
+  totalDebtB?: number;
+  cashB?: number;
+  evB?: number;
   ebitdaB?: number;
+  epsNum?: number;
+  epsEstNum?: number;
+  bvpsNum?: number;
+  dpsNum?: number;
   divGrowthYoYNum?: number;
   vol1mNum?: number;
 
@@ -412,7 +422,14 @@ function hydrateNumerics(s: TsxStock): TsxStock {
   s.ocfB = parseMarketCapB(s.operatingCashFlow);
   s.fcfB = parseMarketCapB(s.freeCashFlow);
   s.netDebtB = parseMarketCapB(s.netDebt);
+  s.totalDebtB = parseMarketCapB(s.totalDebt);
+  s.cashB = parseMarketCapB(s.cashAndShortTerm);
+  s.evB = parseMarketCapB(s.enterpriseValue);
   s.ebitdaB = parseMarketCapB(s.ebitda);
+  s.epsNum = parseNum(s.epsDiluted);
+  s.epsEstNum = parseNum(s.epsEstimateAnnual);
+  s.bvpsNum = parseNum(s.bookValuePerShare);
+  s.dpsNum = parseNum(s.dps);
   s.divGrowthYoYNum = parseNum(s.divGrowthYoY);
   s.vol1mNum = parseNum(s.vol1m);
   return s;
@@ -841,6 +858,9 @@ async function buildStocks(): Promise<TsxStock[]> {
       cashToDebt: fmtRatio(row['balance_sheet__Cash to debt ratio, Quarterly']),
       bookValuePerShare: fmtSignedDollars(row['per_share__Book value per share, Quarterly']),
       cashPerShare: fmtSignedDollars(row['per_share__Cash per share, Quarterly']),
+      revenuePerShare: fmtSignedDollars(row['per_share__Revenue per share, Trailing 12 months']),
+      ebitdaPerShare: fmtSignedDollars(row['per_share__EBITDA per share, Trailing 12 months']),
+      totalDebtPerShare: fmtSignedDollars(row['per_share__Total debt per share, Quarterly']),
 
       operatingCashFlow: fmtBillions(row['cash_flow__Cash flow from operating activities, Trailing 12 months']),
       capex: fmtBillions(row['cash_flow__Capital expenditures, Trailing 12 months']),

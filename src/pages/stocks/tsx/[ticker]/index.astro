@@ -5,6 +5,7 @@ import ShareBar from '../../../../components/ShareBar.astro';
 import NewsletterSignup from '../../../../components/NewsletterSignup.astro';
 import AuthorBox from '../../../../components/AuthorBox.astro';
 import TsxStockCharts from '../../../../components/TsxStockCharts.astro';
+import TsxInvestmentEstimator from '../../../../components/TsxInvestmentEstimator.astro';
 import { getAllTsxStocks, getSectorPeers, type TsxStock } from '../../../../lib/tsx-stocks';
 import { buildStockDossier } from '../../../../lib/tsx-stock-analysis';
 import { getStockEditorialPhotos } from '../../../../lib/tsx-stock-media';
@@ -194,6 +195,22 @@ const returnChartPoints = performanceTiles.filter(
   (t): t is { label: string; value: string; num: number } => Boolean(t.value) && t.num !== undefined,
 ).map((t) => ({ label: t.label, valueText: t.value, num: t.num }));
 
+const perShareRows = [
+  ['Revenue / Share (LTM)', stock.revenuePerShare],
+  ['EBITDA / Share (LTM)', stock.ebitdaPerShare],
+  ['Diluted EPS (LTM)', stock.epsDiluted],
+  ['Annual EPS Estimate', stock.epsEstimateAnnual],
+  ['Book Value / Share', stock.bookValuePerShare],
+  ['Cash / Share', stock.cashPerShare],
+  ['Total Debt / Share', stock.totalDebtPerShare],
+  ['Operating Cash Flow / Share', stock.ocfPerShare],
+  ['Free Cash Flow / Share', stock.fcfPerShare],
+  ['Annual Dividend / Share', stock.dps],
+].filter(([, v]) => v) as [string, string][];
+
+const isTrust =
+  /\.UN$/i.test(stock.ticker) || /reit|real estate/i.test(stock.sectorName) || /trust|reit/i.test(stock.company);
+
 const hasDeepFinancials =
   profitabilityRows.length > 0 || cashFlowRows.length > 0 || balanceSheetRows.length > 0 || valuationRows.length > 0;
 
@@ -203,6 +220,18 @@ const verdictBadgeClass = (v: string) =>
     : v === 'Good fit'
       ? 'bg-surface-soft text-ink border border-border'
       : 'bg-amber-50 text-amber-800 border border-amber-200';
+
+const gradeBadgeClass = (g: string) =>
+  g.startsWith('A')
+    ? 'bg-accent text-white'
+    : g.startsWith('B')
+      ? 'bg-accent-soft text-accent-dark border border-accent/25'
+      : g.startsWith('C')
+        ? 'bg-amber-50 text-amber-800 border border-amber-200'
+        : 'bg-rose-50 text-danger border border-rose-200';
+
+const scoreBarClass = (score: number) =>
+  score >= 75 ? 'bg-accent' : score >= 58 ? 'bg-teal-600/80' : score >= 45 ? 'bg-amber-500' : 'bg-danger';
 ---
 
 <Layout
@@ -240,98 +269,127 @@ const verdictBadgeClass = (v: string) =>
       <span>{stock.ticker}</span>
     </nav>
 
-    <header class="mt-4 border-b border-border pb-8">
-      <div class="flex flex-wrap items-center gap-3">
-        {stock.logo && (
-          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-border bg-white p-1.5">
-            <img src={stock.logo} alt={`${shortName} logo`} width="40" height="40" class="h-full w-full object-contain" />
-          </span>
-        )}
-        <div class="flex flex-wrap items-center gap-2 text-xs font-medium uppercase tracking-wide text-ink-muted">
-          <span class="rounded bg-accent-soft px-2 py-0.5 font-bold text-accent-dark">{stock.market}: {stock.ticker}</span>
-          <span>{stock.sectorName}</span>
-          {dossier.sectorRank && (
-            <>
+    <header class="mt-4 overflow-hidden rounded-2xl border border-border bg-gradient-to-b from-surface-soft/80 via-surface to-surface shadow-xs">
+      <div class="h-1.5 w-full bg-gradient-to-r from-accent via-teal-500 to-emerald-600" aria-hidden="true" />
+      <div class="p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-3">
+            {stock.logo && (
+              <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-border bg-white p-1.5 shadow-2xs">
+                <img src={stock.logo} alt={`${shortName} logo`} width="40" height="40" class="h-full w-full object-contain" />
+              </span>
+            )}
+            <div class="flex flex-wrap items-center gap-2 text-xs font-medium uppercase tracking-wide text-ink-muted">
+              <span class="rounded-md bg-accent-soft px-2.5 py-0.5 font-bold text-accent-dark">{stock.market}: {stock.ticker}</span>
+              <span>{stock.sectorName}</span>
+              {dossier.sectorRank && (
+                <>
+                  <span aria-hidden="true">·</span>
+                  <span>#{dossier.sectorRank.rank} of {dossier.sectorRank.total} peers by market cap</span>
+                </>
+              )}
               <span aria-hidden="true">·</span>
-              <span>#{dossier.sectorRank.rank} of {dossier.sectorRank.total} peers by market cap</span>
-            </>
-          )}
-          <span aria-hidden="true">·</span>
-          <span>As of <time datetime={stock.asOfDate.toISOString().slice(0, 10)}>{asOfLabel}</time></span>
-        </div>
-      </div>
-
-      <h1 class="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">
-        {shortName} ({stock.market}: {stock.ticker}): Valuation, Financials &amp; Dividend Analysis
-      </h1>
-      {stock.company !== shortName && (
-        <p class="mt-1 text-xs font-medium text-ink-muted">Legal issuer name: {stock.company}</p>
-      )}
-
-      <p class="mt-3 text-lg leading-7 text-ink-muted">
-        {dossier.executiveLead}
-      </p>
-
-      <ShareBar title={`${shortName} (TSX: ${stock.ticker}) Valuation, Financials & Dividend`} path={pageUrl} ticker={stock.ticker} />
-
-      {snapshotItems.length > 0 && (
-        <dl class="mt-6 grid grid-cols-2 gap-3 rounded-xl border border-border bg-surface-soft p-4 text-sm sm:grid-cols-4">
-          {snapshotItems.map((item) => (
-            <div class="rounded-lg border border-border/70 bg-surface p-3">
-              <dt class="text-xs font-medium text-ink-muted">{item.label}</dt>
-              <dd class="mt-1 text-base font-bold text-ink" style="font-variant-numeric: tabular-nums;">{item.value}</dd>
+              <span>As of <time datetime={stock.asOfDate.toISOString().slice(0, 10)}>{asOfLabel}</time></span>
             </div>
-          ))}
-        </dl>
-      )}
+          </div>
 
-      {/* Hero Editorial Photograph (16:9 WebP/JPG) */}
-      <figure class="mt-6 overflow-hidden rounded-xl border border-border bg-surface-soft">
-        <picture>
-          {photos.hero.webp && (
-            <source
-              type="image/webp"
-              srcset={photos.hero.webp640 ? `${photos.hero.webp640} 640w, ${photos.hero.webp} 1280w` : photos.hero.webp}
-              sizes="(min-width: 896px) 848px, calc(100vw - 2rem)"
-            />
+          <a
+            href="#scorecard-heading"
+            class="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1.5 text-xs font-semibold text-ink no-underline shadow-2xs transition hover:border-accent"
+            title="Jump to 5-pillar fundamental scorecard"
+          >
+            <span class="text-ink-muted">Snapshot Grade</span>
+            <span class:list={['rounded-full px-2 py-0.5 font-mono text-xs font-bold', gradeBadgeClass(dossier.overallGrade)]}>
+              {dossier.overallGrade}
+            </span>
+            <span class="font-mono text-ink-muted" style="font-variant-numeric: tabular-nums;">{dossier.overallScore}/100</span>
+          </a>
+        </div>
+
+        <h1 class="mt-4 font-display text-3xl font-bold leading-tight text-ink sm:text-4xl">
+          {shortName} ({stock.market}: {stock.ticker}): Valuation, Financials &amp; Dividend Analysis
+        </h1>
+        <div class="mt-2 flex flex-wrap items-center gap-2">
+          <span class="inline-flex items-center rounded-full border border-accent/25 bg-accent-soft/60 px-2.5 py-0.5 text-xs font-semibold text-accent-dark">
+            {dossier.investorFit.archetype}
+          </span>
+          {stock.company !== shortName && (
+            <span class="text-xs font-medium text-ink-muted">Legal issuer: {stock.company}</span>
           )}
-          <img
-            src={photos.hero.jpg}
-            srcset={photos.hero.jpg640 ? `${photos.hero.jpg640} 640w, ${photos.hero.jpg} 1280w` : undefined}
-            sizes="(min-width: 896px) 848px, calc(100vw - 2rem)"
-            alt={photos.hero.alt}
-            width="1280"
-            height="720"
-            loading="eager"
-            decoding="async"
-            class="aspect-video w-full object-cover"
-          />
-        </picture>
-        <figcaption class="px-4 py-2.5 text-xs leading-5 text-ink-muted">
-          {photos.hero.caption} <span class="opacity-80">{photos.hero.credit}</span>
-        </figcaption>
-      </figure>
+        </div>
 
-      {/* Quick In-Page Section Nav */}
-      <nav aria-label="On this page" class="mt-5 flex flex-wrap gap-2 text-xs font-semibold">
-        <a href="#overview-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">Business Overview</a>
-        <a href="#analysis-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">Thesis &amp; Risks</a>
-        {dossier.benchmarks.length > 0 && (
-          <a href="#benchmarks-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">Peer Benchmarks</a>
+        <p class="mt-3.5 text-base leading-7 text-ink-muted sm:text-lg">
+          {dossier.executiveLead}
+        </p>
+
+        <ShareBar title={`${shortName} (TSX: ${stock.ticker}) Valuation, Financials & Dividend`} path={pageUrl} ticker={stock.ticker} />
+
+        {snapshotItems.length > 0 && (
+          <dl class="mt-6 grid grid-cols-2 gap-3 rounded-xl border border-border bg-surface-soft/80 p-3.5 text-sm sm:grid-cols-4">
+            {snapshotItems.map((item) => (
+              <div class="rounded-lg border border-border/70 bg-surface p-3 shadow-2xs">
+                <dt class="text-[11px] font-semibold uppercase tracking-wide text-ink-muted">{item.label}</dt>
+                <dd class="mt-1 text-base font-bold text-ink" style="font-variant-numeric: tabular-nums;">{item.value}</dd>
+              </div>
+            ))}
+          </dl>
         )}
-        {hasDeepFinancials && (
-          <a href="#fundamentals-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">3-Statement Health</a>
-        )}
-        {performanceTiles.length > 0 && (
-          <a href="#performance-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">Returns</a>
-        )}
-        <a href="#tax-account-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">TFSA / RRSP Tax</a>
-        {peers.length > 1 && (
-          <a href="#peers-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">Peers</a>
-        )}
-        <a href="#checklist-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">Due Diligence</a>
-        <a href="#faq-heading" class="rounded-full border border-border bg-surface px-3 py-1 text-ink-muted no-underline hover:border-accent hover:text-accent-dark">FAQ</a>
-      </nav>
+
+        {/* Hero Editorial Photograph (16:9 WebP/JPG) */}
+        <figure class="mt-6 overflow-hidden rounded-xl border border-border bg-surface-soft">
+          <picture>
+            {photos.hero.webp && (
+              <source
+                type="image/webp"
+                srcset={photos.hero.webp640 ? `${photos.hero.webp640} 640w, ${photos.hero.webp} 1280w` : photos.hero.webp}
+                sizes="(min-width: 896px) 848px, calc(100vw - 2rem)"
+              />
+            )}
+            <img
+              src={photos.hero.jpg}
+              srcset={photos.hero.jpg640 ? `${photos.hero.jpg640} 640w, ${photos.hero.jpg} 1280w` : undefined}
+              sizes="(min-width: 896px) 848px, calc(100vw - 2rem)"
+              alt={photos.hero.alt}
+              width="1280"
+              height="720"
+              loading="eager"
+              decoding="async"
+              class="aspect-video w-full object-cover"
+            />
+          </picture>
+          <figcaption class="px-4 py-2.5 text-xs leading-5 text-ink-muted">
+            {photos.hero.caption} <span class="opacity-80">{photos.hero.credit}</span>
+          </figcaption>
+        </figure>
+
+        {/* Quick In-Page Section Nav */}
+        <nav aria-label="On this page" class="mt-5 flex flex-wrap gap-2 text-xs font-semibold">
+          <a href="#overview-heading" class="rounded-full border border-border bg-surface px-3 py-1.5 text-ink-muted no-underline transition hover:border-accent hover:text-accent-dark">Business Overview</a>
+          <a href="#scorecard-heading" class="rounded-full border border-border bg-surface px-3 py-1.5 text-ink-muted no-underline transition hover:border-accent hover:text-accent-dark">5-Pillar Scorecard</a>
+          <a href="#analysis-heading" class="rounded-full border border-border bg-surface px-3 py-1.5 text-ink-muted no-underline transition hover:border-accent hover:text-accent-dark">Thesis &amp; Fit</a>
+          {dossier.benchmarks.length > 0 && (
+            <a href="#benchmarks-heading" class="rounded-full border border-border bg-surface px-3 py-1.5 text-ink-muted no-underline transition hover:border-accent hover:text-accent-dark">Peer Benchmarks</a>
+          )}
+          {dossier.valuationScenarios.length === 3 && (
+            <a href="#valuation-scenarios-heading" class="rounded-full border border-border bg-surface px-3 py-1.5 text-ink-muted no-underline transition hover:border-accent hover:text-accent-dark">Sensitivity</a>
+          )}
+          {hasDeepFinancials && (
+            <a href="#fundamentals-heading" class="rounded-full border border-border bg-surface px-3 py-1.5 text-ink-muted no-underline transition hover:border-accent hover:text-accent-dark">3-Statement Health</a>
+          )}
+          {performanceTiles.length > 0 && (
+            <a href="#performance-heading" class="rounded-full border border-border bg-surface px-3 py-1.5 text-ink-muted no-underline transition hover:border-accent hover:text-accent-dark">Returns</a>
+          )}
+          {stock.priceNum && stock.priceNum > 0 && (
+            <a href="#estimator-heading" class="rounded-full border border-border bg-surface px-3 py-1.5 text-ink-muted no-underline transition hover:border-accent hover:text-accent-dark">CAD Estimator</a>
+          )}
+          <a href="#tax-account-heading" class="rounded-full border border-border bg-surface px-3 py-1.5 text-ink-muted no-underline transition hover:border-accent hover:text-accent-dark">TFSA / RRSP Tax</a>
+          {peers.length > 1 && (
+            <a href="#peers-heading" class="rounded-full border border-border bg-surface px-3 py-1.5 text-ink-muted no-underline transition hover:border-accent hover:text-accent-dark">Peers</a>
+          )}
+          <a href="#checklist-heading" class="rounded-full border border-border bg-surface px-3 py-1.5 text-ink-muted no-underline transition hover:border-accent hover:text-accent-dark">Due Diligence</a>
+          <a href="#faq-heading" class="rounded-full border border-border bg-surface px-3 py-1.5 text-ink-muted no-underline transition hover:border-accent hover:text-accent-dark">FAQ</a>
+        </nav>
+      </div>
     </header>
 
     {/* Company Description / Business Overview */}
@@ -357,6 +415,62 @@ const verdictBadgeClass = (v: string) =>
           ))}
         </div>
       )}
+    </section>
+
+    {/* 5-Pillar Fundamental Scorecard & Radar */}
+    <section class="mt-10 rounded-2xl border border-border bg-surface p-6 shadow-xs" aria-labelledby="scorecard-heading">
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-accent-dark">Fundamental Snapshot</p>
+          <h2 id="scorecard-heading" class="mt-0.5 font-display text-2xl font-semibold text-ink">
+            {stock.ticker} 5-Pillar Financial Scorecard
+          </h2>
+          <p class="mt-1 text-sm text-ink-muted">
+            Rules-based screening of valuation, profitability, solvency, cash generation, and dividend track record vs. Canadian {stock.sectorName.toLowerCase()} peers.
+          </p>
+        </div>
+        <div class="flex items-center gap-3 rounded-xl border border-border bg-surface-soft px-4 py-2.5">
+          <div class="text-right">
+            <span class="block text-[10px] font-bold uppercase tracking-wider text-ink-muted">Overall Score</span>
+            <span class="font-mono text-lg font-bold text-ink" style="font-variant-numeric: tabular-nums;">
+              {dossier.overallScore}<span class="text-xs font-normal text-ink-muted">/100</span>
+            </span>
+          </div>
+          <span class:list={['flex h-10 w-10 items-center justify-center rounded-xl font-mono text-base font-bold', gradeBadgeClass(dossier.overallGrade)]}>
+            {dossier.overallGrade}
+          </span>
+        </div>
+      </div>
+
+      <div class="mt-5 grid items-center gap-6 lg:grid-cols-12">
+        <div class="lg:col-span-5">
+          <TsxStockCharts variant="radar" ticker={stock.ticker} pillars={dossier.pillars} />
+        </div>
+        <div class="space-y-3 lg:col-span-7">
+          {dossier.pillars.map((pillar) => (
+            <div class="rounded-xl border border-border/80 bg-surface-soft/60 p-3.5">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="text-sm font-semibold text-ink">{pillar.label}</span>
+                  <span class:list={['rounded-full px-2 py-0.5 font-mono text-[11px] font-bold', gradeBadgeClass(pillar.grade)]}>
+                    {pillar.grade}
+                  </span>
+                </div>
+                <span class="font-mono text-xs font-bold text-ink" style="font-variant-numeric: tabular-nums;">
+                  {pillar.score}/100
+                </span>
+              </div>
+              <div class="mt-2 h-2 w-full overflow-hidden rounded-full bg-surface">
+                <div class:list={['h-full rounded-full', scoreBarClass(pillar.score)]} style={`width: ${pillar.score}%`} />
+              </div>
+              <p class="mt-1.5 text-xs text-ink-muted">{pillar.summary}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+      <p class="mt-4 text-[11px] leading-5 text-ink-muted">
+        Scorecard grades are mechanical summaries of trailing/forward multiples, margins, leverage, and return history as of {asOfLabel} — for research screening only, not a buy or sell rating.
+      </p>
     </section>
 
     {/* Analytical Takeaways: Brief Bull/Bear/Watch OR Data-Driven Strengths & Risk Watchlist */}
@@ -423,6 +537,52 @@ const verdictBadgeClass = (v: string) =>
           </div>
         </div>
       )}
+
+      {/* Investor-Fit Matrix: Who Should Consider vs. Pass */}
+      <div class="mt-5 rounded-2xl border border-border bg-surface-soft/50 p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="font-display text-lg font-semibold text-ink">
+            Who {stock.ticker} Fits — and Who Should Pass
+          </h3>
+          <span class="rounded-full border border-accent/25 bg-accent-soft px-3 py-0.5 text-xs font-semibold text-accent-dark">
+            Profile: {dossier.investorFit.archetype}
+          </span>
+        </div>
+        <div class="mt-4 grid gap-4 md:grid-cols-2">
+          <div class="rounded-xl border border-accent/25 bg-surface p-4">
+            <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-accent-dark">
+              <svg class="h-4 w-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+              </svg>
+              Best suited for
+            </p>
+            <ul class="mt-2.5 space-y-2 text-sm leading-6 text-ink-muted">
+              {dossier.investorFit.bestFor.map((item) => (
+                <li class="flex gap-2">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div class="rounded-xl border border-amber-200/80 bg-surface p-4">
+            <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-800">
+              <svg class="h-4 w-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M8.485 2.495c.673-1.167 2.357-1.167 3.03 0l6.28 10.875c.673 1.167-.17 2.625-1.516 2.625H3.72c-1.347 0-2.189-1.458-1.515-2.625L8.485 2.495ZM10 5a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 10 5Zm0 9a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" clip-rule="evenodd" />
+              </svg>
+              Consider passing if
+            </p>
+            <ul class="mt-2.5 space-y-2 text-sm leading-6 text-ink-muted">
+              {dossier.investorFit.passIf.map((item) => (
+                <li class="flex gap-2">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-500" aria-hidden="true" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
     {/* Visual Peer-Relative Benchmarks */}
@@ -482,6 +642,63 @@ const verdictBadgeClass = (v: string) =>
       </section>
     )}
 
+    {/* Mechanical Multiple Sensitivity (Bear / Peer Median / Bull) */}
+    {dossier.valuationScenarios.length === 3 && (
+      <section class="mt-12 rounded-2xl border border-border bg-surface p-6 shadow-xs" aria-labelledby="valuation-scenarios-heading">
+        <div class="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-wider text-accent-dark">Multiple Sensitivity</p>
+            <h2 id="valuation-scenarios-heading" class="mt-0.5 font-display text-2xl font-semibold text-ink">
+              {stock.ticker} Illustrative Valuation Scenarios (Bear / Peer Median / Bull)
+            </h2>
+            {dossier.scenarioBasisNote && (
+              <p class="mt-1 text-sm text-ink-muted">{dossier.scenarioBasisNote}</p>
+            )}
+          </div>
+          {stock.price && (
+            <span class="rounded-full border border-border bg-surface-soft px-3 py-1 font-mono text-xs font-semibold text-ink" style="font-variant-numeric: tabular-nums;">
+              Current: {stock.price}
+            </span>
+          )}
+        </div>
+
+        <div class="mt-4 grid gap-3 sm:grid-cols-3">
+          {dossier.valuationScenarios.map((sc, idx) => {
+            const isBase = idx === 1;
+            const isPos = sc.deltaNum > 0;
+            const isNeg = sc.deltaNum < 0;
+            return (
+              <div
+                class:list={[
+                  'rounded-xl border p-4',
+                  isBase ? 'border-accent/40 bg-accent-soft/30' : 'border-border bg-surface-soft/50',
+                ]}
+              >
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold uppercase tracking-wide text-ink-muted">{sc.caseLabel}</span>
+                  <span
+                    class:list={[
+                      'rounded-full px-2 py-0.5 font-mono text-[11px] font-bold',
+                      isPos ? 'bg-accent-soft text-accent-dark' : isNeg ? 'bg-rose-50 text-danger' : 'bg-surface text-ink-muted',
+                    ]}
+                    style="font-variant-numeric: tabular-nums;"
+                  >
+                    {sc.deltaPct}
+                  </span>
+                </div>
+                <p class="mt-2 font-mono text-2xl font-bold text-ink" style="font-variant-numeric: tabular-nums;">
+                  {sc.impliedPrice}
+                </p>
+                <p class="mt-1 text-xs text-ink-muted">
+                  {sc.basisLabel} × <strong class="text-ink">{sc.multipleLabel}</strong>
+                </p>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+    )}
+
     {/* 3-Statement Financial Health & Enterprise Valuation */}
     {hasDeepFinancials && (
       <section class="mt-12" aria-labelledby="fundamentals-heading">
@@ -497,9 +714,22 @@ const verdictBadgeClass = (v: string) =>
           </div>
         </div>
 
-        {marginChartPoints.length >= 2 && (
-          <div class="mt-4">
-            <TsxStockCharts variant="margins" ticker={stock.ticker} points={marginChartPoints} />
+        {(marginChartPoints.length >= 2 || dossier.capitalStructure) && (
+          <div class:list={['mt-4 grid gap-4', marginChartPoints.length >= 2 && dossier.capitalStructure ? 'lg:grid-cols-2' : '']}>
+            {marginChartPoints.length >= 2 && (
+              <TsxStockCharts variant="margins" ticker={stock.ticker} points={marginChartPoints} />
+            )}
+            {dossier.capitalStructure && (
+              <TsxStockCharts
+                variant="capital"
+                ticker={stock.ticker}
+                capital={dossier.capitalStructure}
+                marketCapLabel={stock.marketCap}
+                totalDebtLabel={stock.totalDebt}
+                cashLabel={stock.cashAndShortTerm}
+                evLabel={stock.enterpriseValue}
+              />
+            )}
           </div>
         )}
 
@@ -572,6 +802,27 @@ const verdictBadgeClass = (v: string) =>
             </div>
           )}
         </div>
+
+        {perShareRows.length >= 3 && (
+          <div class="mt-4 rounded-xl border border-border bg-surface p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="text-xs font-bold uppercase tracking-wider text-ink-muted">Per-Share Economics (CAD)</h3>
+              {stock.price && (
+                <span class="font-mono text-xs text-ink-muted" style="font-variant-numeric: tabular-nums;">
+                  Share price: {stock.price}
+                </span>
+              )}
+            </div>
+            <dl class="mt-3 grid gap-x-8 gap-y-1 text-sm sm:grid-cols-2" style="font-variant-numeric: tabular-nums;">
+              {perShareRows.map(([k, v]) => (
+                <div class="flex justify-between gap-3 border-b border-border/70 py-2">
+                  <dt class="text-ink-muted">{k}</dt>
+                  <dd class="text-right font-semibold text-ink">{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        )}
       </section>
     )}
 
@@ -620,6 +871,22 @@ const verdictBadgeClass = (v: string) =>
           })}
         </div>
       </section>
+    )}
+
+    {/* Interactive CAD Position, Dividend & After-Tax Estimator */}
+    {stock.priceNum && stock.priceNum > 0 && (
+      <TsxInvestmentEstimator
+        ticker={stock.ticker}
+        shortName={shortName}
+        priceNum={stock.priceNum}
+        yieldNum={stock.yieldNum}
+        dpsNum={stock.dpsNum}
+        r1yNum={stock.r1yNum}
+        r5yNum={stock.r5yNum}
+        r10yNum={stock.r10yNum}
+        isTrust={isTrust}
+        asOfLabel={asOfLabel}
+      />
     )}
 
     {/* Dividend Profile & Canadian Tax-Account Playbook */}
