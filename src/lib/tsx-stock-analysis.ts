@@ -57,6 +57,41 @@ export interface InvestorFit {
   archetype: string;
 }
 
+export interface ForecastComparisonRow {
+  label: string;
+  ltmValue: string;
+  ntmValue: string;
+  deltaText: string;
+  tone: 'positive' | 'negative' | 'neutral';
+}
+
+export interface CashFlowWaterfall {
+  ocfB: number;
+  investingB: number;
+  financingB: number;
+  fcfB?: number;
+  ocfLabel: string;
+  investingLabel: string;
+  financingLabel: string;
+  fcfLabel?: string;
+}
+
+export interface LiquidityProfile {
+  tier: 'Institutional Liquidity' | 'Active Liquidity' | 'Moderate Liquidity' | 'Thin Liquidity';
+  badgeTone: 'favorable' | 'neutral' | 'caution';
+  note: string;
+  dailyDollarVolume?: string;
+  volume1d?: string;
+  relativeVolume1d?: string;
+}
+
+export interface RelatedLink {
+  href: string;
+  title: string;
+  eyebrow: string;
+  summary: string;
+}
+
 export interface StockDossier {
   shortName: string;
   sectorRank?: { rank: number; total: number };
@@ -74,7 +109,12 @@ export interface StockDossier {
   valuationScenarios: ValuationScenario[];
   scenarioBasisNote?: string;
   capitalStructure?: CapitalStructure;
+  cashFlowWaterfall?: CashFlowWaterfall;
+  forecastRows: ForecastComparisonRow[];
+  liquidity?: LiquidityProfile;
   investorFit: InvestorFit;
+  relatedScreens: RelatedLink[];
+  relatedGuides: RelatedLink[];
   profitabilityNote?: string;
   cashFlowNote?: string;
   balanceSheetNote?: string;
@@ -863,6 +903,179 @@ export function buildStockDossier(
     passIf.push(`You want broad single-ticket diversification instead of single-company ${stock.sectorName.toLowerCase()} risk (compare XEQT/VEQT or XIC first).`);
   }
 
+  // 12. 3-Bucket Cash Flow Waterfall (Operating / Investing / Financing)
+  let cashFlowWaterfall: CashFlowWaterfall | undefined;
+  if (
+    stock.ocfB !== undefined &&
+    stock.investingCfB !== undefined &&
+    stock.financingCfB !== undefined &&
+    stock.operatingCashFlow &&
+    stock.investingCashFlow &&
+    stock.financingCashFlow
+  ) {
+    cashFlowWaterfall = {
+      ocfB: stock.ocfB,
+      investingB: stock.investingCfB,
+      financingB: stock.financingCfB,
+      fcfB: stock.fcfB,
+      ocfLabel: stock.operatingCashFlow,
+      investingLabel: stock.investingCashFlow,
+      financingLabel: stock.financingCashFlow,
+      fcfLabel: stock.freeCashFlow,
+    };
+  }
+
+  // 13. LTM vs. Next-12M Consensus Forecast Comparison
+  const forecastRows: ForecastComparisonRow[] = [];
+  const pushForecast = (label: string, ltmStr?: string, ntmStr?: string, ltmNum?: number, ntmNum?: number) => {
+    if (!ltmStr || !ntmStr || ltmNum === undefined || ntmNum === undefined) return;
+    let deltaText = 'Consensus forecast';
+    let tone: 'positive' | 'negative' | 'neutral' = 'neutral';
+    if (ltmNum > 0 && ntmNum > 0) {
+      const pct = ((ntmNum - ltmNum) / ltmNum) * 100;
+      if (Math.abs(pct) <= 500) {
+        deltaText = `${fmtSignedPct(pct)} est.`;
+        tone = pct >= 3 ? 'positive' : pct <= -3 ? 'negative' : 'neutral';
+      }
+    } else if (ltmNum <= 0 && ntmNum > 0) {
+      deltaText = 'Expected swing to positive';
+      tone = 'positive';
+    } else if (ltmNum > 0 && ntmNum <= 0) {
+      deltaText = 'Expected swing negative';
+      tone = 'negative';
+    }
+    forecastRows.push({ label, ltmValue: ltmStr, ntmValue: ntmStr, deltaText, tone });
+  };
+  pushForecast('Net Income', stock.netIncome, stock.netIncomeEstimateNtm, stock.netIncomeB, stock.netIncomeEstNtmB);
+  pushForecast('Free Cash Flow', stock.freeCashFlow, stock.fcfEstimateNtm, stock.fcfB, stock.fcfEstNtmB);
+  pushForecast('Diluted EPS', stock.epsDiluted, stock.epsEstimateAnnual, stock.epsNum, stock.epsEstNum);
+  pushForecast('Annual Dividend / Share', stock.dps, stock.dpsNext12m, stock.dpsNum, stock.dpsNext12mNum);
+
+  // 14. Trading Liquidity Profile (Daily CAD Dollar Volume & Execution Guidance)
+  let liquidity: LiquidityProfile | undefined;
+  if (stock.dailyDollarVolumeM !== undefined && stock.volume1d) {
+    const dvM = stock.dailyDollarVolumeM;
+    if (dvM >= 25) {
+      liquidity = {
+        tier: 'Institutional Liquidity',
+        badgeTone: 'favorable',
+        note: `Heavy TSX daily turnover (${stock.dailyDollarVolume} CAD) typically supports tight bid-ask spreads for retail order sizes.`,
+        dailyDollarVolume: stock.dailyDollarVolume,
+        volume1d: stock.volume1d,
+        relativeVolume1d: stock.relativeVolume1d,
+      };
+    } else if (dvM >= 5) {
+      liquidity = {
+        tier: 'Active Liquidity',
+        badgeTone: 'favorable',
+        note: `Healthy daily TSX volume (${stock.dailyDollarVolume} CAD); standard limit orders usually fill cleanly during regular TSX hours.`,
+        dailyDollarVolume: stock.dailyDollarVolume,
+        volume1d: stock.volume1d,
+        relativeVolume1d: stock.relativeVolume1d,
+      };
+    } else if (dvM >= 1) {
+      liquidity = {
+        tier: 'Moderate Liquidity',
+        badgeTone: 'neutral',
+        note: `Moderate daily turnover (${stock.dailyDollarVolume} CAD). Canadian DIY investors should use limit orders rather than market orders to avoid slippage.`,
+        dailyDollarVolume: stock.dailyDollarVolume,
+        volume1d: stock.volume1d,
+        relativeVolume1d: stock.relativeVolume1d,
+      };
+    } else {
+      liquidity = {
+        tier: 'Thin Liquidity',
+        badgeTone: 'caution',
+        note: `Lighter daily TSX turnover (${stock.dailyDollarVolume} CAD). Always use limit orders and check Level 1 bid-ask spreads before entering or exiting.`,
+        dailyDollarVolume: stock.dailyDollarVolume,
+        volume1d: stock.volume1d,
+        relativeVolume1d: stock.relativeVolume1d,
+      };
+    }
+  }
+
+  // 15. Auto-Linked Related /screens/ & /investing/ Guides
+  const relatedScreens: RelatedLink[] = [];
+  const addScreen = (href: string, title: string, summary: string) => {
+    if (relatedScreens.length < 4 && !relatedScreens.some((x) => x.href === href)) {
+      relatedScreens.push({ href, title, eyebrow: 'TSX Screen', summary });
+    }
+  };
+  if (/bank/i.test(stock.sectorName) || /bank/i.test(stock.company)) {
+    addScreen('/screens/canadian-bank-dividend-yields/', 'Canadian Bank Dividend Yields', 'Compare Big Six and regional bank yields, P/B, and ROE.');
+  }
+  if (trust) {
+    addScreen('/screens/canadian-reit-yields/', 'Canadian REIT Yields', 'Screen Canadian REIT & trust yields, payout ratios, and valuation.');
+  }
+  if (y >= 3.5) {
+    addScreen('/screens/highest-dividend-tsx-stocks/', 'Highest-Dividend TSX Stocks', 'Ranked list of top-yielding Canadian dividend stocks.');
+  }
+  if (y >= 2.0 && stock.payoutNum !== undefined && stock.payoutNum > 0 && stock.payoutNum <= 75) {
+    addScreen('/screens/tsx-dividend-covered-income/', 'Covered TSX Dividend Income', 'Canadian dividend payers with sustainable payout ratios.');
+  }
+  if (stock.fwdPeNum && stock.fwdPeNum > 0 && stock.fwdPeNum <= 15) {
+    addScreen('/screens/cheapest-tsx-stocks-by-forward-pe/', 'Cheapest TSX Stocks by Forward P/E', 'Lowest forward earnings multiples across liquid TSX equities.');
+  } else if (stock.peNum && stock.peNum > 0 && stock.peNum <= 15) {
+    addScreen('/screens/cheapest-tsx-stocks-by-pe/', 'Cheapest TSX Stocks by Trailing P/E', 'Value-priced Canadian equities ranked by trailing P/E.');
+  }
+  if (stock.r10yNum && stock.r10yNum >= 150) {
+    addScreen('/screens/top-tsx-compounders-10y/', 'Top 10-Year TSX Compounders', 'Canadian stocks with the strongest decade-long price compounding.');
+  }
+  if (stock.r1yNum && stock.r1yNum >= 25) {
+    addScreen('/screens/top-tsx-stocks-by-1y-return/', 'Top TSX Stocks by 1-Year Return', 'Strongest 12-month momentum leaders on the TSX.');
+  }
+  if (stock.upsideNum && stock.upsideNum >= 12) {
+    addScreen('/screens/tsx-stocks-with-most-analyst-upside/', 'TSX Stocks with Most Analyst Upside', 'Canadian stocks trading furthest below 1Y consensus targets.');
+  }
+  if (tsxRank && tsxRank.rank <= 60) {
+    addScreen('/screens/largest-tsx-stocks-by-market-cap/', 'Largest TSX Stocks by Market Cap', 'Canada’s blue-chip TSX heavyweights ranked by market value.');
+  }
+  if (relatedScreens.length < 3) {
+    addScreen('/screens/largest-tsx-stocks-by-market-cap/', 'Largest TSX Stocks by Market Cap', 'Benchmark against Canada’s largest TSX-listed companies.');
+    addScreen('/screens/cheapest-tsx-stocks-by-forward-pe/', 'Cheapest TSX Stocks by Forward P/E', 'Compare forward valuation multiples across TSX sectors.');
+  }
+
+  const relatedGuides: RelatedLink[] = [];
+  const addGuide = (href: string, title: string, summary: string) => {
+    if (relatedGuides.length < 3 && !relatedGuides.some((x) => x.href === href)) {
+      relatedGuides.push({ href, title, eyebrow: 'Canadian Guide', summary });
+    }
+  };
+  const sec = stock.sectorName.toLowerCase();
+  if (/bank/.test(sec) || /bank/i.test(stock.company)) {
+    addGuide('/investing/sectors/how-canadian-banks-make-money/', 'How Canadian Banks Make Money', 'Net interest margin, CET1 capital, PCLs, and P/B-ROE valuation.');
+    addGuide('/investing/valuation/valuing-canadian-banks-pb-roe/', 'Valuing Canadian Banks with P/B & ROE', 'Why P/B relative to ROE beats headline P/E for bank stocks.');
+  } else if (/insur/.test(sec) || /insur|sun life|manulife|intact|great-west|fairfax/i.test(stock.company)) {
+    addGuide('/investing/sectors/how-insurers-make-money/', 'How Canadian Insurers Make Money', 'Float, combined ratios, LICAT solvency, and rate sensitivity.');
+  } else if (/financ/.test(sec)) {
+    addGuide('/investing/sectors/how-diversified-financials-make-money/', 'How Diversified Financials Make Money', 'Fee-bearing AUM, carried interest, and capital-light economics.');
+  } else if (trust || /real estate/.test(sec)) {
+    addGuide('/investing/sectors/how-reits-make-money/', 'How Canadian REITs Make Money', 'AFFO payout ratios, cap rates, same-property NOI, and NAV.');
+  } else if (/gold|precious|silver/i.test(stock.company) || /gold|precious/.test(sec)) {
+    addGuide('/investing/sectors/how-gold-miners-make-money/', 'How Gold Miners Make Money', 'AISC, reserve life, jurisdiction risk, and FCF leverage to bullion.');
+  } else if (/metal|mining|material/.test(sec)) {
+    addGuide('/investing/sectors/how-base-metals-miners-make-money/', 'How Base Metals Miners Make Money', 'Cost curves, copper/nickel cycles, and balance-sheet discipline.');
+  } else if (/pipeline|midstream|enbridge|tc energy|pembina|keyera|gibson|south bow/i.test(stock.company) || /midstream|pipeline/.test(sec)) {
+    addGuide('/investing/sectors/how-midstream-pipelines-make-money/', 'How Midstream Pipelines Make Money', 'Take-or-pay contracts, distributable cash flow, and leverage.');
+  } else if (/oil|energy|gas/.test(sec)) {
+    addGuide('/investing/sectors/how-oil-gas-producers-make-money/', 'How Canadian Oil & Gas Producers Make Money', 'Netbacks, WCS differentials, breakeven oil, and shareholder returns.');
+  } else if (/rail|cp |cn |canadian national|canadian pacific/i.test(stock.company)) {
+    addGuide('/investing/sectors/how-railroads-make-money/', 'How Canadian Railroads Make Money', 'Operating ratio, pricing power, and regulated network moats.');
+  } else if (/tech|software/.test(sec)) {
+    addGuide('/investing/sectors/how-tech-companies-make-money/', 'How Canadian Tech Companies Make Money', 'Recurring ARR, gross retention, Rule of 40, and ROIC.');
+  } else if (/telecom|communic/.test(sec)) {
+    addGuide('/investing/sectors/how-telecoms-make-money/', 'How Canadian Telecoms Make Money', 'ARPU, wireless churn, spectrum CapEx, and FCF payout coverage.');
+  } else if (/utilit/.test(sec)) {
+    addGuide('/investing/sectors/how-utilities-make-money/', 'How Canadian Utilities Make Money', 'Rate-base growth, allowed ROE, and interest-rate sensitivity.');
+  }
+
+  if (y >= 2.0) {
+    addGuide('/investing/accounts/account-location-canadian-dividend-stocks/', 'TFSA vs. RRSP vs. Taxable for Canadian Dividends', 'How the eligible Dividend Tax Credit changes optimal account placement.');
+  } else {
+    addGuide('/investing/accounts/account-location-growth-stocks/', 'Account Location for Growth Stocks in Canada', 'Where to hold low-yield compounders across TFSA, RRSP, and FHSA.');
+  }
+  addGuide('/investing/valuation/calculate-fcf-yield-in-cad-from-filings/', 'How to Calculate FCF Yield in CAD from SEDAR+ Filings', 'Step-by-step free cash flow math for Canadian DIY investors.');
+
   return {
     shortName,
     sectorRank,
@@ -880,11 +1093,16 @@ export function buildStockDossier(
     valuationScenarios,
     scenarioBasisNote,
     capitalStructure,
+    cashFlowWaterfall,
+    forecastRows,
+    liquidity,
     investorFit: {
       bestFor: bestFor.slice(0, 3),
       passIf: passIf.slice(0, 3),
       archetype,
     },
+    relatedScreens,
+    relatedGuides,
     profitabilityNote,
     cashFlowNote,
     balanceSheetNote,

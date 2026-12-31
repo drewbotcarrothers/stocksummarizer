@@ -4,6 +4,7 @@
  * company overviews for /stocks/tsx/[ticker]/ hubs and Corporation JSON-LD.
  */
 import type { TsxStock } from '../lib/tsx-stocks';
+import { EXTENDED_COMPANY_PROFILES } from './tsx-company-profiles-extended';
 
 export interface CompanyProfile {
   hq?: string;
@@ -1124,7 +1125,8 @@ export const COMPANY_PROFILES: Record<string, CompanyProfile> = {
  *  3. Honest, structured factual profile grounded strictly in verified CSV/entity data
  */
 export function getCompanyProfile(stock: TsxStock): CompanyProfile {
-  const exact = COMPANY_PROFILES[stock.ticker.toUpperCase()];
+  const key = stock.ticker.toUpperCase();
+  const exact = COMPANY_PROFILES[key] ?? EXTENDED_COMPANY_PROFILES[key];
   if (exact) return exact;
 
   const shortName = stock.displayCompany ?? stock.company;

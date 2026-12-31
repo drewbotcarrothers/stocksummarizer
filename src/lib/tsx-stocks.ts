@@ -117,10 +117,18 @@ export interface TsxStock {
   totalDebtPerShare?: string;
 
   operatingCashFlow?: string;
+  investingCashFlow?: string;
+  financingCashFlow?: string;
   capex?: string;
   freeCashFlow?: string;
   ocfPerShare?: string;
   fcfPerShare?: string;
+
+  netIncomeEstimateNtm?: string;
+  fcfEstimateNtm?: string;
+  volume1d?: string;
+  relativeVolume1d?: string;
+  dailyDollarVolume?: string;
 
   enterpriseValue?: string;
   evToRevenue?: string;
@@ -173,7 +181,12 @@ export interface TsxStock {
   debtToEquityNum?: number;
   evToEbitdaNum?: number;
   ocfB?: number;
+  investingCfB?: number;
+  financingCfB?: number;
   fcfB?: number;
+  netIncomeB?: number;
+  netIncomeEstNtmB?: number;
+  fcfEstNtmB?: number;
   netDebtB?: number;
   totalDebtB?: number;
   cashB?: number;
@@ -183,6 +196,10 @@ export interface TsxStock {
   epsEstNum?: number;
   bvpsNum?: number;
   dpsNum?: number;
+  dpsNext12mNum?: number;
+  volume1dNum?: number;
+  relativeVolume1dNum?: number;
+  dailyDollarVolumeM?: number;
   divGrowthYoYNum?: number;
   vol1mNum?: number;
 
@@ -420,7 +437,12 @@ function hydrateNumerics(s: TsxStock): TsxStock {
   s.debtToEquityNum = parseNum(s.debtToEquity);
   s.evToEbitdaNum = parseNum(s.evToEbitda);
   s.ocfB = parseMarketCapB(s.operatingCashFlow);
+  s.investingCfB = parseMarketCapB(s.investingCashFlow);
+  s.financingCfB = parseMarketCapB(s.financingCashFlow);
   s.fcfB = parseMarketCapB(s.freeCashFlow);
+  s.netIncomeB = parseMarketCapB(s.netIncome);
+  s.netIncomeEstNtmB = parseMarketCapB(s.netIncomeEstimateNtm);
+  s.fcfEstNtmB = parseMarketCapB(s.fcfEstimateNtm);
   s.netDebtB = parseMarketCapB(s.netDebt);
   s.totalDebtB = parseMarketCapB(s.totalDebt);
   s.cashB = parseMarketCapB(s.cashAndShortTerm);
@@ -430,8 +452,15 @@ function hydrateNumerics(s: TsxStock): TsxStock {
   s.epsEstNum = parseNum(s.epsEstimateAnnual);
   s.bvpsNum = parseNum(s.bookValuePerShare);
   s.dpsNum = parseNum(s.dps);
+  s.dpsNext12mNum = parseNum(s.dpsNext12m);
   s.divGrowthYoYNum = parseNum(s.divGrowthYoY);
   s.vol1mNum = parseNum(s.vol1m);
+  s.relativeVolume1dNum = parseNum(s.relativeVolume1d);
+  if (s.volume1dNum && s.priceNum && s.priceNum > 0) {
+    const dvM = (s.volume1dNum * s.priceNum) / 1e6;
+    s.dailyDollarVolumeM = dvM;
+    s.dailyDollarVolume = dvM >= 1000 ? `$${(dvM / 1000).toFixed(2)}B` : dvM >= 1 ? `$${dvM.toFixed(1)}M` : `$${Math.round(dvM * 1000)}K`;
+  }
   return s;
 }
 
@@ -863,10 +892,25 @@ async function buildStocks(): Promise<TsxStock[]> {
       totalDebtPerShare: fmtSignedDollars(row['per_share__Total debt per share, Quarterly']),
 
       operatingCashFlow: fmtBillions(row['cash_flow__Cash flow from operating activities, Trailing 12 months']),
+      investingCashFlow: fmtBillions(row['cash_flow__Cash flow from investing activities, Trailing 12 months']),
+      financingCashFlow: fmtBillions(row['cash_flow__Cash flow from financing activities, Trailing 12 months']),
       capex: fmtBillions(row['cash_flow__Capital expenditures, Trailing 12 months']),
       freeCashFlow: fmtBillions(row['cash_flow__Free cash flow, Trailing 12 months']),
       ocfPerShare: fmtSignedDollars(row['per_share__Operating cash flow per share, Trailing 12 months']),
       fcfPerShare: fmtSignedDollars(row['per_share__Free cash flow per share, Trailing 12 months']),
+
+      netIncomeEstimateNtm: fmtBillions(row['forecasts__Net income estimate, Next 12 months']),
+      fcfEstimateNtm: fmtBillions(row['forecasts__Free cash flow estimate, Next 12 months']),
+      volume1d: (() => {
+        const v = parseNum(cleanCell(row['overview__Volume, 1 day']));
+        if (v === undefined || v <= 0) return undefined;
+        return v >= 1e6 ? `${(v / 1e6).toFixed(2)}M` : v >= 1e3 ? `${(v / 1e3).toFixed(0)}K` : `${Math.round(v)}`;
+      })(),
+      volume1dNum: (() => {
+        const v = parseNum(cleanCell(row['overview__Volume, 1 day']));
+        return v !== undefined && v > 0 ? v : undefined;
+      })(),
+      relativeVolume1d: fmtRatio(row['overview__Relative volume, 1 day']),
 
       enterpriseValue: fmtBillions(row['valuation__Enterprise value']),
       evToRevenue: fmtMultCell(row['valuation__Enterprise value to revenue ratio, Trailing 12 months']),
