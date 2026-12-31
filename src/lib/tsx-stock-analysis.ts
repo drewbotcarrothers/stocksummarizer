@@ -118,14 +118,15 @@ export function buildStockDossier(
   const tsxIdx = allIndexable.findIndex((p) => p.ticker === stock.ticker);
   const tsxRank = tsxIdx >= 0 ? { rank: tsxIdx + 1, total: allIndexable.length } : undefined;
 
-  // Peer medians
-  const peerMedPe = median(peers.map((p) => (p.peNum && p.peNum > 0 && p.peNum < 250 ? p.peNum : undefined)));
-  const peerMedFwdPe = median(peers.map((p) => (p.fwdPeNum && p.fwdPeNum > 0 && p.fwdPeNum < 250 ? p.fwdPeNum : undefined)));
-  const peerMedPb = median(peers.map((p) => (p.pbNum && p.pbNum > 0 && p.pbNum < 100 ? p.pbNum : undefined)));
-  const peerMedYield = median(peers.map((p) => (p.yieldNum && p.yieldNum > 0 && p.yieldNum <= 25 ? p.yieldNum : undefined)));
-  const peerMedRoe = median(peers.map((p) => p.roeNum));
-  const peerMedOpMargin = median(peers.map((p) => p.operatingMarginNum));
-  const peerMed1y = median(peers.map((p) => p.r1yNum));
+  // Peer medians (excluding the subject stock itself for an uncontaminated peer benchmark)
+  const otherPeers = peers.filter((p) => p.ticker !== stock.ticker);
+  const peerMedPe = median(otherPeers.map((p) => (p.peNum && p.peNum > 0 && p.peNum < 250 ? p.peNum : undefined)));
+  const peerMedFwdPe = median(otherPeers.map((p) => (p.fwdPeNum && p.fwdPeNum > 0 && p.fwdPeNum < 250 ? p.fwdPeNum : undefined)));
+  const peerMedPb = median(otherPeers.map((p) => (p.pbNum && p.pbNum > 0 && p.pbNum < 100 ? p.pbNum : undefined)));
+  const peerMedYield = median(otherPeers.map((p) => (p.yieldNum && p.yieldNum > 0 && p.yieldNum <= 25 ? p.yieldNum : undefined)));
+  const peerMedRoe = median(otherPeers.map((p) => p.roeNum));
+  const peerMedOpMargin = median(otherPeers.map((p) => p.operatingMarginNum));
+  const peerMed1y = median(otherPeers.map((p) => p.r1yNum));
 
   // Derived ratios
   const earningsYield =

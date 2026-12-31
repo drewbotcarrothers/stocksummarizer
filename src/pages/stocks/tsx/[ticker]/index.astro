@@ -594,7 +594,7 @@ const scoreBarClass = (score: number) =>
               {stock.ticker} vs. {stock.sectorName} Peer Medians
             </h2>
             <p class="mt-1 text-sm text-ink-muted">
-              How {shortName} compares against the median of our {peers.length}-stock Canadian {stock.sectorName.toLowerCase()} peer group.
+              How {shortName} compares against the median of {peers.filter((p) => p.ticker !== stock.ticker).length} other Canadian {stock.sectorName.toLowerCase()} peers (excluding {stock.ticker}).
             </p>
           </div>
         </div>

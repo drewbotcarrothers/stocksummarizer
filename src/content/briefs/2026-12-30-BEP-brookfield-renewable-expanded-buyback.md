@@ -75,7 +75,7 @@ The company completed its acquisition of Boralex, worth about US$1.9B (US$485M n
 
 Brookfield Renewable earns money by generating electricity, much of it sold under long-term contracts, and by developing new projects. It regularly sells mature assets and reinvests the proceeds. Demand is relatively stable because customers need power regardless of the economy, but rainfall, wind and interest rates affect results and financing costs.
 
-On the TSX screener, Brookfield Renewable sits in the **Utilities** sector. Northland Power (NPI) is another developer and operator of renewable power. Algonquin Power (AQN) combines utilities with renewable generation. TransAlta (TA) and Capital Power (CPX) are power producers, and Fortis (FTS) is a large regulated utility used as a benchmark for size.
+In our TSX Utilities coverage, Brookfield Renewable sits in the **Utilities** sector. Northland Power (NPI) is another developer and operator of renewable power. Algonquin Power (AQN) combines utilities with renewable generation. TransAlta (TA) and Capital Power (CPX) are power producers, and Fortis (FTS) is a large regulated utility used as a benchmark for size.
 
 <figure class="sector-photo">
   <picture>
@@ -97,7 +97,7 @@ On the TSX screener, Brookfield Renewable sits in the **Utilities** sector. Nort
 | Fortis (FTS) | $85.24 | $44.0B | $12.5B | $1.88B |
 | *Average (incl. BEP)* | — | $18.4B | $5.65B | $405M |
 
-*Source: TSX screener (December 28, 2026, tsx-2026-12-28.csv (December 24, 2026 close)) · CAD · LTM = last 12 months. Average includes BEP; blank cells skipped.*
+*Source: StockSummarizer TSX market data (December 24, 2026 close) · CAD · LTM = last 12 months. Average includes BEP; blank cells skipped.*
 
 Brookfield Renewable, at **C$33.5B**, is second only to Fortis by market value. It is the only company in the group with a trailing net loss, **C$276M**, even though revenue grew about 6.9% to C$9.29B. Large non-cash depreciation charges are one reason the company emphasizes FFO.
 
@@ -115,7 +115,7 @@ Brookfield Renewable, at **C$33.5B**, is second only to Fortis by market value. 
 | Fortis (FTS) | +1.0% | +13.6% | +3.7% | +20.3% | +40.3% | +105% |
 | *Average (incl. BEP)* | +11.9% | +19.2% | +7.2% | +21.6% | +19.6% | +90.1% |
 
-*Source: TSX screener (December 28, 2026). Average includes BEP; blank cells skipped. Price change by window.*
+*Source: StockSummarizer TSX market data (December 24, 2026 close). Average includes BEP; blank cells skipped. Price change by window.*
 
 The unified BEP shares began trading on December 24, 2026. As a result, the data shows the **same +3.0%** for every period, which should not be read as a one-year or ten-year return. Over the past month, Capital Power led the group at **+32.4%**, followed by TransAlta at +26.5%. Over the past year, Northland Power gained 39.9% and Capital Power 38.9%, while Algonquin Power lost 1.2%.
 
@@ -135,7 +135,7 @@ Over five and ten years, Capital Power, Fortis and TransAlta recorded gains, whi
 | Fortis (FTS) | 24.23 | 22.64 | <mark>5.32</mark> | 3.49 | 1.81 | — | 23.24 |
 | *Average (incl. BEP)* | 54.20 | 35.95 | 5.32 | 2.70 | 2.92 | 39.07 | 40.15 |
 
-*Source: TSX screener (December 28, 2026). Average includes BEP; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
+*Source: StockSummarizer TSX market data (December 24, 2026 close). Average includes BEP; blank cells skipped. Highlighted = lowest (cheapest) positive value per column.*
 
 With a trailing loss, Brookfield Renewable has no meaningful trailing P/E, and no forward P/E is available. On sales it is the **cheapest of the six at 1.7x**, versus an average of 2.7x. Its price to book value, 2.78x, is close to the 2.92x average.
 
@@ -155,7 +155,7 @@ Debt changes the comparison. Enterprise value is **32.3x EBITDA**, the highest i
 | Fortis (FTS) | $2.48 | 3.12% | 72.8% |
 | *Average (incl. BEP)* | $1.50 | 3.24% | −1340.9% |
 
-*Source: TSX screener (December 28, 2026). Average includes BEP; blank cells skipped. Yield = indicated.*
+*Source: StockSummarizer TSX market data (December 24, 2026 close). Average includes BEP; blank cells skipped. Yield = indicated.*
 
 Brookfield Renewable's indicated yield is **4.41%**, the highest here and well above the **3.24%** average. Algonquin Power is close behind at 4.32%. Trailing dividends were C$2.08 per share. Going forward, the company expects to pay **US$1.568 per share annually**, or US$0.392 per quarter, with the next quarterly dividend scheduled for December 31, 2026.
 
@@ -175,7 +175,7 @@ Payout ratios based on net income are negative for Brookfield Renewable and Capi
 | Fortis (FTS) | Neutral | $85.24 | $80.65 | −5.4% | 10 |
 | *Average (incl. BEP)* | — | — | — | 0.0% | — |
 
-*Rating & price: TSX screener (December 28, 2026). Target 1Y: MarketBeat, retrieved December 30, 2026; peer targets in CAD; BEP target is the NYSE consensus in USD. BEP upside compares the NYSE target with the NYSE close on December 29, 2026. Upside = target ÷ price − 1.*
+*Rating & price: StockSummarizer TSX market data (December 24, 2026 close). Target 1Y: MarketBeat, retrieved December 30, 2026; peer targets in CAD; BEP target is the NYSE consensus in USD. BEP upside compares the NYSE target with the NYSE close on December 29, 2026. Upside = target ÷ price − 1.*
 
 Brookfield Renewable carries a **Buy** rating. Coverage of the former Toronto listing was thin, with only two targets on MarketBeat. The broader US listing consensus from **10 analysts** is **US$37.70**, just 1.8% above the US$37.05 price on December 29. On the same day, **Scotiabank** resumed coverage with a **Sector Outperform** rating and a **C$62** target. On December 28, **BMO Capital** maintained a Buy rating with a US$39 target.
 
@@ -242,7 +242,7 @@ Brookfield Renewable enters 2027 as a single listed corporation with room to buy
 
 ## Data notes
 
-Table figures are TSX screener values (merge `tsx-2026-12-28.csv`, 2,564 rows; December 24, 2026 close; CAD). Peers are same-sector (Utilities): Northland Power and Algonquin Power (renewable exposure), TransAlta and Capital Power (power producers), and Fortis (large utility benchmark). Average rows include BEP and skip blank cells. BEP performance figures reflect only the unified shares' trading history. Target 1Y is MarketBeat consensus pulled 2026-12-30: BEP (NYSE, USD) 10 analysts, NPI 8, AQN 5, TA 7, CPX 6 and FTS 10; peer targets are in CAD. The former TSX BEP.UN listing had only two targets, which is why the US consensus is used. News figures are from Brookfield Renewable's December 29, 2026 and November 4, 2026 releases.
+Table figures reflect StockSummarizer TSX market data (December 24, 2026 close; CAD). Peers are same-sector (Utilities): Northland Power and Algonquin Power (renewable exposure), TransAlta and Capital Power (power producers), and Fortis (large utility benchmark). Average rows include BEP and skip blank cells. BEP performance figures reflect only the unified shares' trading history. Target 1Y is MarketBeat consensus pulled 2026-12-30: BEP (NYSE, USD) 10 analysts, NPI 8, AQN 5, TA 7, CPX 6 and FTS 10; peer targets are in CAD. The former TSX BEP.UN listing had only two targets, which is why the US consensus is used. News figures are from Brookfield Renewable's December 29, 2026 and November 4, 2026 releases.
 
 ## Sources
 
@@ -253,7 +253,7 @@ Table figures are TSX screener values (merge `tsx-2026-12-28.csv`, 2,564 rows; D
 - [MarketBeat — BEP consensus forecast (NYSE)](https://www.marketbeat.com/stocks/NYSE/BEP/forecast/) and MarketBeat TSX forecast pages for NPI, AQN, TA, CPX and FTS, pulled 2026-12-30
 - [Stock Target Advisor — Canadian Analyst Updates: Dec 29th, 2026](https://www.stocktargetadvisor.com/blog/canadian-analyst-updates-dec-29th-2026/)
 - [TipRanks / Dow Jones, December 28, 2026 — Brookfield Renewable's Contracted Cash Flows and Growth Pipeline Support a Buy Rating](https://www.tipranks.com/news/ratings/brookfield-renewables-contracted-cash-flows-and-growth-pipeline-support-a-buy-rating)
-- [TSX screener, December 28, 2026 merge](https://stocksummarizer.com/stocks/tsx/bep/)
+- [Brookfield Renewable (TSX: BEP) stock profile — StockSummarizer TSX market data (December 24, 2026 close)](https://stocksummarizer.com/stocks/tsx/bep/)
 
 ## Media credits
 
