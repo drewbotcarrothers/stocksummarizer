@@ -29,5 +29,5 @@ Screener exports ('TSX Screen_<date>*.csv', ~10 files) are copied read-only from
 
 ## Files in this folder
 - `tsx-YYYY-MM-DD.csv`: dated weekly merges (YYYY-MM-DD = export date), identical to `data/tsx/merged/` on the build box.
-- Latest merge: `tsx-2026-12-28.csv` (Monday Dec 28, 2026 export, Thursday Dec 24 close — early 1:00 pm close; TSX closed Fri Dec 25 for Christmas and Mon Dec 28 for Boxing Day observed; 2,564 symbols).
+- Latest merge: `tsx-2027-01-01.csv` (Friday Jan 1, 2027 export, Thursday Dec 31, 2026 close — last trading day of 2026; TSX closed Fri Jan 1 for New Year's Day; 2,567 symbols).
 - `src/data/tsx-screener.csv` in the repo is the latest merge remapped to the column names read by `src/lib/tsx-stocks.ts` (Symbol, Description, Price, Market Capitalization, Sector, Price to Earnings Ratio (TTM), Price to Book Ratio, Dividend Yield Forward = indicated yield). Refresh it whenever a new merge lands here.
